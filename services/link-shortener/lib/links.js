@@ -5,7 +5,7 @@ import { dbFetch } from "./db";
 import { shortUrl } from "./public-origin";
 
 export const SLUG_RULE = /^[a-z0-9][a-z0-9_-]{0,47}$/;
-export const RESERVED = new Set(["admin", "api", "mcp", "oauth", "_next", "favicon.ico", "robots.txt"]);
+export const RESERVED = new Set(["admin", "my-links", "api", "mcp", "oauth", "_next", "favicon.ico", "robots.txt"]);
 const CREATED_VIA = /^[a-z0-9-]{1,40}$/;
 
 const FILLER = new Set(["the", "a", "an", "of", "and", "or", "for", "to", "in", "on", "at", "with", "by", "from",
