@@ -1,4 +1,5 @@
 import { timingSafeEqual } from "node:crypto";
+import { prismaFetch } from "./prisma-db";
 
 function env(name) {
   const value = process.env[name];
@@ -16,6 +17,9 @@ export function isAdminRequest(request) {
 }
 
 export async function dbFetch(path, options = {}) {
+  // Until the production connection secret is configured, keep the original database live.
+  // Never fall back to Supabase after selecting Prisma: a write must target exactly one DB.
+  if (process.env.LINKS_DATABASE_URL && process.env.LINKS_DATABASE_BACKEND === "prisma") return prismaFetch(path, options);
   const url = env("SUPABASE_URL") + path;
   const headers = {
     apikey: env("SUPABASE_PUBLISHABLE_KEY"),
