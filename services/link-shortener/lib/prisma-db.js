@@ -77,7 +77,7 @@ export function compileRequest(path,options={}){
  if(publicClick){
   const accepted=new Set("link_id referrer user_agent device_type browser os country region city".split(" "));
   if(keys.some(k=>!accepted.has(k))||!keys.includes("link_id"))throw Error("Invalid click.");
-  return {text:"INSERT INTO "+qtable+" ("+names.join(",")+") SELECT "+keys.map(k=>bind(body[k])).join(",")+" WHERE EXISTS (SELECT 1 FROM public.short_links WHERE id="+bind(body.link_id)+" AND is_active=true)",values:value,rows:false};
+  return {text:"INSERT INTO "+qtable+" ("+names.join(",")+") SELECT "+keys.map(k=>bind(body[k])+(k==="link_id"?"::bigint":"::text")).join(",")+" WHERE EXISTS (SELECT 1 FROM public.short_links WHERE id="+bind(body.link_id)+" AND is_active=true)",values:value,rows:false};
  }
  let conflict="";
  if(params.has("on_conflict")){
@@ -93,7 +93,7 @@ export async function prismaFetch(path,options={}){
  const res=await connection().query(q.text,q.values);
  if(!q.rows)return null;
  return res.rows.map(row=>{
-  const out={...row};
+  const out=Object.fromEntries(Object.entries(row).map(([k,v])=>[k,v instanceof Date?v.toISOString():v]));
   for(const k of ["id","link_id","click_count"])if(typeof out[k]==="string"&&/^\d+$/.test(out[k])&&Number.isSafeInteger(Number(out[k])))out[k]=Number(out[k]);
   return out;
  });
