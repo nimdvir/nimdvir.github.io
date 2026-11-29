@@ -610,6 +610,7 @@ export default function AdminPage() {
       <div className="shell">
         <div className="card">
           <h1>Link admin</h1>
+          <p><a href="/my-links">★ My Links</a></p>
           <p className="muted">Enter the private admin passcode.</p>
           {form.destination_url && <p className="muted">Then you can name the short link for {form.destination_url}.</p>}
           <form onSubmit={(event) => { event.preventDefault(); load(secret); }}>
@@ -630,6 +631,7 @@ export default function AdminPage() {
       <div className="toolbar">
         <div>
           <h1>Link admin</h1>
+          <p><a href="/my-links">★ My Links</a></p>
           <p className="muted">Create branded links and see who clicks them.</p>
         </div>
         <button className="secondary" onClick={() => { sessionStorage.removeItem("shortenerAdminSecret"); setUnlocked(false); setSecret(""); }}>
