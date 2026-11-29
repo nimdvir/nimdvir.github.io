@@ -8,7 +8,8 @@ const columns={
  shortener_oauth_clients:"client_id client_secret_hash client_name redirect_uris redirect_host token_endpoint_auth_method created_at last_used_at",
  shortener_oauth_codes:"code_hash client_id redirect_uri code_challenge scope resource expires_at",
  shortener_oauth_tokens:"id client_id access_hash refresh_hash access_expires_at refresh_expires_at scope resource created_at",
- my_links:"url title description topic favicon short_url created_at"
+ my_links:"url title description topic favicon short_url created_at pinned_at",
+ my_link_groups:"name icon created_at"
 };
 let pool;
 function connection(){
