@@ -4,6 +4,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
 import { fetchAllLinks, resolveAndCreate } from "../../lib/links";
+import { saveFavorite, listFavorites } from "../../lib/my-links";
 import { authenticate, CORS, originOf, preflight } from "../../lib/oauth";
 import { PUBLIC_HOST, PUBLIC_ORIGIN, shortUrl, titledLine } from "../../lib/public-origin";
 
@@ -18,6 +19,8 @@ const INSTRUCTIONS = `Creates short links at ${PUBLIC_HOST} for Nim Dvir. Every 
 - Name: if Nim gave one, pass it exactly; if it's taken, ask Nim for another. Otherwise pass a short, clear, descriptive name you choose (2-3 words, e.g. "bitm330-syllabus"; try another if it's taken), or leave name out and the server suggests one from the title.
 - Names are 1-48 lowercase letters, numbers, hyphens or underscores. If the destination already has a short link, ask before creating a second one.
 - Reply with one line: Title - ${PUBLIC_ORIGIN}/<name> (the first line of the tool result). If Nim asks for only the link, reply with just the URL.
+- Use save_my_link when Nim asks to star, favorite, or save to My Links. Supply a clean title, one factual sentence and an existing topic where possible; for private pages use only the supplied title and URL. Do not automatically shorten bookmarks.
+- Use list_my_links to find saved favorites. Shorten and star means create_short_link first, then save_my_link with its verified short URL.
 - This connector can't delete or pause links. For that, send Nim to ${PUBLIC_ORIGIN}/admin.`;
 
 const text = (value, isError = false) => ({ content: [{ type: "text", text: value }], ...(isError ? { isError: true } : {}) });
@@ -94,6 +97,24 @@ function buildServer(auth) {
     }
   );
 
+  server.registerTool("save_my_link", {
+    title:"Save to My Links",
+    description:"Save a frequently used web page to Nim's private My Links collection. Deduplicates by URL. Include an AI-written one-sentence description and reuse a project/topic. Only pass a short_url if one already exists. No implicit shortening.",
+    inputSchema:{url:z.string().url().max(4000),title:z.string().min(1).max(160),description:z.string().max(500),topic:z.string().min(1).max(80),short_url:z.string().url().optional(),favicon:z.string().max(65536).optional()},
+    annotations:{readOnlyHint:false,destructiveHint:false,idempotentHint:true,openWorldHint:false}
+  },async(input)=>{
+    try{const link=await saveFavorite(input);return text("Saved to My Links: "+link.title+" ("+link.topic+")\n"+PUBLIC_ORIGIN+"/my-links");}
+    catch{return text("Could not save the favorite. Check the URL and fields.",true);}
+  });
+  server.registerTool("list_my_links", {
+    title:"List My Links",description:"Search the private saved favorites by title, description, topic or URL.",
+    inputSchema:{search:z.string().max(200).optional(),limit:z.number().int().min(1).max(100).optional()},
+    annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false}
+  },async({search,limit})=>{
+    const q=(search||"").toLowerCase();
+    const rows=(await listFavorites()).filter(l=>[l.title,l.url,l.description,l.topic].some(v=>String(v||"").toLowerCase().includes(q))).slice(0,limit||100);
+    return text(rows.map(l=>l.topic+": "+l.title+" - "+(l.short_url||l.url)+" — "+l.description).join("\n")||"No matching favorites.");
+  });
   return server;
 }
 
