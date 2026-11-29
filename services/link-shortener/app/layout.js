@@ -4,6 +4,7 @@ export const metadata = {
   title: "Nim Dvir Links",
   description: "Private branded link shortener for Nim Dvir.",
   robots: { index: false, follow: false },
+  icons: { icon: "/my-links-star.svg" },
 };
 
 export default function RootLayout({ children }) {
