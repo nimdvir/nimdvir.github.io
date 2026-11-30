@@ -5,7 +5,7 @@
 // signature = sha256(timestamp + token) (or md5 when `hash` is not given), so the token itself
 // never travels. The token is YOURLS_SIGNATURE if set, otherwise the admin passcode.
 // Signatures expire after 12 hours, like YOURLS.
-import { createHash, timingSafeEqual } from "node:crypto";
+import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { resolveAndCreate, SLUG_RULE } from "../../../lib/links";
 import { listGroups } from "../../../lib/my-links";
 
@@ -54,11 +54,15 @@ function titleFromUrl(raw) {
 }
 
 async function handle(params, request) {
-  if (!signatureValid(params)) return fail("error:auth", "Please log in", 403);
   if(params.get("action")==="list_topics"){
-    if(request.method!=="POST"||params.get("hash")!=="sha256"||Math.abs(Date.now()/1000-Number(params.get("timestamp")))>300)return fail("error:auth","Fresh signed POST required",403);
+    const token=process.env.YOURLS_SIGNATURE||process.env.SHORTENER_ADMIN_SECRET||"";
+    const timestamp=params.get("timestamp")||"";
+    const signature=params.get("signature")||"";
+    const expected=createHmac("sha256",token).update("list_topics:"+timestamp).digest("hex");
+    if(!token||request.method!=="POST"||!/^\d{1,12}$/.test(timestamp)||Math.abs(Date.now()/1000-Number(timestamp))>300||!safeEqual(signature,expected))return fail("error:auth","Fresh signed POST required",403);
     try{return reply({status:"success",topics:(await listGroups()).map(g=>g.name)});}catch{return fail("error:db","Could not load projects",500);}
   }
+  if (!signatureValid(params)) return fail("error:auth", "Please log in", 403);
   if ((params.get("action") || "") !== "shorturl") return fail("error:action", "Unsupported action", 400);
 
   // tmplat can only send a URL, so its templates ask for a name by adding a marker to the end:
