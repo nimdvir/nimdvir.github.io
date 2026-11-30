@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { dbFetch, isAdminRequest } from "../../../lib/db";
+import { ensureProject } from "../../../lib/my-links";
 import { cleanCreatedVia, validatePath, validateSlug, validateUrl } from "../../../lib/links";
 
 export const runtime = "nodejs";
@@ -12,7 +13,7 @@ const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 // Topic is optional free text (e.g. "BITM 330"). Empty means no topic.
 function cleanTopic(value) {
   const topic = String(value || "").replace(/\s+/g, " ").trim();
-  if (topic.length > 40) throw new Error("Topic must be 40 characters or fewer.");
+  if (topic.length > 80) throw new Error("Topic must be 80 characters or fewer.");
   return topic || null;
 }
 
@@ -93,7 +94,7 @@ export async function POST(request) {
       const destination_url = link_type === "path" ? validatePath(body.destination_url) : validateUrl(body.destination_url);
       const title = cleanTitle(body.title);
       const created_via = cleanCreatedVia(body.created_via, "admin");
-      const topic = cleanTopic(body.topic);
+      const topic = await ensureProject(cleanTopic(body.topic) || "Unsorted");
 
       const created = await dbFetch("/rest/v1/short_links", {
         method: "POST",
@@ -113,7 +114,7 @@ export async function POST(request) {
         changes.destination_url = changes.link_type === "path" ? validatePath(body.destination_url) : validateUrl(body.destination_url);
       }
       if ("title" in body) changes.title = cleanTitle(body.title);
-      if ("topic" in body) changes.topic = cleanTopic(body.topic);
+      if ("topic" in body) changes.topic = await ensureProject(cleanTopic(body.topic) || "Unsorted");
       if (!Object.keys(changes).length) throw new Error("Nothing to update.");
       const updated = await dbFetch("/rest/v1/short_links?id=eq." + id, {
         method: "PATCH",
@@ -159,7 +160,7 @@ export async function POST(request) {
     if (action === "rename_topic") {
       const from = cleanTopic(body.from);
       if (!from) throw new Error("Choose a topic to rename.");
-      const to = cleanTopic(body.to);
+      const to = await ensureProject(cleanTopic(body.to) || "Unsorted");
       await dbFetch("/rest/v1/short_links?topic=eq." + encodeURIComponent(from), {
         method: "PATCH",
         adminSecret: secret,
