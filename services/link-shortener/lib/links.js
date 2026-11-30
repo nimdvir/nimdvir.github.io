@@ -2,6 +2,7 @@
 // The name rules mirror agent-hub/tools/copy-drive-link/short-link.ps1.
 import { randomInt } from "node:crypto";
 import { dbFetch } from "./db";
+import { ensureProject } from "./my-links";
 import { shortUrl } from "./public-origin";
 
 export const SLUG_RULE = /^[a-z0-9][a-z0-9_-]{0,47}$/;
@@ -96,7 +97,7 @@ export async function fetchAllLinks() {
 
 // Same decision as the right-click tool: the chosen name wins, nothing is reused silently.
 // Returned URLs always use PUBLIC_ORIGIN, whichever host the request came through.
-export async function resolveAndCreate({ destination, type, name, title, alsoCreate, createdVia }) {
+export async function resolveAndCreate({ destination, type, name, title, alsoCreate, createdVia, topic }) {
   const raw = String(destination || "").trim();
   const linkType = type === "path" || (!type && /^[A-Za-z]:[\\/]/.test(raw)) ? "path" : "url";
   let dest;
@@ -142,6 +143,7 @@ export async function resolveAndCreate({ destination, type, name, title, alsoCre
       link_type: linkType,
       title: String(title || "").trim().slice(0, 160) || null,
       created_via: createdVia || null,
+      topic: topic ? await ensureProject(topic) : "Unsorted",
     },
   }).catch((error) => {
     if (/duplicate key|unique constraint/i.test(error.message)) return null;
