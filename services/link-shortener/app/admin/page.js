@@ -5,7 +5,7 @@ import { redirect } from "next/navigation";
 export default async function LegacyLinkAdmin({ searchParams }) {
   const incoming = await searchParams;
   const params = new URLSearchParams();
-  for (const key of ["url", "title", "slug"]) {
+  for (const key of ["url", "title", "slug", "topic"]) {
     const value = incoming?.[key];
     if (typeof value === "string" && value) params.set(key, value);
   }
