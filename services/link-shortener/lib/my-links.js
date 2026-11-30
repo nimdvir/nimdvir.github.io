@@ -26,6 +26,8 @@ export async function listFavorites() {
 }
 export async function saveFavorite(input) {
   const row=cleanFavorite(input);
+  row.topic=await ensureProject(row.topic);
+  if(input.pin===true){const existing=(await dbFetch("/rest/v1/my_links?url=eq."+encodeURIComponent(row.url)+"&select=pinned_at&limit=1",{adminSecret:secret()}))?.[0];row.pinned_at=existing?.pinned_at||new Date().toISOString();}
   const result=await dbFetch("/rest/v1/my_links?on_conflict=url",{adminSecret:secret(),method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=representation"},body:row});
   if(!result?.[0])throw Error("Save could not be verified.");
   return result[0];
@@ -51,7 +53,9 @@ export async function listGroups(links) {
   const rows=await dbFetch("/rest/v1/my_link_groups?select=name,icon,created_at&order=created_at.asc&limit=1000",{adminSecret:secret()});
   const groups=new Map(TOPICS.map((name,i)=>[name,{name,icon:DEFAULT_ICONS[i]}]));
   for(const r of rows||[])groups.set(r.name,{name:r.name,icon:GROUP_ICONS.includes(r.icon)?r.icon:"folder"});
-  for(const r of links||await listFavorites())if(!groups.has(r.topic))groups.set(r.topic,{name:r.topic,icon:"folder"});
+  for(const r of links||await listFavorites())if(r.topic&&!groups.has(r.topic))groups.set(r.topic,{name:r.topic,icon:"folder"});
+  const shorts=await dbFetch("/rest/v1/short_links?select=topic&limit=20000",{adminSecret:secret()});
+  for(const r of shorts||[])if(r.topic&&!groups.has(r.topic))groups.set(r.topic,{name:r.topic,icon:"folder"});
   return [...groups.values()];
 }
 export async function createGroup(input) {
@@ -62,6 +66,13 @@ export async function createGroup(input) {
   if(!rows?.[0])throw Error("Section was not saved.");
   return {name:rows[0].name,icon:rows[0].icon};
 }
+export async function ensureProject(value) {
+  const name=cleanGroupName(value||"Unsorted");
+  const existing=(await listGroups()).find(g=>g.name.toLowerCase()===name.toLowerCase());
+  if(existing)return existing.name;
+  try{return (await createGroup({name,icon:"folder"})).name;}
+  catch(error){const now=(await listGroups()).find(g=>g.name.toLowerCase()===name.toLowerCase());if(now)return now.name;throw error;}
+}
 export async function changeFavorite(input) {
   const url=String(input.url||"");
   if(!url||url.length>4000)throw Error("Invalid bookmark.");
@@ -70,9 +81,7 @@ export async function changeFavorite(input) {
     if(typeof input.pinned!=="boolean")throw Error("Invalid favorite state.");
     changes.pinned_at=input.pinned?new Date().toISOString():null;
   }else if(input.action==="move"){
-    const topic=cleanGroupName(input.topic);
-    if(!(await listGroups()).some(g=>g.name===topic))throw Error("Section not found.");
-    changes.topic=topic;
+    changes.topic=await ensureProject(input.topic);
   }else throw Error("Invalid operation.");
   const rows=await dbFetch("/rest/v1/my_links?url=eq."+encodeURIComponent(url),{adminSecret:secret(),method:"PATCH",headers:{Prefer:"return=representation"},body:changes});
   if(!rows?.[0])throw Error("Bookmark not found.");
