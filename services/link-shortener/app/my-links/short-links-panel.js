@@ -229,8 +229,7 @@ function TopLinks({ links, onOpen }) {
                 {link.title ? <span className="muted"> {link.title}</span> : null}
               </button>
               <span className="top-count"><strong>{link[key]}</strong> <span className="muted">clicks</span></span>
-              <ProjectPicker label="Move to project" value={link.topic||"Unsorted"} names={topics} disabled={busy} immediate onChange={topic=>act({action:"update",id:link.id,topic},"Saved project assignment")}/>
-          <CopyButton text={titledLine(link.title, url)} label="Copy" icon="copy" title="Copy as: Title - link" />
+              <CopyButton text={titledLine(link.title, url)} label="Copy" icon="copy" title="Copy as: Title - link" />
             </li>
           );
         })}
@@ -312,6 +311,7 @@ function LinkCard({ link, open, onToggle, api, act, busy, draggable, starred, on
         </div>
         <div className="copy-buttons">
           <button type="button" className={"secondary "+(starred?"ml-star selected":"ml-star")} disabled={busy||favoriteBusy} aria-pressed={!!starred} aria-label={(starred?"Unstar ":"Star ")+(link.title||link.slug)} title={starred?"Remove from Favorites":"Add to Favorites"} onClick={()=>onStar(link)}><i className={(starred?"fa-solid":"fa-regular")+" fa-star"} aria-hidden="true"/></button>
+          <ProjectPicker label="Move to project" value={link.topic||"Unsorted"} names={topics} disabled={busy} immediate onChange={topic=>act({action:"update",id:link.id,topic},"Saved project assignment")}/>
           <CopyButton text={titledLine(link.title, url)} label="Copy" icon="copy" title={link.title ? "Copy as: Title - link" : "Copy the link"} className="primary" />
           {link.title ? <CopyButton text={url} label="URL" icon="link" title="Copy only the URL" /> : null}
           <button type="button" className={editing ? "" : "secondary"} aria-expanded={editing} title="Change the short name, destination, title or topic" onClick={() => { setSaveError(""); setEditing(!editing); }}>
