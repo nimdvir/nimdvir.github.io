@@ -1,6 +1,7 @@
 "use client";
 
 import "@fortawesome/fontawesome-free/css/all.min.css";
+import ProjectPicker from "./project-picker";
 import { useEffect, useMemo, useState } from "react";
 import { DndContext, KeyboardSensor, PointerSensor, closestCenter, useSensor, useSensors } from "@dnd-kit/core";
 import { SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
@@ -228,7 +229,8 @@ function TopLinks({ links, onOpen }) {
                 {link.title ? <span className="muted"> {link.title}</span> : null}
               </button>
               <span className="top-count"><strong>{link[key]}</strong> <span className="muted">clicks</span></span>
-              <CopyButton text={titledLine(link.title, url)} label="Copy" icon="copy" title="Copy as: Title - link" />
+              <ProjectPicker label="Move to project" value={link.topic||"Unsorted"} names={topics} disabled={busy} immediate onChange={topic=>act({action:"update",id:link.id,topic},"Saved project assignment")}/>
+          <CopyButton text={titledLine(link.title, url)} label="Copy" icon="copy" title="Copy as: Title - link" />
             </li>
           );
         })}
@@ -237,7 +239,7 @@ function TopLinks({ links, onOpen }) {
   );
 }
 
-function LinkCard({ link, open, onToggle, api, act, busy, draggable, starred, onStar, favoriteBusy }) {
+function LinkCard({ link, open, onToggle, api, act, busy, draggable, starred, onStar, favoriteBusy, topics }) {
   const url = publicUrl(link.slug);
   const { attributes, listeners, setNodeRef, setActivatorNodeRef, transform, transition, isDragging } =
     useSortable({ id: link.id, disabled: !draggable });
@@ -335,7 +337,7 @@ function LinkCard({ link, open, onToggle, api, act, busy, draggable, starred, on
             <input type={edit.link_type === "path" ? "text" : "url"} value={edit.destination_url} onChange={(e) => setEdit({ ...edit, destination_url: e.target.value })} required />
           </label>
           <label className="span-2">Title<input value={edit.title} onChange={(e) => setEdit({ ...edit, title: e.target.value })} /></label>
-          <label>Topic<input list="topic-list" maxLength={40} placeholder="e.g. BITM 330" value={edit.topic} onChange={(e) => setEdit({ ...edit, topic: e.target.value })} /></label>
+          <ProjectPicker value={edit.topic||"Unsorted"} names={topics} disabled={busy} onChange={topic=>setEdit(old=>({...old,topic}))}/>
           {slug !== link.slug && <p className="notice warn-text span-3"><Icon name="triangle-exclamation" /> The old address {PUBLIC_HOST}/{link.slug} will stop working.</p>}
           {saveError && <p className="notice error span-3"><Icon name="circle-exclamation" /> {saveError}</p>}
           <div className="actions span-3">
@@ -429,10 +431,10 @@ function LinkGroup({ links, draggable, onReorder, cardProps }) {
   );
 }
 
-export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar, categoryGroups=[], globalQuery=""}) {
+export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar, categoryGroups=[], globalQuery="", onProjectsChanged}) {
   const [unlocked, setUnlocked] = useState(false);
   const [data, setData] = useState(null);
-  const emptyForm = { slug: "", destination_url: "", title: "", topic: "", link_type: "url" };
+  const emptyForm = { slug: "", destination_url: "", title: "", topic: "Unsorted", link_type: "url" };
   const [form, setForm] = useState(emptyForm);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
@@ -453,6 +455,7 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
         destination_url: params.get("url"),
         title: params.get("title") || "",
         slug: params.get("slug") || "",
+        topic: params.get("topic") || "Unsorted",
         created_via: "bookmarklet",
       });
       window.history.replaceState(null, "", window.location.pathname);
@@ -505,6 +508,7 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
       setForm(emptyForm);
       // load() clears the message, so show the result after it.
       await load();
+      await onProjectsChanged?.();
       setMessage(copied ? "Link created and copied: " + line : "Link created: " + line);
     } catch (error) {
       setMessage(error.message);
@@ -520,6 +524,7 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
     try {
       await api("POST", body);
       await load();
+      if(body.topic||body.action==="rename_topic")await onProjectsChanged?.();
       if (success) setMessage(success);
       return null;
     } catch (error) {
@@ -541,7 +546,7 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
   const archived = useMemo(() => (data?.links || []).filter((link) => link.archived_at), [data]);
 
   const topics = useMemo(
-    () => [...new Set([...categoryGroups.map(g=>g.name).filter(name=>name.length<=40),...(data?.links || []).map((link) => link.topic).filter(Boolean)])].sort((a, b) => a.localeCompare(b)),
+    () => [...new Set([...categoryGroups.map(g=>g.name),...(data?.links || []).map((link) => link.topic).filter(Boolean)])].sort((a, b) => a.localeCompare(b)),
     [data, categoryGroups]
   );
 
@@ -601,6 +606,7 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
     favoriteBusy,
     starred:isStarred(link),
     onStar,
+    topics,
   });
 
   if (!unlocked) return <div className="notice" role="status">{busy?"Loading shortened links…":message||"Shortened links not loaded."}{!busy&&<button type="button" className="secondary" onClick={()=>load(secret)}>Retry</button>}</div>;
@@ -640,7 +646,7 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
           <label>Slug<input placeholder="cv" value={form.slug} onChange={(e) => setForm({ ...form, slug: e.target.value })} required /></label>
           <label className="wide">Destination<input type={form.link_type === "path" ? "text" : "url"} placeholder={form.link_type === "path" ? "G:\\My Drive\\notes.md" : "https://www.nimdvir.com/cv/"} value={form.destination_url} onChange={(e) => setForm({ ...form, destination_url: e.target.value })} required /></label>
           <label>Title<input placeholder="CV" value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} /></label>
-          <label>Topic<input list="topic-list" maxLength={40} placeholder="Optional" value={form.topic} onChange={(e) => setForm({ ...form, topic: e.target.value })} /></label>
+          <ProjectPicker value={form.topic} names={topics} disabled={busy} onChange={topic=>setForm(old=>({...old,topic}))}/>
           <button disabled={busy}><Icon name="plus" /> Create</button>
         </form>
         {message && <p className={"notice " + (message.includes("created") ? "success" : "error")}>{message}</p>}
