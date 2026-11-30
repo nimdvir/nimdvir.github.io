@@ -7,6 +7,7 @@
 // Signatures expire after 12 hours, like YOURLS.
 import { createHash, timingSafeEqual } from "node:crypto";
 import { resolveAndCreate, SLUG_RULE } from "../../../lib/links";
+import { listGroups } from "../../../lib/my-links";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -54,7 +55,11 @@ function titleFromUrl(raw) {
 
 async function handle(params, request) {
   if (!signatureValid(params)) return fail("error:auth", "Please log in", 403);
-  if ((params.get("action") || "") !== "shorturl") return fail("error:action", "Only action=shorturl is supported", 400);
+  if(params.get("action")==="list_topics"){
+    if(request.method!=="POST"||params.get("hash")!=="sha256"||Math.abs(Date.now()/1000-Number(params.get("timestamp")))>300)return fail("error:auth","Fresh signed POST required",403);
+    try{return reply({status:"success",topics:(await listGroups()).map(g=>g.name)});}catch{return fail("error:db","Could not load projects",500);}
+  }
+  if ((params.get("action") || "") !== "shorturl") return fail("error:action", "Unsupported action", 400);
 
   // tmplat can only send a URL, so its templates ask for a name by adding a marker to the end:
   //   ...#~name=<name>   use this name (e.g. kebab-cased selected text); empty means automatic
@@ -89,10 +94,11 @@ async function handle(params, request) {
       name,
       // An empty title makes suggestSlug pick a random pair such as "sleepy-otter".
       // Otherwise it uses the title first, then the parent name if the title is generic.
-      title: random ? "" : title || parent,
+      title: random ? "" : String(params.get("title")||title||parent).slice(0,160),
+      topic: params.get("topic") || undefined,
       // A chosen or random name is a deliberate new link, even if the page already has one.
       alsoCreate: random || Boolean(name),
-      createdVia: "tmplat",
+      createdVia: params.get("source")==="tab-dump" ? "tab-dump" : "tmplat",
     });
   } catch (error) {
     return fail("error:db", "Could not create the short link: " + error.message, 500);
