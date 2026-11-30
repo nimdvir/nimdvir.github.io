@@ -2,6 +2,7 @@
 import {useEffect,useState} from "react";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 import ShortLinksPanel from "./short-links-panel";
+import ProjectPicker from "./project-picker";
 const TOPICS=["Daily work","Database book & publishing","Teaching & UAlbany","Research & scholarship","Development & AI platforms","Personal website & creative tools","Personal & finance","Unsorted"];
 const ICONS=["folder","briefcase","book-open","graduation-cap","flask","code","palette","wallet","inbox","house","laptop","heart","calendar","globe","database","users","chart-line","lightbulb","music","plane"];
 const empty={title:"",url:"",description:"",topic:"Unsorted"};
@@ -35,15 +36,16 @@ export default function MyLinks(){
   const params=new URLSearchParams(location.hash.slice(1));
   if(params.get("url")){
    const url=params.get("url"),title=params.get("title")||"";
-   F({url,title,description:"",topic:suggestTopic(url),...(params.get("favicon")?{favicon:params.get("favicon")} : {}),...(params.get("short_url")?{short_url:params.get("short_url")}:{})});
+   F({url,title,description:"",topic:params.get("topic")||suggestTopic(url),pin:params.get("pin")==="1",...(params.get("favicon")?{favicon:params.get("favicon")} : {}),...(params.get("short_url")?{short_url:params.get("short_url")}:{})});
    FO(true);history.replaceState(null,"",location.pathname);
   }
   const saved=sessionStorage.getItem("shortenerAdminSecret");if(saved)load(saved);
  },[]);
  const groups=[...new Map([...sections,...links.filter(x=>!sections.some(g=>g.name===x.topic)).map(x=>({name:x.topic,icon:"folder"}))].map(g=>[g.name,g])).values()];
+ const refreshGroups=async()=>{const data=await request(secret);G(data.groups||[]);};
  const replaceLink=link=>L(old=>old.map(x=>x.url===link.url?link:x).concat(old.some(x=>x.url===link.url)?[]:[link]));
  async function save(e){
-  e.preventDefault();B(true);try{const {link}=await request(secret,"POST",form);replaceLink(link);F(empty);E(false);FO(false);O(old=>({...old,[link.topic]:true}));M("Saved to My Links.");}catch(e){M(e.message);}finally{B(false);}
+  e.preventDefault();B(true);try{const {link}=await request(secret,"POST",form);replaceLink(link);await refreshGroups();F(empty);E(false);FO(false);O(old=>({...old,[link.topic]:true}));M(link.pinned_at?"Saved to Favorites.":"Saved to My Links.");}catch(e){M(e.message);}finally{B(false);}
  }
  async function suggest(){
   B(true);try{const {suggestion}=await request(secret,"POST",{...form,action:"suggest"});if(suggestion){F(old=>({...old,...suggestion}));M("AI suggestion ready. Review and save.");}else{F(old=>({...old,topic:suggestTopic(old.url),description:old.description||""}));M("AI is not configured; a topic was suggested locally. Add a one-sentence description.");}}catch(e){M(e.message);}finally{B(false);}
@@ -52,7 +54,7 @@ export default function MyLinks(){
   B(true);try{const {link:next}=await request(secret,"POST",{action:"pin",url:link.url,pinned:!link.pinned_at});replaceLink(next);if(!next.pinned_at)O(old=>({...old,[next.topic]:true}));M(next.pinned_at?"Added to Favorites.":"Returned to "+next.topic+".");}catch(e){M(e.message);}finally{B(false);}
  }
  async function move(link,topic){
-  if(topic===link.topic)return;B(true);try{const {link:next}=await request(secret,"POST",{action:"move",url:link.url,topic});replaceLink(next);O(old=>({...old,[next.topic]:true}));M("Moved to "+next.topic+(next.pinned_at?". Still in Favorites.":"."));}catch(e){M(e.message);}finally{B(false);}
+  if(topic===link.topic)return;B(true);try{const {link:next}=await request(secret,"POST",{action:"move",url:link.url,topic});replaceLink(next);await refreshGroups();O(old=>({...old,[next.topic]:true}));M("Moved to "+next.topic+(next.pinned_at?". Still in Favorites.":"."));}catch(e){M(e.message);}finally{B(false);}
  }
  async function createGroup(e){
   e.preventDefault();B(true);try{const {group}=await request(secret,"POST",{action:"create_group",...newGroup});G(old=>[...old,group]);NG(groupEmpty);GO(false);O(old=>({...old,[group.name]:true}));M("Section created.");}catch(e){M(e.message);}finally{B(false);}
@@ -81,7 +83,7 @@ export default function MyLinks(){
    {x.favicon?<img className="ml-favicon" src={x.favicon} alt="" width="24" height="24"/>:<span className="ml-favicon muted"><Icon name="link"/></span>}
    <div className="ml-linktext"><a href={x.url} target="_blank" rel="noopener noreferrer" className="ml-title">{number&&<span className="muted ml-number">{number} </span>}{x.title}</a><p className="muted">{x.description}</p>{x.short_url&&<a className="ml-short" href={x.short_url} target="_blank" rel="noopener noreferrer">{x.short_url}</a>}{x.pinned_at&&<span className="ml-topic"><Icon name="folder"/> {x.topic}</span>}</div>
    <div className="ml-actions">
-    <label className="ml-move"><span className="sr-only">Move {x.title} to section</span><select disabled={busy} value={x.topic} onChange={e=>move(x,e.target.value)} title="Move to section">{groups.map(g=><option key={g.name} value={g.name}>{g.name}</option>)}</select></label>
+    <div className="ml-move"><ProjectPicker label="Move to project" value={x.topic} names={groups.map(g=>g.name)} onChange={topic=>move(x,topic)} disabled={busy} immediate/></div>
     <button className="secondary" title="Copy title and link" aria-label={"Copy "+x.title} onClick={()=>navigator.clipboard.writeText(x.title+" - "+(x.short_url||x.url)).then(()=>M("Copied.")).catch(()=>M("Clipboard unavailable."))}><Icon name="copy"/></button>
     <button className="secondary" title="Edit link" aria-label={"Edit "+x.title} onClick={()=>edit(x)}><Icon name="pen"/></button>
    </div>
@@ -97,7 +99,7 @@ export default function MyLinks(){
    </section>
    <details id="short-links" className="card ml-group ml-short-section" open={shortOpen||!!q} onToggle={e=>{if(!q){const value=e.currentTarget.open;SO(old=>old===value?old:value);}}}>
     <summary><span className="ml-groupicon"><Icon name="link"/></span><span>Shortened links</span><span className="muted ml-count">Create, organize and manage</span><Icon name="chevron-down"/></summary>
-    <ShortLinksPanel secret={secret} favoriteBusy={busy} isStarred={link=>!!shortFavorite(link)?.pinned_at} onStar={starShort} categoryGroups={groups} globalQuery={q}/>
+    <ShortLinksPanel secret={secret} favoriteBusy={busy} isStarred={link=>!!shortFavorite(link)?.pinned_at} onStar={starShort} categoryGroups={groups} globalQuery={q} onProjectsChanged={refreshGroups}/>
    </details>
    <div className="toolbar ml-manage"><div><h2 style={{margin:"0 0 4px"}}><Icon name="folder-open"/> Saved links by topic</h2><span className="muted">{filtered.length} of {links.length} saved bookmarks</span></div><div className="actions"><button className="secondary" onClick={()=>GO(v=>!v)}><Icon name="folder-plus"/> New section</button><button onClick={()=>{F(empty);E(false);FO(v=>!v);}}><Icon name="plus"/> Add link</button></div></div>
    {groupOpen&&<form className="card ml-form" onSubmit={createGroup}><h2><Icon name="folder-plus"/> New section</h2><label>Section name<input required maxLength={80} placeholder="e.g. Memorich" value={newGroup.name} onChange={e=>NG({...newGroup,name:e.target.value})}/></label><label>Section icon<div className="ml-iconpicker">{ICONS.map(icon=><button type="button" key={icon} className={newGroup.icon===icon?"primary":"secondary"} aria-pressed={newGroup.icon===icon} aria-label={icon} title={icon} onClick={()=>NG({...newGroup,icon})}><Icon name={icon}/></button>)}</div></label><div className="actions"><button disabled={busy}>Create section</button><button type="button" className="secondary" onClick={()=>GO(false)}>Cancel</button></div></form>}
@@ -106,8 +108,8 @@ export default function MyLinks(){
     <label>URL<input type="url" required readOnly={editing} value={form.url} onChange={e=>F({...form,url:e.target.value})}/></label>
     <label>Title<input required maxLength={160} value={form.title} onChange={e=>F({...form,title:e.target.value})}/></label>
     <label>One-sentence description<input maxLength={500} value={form.description} onChange={e=>F({...form,description:e.target.value})}/></label>
-    <label>Project or topic<input list="favorite-topics" maxLength={80} value={form.topic} onChange={e=>F({...form,topic:e.target.value})}/></label>
-    <datalist id="favorite-topics">{groups.map(g=><option key={g.name} value={g.name}/>)}</datalist>
+    <ProjectPicker key={editing?form.url:"new-link"} value={form.topic} names={groups.map(g=>g.name)} disabled={busy} onChange={topic=>F(old=>({...old,topic}))}/>
+    {!editing&&<label style={{display:"flex",alignItems:"center",gap:8}}><input style={{width:"auto"}} type="checkbox" checked={!!form.pin} onChange={e=>F(old=>({...old,pin:e.target.checked}))}/> Add to Favorites (star)</label>}
     {form.favicon&&<img src={form.favicon} width="24" height="24" alt="Saved favicon"/>}
     {form.short_url&&<p className="muted">{form.short_url}</p>}
     <div className="actions"><button type="button" className="secondary" disabled={busy||!form.url} onClick={suggest}>Suggest description & topic</button><button disabled={busy}>Save to My Links</button><button type="button" className="secondary" onClick={()=>{FO(false);F(empty);E(false);}}>Cancel</button></div>
