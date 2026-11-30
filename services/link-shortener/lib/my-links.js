@@ -53,7 +53,7 @@ export async function listGroups(links) {
   const rows=await dbFetch("/rest/v1/my_link_groups?select=name,icon,created_at&order=created_at.asc&limit=1000",{adminSecret:secret()});
   const groups=new Map(TOPICS.map((name,i)=>[name,{name,icon:DEFAULT_ICONS[i]}]));
   for(const r of rows||[])groups.set(r.name,{name:r.name,icon:GROUP_ICONS.includes(r.icon)?r.icon:"folder"});
-  for(const r of links||await listFavorites())if(r.topic&&!groups.has(r.topic))groups.set(r.topic,{name:r.topic,icon:"folder"});
+  for(const r of links||await dbFetch("/rest/v1/my_links?select=topic&limit=20000",{adminSecret:secret()}))if(r.topic&&!groups.has(r.topic))groups.set(r.topic,{name:r.topic,icon:"folder"});
   const shorts=await dbFetch("/rest/v1/short_links?select=topic&limit=20000",{adminSecret:secret()});
   for(const r of shorts||[])if(r.topic&&!groups.has(r.topic))groups.set(r.topic,{name:r.topic,icon:"folder"});
   return [...groups.values()];
