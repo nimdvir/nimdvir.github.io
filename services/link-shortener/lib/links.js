@@ -120,7 +120,10 @@ export async function resolveAndCreate({ destination, type, name, title, alsoCre
     }
     const existing = links.find((l) => l.slug === slug);
     if (existing) {
-      if (sameDest(existing)) return { status: "exists-same", url: short(slug), slug };
+      if (sameDest(existing)) {
+        if(topic)await dbFetch("/rest/v1/short_links?id=eq."+existing.id,{method:"PATCH",adminSecret:adminSecret(),headers:{Prefer:"return=minimal"},body:{topic:await ensureProject(topic)}});
+        return { status: "exists-same", url: short(slug), slug };
+      }
       return { status: "taken", slug, message: `${short(slug)} is already used for another link.` };
     }
   } else {
