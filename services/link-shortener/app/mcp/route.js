@@ -4,7 +4,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
 import { fetchAllLinks, resolveAndCreate } from "../../lib/links";
-import { saveFavorite, listFavorites } from "../../lib/my-links";
+import { saveFavorite, listFavorites, listGroups, changeFavorite, ensureProject } from "../../lib/my-links";
 import { authenticate, CORS, originOf, preflight } from "../../lib/oauth";
 import { PUBLIC_HOST, PUBLIC_ORIGIN, shortUrl, titledLine } from "../../lib/public-origin";
 
@@ -39,11 +39,12 @@ function buildServer(auth) {
         name: z.string().max(48).optional().describe(`The short name after ${PUBLIC_HOST}/: Nim's choice, or a short descriptive name you choose. Leave out to get a suggestion.`),
         title: z.string().max(160).optional().describe("File or page name. Used to suggest the name and shown in the admin page."),
         type: z.enum(["url", "path"]).optional().describe("Usually leave out: detected from the destination."),
+        topic: z.string().max(80).optional().describe("Existing project or topic; list_projects shows the current catalog."),
         also_create: z.boolean().optional().describe("Only after Nim agrees: create this name even though the destination already has a short link."),
       },
       annotations: { title: "Create short link", readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
     },
-    async ({ destination, name, title, type, also_create }) => {
+    async ({ destination, name, title, type, also_create, topic }) => {
       const r = await resolveAndCreate({
         destination,
         type,
@@ -51,6 +52,7 @@ function buildServer(auth) {
         title,
         alsoCreate: Boolean(also_create),
         createdVia: auth.platform,
+        topic,
       });
       switch (r.status) {
         case "created":
@@ -100,7 +102,7 @@ function buildServer(auth) {
   server.registerTool("save_my_link", {
     title:"Save to My Links",
     description:"Save a frequently used web page to Nim's private My Links collection. Deduplicates by URL. Include an AI-written one-sentence description and reuse a project/topic. Only pass a short_url if one already exists. No implicit shortening.",
-    inputSchema:{url:z.string().url().max(4000),title:z.string().min(1).max(160),description:z.string().max(500),topic:z.string().min(1).max(80),short_url:z.string().url().optional(),favicon:z.string().max(65536).optional()},
+    inputSchema:{url:z.string().url().max(4000),title:z.string().min(1).max(160),description:z.string().max(500),topic:z.string().min(1).max(80),pin:z.boolean().optional().describe("True only when explicitly asked to star/pin the link."),short_url:z.string().url().optional(),favicon:z.string().max(65536).optional()},
     annotations:{readOnlyHint:false,destructiveHint:false,idempotentHint:true,openWorldHint:false}
   },async(input)=>{
     try{const link=await saveFavorite(input);return text("Saved to My Links: "+link.title+" ("+link.topic+")\n"+PUBLIC_ORIGIN+"/my-links");}
@@ -115,6 +117,7 @@ function buildServer(auth) {
     const rows=(await listFavorites()).filter(l=>[l.title,l.url,l.description,l.topic].some(v=>String(v||"").toLowerCase().includes(q))).slice(0,limit||100);
     return text(rows.map(l=>l.topic+": "+l.title+" - "+(l.short_url||l.url)+" — "+l.description).join("\n")||"No matching favorites.");
   });
+  server.registerTool("list_projects",{title:"List link projects",description:"List the shared project categories for bookmarks and short links.",inputSchema:{},annotations:{readOnlyHint:true,destructiveHint:false}},async()=>text((await listGroups()).map(g=>g.name).join("\n")));
   return server;
 }
 
