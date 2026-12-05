@@ -1,5 +1,7 @@
 # Personal website instructions
 
+Use https://nimdvir.com as the canonical public domain for this website.
+
 ## Writing
 
 - Do not use em dashes in new or revised copy.
