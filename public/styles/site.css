@@ -4382,3 +4382,77 @@ a {
     inset: 0;
   }
 }
+
+/* Page title card (src/components/TitleCard.astro). A dark panel in the
+   masthead palette in both themes; src/scripts/title-card.ts draws the
+   particle field from --tc-c1..3. */
+.title-card {
+  --tc-c1: #cfb8ff;
+  --tc-c2: #a9c9ff;
+  --tc-c3: #86e8d2;
+  --text: #f3f6fc;
+  --muted: #c3cce0;
+  --link: #a9c9ff;
+  --violet: #cfb8ff;
+  --teal: #86e8d2;
+  --border: rgb(255 255 255 / 0.16);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0 0 28px;
+  padding: clamp(24px, 4vw, 40px) clamp(22px, 4vw, 44px);
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: var(--radius);
+  color: var(--text);
+  background:
+    radial-gradient(70% 120% at 100% 0%, rgb(132 98 255 / 0.32), transparent 70%),
+    radial-gradient(60% 110% at 0% 100%, rgb(38 122 255 / 0.2), transparent 70%),
+    linear-gradient(168deg, #141c33 0%, #19223f 55%, #231e4a 100%);
+  box-shadow: 0 22px 54px -30px rgb(0 0 0 / 0.75);
+  touch-action: pan-y;
+}
+.title-card-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.title-card-body {
+  position: relative;
+}
+.title-card-body > :last-child {
+  margin-bottom: 0;
+}
+.title-card h1 {
+  margin-bottom: 0.4rem;
+  text-shadow: 0 2px 22px rgb(12 16 34 / 0.85);
+}
+.title-card h1:last-child {
+  margin-bottom: 0;
+}
+.title-card .eyebrow {
+  margin: 0 0 0.85rem;
+}
+.title-card .lede,
+.title-card .post-meta {
+  text-shadow: 0 1px 12px rgb(12 16 34 / 0.9);
+}
+.title-card .lede {
+  margin: 0.6rem 0 0;
+}
+.title-card .post-meta {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+}
+/* Inside the glass page intro the card supplies its own panel. */
+.page-intro .title-card {
+  margin-bottom: 24px;
+}
+.editorial-article-header .title-card {
+  margin-top: 20px;
+}
+.editorial-article-header .title-card .eyebrow {
+  margin-top: 0;
+}

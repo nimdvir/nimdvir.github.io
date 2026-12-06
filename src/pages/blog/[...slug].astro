@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 import RelatedPosts from "../../components/RelatedPosts.astro";
 import ReadingNav from "../../components/ReadingNav.astro";
@@ -64,16 +65,18 @@ const articleSchema = {
       <a class="back-link" href="/blog/">
         ← All posts
       </a>
-      <p class="eyebrow">
-        Blog{post.data.category && ` / ${post.data.category}`}
-      </p>
-      <h1>{post.data.title}</h1>
-      <p class="lede">{post.data.summary}</p>
-      <p class="post-meta">
-        By Nim Dvir ·{" "}
-        <time datetime={post.data.date}>{formatDate(post.data.date)}</time> ·{" "}
-        {minutes} min read
-      </p>
+      <TitleCard>
+        <p class="eyebrow">
+          Blog{post.data.category && ` / ${post.data.category}`}
+        </p>
+        <h1>{post.data.title}</h1>
+        <p class="lede">{post.data.summary}</p>
+        <p class="post-meta">
+          By Nim Dvir ·{" "}
+          <time datetime={post.data.date}>{formatDate(post.data.date)}</time> ·{" "}
+          {minutes} min read
+        </p>
+      </TitleCard>
       <TagChips tags={post.data.tags} />
     </header>
     {post.data.image && (

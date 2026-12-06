@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import TitleCard from "../components/TitleCard.astro";
 import { compiledContent, getHeadings } from "../data/cv-public.md";
 
 // The complete CV is published only as this page (Nim, 2026-11-25: no PDF).
@@ -29,8 +30,10 @@ const sections = headings.map((heading, index) => ({
   <div class="cv-page" id="cv-top">
     <header class="cv-header">
       <div class="cv-identity">
-        <p class="eyebrow">Curriculum vitae</p>
-        <h1>Nimrod (Nim) Dvir</h1>
+        <TitleCard>
+          <p class="eyebrow">Curriculum vitae</p>
+          <h1>Nimrod (Nim) Dvir</h1>
+        </TitleCard>
         <p class="cv-degrees">PhD, MBA</p>
         <p class="cv-position">
           Lecturer in Information Systems and Business Analytics

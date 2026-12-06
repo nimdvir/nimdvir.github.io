@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import TitleCard from "../components/TitleCard.astro";
 import TopicTicker from "../components/TopicTicker.astro";
 import SectionMenu from "../components/SectionMenu.astro";
 import { topicsIn } from "../utils/tags";
@@ -60,7 +61,7 @@ const cardCrop = (src: string) =>
 >
   <header class="page-intro intro-with-topics">
     <div class="intro-text">
-      <h1>Research and projects</h1>
+      <TitleCard><h1>Research and projects</h1></TitleCard>
       <p class="lede">
         My research examines how wording and the amount of information people
         receive affect their understanding, engagement, and decisions. I use

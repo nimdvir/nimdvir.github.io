@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import TitleCard from "../components/TitleCard.astro";
 import PostCards from "../components/PostCards.astro";
 import { getPosts } from "../utils/editorial";
 const posts = await getPosts();
@@ -20,7 +21,7 @@ const prints = posts
 >
   <header class="page-intro blog-intro">
     <div class="blog-intro-text">
-      <h1>Blog</h1>
+      <TitleCard><h1>Blog</h1></TitleCard>
       <p class="lede">
         Updates on teaching and research, and the occasional poster with my
         name on it.
