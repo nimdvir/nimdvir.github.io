@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
+import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 export async function getStaticPaths() {
   return (await getCollection("projects")).map((project) => ({
@@ -26,16 +27,6 @@ const { Content } = await project.render();
     <a class="back-link" href="/research/#projects">
       ← All projects
     </a>
-    <p class="eyebrow" style="margin-top:28px">
-      {project.data.category}
-    </p>
-    <h1>{project.data.title}</h1>
-    <p class="summary">{project.data.summary}</p>
-    <ul class="meta">
-      {[project.data.role, project.data.year].filter(Boolean).map((t) => (
-        <li>{t}</li>
-      ))}
-    </ul>
     {project.data.image && (
       <img
         class="hero-image"
@@ -45,6 +36,16 @@ const { Content } = await project.render();
         height="560"
       />
     )}
+    <TitleCard class="detail-title">
+      <p class="eyebrow">{project.data.category}</p>
+      <h1>{project.data.title}</h1>
+      <p class="summary">{project.data.summary}</p>
+      <ul class="meta">
+        {[project.data.role, project.data.year].filter(Boolean).map((t) => (
+          <li>{t}</li>
+        ))}
+      </ul>
+    </TitleCard>
     <div class="content">
       <Content />
     </div>

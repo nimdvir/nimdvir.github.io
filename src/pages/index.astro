@@ -14,7 +14,8 @@ const posts = await getPosts();
   description="Nim Dvir (Nimrod Dvir) teaches information systems and business analytics at the University at Albany and studies language and information engagement."
 >
   <div class="home-top">
-    <section class="home-hero" aria-labelledby="home-title">
+    <section class="home-hero" aria-labelledby="home-title" data-particle-scope>
+      <div class="hero-field" data-particle-field aria-hidden="true"></div>
       <h1 id="home-title" class="hero-name">Nim Dvir</h1>
       <figure class="portrait-wrap">
         <img
@@ -81,7 +82,7 @@ const posts = await getPosts();
   <section class="section" style="border-top:0">
     <h2>Current work</h2>
     <div class="grid-3">
-      <article class="plain-card">
+      <article class="plain-card" data-particle-field>
         <h3>
           <a href="/research/words-on-trial/">
             Language in mental health treatment courts
@@ -93,7 +94,7 @@ const posts = await getPosts();
           District Court.
         </p>
       </article>
-      <article class="plain-card">
+      <article class="plain-card" data-particle-field>
         <h3>
           <a href="/teaching/#courseware">
             Using Data to Drive Business Performance
@@ -118,7 +119,7 @@ const posts = await getPosts();
           </a>
         </p>
       </article>
-      <article class="plain-card">
+      <article class="plain-card" data-particle-field>
         <p class="small">CCE 2026 · October 21–23</p>
         <h3>
           <a href="https://nimdvir.github.io/cce-2026/">
@@ -133,3 +134,8 @@ const posts = await getPosts();
     </div>
   </section>
 </Layout>
+
+<script>
+  import { mountTitleCards } from "../scripts/title-card";
+  mountTitleCards();
+</script>

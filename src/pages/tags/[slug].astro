@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import TitleCard from "../../components/TitleCard.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
 import { tagArchives, canonicalTags } from "../../utils/tags";
 import { getArticles } from "../../utils/articles";
@@ -50,8 +51,10 @@ const description = tag.description
 >
   <header class="page-intro">
     <a class="back-link" href="/tags/">← All topics</a>
-    <p class="eyebrow" style="margin-top:20px">Topic</p>
-    <h1>{tag.label}</h1>
+    <TitleCard class="detail-title">
+      <p class="eyebrow">Topic</p>
+      <h1>{tag.label}</h1>
+    </TitleCard>
     <p class="lede">
       {tag.description && <span>{tag.description} </span>}
       {count} {count === 1 ? "page" : "pages"} across {collections.length}{" "}
