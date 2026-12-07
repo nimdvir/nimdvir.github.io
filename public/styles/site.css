@@ -3351,23 +3351,52 @@ a {
   border: 1px solid var(--line, #d7dde5);
 }
 
-/* Q&A prompts: a paragraph that is nothing but bold (class set at build) */
-.article-body p.qa-prompt > strong {
-  display: block;
+/* Q&A prompts: a paragraph that is nothing but bold (class set at build).
+   Nim's questions get a gold highlighter-marker stroke; box-decoration-break
+   repeats the stroke on every line of a long question. */
+.article-body p.qa-prompt {
+  --marker: 230 189 85;
+  --marker-a: 0.5;
   margin-top: 1.9rem;
+}
+:root[data-theme="dark"] .article-body p.qa-prompt {
+  --marker-a: 0.86;
+}
+:root[data-theme="dark"] .article-body p.qa-prompt > strong {
+  color: #121a2c;
+}
+.article-body p.qa-prompt > strong {
   color: var(--text);
   font-weight: 650;
   font-size: 1.02rem;
-  line-height: 1.5;
+  line-height: 1.75;
+  padding: 0.1em 0.4em;
+  margin-inline: -0.4em;
+  border-radius: 0.6em 0.25em 0.55em 0.3em;
+  background:
+    linear-gradient(
+      100deg,
+      rgb(var(--marker) / 0) 0,
+      rgb(var(--marker) / calc(var(--marker-a) + 0.1)) 0.3em,
+      rgb(var(--marker) / var(--marker-a)) 1.2em,
+      rgb(var(--marker) / calc(var(--marker-a) - 0.05)) calc(100% - 1.2em),
+      rgb(var(--marker) / calc(var(--marker-a) + 0.12)) calc(100% - 0.3em),
+      rgb(var(--marker) / 0) 100%
+    ),
+    linear-gradient(
+      182deg,
+      rgb(var(--marker) / 0) 0%,
+      rgb(var(--marker) / calc(var(--marker-a) * 0.45)) 12%,
+      rgb(var(--marker) / 0) 30%
+    );
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
-.article-body p.qa-prompt > strong::before {
-  content: "";
-  display: inline-block;
-  width: 18px;
-  height: 3px;
-  margin: 0 10px 5px 0;
-  background: var(--highlight);
-  border-radius: 2px;
+@media print {
+  .article-body p.qa-prompt > strong {
+    background: none;
+    padding: 0;
+  }
 }
 .article-hero figcaption span + .photo-credit::before {
   content: " · ";
