@@ -11,10 +11,18 @@
  *
  * Animation runs only while something is moving and the card is on screen.
  * With prefers-reduced-motion the field is drawn once and stays still.
+ *
+ * A quieter version runs on elements marked data-particle-field (the home page
+ * cards): sparser, fainter squares in the element's own --gold, --link and
+ * --particle colors, no fly-in. The element gets its canvas from this script.
+ * Pointer events are read from the closest [data-particle-scope] ancestor, so
+ * a field drawn behind text still reacts.
  */
 
-const SPACING = 7; // CSS px between grid spots
-const SIZE = 2.6; // CSS px square size
+const LOOK = {
+  title: { spacing: 7, size: 2.6, alpha: 1 }, // CSS px between spots, square size
+  subtle: { spacing: 10, size: 2, alpha: 0.4 },
+};
 const RADIUS = 62; // pointer push radius
 const PUSH = 5.5;
 const SPRING = 0.055;
@@ -53,6 +61,8 @@ class TitleField {
   canvas: HTMLCanvasElement;
   ctx: CanvasRenderingContext2D;
   reduce: boolean;
+  subtle: boolean;
+  look: (typeof LOOK)["title"];
   w = 0;
   h = 0;
   dpr = 1;
@@ -74,15 +84,30 @@ class TitleField {
   frame = 0;
   built = false;
 
-  constructor(card: HTMLElement, reduce: boolean) {
+  constructor(card: HTMLElement, reduce: boolean, subtle: boolean) {
     this.card = card;
-    this.canvas = card.querySelector("canvas")!;
-    this.ctx = this.canvas.getContext("2d")!;
+    this.subtle = subtle;
+    this.look = subtle ? LOOK.subtle : LOOK.title;
+    let canvas = card.querySelector<HTMLCanvasElement>(":scope > canvas");
+    if (!canvas) {
+      canvas = document.createElement("canvas");
+      canvas.className = "particle-field-canvas";
+      canvas.setAttribute("aria-hidden", "true");
+      card.prepend(canvas);
+    }
+    this.canvas = canvas;
+    this.ctx = canvas.getContext("2d")!;
     this.reduce = reduce;
   }
 
   palette(): RGB[] {
     const s = getComputedStyle(this.card);
+    if (this.subtle)
+      return [
+        parseColor(s.getPropertyValue("--gold"), [135, 101, 15]),
+        parseColor(s.getPropertyValue("--link"), [29, 63, 134]),
+        parseColor(s.getPropertyValue("--particle"), [138, 154, 181]),
+      ];
     return [
       parseColor(s.getPropertyValue("--tc-c1"), [207, 184, 255]),
       parseColor(s.getPropertyValue("--tc-c2"), [169, 201, 255]),
@@ -103,8 +128,11 @@ class TitleField {
       0.5 +
       0.25 * Math.sin(u * 9.4 + Math.cos(v * 5.2) * 1.8) +
       0.25 * Math.cos(v * 8.6 - u * 3.9);
-    const side = 0.42 + 0.58 * smooth(0.15, 0.9, u);
-    const alpha = Math.min(0.95, (0.3 + 0.7 * patch) * side * (0.7 + 0.3 * seed));
+    const side = this.subtle ? 1 : 0.42 + 0.58 * smooth(0.15, 0.9, u);
+    const alpha = Math.min(
+      0.95,
+      (0.3 + 0.7 * patch) * side * (0.7 + 0.3 * seed) * this.look.alpha,
+    );
     return [color, alpha];
   }
 
@@ -117,6 +145,7 @@ class TitleField {
     this.canvas.width = Math.round(this.w * this.dpr);
     this.canvas.height = Math.round(this.h * this.dpr);
 
+    const SPACING = this.look.spacing;
     const cols = Math.floor(this.w / SPACING);
     const rows = Math.floor(this.h / SPACING);
     const offX = (this.w - (cols - 1) * SPACING) / 2;
@@ -167,10 +196,11 @@ class TitleField {
     const { ctx, dpr } = this;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, this.w, this.h);
-    const half = SIZE / 2;
+    const size = this.look.size;
+    const half = size / 2;
     for (const { style, items } of this.buckets) {
       ctx.fillStyle = style;
-      for (const i of items) ctx.fillRect(this.x[i] - half, this.y[i] - half, SIZE, SIZE);
+      for (const i of items) ctx.fillRect(this.x[i] - half, this.y[i] - half, size, size);
     }
   }
 
@@ -248,9 +278,9 @@ class TitleField {
   }
 
   listen() {
-    const card = this.card;
+    const card = this.card.closest<HTMLElement>("[data-particle-scope]") ?? this.card;
     const locate = (e: PointerEvent) => {
-      const r = card.getBoundingClientRect();
+      const r = this.card.getBoundingClientRect();
       this.px = e.clientX - r.left;
       this.py = e.clientY - r.top;
     };
@@ -292,14 +322,17 @@ class TitleField {
 }
 
 export function mountTitleCards() {
-  const cards = document.querySelectorAll<HTMLElement>("[data-title-card]");
+  const cards = document.querySelectorAll<HTMLElement>(
+    "[data-title-card], [data-particle-field]",
+  );
   if (!cards.length) return;
   const reduceQuery = matchMedia("(prefers-reduced-motion: reduce)");
 
   cards.forEach((card) => {
     if (card.dataset.titleCardReady) return;
     card.dataset.titleCardReady = "1";
-    const field = new TitleField(card, reduceQuery.matches);
+    const subtle = card.hasAttribute("data-particle-field");
+    const field = new TitleField(card, reduceQuery.matches, subtle);
 
     let first = true;
     let lastW = 0;
@@ -311,7 +344,7 @@ export function mountTitleCards() {
       lastH = height;
       if (field.frame) cancelAnimationFrame(field.frame);
       field.frame = 0;
-      field.build(first && !field.reduce);
+      field.build(first && !field.reduce && !field.subtle);
       first = false;
     }).observe(card);
 

@@ -1,6 +1,7 @@
 ---
 import { existsSync } from "node:fs";
 import Layout from "../../layouts/Layout.astro";
+import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 import { getPublications } from "../../utils/publications";
 export async function getStaticPaths() {
@@ -115,15 +116,17 @@ const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. $
       <a class="back-link" href="/research/">
         ← All research and publications
       </a>
-      <h1>{paper.title}</h1>
-      <p class="publication-authors">{paper.authors.join(", ")}</p>
-      <p class="small">
-        {paper.year} · {paper.type}
-        {paper.status &&
-        paper.status.toLowerCase() !== paper.type?.toLowerCase()
-          ? ` · ${paper.status}`
-          : ""}
-      </p>
+      <TitleCard class="detail-title">
+        <h1>{paper.title}</h1>
+        <p class="publication-authors">{paper.authors.join(", ")}</p>
+        <p class="small">
+          {paper.year} · {paper.type}
+          {paper.status &&
+          paper.status.toLowerCase() !== paper.type?.toLowerCase()
+            ? ` · ${paper.status}`
+            : ""}
+        </p>
+      </TitleCard>
       <TagChips tags={paper.tags} />
     </header>
     <section

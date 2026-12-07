@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 import RelatedArticles from "../../components/RelatedArticles.astro";
 import ReadingNav from "../../components/ReadingNav.astro";
@@ -127,18 +128,20 @@ const upNext =
     <div class="article-layout">
       <div class="article-main">
       <header class="article-head">
-        {celebrate && personName && <p class="person-name">{personName}</p>}
-        <h1>{d.title}</h1>
-        {d.subtitle && <p class="lede article-subtitle">{d.subtitle}</p>}
-        <p class="post-meta article-byline">
-          {kind} · {d.source} · <time datetime={d.date}>{articleDate(d.date)}</time>
-          <span> · By <strong>{byline}</strong></span>
-          {!celebrate && d.interviewee && d.kind === "interview" && (
-            <span> · Interview with {d.interviewee}</span>
-          )}
-          <span> · {minutes} min read</span>
-          <span> · Translated from the Hebrew</span>
-        </p>
+        <TitleCard>
+          {celebrate && personName && <p class="person-name">{personName}</p>}
+          <h1>{d.title}</h1>
+          {d.subtitle && <p class="lede article-subtitle">{d.subtitle}</p>}
+          <p class="post-meta article-byline">
+            {kind} · {d.source} · <time datetime={d.date}>{articleDate(d.date)}</time>
+            <span> · By <strong>{byline}</strong></span>
+            {!celebrate && d.interviewee && d.kind === "interview" && (
+              <span> · Interview with {d.interviewee}</span>
+            )}
+            <span> · {minutes} min read</span>
+            <span> · Translated from the Hebrew</span>
+          </p>
+        </TitleCard>
         <TagChips tags={d.tags} />
       </header>
 
