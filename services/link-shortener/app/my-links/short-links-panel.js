@@ -258,7 +258,7 @@ function LinkCard({ link, open, onToggle, api, act, busy, draggable, starred, on
     if (!open) return;
     let live = true;
     setClickError("");
-    api("GET", null, undefined, "?link=" + link.id)
+    api("GET", null, "?link=" + link.id)
       .then((result) => live && setClicks(result.clicks))
       .catch((error) => live && setClickError(error.message));
     return () => { live = false; };
@@ -431,7 +431,7 @@ function LinkGroup({ links, draggable, onReorder, cardProps }) {
   );
 }
 
-export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar, categoryGroups=[], globalQuery="", onProjectsChanged}) {
+export default function ShortLinksPanel({favoriteBusy, isStarred, onStar, categoryGroups=[], globalQuery="", onProjectsChanged}) {
   const [unlocked, setUnlocked] = useState(false);
   const [data, setData] = useState(null);
   const emptyForm = { slug: "", destination_url: "", title: "", topic: "Unsorted", link_type: "url" };
@@ -460,15 +460,14 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
       });
       window.history.replaceState(null, "", window.location.pathname);
     }
-    load(secret);
-  }, [secret]);
+    load();
+  }, []);
 
-  async function api(method, body, currentSecret = secret, search = "") {
+  async function api(method, body, search = "") {
     const response = await fetch("/api/admin" + search, {
       method,
       headers: {
         "Content-Type": "application/json",
-        "x-admin-secret": currentSecret,
       },
       body: body ? JSON.stringify(body) : undefined,
       cache: "no-store",
@@ -478,11 +477,11 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
     return result;
   }
 
-  async function load(currentSecret = secret) {
+  async function load() {
     setBusy(true);
     setMessage("");
     try {
-      const result = await api("GET", null, currentSecret);
+      const result = await api("GET", null);
       setData(result);
       setUnlocked(true);
 
@@ -609,7 +608,7 @@ export default function ShortLinksPanel({secret, favoriteBusy, isStarred, onStar
     topics,
   });
 
-  if (!unlocked) return <div className="notice" role="status">{busy?"Loading shortened links…":message||"Shortened links not loaded."}{!busy&&<button type="button" className="secondary" onClick={()=>load(secret)}>Retry</button>}</div>;
+  if (!unlocked) return <div className="notice" role="status">{busy?"Loading shortened links…":message||"Shortened links not loaded."}{!busy&&<button type="button" className="secondary" onClick={()=>load()}>Retry</button>}</div>;
 
   return (
     <div className="ml-short-panel">

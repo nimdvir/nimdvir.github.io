@@ -69,7 +69,7 @@ export async function GET(request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   try {
-    const secret = request.headers.get("x-admin-secret");
+    const secret = process.env.SHORTENER_ADMIN_SECRET;
     const link = new URL(request.url).searchParams.get("link");
     if (link) return NextResponse.json({ clicks: (await getLinkClicks(secret, linkId(link))) || [] });
     return NextResponse.json(await getDashboard(secret));
@@ -83,7 +83,7 @@ export async function POST(request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  const secret = request.headers.get("x-admin-secret");
+  const secret = process.env.SHORTENER_ADMIN_SECRET;
   try {
     const body = await request.json();
     const action = body.action || "create";

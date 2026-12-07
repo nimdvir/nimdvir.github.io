@@ -23,13 +23,16 @@ const byDate=(a,b)=>String(a.created_at||"").localeCompare(String(b.created_at||
 const byPin=(a,b)=>String(a.pinned_at).localeCompare(String(b.pinned_at))||byDate(a,b);
 export default function MyLinks(){
  const [shortOpen,SO]=useState(false);
- const [secret,S]=useState(""),[ready,R]=useState(false),[links,L]=useState([]),[sections,G]=useState([]),[form,F]=useState(empty),[editing,E]=useState(false),[formOpen,FO]=useState(false),[newGroup,NG]=useState(groupEmpty),[groupOpen,GO]=useState(false),[q,Q]=useState(""),[opened,O]=useState({}),[message,M]=useState(""),[busy,B]=useState(false);
- async function request(pass,method="GET",body){
-  const response=await fetch("/api/my-links",{method,headers:{"x-admin-secret":pass,...(body?{"Content-Type":"application/json"}:{})},body:body?JSON.stringify(body):undefined,cache:"no-store"});
-  const data=await response.json();if(!response.ok)throw Error(data.error||"Request failed");return data;
+ const [secret,S]=useState(""),[checking,C]=useState(true),[ready,R]=useState(false),[links,L]=useState([]),[sections,G]=useState([]),[form,F]=useState(empty),[editing,E]=useState(false),[formOpen,FO]=useState(false),[newGroup,NG]=useState(groupEmpty),[groupOpen,GO]=useState(false),[q,Q]=useState(""),[opened,O]=useState({}),[message,M]=useState(""),[busy,B]=useState(false);
+ async function request(method="GET",body){
+  const response=await fetch("/api/my-links",{method,headers:body?{"Content-Type":"application/json"}:{},body:body?JSON.stringify(body):undefined,cache:"no-store"});
+  const data=await response.json();if(response.status===401){R(false);throw Error("Please sign in again.");}if(!response.ok)throw Error(data.error||"Request failed");return data;
  }
  async function load(pass){
-  B(true);try{const data=await request(pass);L(data.links);G(data.groups||[]);S(pass);sessionStorage.setItem("shortenerAdminSecret",pass);R(true);M("");}catch(e){R(false);L([]);G([]);M(e.message);}finally{B(false);}
+  B(true);try{
+   if(pass){const r=await fetch("/api/session",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({passcode:pass})});if(!r.ok)throw Error((await r.json()).error||"Could not sign in.");}
+   const data=await request();L(data.links);G(data.groups||[]);S("");R(true);M("");
+  }catch(e){R(false);L([]);G([]);M(pass||e.message!=="Please sign in again."?e.message:"");}finally{B(false);C(false);}
  }
  useEffect(()=>{
   if(location.hash==="#short-links"||new URLSearchParams(location.search).has("url"))SO(true);
@@ -39,25 +42,26 @@ export default function MyLinks(){
    F({url,title,description:"",topic:params.get("topic")||suggestTopic(url),pin:params.get("pin")==="1",...(params.get("favicon")?{favicon:params.get("favicon")} : {}),...(params.get("short_url")?{short_url:params.get("short_url")}:{})});
    FO(true);history.replaceState(null,"",location.pathname);
   }
-  const saved=sessionStorage.getItem("shortenerAdminSecret");if(saved)load(saved);
+  // An old tab may still hold the passcode: use it once to sign in, then forget it.
+  const saved=sessionStorage.getItem("shortenerAdminSecret");sessionStorage.removeItem("shortenerAdminSecret");load(saved||"");
  },[]);
  const groups=[...new Map([...sections,...links.filter(x=>!sections.some(g=>g.name===x.topic)).map(x=>({name:x.topic,icon:"folder"}))].map(g=>[g.name,g])).values()];
- const refreshGroups=async()=>{const data=await request(secret);G(data.groups||[]);};
+ const refreshGroups=async()=>{const data=await request();G(data.groups||[]);};
  const replaceLink=link=>L(old=>old.map(x=>x.url===link.url?link:x).concat(old.some(x=>x.url===link.url)?[]:[link]));
  async function save(e){
-  e.preventDefault();B(true);try{const {link}=await request(secret,"POST",form);replaceLink(link);await refreshGroups();F(empty);E(false);FO(false);O(old=>({...old,[link.topic]:true}));M(link.pinned_at?"Saved to Favorites.":"Saved to My Links.");}catch(e){M(e.message);}finally{B(false);}
+  e.preventDefault();B(true);try{const {link}=await request("POST",form);replaceLink(link);await refreshGroups();F(empty);E(false);FO(false);O(old=>({...old,[link.topic]:true}));M(link.pinned_at?"Saved to Favorites.":"Saved to My Links.");}catch(e){M(e.message);}finally{B(false);}
  }
  async function suggest(){
-  B(true);try{const {suggestion}=await request(secret,"POST",{...form,action:"suggest"});if(suggestion){F(old=>({...old,...suggestion}));M("AI suggestion ready. Review and save.");}else{F(old=>({...old,topic:suggestTopic(old.url),description:old.description||""}));M("AI is not configured; a topic was suggested locally. Add a one-sentence description.");}}catch(e){M(e.message);}finally{B(false);}
+  B(true);try{const {suggestion}=await request("POST",{...form,action:"suggest"});if(suggestion){F(old=>({...old,...suggestion}));M("AI suggestion ready. Review and save.");}else{F(old=>({...old,topic:suggestTopic(old.url),description:old.description||""}));M("AI is not configured; a topic was suggested locally. Add a one-sentence description.");}}catch(e){M(e.message);}finally{B(false);}
  }
  async function pin(link){
-  B(true);try{const {link:next}=await request(secret,"POST",{action:"pin",url:link.url,pinned:!link.pinned_at});replaceLink(next);if(!next.pinned_at)O(old=>({...old,[next.topic]:true}));M(next.pinned_at?"Added to Favorites.":"Returned to "+next.topic+".");}catch(e){M(e.message);}finally{B(false);}
+  B(true);try{const {link:next}=await request("POST",{action:"pin",url:link.url,pinned:!link.pinned_at});replaceLink(next);if(!next.pinned_at)O(old=>({...old,[next.topic]:true}));M(next.pinned_at?"Added to Favorites.":"Returned to "+next.topic+".");}catch(e){M(e.message);}finally{B(false);}
  }
  async function move(link,topic){
-  if(topic===link.topic)return;B(true);try{const {link:next}=await request(secret,"POST",{action:"move",url:link.url,topic});replaceLink(next);await refreshGroups();O(old=>({...old,[next.topic]:true}));M("Moved to "+next.topic+(next.pinned_at?". Still in Favorites.":"."));}catch(e){M(e.message);}finally{B(false);}
+  if(topic===link.topic)return;B(true);try{const {link:next}=await request("POST",{action:"move",url:link.url,topic});replaceLink(next);await refreshGroups();O(old=>({...old,[next.topic]:true}));M("Moved to "+next.topic+(next.pinned_at?". Still in Favorites.":"."));}catch(e){M(e.message);}finally{B(false);}
  }
  async function createGroup(e){
-  e.preventDefault();B(true);try{const {group}=await request(secret,"POST",{action:"create_group",...newGroup});G(old=>[...old,group]);NG(groupEmpty);GO(false);O(old=>({...old,[group.name]:true}));M("Section created.");}catch(e){M(e.message);}finally{B(false);}
+  e.preventDefault();B(true);try{const {group}=await request("POST",{action:"create_group",...newGroup});G(old=>[...old,group]);NG(groupEmpty);GO(false);O(old=>({...old,[group.name]:true}));M("Section created.");}catch(e){M(e.message);}finally{B(false);}
  }
  const shortAddress=link=>"https://dr.nimdvir.com/"+link.slug;
  const shortFavorite=link=>links.find(x=>x.short_url===shortAddress(link)||x.url===shortAddress(link))||links.find(x=>!x.short_url&&link.link_type==="url"&&x.url===link.destination_url);
@@ -65,7 +69,7 @@ export default function MyLinks(){
   if(busy)return;
   const existing=shortFavorite(link);
   if(existing){await pin(existing);return;}
-  B(true);try{const address=shortAddress(link);const {link:saved}=await request(secret,"POST",{url:address,short_url:address,title:link.title||link.slug,description:link.link_type==="path"?"Shortened link to a saved file path.":"Branded short link for "+(link.title||link.slug)+".",topic:link.topic||"Unsorted"});replaceLink(saved);const {link:next}=await request(secret,"POST",{action:"pin",url:saved.url,pinned:true});replaceLink(next);M("Added to Favorites.");}catch(e){M(e.message);}finally{B(false);}
+  B(true);try{const address=shortAddress(link);const {link:saved}=await request("POST",{url:address,short_url:address,title:link.title||link.slug,description:link.link_type==="path"?"Shortened link to a saved file path.":"Branded short link for "+(link.title||link.slug)+".",topic:link.topic||"Unsorted"});replaceLink(saved);const {link:next}=await request("POST",{action:"pin",url:saved.url,pinned:true});replaceLink(next);M("Added to Favorites.");}catch(e){M(e.message);}finally{B(false);}
  }
  function edit(link){F({...link});E(true);FO(true);document.getElementById("my-link-editor")?.scrollIntoView({behavior:"smooth",block:"start"});}
  const filtered=links.filter(x=>[x.title,x.description,x.topic,x.url,x.short_url].some(v=>String(v||"").toLowerCase().includes(q.toLowerCase())));
@@ -90,16 +94,16 @@ export default function MyLinks(){
   </div>;
  }
  return <main className="ml-page">
-  <div className="toolbar"><div><h1><Icon name="star"/> My Links</h1><p className="muted">Favorites, shortened links and saved bookmarks in one place.</p></div><div className="actions"><a href="https://dr.nimdvir.com/dashboard"><Icon name="house"/> My Life Dashboard</a>{ready&&<button className="secondary" onClick={()=>{sessionStorage.removeItem("shortenerAdminSecret");R(false);L([]);G([]);S("");F(empty);E(false);FO(false);GO(false);NG(groupEmpty);M("");}}>Lock</button>}</div></div>
+  <div className="toolbar"><div><h1><Icon name="star"/> My Links</h1><p className="muted">Favorites, shortened links and saved bookmarks in one place.</p></div><div className="actions"><a href="https://dr.nimdvir.com/dashboard"><Icon name="house"/> My Life Dashboard</a>{ready&&<button className="secondary" onClick={()=>{fetch("/api/session",{method:"DELETE"}).catch(()=>{});R(false);L([]);G([]);S("");F(empty);E(false);FO(false);GO(false);NG(groupEmpty);M("");}}>Sign out</button>}</div></div>
   {message&&<div className="toast" role="status"><span>{message}</span><button className="icon-button" aria-label="Dismiss message" onClick={()=>M("")}><Icon name="xmark"/></button></div>}
-  {!ready?<form className="card" onSubmit={e=>{e.preventDefault();load(secret);}}><label>Admin passcode<input type="password" autoComplete="current-password" value={secret} onChange={e=>S(e.target.value)} required/></label><button disabled={busy}>Unlock My Links</button></form>:<>
+  {checking?<p className="muted" role="status">Loading…</p>:!ready?<form className="card" onSubmit={e=>{e.preventDefault();load(secret);}}><label>Admin passcode<input type="password" autoComplete="current-password" value={secret} onChange={e=>S(e.target.value)} required/></label><button disabled={busy}>Unlock My Links</button></form>:<>
    <div className="ml-controls"><label className="input-icon"><Icon name="magnifying-glass"/><input aria-label="Search bookmarks" placeholder="Search favorites, short links or topics" value={q} onChange={e=>Q(e.target.value)}/></label><div className="actions"><button className="secondary" onClick={()=>{SO(true);O(Object.fromEntries(groups.map(g=>[g.name,true])));}}><Icon name="angles-down"/> Expand all</button><button className="secondary" onClick={()=>{SO(false);O({});}}><Icon name="angles-up"/> Collapse all</button><button className="secondary" onClick={exportHtml}><Icon name="download"/> Export HTML</button></div></div>
    <section className="card ml-favorites" aria-labelledby="favorites-heading"><div className="ml-sectionhead"><h2 id="favorites-heading"><Icon name="star"/> Favorites</h2><span className="muted">{favorites.length}</span></div>
     {favorites.length?favorites.map(x=>linkRow(x)): <p className="muted ml-empty">{q?"No starred links match your search.":"Star a link to move it here."}</p>}
    </section>
    <details id="short-links" className="card ml-group ml-short-section" open={shortOpen||!!q} onToggle={e=>{if(!q){const value=e.currentTarget.open;SO(old=>old===value?old:value);}}}>
     <summary><span className="ml-groupicon"><Icon name="link"/></span><span>Shortened links</span><span className="muted ml-count">Create, organize and manage</span><Icon name="chevron-down"/></summary>
-    <ShortLinksPanel secret={secret} favoriteBusy={busy} isStarred={link=>!!shortFavorite(link)?.pinned_at} onStar={starShort} categoryGroups={groups} globalQuery={q} onProjectsChanged={refreshGroups}/>
+    <ShortLinksPanel favoriteBusy={busy} isStarred={link=>!!shortFavorite(link)?.pinned_at} onStar={starShort} categoryGroups={groups} globalQuery={q} onProjectsChanged={refreshGroups}/>
    </details>
    <div className="toolbar ml-manage"><div><h2 style={{margin:"0 0 4px"}}><Icon name="folder-open"/> Saved links by topic</h2><span className="muted">{filtered.length} of {links.length} saved bookmarks</span></div><div className="actions"><button className="secondary" onClick={()=>GO(v=>!v)}><Icon name="folder-plus"/> New section</button><button onClick={()=>{F(empty);E(false);FO(v=>!v);}}><Icon name="plus"/> Add link</button></div></div>
    {groupOpen&&<form className="card ml-form" onSubmit={createGroup}><h2><Icon name="folder-plus"/> New section</h2><label>Section name<input required maxLength={80} placeholder="e.g. Memorich" value={newGroup.name} onChange={e=>NG({...newGroup,name:e.target.value})}/></label><label>Section icon<div className="ml-iconpicker">{ICONS.map(icon=><button type="button" key={icon} className={newGroup.icon===icon?"primary":"secondary"} aria-pressed={newGroup.icon===icon} aria-label={icon} title={icon} onClick={()=>NG({...newGroup,icon})}><Icon name={icon}/></button>)}</div></label><div className="actions"><button disabled={busy}>Create section</button><button type="button" className="secondary" onClick={()=>GO(false)}>Cancel</button></div></form>}

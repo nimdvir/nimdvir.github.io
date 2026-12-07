@@ -27,7 +27,7 @@ Set these only on the Vercel project:
 - `SHORTENER_ADMIN_SECRET`
 - `YOURLS_SIGNATURE` (optional): a separate token for the tmplat endpoint. If unset, tmplat uses the admin passcode.
 
-The Supabase publishable key is intentionally low privilege. Row Level Security controls access. The admin secret is never exposed to browser JavaScript except when Nim types it into the admin page; the dashboard keeps it in session storage for the current tab/session.
+The Supabase publishable key is intentionally low privilege. Row Level Security controls access. Nim types the admin secret once per device, on My Links. The server then sets a signed cookie (`lib/session.js`) that page scripts can't read, lasts 180 days and renews with use. **Sign out** clears it on that device; changing the admin secret signs every device out. Scripts can still send the secret in `x-admin-secret`.
 
 ## Privacy
 

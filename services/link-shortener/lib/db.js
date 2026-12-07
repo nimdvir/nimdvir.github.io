@@ -1,5 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { prismaFetch } from "./prisma-db";
+import { hasSession } from "./session";
 
 function env(name) {
   const value = process.env[name];
@@ -7,7 +8,12 @@ function env(name) {
   return value;
 }
 
+// Nim: the passcode in a header (the right-click tool and other scripts), or this browser's sign-in cookie.
 export function isAdminRequest(request) {
+  return hasPasscode(request) || hasSession(request);
+}
+
+function hasPasscode(request) {
   const given = request.headers.get("x-admin-secret") || "";
   const expected = process.env.SHORTENER_ADMIN_SECRET || "";
   if (!given || !expected) return false;
