@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import TitleCard from "../components/TitleCard.astro";
 import { compiledContent, getHeadings } from "../data/cv-public.md";
 
 // The complete CV is published only as this page (Nim, 2026-11-25: no PDF).
@@ -29,8 +30,10 @@ const sections = headings.map((heading, index) => ({
   <div class="cv-page" id="cv-top">
     <header class="cv-header">
       <div class="cv-identity">
-        <p class="eyebrow">Curriculum vitae</p>
-        <h1>Nimrod (Nim) Dvir</h1>
+        <TitleCard>
+          <p class="eyebrow">Curriculum vitae</p>
+          <h1>Nimrod (Nim) Dvir</h1>
+        </TitleCard>
         <p class="cv-degrees">PhD, MBA</p>
         <p class="cv-position">
           Lecturer in Information Systems and Business Analytics
@@ -308,7 +311,7 @@ const sections = headings.map((heading, index) => ({
   .cv-section-number {
     font-family: var(--mono);
     font-size: 0.8rem;
-    color: var(--violet);
+    color: var(--highlight);
   }
   .cv-section h2 {
     margin: 0;
@@ -389,7 +392,7 @@ const sections = headings.map((heading, index) => ({
     position: absolute;
     width: 9px;
     height: 9px;
-    background: var(--violet);
+    background: var(--highlight);
     border-radius: 50%;
     top: 9px;
     left: -5px;
@@ -588,8 +591,8 @@ const sections = headings.map((heading, index) => ({
       width: 9px;
       height: 9px;
       margin-right: 4px;
-      border-right: 2px solid var(--violet);
-      border-bottom: 2px solid var(--violet);
+      border-right: 2px solid var(--highlight);
+      border-bottom: 2px solid var(--highlight);
       rotate: 45deg;
       translate: 0 -3px;
       transition:
@@ -635,7 +638,7 @@ const sections = headings.map((heading, index) => ({
       --text: #111 !important;
       --muted: #444 !important;
       --link: #111 !important;
-      --violet: #333 !important;
+      --highlight: #333 !important;
       --border: #bbb !important;
     }
     :global(body),

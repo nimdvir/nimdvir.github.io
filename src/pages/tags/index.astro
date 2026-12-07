@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import TitleCard from "../../components/TitleCard.astro";
 import { tagArchives, tagGroups } from "../../utils/tags";
 
 const archives = await tagArchives();
@@ -32,8 +33,10 @@ const groupNames: Record<string, string> = {
   ]}
 >
   <header class="page-intro">
-    <p class="eyebrow">Browse by topic</p>
-    <h1>Topics</h1>
+    <TitleCard>
+      <p class="eyebrow">Browse by topic</p>
+      <h1>Topics</h1>
+    </TitleCard>
     <p class="lede">
       One set of tags runs across the articles, blog posts, research, projects,
       and publications on this site. Pick a topic to see everything filed under

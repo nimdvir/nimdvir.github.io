@@ -1,0 +1,23 @@
+---
+// Page title card: the heading sits on a field of small square particles in
+// the site palette. Moving the pointer pushes the particles aside; pressing and
+// holding widens the gap, and letting go scatters them. They drift back on
+// their own. The canvas is decoration only (aria-hidden); the heading stays
+// ordinary HTML. Visitors who prefer reduced motion get a still field.
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<div class:list={["title-card", className]} data-title-card>
+  <canvas class="title-card-canvas" aria-hidden="true"></canvas>
+  <div class="title-card-body">
+    <slot />
+  </div>
+</div>
+
+<script>
+  import { mountTitleCards } from "../scripts/title-card";
+  mountTitleCards();
+</script>
