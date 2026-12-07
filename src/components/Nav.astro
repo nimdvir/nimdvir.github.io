@@ -84,5 +84,10 @@ const inSection = (link: (typeof links)[number]) =>
       `${header?.offsetHeight ?? 77}px`,
     );
   setHeaderHeight();
-  window.addEventListener("resize", setHeaderHeight);
+  // Web fonts can change the header's height after first paint.
+  if (header && "ResizeObserver" in window) {
+    new ResizeObserver(setHeaderHeight).observe(header);
+  } else {
+    window.addEventListener("resize", setHeaderHeight);
+  }
 </script>

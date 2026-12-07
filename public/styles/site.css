@@ -609,7 +609,10 @@ main:focus {
   grid-template-columns: 1.3fr 0.85fr;
   grid-template-rows: 1fr auto auto 1fr;
   column-gap: 64px;
-  padding: 76px 0 60px;
+  padding: clamp(40px, 8vh, 76px) 0 clamp(52px, 7vh, 64px);
+  /* The opening card fills the first screen; the 1fr rows center it. */
+  min-height: calc(100svh - var(--header-h, 77px));
+  box-sizing: border-box;
 }
 .home-hero::before {
   content: "";
@@ -643,7 +646,7 @@ main:focus {
   align-self: center;
 }
 .home-hero h1 {
-  font-size: clamp(2.9rem, 6vw, 5rem);
+  font-size: clamp(3.2rem, 7vw, 6.2rem);
   letter-spacing: -0.055em;
   line-height: 1.04;
 }
@@ -653,14 +656,47 @@ main:focus {
   flex: 0 0 16px;
 }
 .home-position {
-  font-size: 1rem;
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
   color: var(--muted);
   margin-bottom: 24px;
 }
 .home-hero .intro {
-  font-size: 1.1rem;
+  font-size: clamp(1.15rem, 1.6vw, 1.38rem);
+  line-height: 1.6;
   color: var(--muted);
   max-width: 54ch;
+}
+/* Small arrow at the foot of the first screen, pointing to the gallery. */
+.scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  translate: -50% 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--muted);
+  text-decoration: none;
+  animation: scroll-cue 2.4s ease-in-out infinite;
+}
+.scroll-cue:hover,
+.scroll-cue:focus-visible {
+  color: var(--gold);
+}
+.scroll-cue svg {
+  width: 22px;
+  height: 22px;
+}
+@keyframes scroll-cue {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue {
+    animation: none;
+  }
 }
 .home-hero .intro strong {
   color: var(--text);
@@ -1969,9 +2005,14 @@ pre code {
     row-gap: 0;
     padding-top: 32px;
     padding-bottom: 40px;
+    /* Stacked, the card is already taller than one screen. */
+    min-height: 0;
   }
   .home-hero::before {
     grid-row: 1 / 4;
+  }
+  .scroll-cue {
+    display: none;
   }
   .home-hero .hero-name {
     grid-row: 1;

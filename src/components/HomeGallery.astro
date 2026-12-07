@@ -11,7 +11,7 @@ const srcset = (s: (typeof homeGallery)[number]) =>
 const n = homeGallery.length;
 ---
 
-<section class="home-gallery" aria-roledescription="carousel" aria-label="Photo gallery" data-home-gallery>
+<section class="home-gallery" id="home-gallery" aria-roledescription="carousel" aria-label="Photo gallery" data-home-gallery>
   <div class="hg-stage" aria-live="off" data-hg-stage>
     {
       homeGallery.map((s, i) => (
