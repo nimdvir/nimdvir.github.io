@@ -28,6 +28,7 @@ Use https://nimdvir.com as the canonical public domain for this website.
 
 - Work directly on `main`, keep files organized, and commit/push requested work there. Nim authorized this workflow on October 24, 2026. Do not create a review branch or require a PR unless Nim asks.
 - Saving to `main` and publishing are separate actions. Pushes run build and verification only. Never publish or run the Pages workflow with `publish: true` until Nim explicitly approves publication.
+- When Nim says "merge", that means the whole release: merge into `main`, build, verify, and publish (run the Pages workflow with `publish: true`). Nim set this on December 7, 2026.
 - Keep source packages, translation drafts and templates outside `src/content/` until publication is requested. The current interviews collection does not enforce `draft` visibility.
 - For this repository, these instructions replace earlier branch-first and push-approval wording in templates, reports and the article-inventory skill. Other article-preservation and translation rules still apply.
 - For review in ChatGPT, present Markdown as formatted text directly in the chat by default. Do not require Nim to download Markdown files. Offer a native ChatGPT Page for a longer standalone reading view; the repository remains authoritative.
