@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+
+<html data-theme="comet" lang="en">
+<head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/>
+<title>COMET: meeting with Hillary</title><meta content="A meeting brief for a research project testing clearer court forms. It has goals, a short script, likely questions, a timeline to a conference submission, one page per study, a data list and the full status report." name="claude:search"/><style>*{box-sizing:border-box}
+:root{--bg:#f7f5f0;--card:#fffefb;--ink:#22262b;--mute:#5d656e;--line:#e0dbd0;--acc:#17655f;--soft:#e3f0ed;--size:17px;color-scheme:light dark}
+[data-theme=comet]{--acc:#37479b;--soft:#e8eaf7}
+@media(prefers-color-scheme:dark){:root{--bg:#17191c;--card:#202327;--ink:#e9e7e2;--mute:#a5abb3;--line:#363a40;--acc:#79cdc3;--soft:#1d3532}
+[data-theme=comet]{--acc:#a9b5f5;--soft:#272d49}}
+html{font-size:var(--size);scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;line-height:1.6}
+a{color:var(--acc);text-underline-offset:.15em}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,.tw:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 1.25rem;background:var(--card);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:.35rem}
+.tab{padding:.35rem .9rem;border-radius:99px;text-decoration:none;color:var(--mute);font-weight:600}
+.tab:hover{color:var(--ink)}
+.tab.on{background:var(--soft);color:var(--acc)}
+.tools{display:flex;gap:.35rem}
+button{font:inherit;font-size:.85rem;padding:.3rem .65rem;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--acc);color:var(--acc)}
+.wrap{display:grid;grid-template-columns:11.5rem minmax(0,46rem);justify-content:center;gap:3rem;padding:0 1.25rem 5rem}
+aside nav{position:sticky;top:5rem;padding-top:2.6rem}
+aside ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+aside a{display:block;padding:.3rem 0;color:var(--mute);text-decoration:none}
+aside a:hover{color:var(--acc)}
+.hero{padding:2.6rem 0 .6rem}
+.when{margin:0;color:var(--acc);font-weight:600;font-size:.95rem}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;text-wrap:balance}
+h1{font-size:2.7rem;margin:.2rem 0 .4rem;letter-spacing:-.01em}
+.lede{font-size:1.25rem;color:var(--mute);margin:0;max-width:36rem}
+section{margin-top:2.8rem}
+h2{font-size:1.6rem;margin:0 0 .8rem}
+.hint{color:var(--mute);margin:-.4rem 0 1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.5rem;margin:0 0 .9rem}
+.card h3{margin:0 0 .45rem;font-size:1.15rem;color:var(--acc)}
+.card ul{margin:0;padding-left:1.15rem;font-size:1.16rem;line-height:1.55}
+.card li{margin:.35rem 0}
+.card.ask{background:var(--soft);border-color:transparent}
+.checks{list-style:none;padding:0!important}
+.checks label{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer}
+.checks input{width:1.15em;height:1.15em;margin:.22em 0 0;accent-color:var(--acc);flex:none}
+.checks input:checked+span{color:var(--mute);text-decoration:line-through}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 .6rem}
+summary{cursor:pointer;padding:.8rem 1.2rem;font-weight:600;border-radius:12px}
+summary:hover{color:var(--acc)}
+summary .sub{display:block;font-weight:400;font-size:.88rem;color:var(--mute);margin-left:1.05rem}
+details>.body{padding:0 1.2rem 1rem 2.25rem}
+.qa .body{font-size:1.06rem}
+.qa .body>ul{margin:0;padding-left:1.1rem}.qa p{margin:0}
+.prose{overflow-wrap:anywhere}
+.prose h3,.prose h4,.prose h5{font-family:inherit;font-size:1.05rem;margin:1.5rem 0 .4rem}
+.body.prose>h4:first-child{margin-top:.2rem}
+.prose ul,.prose ol{padding-inline-start:1.3rem}
+.prose li{margin:.25rem 0}
+.prose blockquote{margin:1rem 0;padding:.1rem 1.1rem;background:var(--soft);border-radius:10px}
+.steps>ul{list-style:none;padding:0}.steps>ul>li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1.2rem;margin:0 0 .6rem}
+code{font-family:Consolas,monospace;font-size:.88em;background:var(--soft);padding:.1em .3em;border-radius:4px}
+.tw{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:start;vertical-align:top;padding:.6rem .85rem;border-bottom:1px solid var(--line);overflow-wrap:break-word}
+th{font-size:.85rem;color:var(--mute);font-weight:600;background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600}
+td{font-variant-numeric:tabular-nums}
+.he{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.4rem 1.5rem}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,46rem)}aside{display:none}h1{font-size:2.1rem}.card{padding:1rem 1.1rem}details>.body{padding-left:1.2rem}}
+@media(max-width:480px){.bar{padding:.5rem .7rem;gap:.4rem}.tab{padding:.3rem .55rem}#print{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{:root,[data-theme]{--bg:#fff;--card:#fff;--ink:#000;--mute:#444;--line:#bbb;--acc:#000;--soft:#f3f3f3}html{font-size:11pt}.bar,aside{display:none}.wrap{display:block;padding:0}.hero{padding:0}.card,.qa,tr{break-inside:avoid}#docs,#notes{display:none}}
+</style></head>
+<body id="top">
+<header class="bar">
+<div class="tools"><button aria-label="Smaller text" id="smaller" type="button">A−</button><button aria-label="Bigger text" id="bigger" type="button">A+</button></div></header>
+<div class="wrap"><aside><nav aria-label="On this page"><ul><li><a href="#goals">Goals and next steps</a></li><li><a href="#hebrew">בקצרה</a></li><li><a href="#read">Read aloud</a></li><li><a href="#asks">If Hillary asks</a></li><li><a href="#steps">Timeline</a></li><li><a href="#studies">One page per study</a></li><li><a href="#data">Data</a></li><li><a href="#docs">Full report</a></li><li><a href="#recap">Goals and next steps (recap)</a></li></ul></nav></aside>
+<main><div class="hero"><p class="when">Wednesday, December 9, 11:00 a.m. on Zoom</p><h1>COMET</h1><p class="lede">Does a clearer court form help people understand what to do and trust the court?</p></div>
+<section id="goals"><h2>Goals and next steps</h2><div class="prose"><p><strong>My goals for this meeting</strong></p>
+<ol>
+<li>Hillary agrees to finish COMET as a paper on the online studies, with an AMA submission by January 27.</li>
+<li>Find out whether Study 3 launched. If not, add the memory questions and move the December 8 clinic date first.</li>
+<li>Get a fresh Qualtrics export of Study 2, with the answer choices.</li>
+<li>Decide who emails Judge Craig and Erin, and when. Ask whether our IRB covers comparing two revised forms.</li>
+</ol>
+<p><strong>Suggested next steps</strong></p>
+<ul>
+<li>By December 18: Hillary launches Study 3 (if not yet launched) and re-exports Study 2. The court email goes out.</li>
+<li>December 19–January 8: Nim finishes checking Studies 1 and 2 and analyzes Study 3.</li>
+<li>January 15: the AMA draft goes to Hillary.</li>
+<li>January 27: submit to AMA (short paper, or a poster abstract if it isn't ready by January 20).</li>
+<li>End of February: the full paper draft. The courtroom study is a later paper.</li>
+</ul>
+</div></section><section id="hebrew"><h2 dir="rtl" lang="he">בקצרה</h2><div class="he prose" dir="rtl" lang="he"><ol dir="rtl" lang="he">
+<li dir="rtl" lang="he">מחר ב־11:00 להקריא להילרי את החלק Read to Hillary, כשתי דקות.</li>
+<li dir="rtl" lang="he">לצאת עם החלטה אחת: מאמר מהמחקרים המקוונים, והגשה לכנס AMA עד 27 בינואר.</li>
+<li dir="rtl" lang="he">לבקש מהילרי שני דברים: להשיק את מחקר 3, ולשלוח קובץ נתונים חדש של מחקר 2.</li>
+<li dir="rtl" lang="he">את המחקר בבית המשפט לשמור למאמר הבא.</li>
+</ol>
+<p dir="rtl" lang="he">שלושה שלבים, מהמהיר לאיטי: מאמר מהמחקרים המקוונים, אימוץ הטופס בבית המשפט, והשוואת תוצאות בבית המשפט.
+המאמר לא מחכה לבית המשפט.
+הסיכון העיקרי: הילרי עוד לא השיקה את מחקר 3. גם בלעדיו יש שני מחקרים.
+מה שצריך מחר: תשובה של הילרי על המאמר ועל AMA.</p>
+</div></section><section id="read"><h2>Read to Hillary</h2><p class="hint">About two minutes.</p><article class="card"><h3>What I propose</h3><ul>
+<li>Let's finish COMET as a paper on our online form studies.</li>
+<li>Let's submit it to the AMA public policy conference by January 27.</li>
+<li>The courtroom study can be a later paper.</li>
+<li>So there are three stages. First, the online paper. Next, the court adopts the new form. Last, we compare outcomes in court.</li>
+</ul></article><article class="card"><h3>What we have</h3><ul>
+<li>Two online studies, with about 250 people in all.</li>
+<li>In both, people found the revised form clearer than the original, and trusted the court more.</li>
+<li>We rechecked those results this week, and they hold.</li>
+<li>Both forms did well on simple facts, like the court date. So our story is clarity and trust.</li>
+</ul></article><article class="card"><h3>What's missing</h3><ul>
+<li>Study 3: our current form against the Easy Read form. That one is with you.</li>
+<li>The courtroom study has no comparison group, because everyone got the same form. Getting 100 people per form could take about three years.</li>
+</ul></article><article class="card"><h3>One idea for Study 3</h3><ul>
+<li>Our questions so far were too easy, partly because people could look back at the form.</li>
+<li>If Study 3 hasn't launched, let's hide the form and ask what people remember. What do they have to do, when and where?</li>
+<li>That tests memory, not just opinions. It also connects to Sticky Words.</li>
+</ul></article><article class="card ask"><h3>What I need from you</h3><ul class="checks"><li><label><input type="checkbox"/><span>Are you on board with the online paper and AMA?</span></label></li><li><label><input type="checkbox"/><span>Did Study 3 launch? When will we have results?</span></label></li><li><label><input type="checkbox"/><span>If it hasn't launched, can we add the memory questions?</span></label></li><li><label><input type="checkbox"/><span>Could you send me a fresh Qualtrics export of Study 2, with the answer choices? Some answers look wrong in our file.</span></label></li><li><label><input type="checkbox"/><span>Does our IRB approval cover comparing two revised forms?</span></label></li><li><label><input type="checkbox"/><span>Who emails Judge Craig and Erin about starting the new form in January, and when? I can draft it.</span></label></li></ul></article></section><section id="asks"><h2>If Hillary asks</h2><details class="qa"><summary>"What if Study 3 finds no difference?"</summary><div class="body"><p>We keep the current form and build the paper on Studies 1 and 2.</p></div></details><details class="qa"><summary>"It hasn't launched yet."</summary><div class="body"><p>Both forms show a clinic visit on December 8. Let's move that date on both forms and in the answer key, then launch.</p></div></details><details class="qa"><summary>"It already launched."</summary><div class="body"><p>Then we leave it alone and save the memory questions for a follow-up.</p></div></details><details class="qa"><summary>"What do we send AMA?"</summary><div class="body"><p>A short paper, up to 3,600 words. If it isn't ready by January 20, a poster abstract of 750 to 1,000 words. One of us has to attend in August.</p></div></details><details class="qa"><summary>"Can we use the court data?"</summary><div class="body"><p>Not for AMA. Our agreement gives the court time to review first: 10 days for an abstract, 30 for a paper.</p></div></details></section><section id="steps"><h2>Timeline</h2><div class="prose"><div aria-label="Table" class="tw" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>Who</th>
+<th>What</th>
+<th>Done when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>December 9</td>
+<td>Both</td>
+<td>Agree on the online paper and AMA</td>
+<td>The decision is written down</td>
+</tr>
+<tr>
+<td>By December 18</td>
+<td>Hillary</td>
+<td>Launch Study 3, if it hasn't launched, and re-export Study 2</td>
+<td>Nim has both data files</td>
+</tr>
+<tr>
+<td>By December 18</td>
+<td>Nim or Hillary, to decide</td>
+<td>Email the court's open questions</td>
+<td>The email is sent</td>
+</tr>
+<tr>
+<td>December 19–January 8</td>
+<td>Nim</td>
+<td>Finish checking Studies 1 and 2, and analyze Study 3</td>
+<td>One results table</td>
+</tr>
+<tr>
+<td>January 15</td>
+<td>Nim</td>
+<td>Send Hillary the AMA draft</td>
+<td>Hillary has it</td>
+</tr>
+<tr>
+<td>January 27</td>
+<td>Both</td>
+<td>Submit to AMA</td>
+<td>Submission confirmed</td>
+</tr>
+<tr>
+<td>End of February</td>
+<td>Both</td>
+<td>Finish the full paper draft</td>
+<td>Draft is ready to share</td>
+</tr>
+</tbody>
+</table></div>
+</div></section><section id="studies"><h2>One page per study</h2><details class="doc" id="study-1"><summary><span class="tt">COMET Study 1: original form vs. first revision</span><span class="sub">Data collected</span></summary><div class="body prose"><p>Online, September 2025 | Data collected | Main results rechecked December 8, 2026</p>
+<p><strong>In one sentence:</strong> people found the revised form clearer, and felt better about the court that gave it to them.</p>
+<h4>Question</h4>
+<p>Does a redesigned court form help people understand what to do and see the court as fairer?</p>
+<h4>What we did</h4>
+<ul>
+<li>100 people on Prolific, 50 per form, assigned at random.</li>
+<li>All reported a diagnosed mental health condition that is uncontrolled and affects daily life.</li>
+<li>They saw one form, rated it and the court, and answered questions about what to do next.</li>
+</ul>
+<h4>What we found</h4>
+<div aria-label="Table" class="tw" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Original</th>
+<th>Revised</th>
+<th>p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Form is clear (1–5)</td>
+<td>3.96</td>
+<td>4.40</td>
+<td>.006</td>
+</tr>
+<tr>
+<td>Court treats people well (1–5)</td>
+<td>3.13</td>
+<td>3.60</td>
+<td>.005</td>
+</tr>
+<tr>
+<td>Trust in the court (1–5)</td>
+<td>3.31</td>
+<td>3.79</td>
+<td>.01</td>
+</tr>
+<tr>
+<td>Knew the court date</td>
+<td>96%</td>
+<td>100%</td>
+<td>not significant</td>
+</tr>
+<tr>
+<td>Got every next step right</td>
+<td>66%</td>
+<td>80%</td>
+<td>.18</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three rating differences are medium-sized (d = 0.51 to 0.58).</p>
+<h4>Be careful with</h4>
+<ul>
+<li><strong>The appointment question (64% vs. 100%).</strong> The original form says only "Tuesday at 9:30." The revised form gave a full date and a different time. The gap may come from that missing date, so don't make it the headline.</li>
+<li><strong>Who took part.</strong> 65% were women and 77% were white. They imagined being in the program.</li>
+<li><strong>Easy questions.</strong> People could look back at the form, so most answers were right.</li>
+</ul>
+<h4>What's left</h4>
+<p>Document how the 182 raw responses became 100.</p>
+<h4>Sources</h4>
+<ul>
+<li>Hillary's results slides</li>
+<li>SPSS syntax</li>
+<li>The cleaned SPSS data file is in the same folder. December 8 recheck: Welch t-tests and Fisher's exact test.</li>
+</ul>
+</div></details><details class="doc" id="study-2"><summary><span class="tt">COMET Study 2: original form vs. second revision</span><span class="sub">Data collected; needs a new export</span></summary><div class="body prose"><p>Online, November 2025 | Data collected | Ratings rechecked December 8, 2026; two questions need a new data file</p>
+<p><strong>In one sentence:</strong> the next revision was also rated clearer and fairer, with more trust in the court.</p>
+<h4>Question</h4>
+<p>Do the benefits from Study 1 hold with a simpler revision and a new, more balanced sample?</p>
+<h4>What we did</h4>
+<ul>
+<li>Same design and the same mental health requirement as Study 1.</li>
+<li>148 people: 71 saw the original form and 77 saw the revision.</li>
+<li>The file has 153. We left out four unfinished responses and one test response.</li>
+<li>About half were women, and about three in four were white.</li>
+</ul>
+<h4>What we found</h4>
+<div aria-label="Table" class="tw" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Original</th>
+<th>Revised</th>
+<th>p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Form is clear (1–5)</td>
+<td>4.00</td>
+<td>4.36</td>
+<td>.006</td>
+</tr>
+<tr>
+<td>Form is fair (1–5, one of the clarity items)</td>
+<td>3.93</td>
+<td>4.39</td>
+<td>.001</td>
+</tr>
+<tr>
+<td>Court treats people well (1–5)</td>
+<td>3.23</td>
+<td>3.49</td>
+<td>.06</td>
+</tr>
+<tr>
+<td>Trust in the court (1–5)</td>
+<td>3.33</td>
+<td>3.76</td>
+<td>.02</td>
+</tr>
+<tr>
+<td>Knew the court date</td>
+<td>94%</td>
+<td>97%</td>
+<td>not significant</td>
+</tr>
+</tbody>
+</table></div>
+<p>The clarity and trust differences are small to medium (d = 0.46 and 0.40). "Treats people well" was clear in Study 1, but not here.</p>
+<h4>Don't use yet</h4>
+<ul>
+<li><strong>The appointment question (1% vs. 99%).</strong> The forms show different times, and nearly everyone with the original form is recorded as "Unsure." That isn't believable. It's still in our December 2025 paper outline, so take it out.</li>
+<li><strong>The next-steps question.</strong> Our file has only two of the six answer choices.</li>
+<li><strong>The comment themes.</strong> AI coded them, so a person needs to check.</li>
+</ul>
+<h4>What's left</h4>
+<p>Hillary re-exports the data from Qualtrics with numeric codes, and sends the answer choices.</p>
+<h4>Sources</h4>
+<ul>
+<li>Data file (private; stays in this project)</li>
+<li><a href="https://docs.google.com/document/d/1BQTYirD-G96BtOROk5jRUvBtr90oG4BRV24Iv-nb4to/edit" rel="noopener" target="_blank">Earlier analysis</a>, which used all 153</li>
+<li><a href="https://docs.google.com/document/d/1XS-M2yHWTcueHscEB_AcC7V6ZyYFH3tRENafE2M80d8/edit" rel="noopener" target="_blank">Paper outline</a></li>
+</ul>
+</div></details><details class="doc" id="study-3"><summary><span class="tt">COMET Study 3: current form vs. Easy Read</span><span class="sub">Waiting on Hillary</span></summary><div class="body prose"><p>Online | Waiting on Hillary | No sign of launch or results as of December 8, 2026</p>
+<p><strong>In one sentence:</strong> we already improved the form, so does an Easy Read version improve it further?</p>
+<h4>Question</h4>
+<p>Is a form with pictures, larger type and shorter sentences clearer and fairer than our current form (v11)?</p>
+<h4>What we'll do</h4>
+<ul>
+<li>Hillary reruns the earlier online study with the two new forms, one form per person, assigned at random.</li>
+<li>Both forms have the same made-up name, dates and places.</li>
+<li>Main results: clarity and fairness ratings, and correct answers about the clinic visit, the court date and the pending charges.</li>
+</ul>
+<p><strong>Correct answers now:</strong> clinic, Tuesday, December 8, 2026, 10:30 a.m. Court, Wednesday, January 13, 2027, 2:30 p.m. Charges still pending: yes.</p>
+<h4>Before launch</h4>
+<ul>
+<li><strong>Change the clinic date.</strong> It's December 8, 2026. Move it later, and update both forms and the answer key.</li>
+<li><strong>Agree on the sample size.</strong> Hillary expects small differences. With 100 people per form, we'd reliably detect only a difference of about 0.4 standard deviations, like Study 2's. For 0.3, we'd need about 175 per form.</li>
+<li><strong>Check the IRB.</strong> Our protocol describes comparing a redesigned form with the original. This compares two redesigned forms.</li>
+</ul>
+<h4>Idea: test memory too</h4>
+<p>If it hasn't launched, hide the form and ask people what they remember before the other questions: what they have to do, when and where.</p>
+<ul>
+<li><strong>Why:</strong> earlier questions were too easy, and this measures memory instead of opinion. It also links to Sticky Words.</li>
+<li><strong>Keep it fair:</strong> ask only about details that are on both forms.</li>
+<li><strong>First:</strong> Hillary agrees, and checks whether the IRB needs to know.</li>
+<li><strong>If it already launched:</strong> leave it alone and save this for a follow-up.</li>
+</ul>
+<h4>What we'll do with the result</h4>
+<ul>
+<li><strong>Easy Read does better:</strong> recommend it to the court, once the court approves the wording.</li>
+<li><strong>No clear difference:</strong> keep v11. That wouldn't prove the two forms are equally good.</li>
+<li><strong>Easy Read does worse:</strong> keep v11.</li>
+</ul>
+<h4>Be careful with</h4>
+<p>The Easy Read form also adds a number to call if you can't come to court. So we'd be testing the whole form, not only its style.</p>
+<h4>Sources</h4>
+<ul>
+<li>Easy Read form and v11 form, as emailed to Hillary November 23. The two pretest PDFs in <code>Online Pretests</code> are a different pair.</li>
+<li><a href="#full-report">Survey setup</a></li>
+</ul>
+</div></details><details class="doc" id="courtroom"><summary><span class="tt">COMET courtroom study</span><span class="sub">Save for a later paper</span></summary><div class="body prose"><p>Las Vegas court | Stuck: no comparison group | Save for a later paper</p>
+<p><strong>In one sentence:</strong> we want to know if a better form helps real participants finish the program, but so far everyone got the same form.</p>
+<h4>Question</h4>
+<p>Do people who get the better form keep their appointments and graduate more often?</p>
+<h4>What we have</h4>
+<ul>
+<li>Judge Craig's court is running the program and sharing records with us.</li>
+<li>As of October 21, 2026: <strong>61 people joined, 21 graduated and 27 were removed.</strong> Don't count the other 13 as failures.</li>
+<li>The records aren't cleaned yet. They have 69 rows for 61 people.</li>
+<li>A signed data agreement, and a $3,242 grant account that runs to October 30, 2027. We don't know how much is left.</li>
+</ul>
+<h4>Why it's stuck</h4>
+<ul>
+<li><strong>No comparison.</strong> At the November 9 meeting we called it unpublishable for this reason.</li>
+<li><strong>It's slow.</strong> Hillary wants about 100 people per form. At roughly 3 new people a month, that's almost three years. Erin can give us the real pace.</li>
+<li><strong>The program may have changed.</strong> Then a before-and-after difference might not come from the form. Hillary asked the court in October, and I found no answer.</li>
+</ul>
+<h4>What's next</h4>
+<p>Send Judge Craig and Erin one short email:</p>
+<ol>
+<li>Which form are people getting now, and since when?</li>
+<li>Has the program changed since it restarted?</li>
+<li>Can the new form start in January?</li>
+<li>Is every instruction on it correct? That includes the consequences, the courtroom, the phone numbers and "follow your plan," if the form we choose says it.</li>
+<li>How many people join each month?</li>
+</ol>
+<p>Then clean the records into one table: one line per person, with graduated, removed or other, and the reason for removal. From January, record which form each person gets.</p>
+<h4>Be careful with</h4>
+<ul>
+<li>The court reviews anything we publish from its records: 10 days for an abstract, 30 for a paper.</li>
+<li>Participant records stay in this project folder.</li>
+</ul>
+<h4>Sources</h4>
+<ul>
+<li>Data agreement</li>
+<li>Grant progress report</li>
+</ul>
+</div></details></section><section id="data"><h2>Data</h2><div class="prose"><p><strong>Don't open these on Zoom.</strong> The files have private information, and these meetings are sometimes recorded. Show the one-pagers instead.</p>
+<div aria-label="Table" class="tw" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Open</th>
+<th>What's private</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Study 1</td>
+<td>Cleaned data (100 people), raw data (182 responses), analysis code, Hillary's slides</td>
+<td>IP addresses in the raw data. The slides are fine to show.</td>
+</tr>
+<tr>
+<td>Study 2</td>
+<td>Data workbook (153 responses, 148 used)</td>
+<td>IP addresses and locations</td>
+</tr>
+<tr>
+<td>Study 3</td>
+<td>No data yet. Easy Read form, v11 form</td>
+<td>Nothing. The details are made up.</td>
+</tr>
+<tr>
+<td>Courtroom</td>
+<td>Court records (61 people)</td>
+<td>Names and case numbers</td>
+</tr>
+</tbody>
+</table></div>
+</div></section><section id="docs"><h2>Full report</h2><details class="doc" id="full-report"><summary><span class="tt">Full COMET report</span><span class="sub">For your reference</span></summary><div class="body prose"><p>Date: 2026-11-22 (updated 2026-12-08) | Plan: Existing form pretest</p>
+<h4 dir="rtl" lang="he">מה בוצע</h4>
+<ol dir="rtl" lang="he">
+<li dir="rtl" lang="he">הוכנו שני עותקים לבדיקה, גרסה 11 וגרסה v2 של טופס הקריאה הקלה.</li>
+<li dir="rtl" lang="he">אומת שבשני הטפסים מופיעים אותם פרטי תורים בדויים.</li>
+<li dir="rtl" lang="he">שני העותקים נבדקו בתצוגת מחשב וטלפון.</li>
+<li dir="rtl" lang="he">תועדו ההקצאה האקראית, השאלות וכללי הניקוד לסקר.</li>
+<li dir="rtl" lang="he">ב־8 בדצמבר נבדקו שוב תוצאות מחקרים 1 ו־2, ונכתבו תוכנית סיום ודף אחד לכל מחקר.</li>
+</ol>
+<h4>Implementation Results</h4>
+<ol>
+<li><strong>Choose an existing new form</strong> — done
+<ul>
+<li>Arm A uses form-v11-comet.pdf. Arm B uses COMET-Easy-Read-One-Page-v2.pdf.</li>
+<li>Study copies: A — v11 and B — One-Page v2. Matched name, case number, dates, times, clinic, lawyer and applicable stay-away rule. Both are single Letter pages. V2's review label was removed from the study copy.</li>
+<li>Verified PDF text and rendered changes. Local Chrome preview displayed both at 720 CSS pixels on desktop and 358 on mobile. Provide the same enlargement option in both arms. Entries use Arial in both copies. Two v11 fields required 8.9–9 pt to fit the full text.</li>
+</ul>
+</li>
+<li><strong>Document the design changes and comparison</strong> — done
+<ul>
+<li>V2 applies Mencap's guide, 2002 reprint, pp. 6–14 through 14-point instructions, 19-point appointment headers, core sentences of 5–12 words, stacked addresses, and two drawings adjacent to labels. Reader comprehension of the drawings remains untested.</li>
+<li>V2 repeats the lawyer's number in the court callback field, following the earlier fictional scenario. That route needs confirmation before use. The callback prompt and explicit jail wording are part of the redesign.</li>
+</ul>
+</li>
+</ol>
+<h4>Qualtrics setup for Hillary</h4>
+<ul>
+<li>Duplicate the earlier study. Replace its form stimuli with the A/B pair above. Randomly present one arm per respondent, evenly, and record it as <code>form_version=v11</code> or <code>form_version=v2</code>. Route both arms to the same question block. Use the same fictional-example caption, image sizing, zoom, and exposure rules.</li>
+<li>Retain the prior five 5-point form-clarity items, which include the fairness item. Report the composite and the fairness item's rating descriptively. Use the common answer key for both arms. <strong>Clinic</strong> Tuesday, December 8, 2026, 10:30 a.m. <strong>Court</strong> Wednesday, January 13, 2027, 2:30 p.m. <strong>Charges still pending</strong> Yes. Update answer choices to match both copies. Following the earlier scoring, count unsure responses as incorrect and report missing responses separately. See prior results, slides 5 and 8–10.</li>
+<li>Preview each branch in Qualtrics and verify arm coding and response scoring before launch. After data collection, report arm counts, mean-rating differences, accuracy differences in percentage points, and 95% confidence intervals. Interpret results as effects of the complete forms.</li>
+</ul>
+<h4>Where COMET stands and how we finish (added December 8)</h4>
+<p><strong>COMET isn't finished, but a paper is within reach using the online form studies, without waiting for the courtroom.</strong> Proposed goal: submit to the AMA public policy conference by January 27, 2027, then write the full paper. Hillary hasn't agreed yet.</p>
+<p><strong>Where we stand</strong></p>
+<ul>
+<li><strong>Two online studies are done</strong> (<a href="#study-1">Study 1</a>, <a href="#study-2">Study 2</a>). In both, the revised form was rated clearer than the original, and people trusted the court more.</li>
+<li><strong>The third is with Hillary</strong> (<a href="#study-3">Study 3</a>). It compares v11 with the Easy Read form. On November 25 Hillary planned to launch it the next week. There's no sign in email that it launched.</li>
+<li><strong>The courtroom study is stuck</strong> (<a href="#courtroom">page</a>). Everyone got the same form, so there's no comparison. Hillary wants about 100 people per form. At roughly 3 new people a month, that would take almost three years.</li>
+</ul>
+<p><strong>The finish line, in three stages</strong></p>
+<ol>
+<li><strong>Fastest: the online paper.</strong> Studies 1 and 2, plus Study 3 when it's ready.</li>
+<li><strong>Middle: the court adopts the new form.</strong> Judge Craig approves the wording and a start date.</li>
+<li><strong>Longest: compare outcomes in court.</strong> See the courtroom page.</li>
+</ol>
+<p><strong>Idea to strengthen Study 3:</strong> test what people remember, not only their opinions. Hide the form, then ask what they have to do, when and where. This also links to Sticky Words. Only if it hasn't launched, and Hillary agrees.</p>
+<p><strong>Open with the court</strong> (no answers found in email)</p>
+<ul>
+<li>Which form is in use, and since when? Has the program changed since it restarted?</li>
+<li>Is the wording right: the consequences, the courtroom, the callback numbers, and "follow your plan" if the chosen form says it?</li>
+<li>Can the new form start in January? How many people join each month?</li>
+</ul>
+<p><strong>Court data still to do:</strong> one line per person from Erin's October 21 workbook (61 people, 69 records), with graduated, removed or other, and the reason for removal. The status of the 13 others is unconfirmed.</p>
+<p><strong>What the December 8 recheck found</strong></p>
+<ul>
+<li>Study 1 (N = 100): the ratings match Hillary's slides. Clarity 3.96 vs. 4.40 (p = .006), court treatment 3.13 vs. 3.60 (p = .005), trust 3.31 vs. 3.79 (p = .01).</li>
+<li>Study 2 (N = 148, after removing four unfinished responses and one test response from 153): clarity 4.00 vs. 4.36 (p = .006) and trust 3.33 vs. 3.76 (p = .02) favor the revision. Court treatment doesn't clearly differ: 3.23 vs. 3.49 (p = .06).</li>
+<li>Study 2's saved file has problems. The next-steps question has only two of its six answer choices, and the appointment result (1% vs. 99%) isn't believable. We need a new Qualtrics export.</li>
+<li>Method: Welch t-tests and Fisher's exact test on the cleaned files, read only. The original files are unchanged. How Study 1's 182 raw responses became 100 isn't documented yet.</li>
+</ul>
+<p><strong>How we finish</strong></p>
+<div aria-label="Table" class="tw" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>Who</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>December 9</td>
+<td>Both</td>
+<td>Agree on the online paper and AMA</td>
+</tr>
+<tr>
+<td>By December 18</td>
+<td>Hillary</td>
+<td>Launch Study 3, if it hasn't launched, and re-export Study 2</td>
+</tr>
+<tr>
+<td>By December 18</td>
+<td>Nim or Hillary, to decide</td>
+<td>Email the court's open questions</td>
+</tr>
+<tr>
+<td>December 19–January 8</td>
+<td>Nim</td>
+<td>Finish checking Studies 1 and 2, and analyze Study 3</td>
+</tr>
+<tr>
+<td>January 15</td>
+<td>Nim</td>
+<td>Send Hillary the AMA draft</td>
+</tr>
+<tr>
+<td>January 27</td>
+<td>Both</td>
+<td>Submit to AMA</td>
+</tr>
+<tr>
+<td>End of February</td>
+<td>Both</td>
+<td>Finish the full paper draft</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>If Study 3 shows no clear difference:</strong> keep v11 and build the paper on Studies 1 and 2.</li>
+<li><strong>AMA formats</strong> (<a href="https://www.ama.org/2027-ama-marketing-and-public-policy-conference-call-for-papers/" rel="noopener" target="_blank">call</a>): a short paper of up to 3,600 words, a poster abstract of 750 to 1,000 words, or a work-in-progress statement of up to 500 words. Aim for the short paper, and switch to the poster if it isn't ready by January 20.</li>
+<li><strong>Head start:</strong> the December 2025 <a href="https://docs.google.com/document/d/1XS-M2yHWTcueHscEB_AcC7V6ZyYFH3tRENafE2M80d8/edit" rel="noopener" target="_blank">paper outline</a>, planned for <em>Design Science</em>. Take out its 99% vs. 1% appointment result.</li>
+<li><strong>Leave court records out of the AMA submission.</strong> The data agreement gives the court 10 days to review an abstract and 30 to review a paper.</li>
+</ul>
+<p><strong>Correction to the setup above:</strong> the pair emailed to Hillary on November 23 is in <code>Form Design edits/v12/test-26-11-22/</code>, not the v2 pair. Both pairs use the December 8 clinic date. If Study 3 hasn't launched, change it on both forms and in the answer key.</p>
+<h4>Data</h4>
+<p><strong>Don't open these on Zoom.</strong> The files have private information, and these meetings are sometimes recorded. Show the one-pagers instead.</p>
+<div aria-label="Table" class="tw" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Open</th>
+<th>What's private</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Study 1</td>
+<td>Cleaned data (100 people), raw data (182 responses), analysis code, Hillary's slides</td>
+<td>IP addresses in the raw data. The slides are fine to show.</td>
+</tr>
+<tr>
+<td>Study 2</td>
+<td>Data workbook (153 responses, 148 used)</td>
+<td>IP addresses and locations</td>
+</tr>
+<tr>
+<td>Study 3</td>
+<td>No data yet. Easy Read form, v11 form</td>
+<td>Nothing. The details are made up.</td>
+</tr>
+<tr>
+<td>Courtroom</td>
+<td>Court records (61 people)</td>
+<td>Names and case numbers</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Summary &amp; Recommended Next Steps</h4>
+<p>The plan for the December 9 meeting is <a href="#top">COMET: how we finish</a>. Next action: ask Hillary to agree on the online paper, and find out whether Study 3 launched. The court still has to confirm the wording before any real use.</p>
+</div></details></section><section id="recap"><h2>Goals and next steps (recap)</h2><div class="prose"><p><strong>My goals for this meeting</strong></p>
+<ol>
+<li>Hillary agrees to finish COMET as a paper on the online studies, with an AMA submission by January 27.</li>
+<li>Find out whether Study 3 launched. If not, add the memory questions and move the December 8 clinic date first.</li>
+<li>Get a fresh Qualtrics export of Study 2, with the answer choices.</li>
+<li>Decide who emails Judge Craig and Erin, and when. Ask whether our IRB covers comparing two revised forms.</li>
+</ol>
+<p><strong>Suggested next steps</strong></p>
+<ul>
+<li>By December 18: Hillary launches Study 3 (if not yet launched) and re-exports Study 2. The court email goes out.</li>
+<li>December 19–January 8: Nim finishes checking Studies 1 and 2 and analyzes Study 3.</li>
+<li>January 15: the AMA draft goes to Hillary.</li>
+<li>January 27: submit to AMA (short paper, or a poster abstract if it isn't ready by January 20).</li>
+<li>End of February: the full paper draft. The courtroom study is a later paper.</li>
+</ul>
+</div></section></main></div><script>(function(){
+var root=document.documentElement,size=17;
+function set(n){size=Math.max(14,Math.min(26,n));root.style.setProperty('--size',size+'px');}
+document.getElementById('bigger').onclick=function(){set(size+1.5);};
+document.getElementById('smaller').onclick=function(){set(size-1.5);};
+
+function openTarget(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var e=document.getElementById(id);if(!e)return;
+for(var n=e;n;n=n.parentElement){if(n.tagName==='DETAILS')n.open=true;}e.scrollIntoView();}
+window.addEventListener('hashchange',openTarget);
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){ev.preventDefault();openTarget();}});
+openTarget();
+var opened=[];
+window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('#asks details:not([open]),#studies details:not([open])').forEach(function(d){d.open=true;opened.push(d);});});
+window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false;});});
+})();
+</script></body></html>
