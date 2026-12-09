@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html data-theme="sticky" lang="en">
+<head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/>
+<title>Sticky Words: proposal for our meeting</title><meta content="A one-page research proposal for a meeting about which of two near-synonyms people remember. It lists goals, a short script of findings and limits, answers to likely questions, next steps toward a paper, and a one-page summary." name="claude:search"/><style>*{box-sizing:border-box}
+:root{--bg:#f7f5f0;--card:#fffefb;--ink:#22262b;--mute:#5d656e;--line:#e0dbd0;--acc:#17655f;--soft:#e3f0ed;--size:17px;color-scheme:light dark}
+[data-theme=comet]{--acc:#37479b;--soft:#e8eaf7}
+@media(prefers-color-scheme:dark){:root{--bg:#17191c;--card:#202327;--ink:#e9e7e2;--mute:#a5abb3;--line:#363a40;--acc:#79cdc3;--soft:#1d3532}
+[data-theme=comet]{--acc:#a9b5f5;--soft:#272d49}}
+html{font-size:var(--size);scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;line-height:1.6}
+a{color:var(--acc);text-underline-offset:.15em}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,.tw:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 1.25rem;background:var(--card);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:.35rem}
+.tab{padding:.35rem .9rem;border-radius:99px;text-decoration:none;color:var(--mute);font-weight:600}
+.tab:hover{color:var(--ink)}
+.tab.on{background:var(--soft);color:var(--acc)}
+.tools{display:flex;gap:.35rem}
+button{font:inherit;font-size:.85rem;padding:.3rem .65rem;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--acc);color:var(--acc)}
+.wrap{display:grid;grid-template-columns:11.5rem minmax(0,46rem);justify-content:center;gap:3rem;padding:0 1.25rem 5rem}
+aside nav{position:sticky;top:5rem;padding-top:2.6rem}
+aside ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+aside a{display:block;padding:.3rem 0;color:var(--mute);text-decoration:none}
+aside a:hover{color:var(--acc)}
+.hero{padding:2.6rem 0 .6rem}
+.when{margin:0;color:var(--acc);font-weight:600;font-size:.95rem}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;text-wrap:balance}
+h1{font-size:2.7rem;margin:.2rem 0 .4rem;letter-spacing:-.01em}
+.lede{font-size:1.25rem;color:var(--mute);margin:0;max-width:36rem}
+section{margin-top:2.8rem}
+h2{font-size:1.6rem;margin:0 0 .8rem}
+.hint{color:var(--mute);margin:-.4rem 0 1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.5rem;margin:0 0 .9rem}
+.card h3{margin:0 0 .45rem;font-size:1.15rem;color:var(--acc)}
+.card ul{margin:0;padding-left:1.15rem;font-size:1.16rem;line-height:1.55}
+.card li{margin:.35rem 0}
+.card.ask{background:var(--soft);border-color:transparent}
+.checks{list-style:none;padding:0!important}
+.checks label{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer}
+.checks input{width:1.15em;height:1.15em;margin:.22em 0 0;accent-color:var(--acc);flex:none}
+.checks input:checked+span{color:var(--mute);text-decoration:line-through}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 .6rem}
+summary{cursor:pointer;padding:.8rem 1.2rem;font-weight:600;border-radius:12px}
+summary:hover{color:var(--acc)}
+summary .sub{display:block;font-weight:400;font-size:.88rem;color:var(--mute);margin-left:1.05rem}
+details>.body{padding:0 1.2rem 1rem 2.25rem}
+.qa .body{font-size:1.06rem}
+.qa .body>ul{margin:0;padding-left:1.1rem}.qa p{margin:0}
+.prose{overflow-wrap:anywhere}
+.prose h3,.prose h4,.prose h5{font-family:inherit;font-size:1.05rem;margin:1.5rem 0 .4rem}
+.body.prose>h4:first-child{margin-top:.2rem}
+.prose ul,.prose ol{padding-inline-start:1.3rem}
+.prose li{margin:.25rem 0}
+.prose blockquote{margin:1rem 0;padding:.1rem 1.1rem;background:var(--soft);border-radius:10px}
+.steps>ul{list-style:none;padding:0}.steps>ul>li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1.2rem;margin:0 0 .6rem}
+code{font-family:Consolas,monospace;font-size:.88em;background:var(--soft);padding:.1em .3em;border-radius:4px}
+.tw{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:start;vertical-align:top;padding:.6rem .85rem;border-bottom:1px solid var(--line);overflow-wrap:break-word}
+th{font-size:.85rem;color:var(--mute);font-weight:600;background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600}
+td{font-variant-numeric:tabular-nums}
+.he{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.4rem 1.5rem}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,46rem)}aside{display:none}h1{font-size:2.1rem}.card{padding:1rem 1.1rem}details>.body{padding-left:1.2rem}}
+@media(max-width:480px){.bar{padding:.5rem .7rem;gap:.4rem}.tab{padding:.3rem .55rem}#print{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{:root,[data-theme]{--bg:#fff;--card:#fff;--ink:#000;--mute:#444;--line:#bbb;--acc:#000;--soft:#f3f3f3}html{font-size:11pt}.bar,aside{display:none}.wrap{display:block;padding:0}.hero{padding:0}.card,.qa,tr{break-inside:avoid}#docs,#notes{display:none}}
+</style></head>
+<body id="top">
+<header class="bar">
+<div class="tools"><button aria-label="Smaller text" id="smaller" type="button">A−</button><button aria-label="Bigger text" id="bigger" type="button">A+</button></div></header>
+<div class="wrap"><aside><nav aria-label="On this page"><ul><li><a href="#goals">Goals and next steps</a></li><li><a href="#read">Summary</a></li><li><a href="#asks">Likely questions</a></li><li><a href="#steps">Next steps</a></li><li><a href="#docs">One-page summary</a></li><li><a href="#recap">Goals and next steps (recap)</a></li></ul></nav></aside>
+<main><div class="hero"><p class="when">Wednesday, December 9, 11:00 a.m. on Zoom</p><h1>Sticky Words</h1><p class="lede">When two words mean nearly the same thing, which one will people remember?</p></div>
+<section id="goals"><h2>Goals and next steps</h2><div class="prose"><p><strong>Goals for this meeting</strong></p>
+<ol>
+<li>We agree to write the predictor paper first, using the data we already have.</li>
+<li>We agree that a known effect with a new test is enough to publish.</li>
+<li>We pick a target journal (<em>Memory</em>?) and the coauthors.</li>
+</ol>
+<p><strong>Suggested next steps</strong></p>
+<ul>
+<li>December 10–11: one results table that adds the predictors to frequency, on the same pairs.</li>
+<li>Same week: the novelty search.</li>
+<li>By December 18: a full draft to you.</li>
+<li>January: submit, once the coauthors approve.</li>
+<li>Later: the liking-and-memory study with the Qualtrics pilot, after fixing the pairs and checking the IRB.</li>
+</ul>
+</div></section><section id="read"><h2>Summary</h2><article class="card"><h3>The question</h3><ul>
+<li>When two words mean nearly the same thing, which one do people remember?</li>
+<li>Can we predict it, and can we predict how much the choice matters?</li>
+<li>This builds on my dissertation, where I used word features to predict engagement.</li>
+</ul></article><article class="card"><h3>What we did</h3><ul>
+<li>We searched for predictors in PEERS, a public memory dataset.</li>
+<li>We tested 91 word features in 895 tests. Only concreteness was carried forward to a single frozen test on our own data.</li>
+<li>Then we tested what we found on about 1,000 word pairs from our own studies.</li>
+</ul></article><article class="card"><h3>What we found</h3><ul>
+<li>The strongest predictor is how common the word is. Common words are recalled more.</li>
+<li>Beyond that, the more concrete word is recalled more.</li>
+<li>For example, in PEERS, people recalled "paper" 71% of the time and "report" 52%. Both are about equally common. Most pairs differ much less.</li>
+<li>Sensory experience and free association also helped, as secondary results.</li>
+<li>Picking the winner and estimating how much it wins by turn out to be different jobs.</li>
+<li>At picking the winner, our model and frequency are tied: 75% and 76%.</li>
+<li>The other features may help more with the second job. That's what I'd test next.</li>
+</ul></article><article class="card"><h3>What's already known</h3><ul>
+<li>You asked how much of this is known. I checked.</li>
+<li>We've known for decades that concrete words are easier to remember.</li>
+<li>Madan, in 2021, already tested many predictors of recall in PEERS.</li>
+<li>Hodges and colleagues, in 2024, already swapped synonyms in slogans. That's the closest paper to ours.</li>
+</ul></article><article class="card"><h3>What looks new</h3><ul>
+<li>We compare two words with nearly the same meaning.</li>
+<li>We find predictors in one dataset and test them in another.</li>
+<li>So it's a known effect with a new test.</li>
+<li>I still need to do a full search to be sure nobody has done this.</li>
+</ul></article><article class="card"><h3>The weak spots</h3><ul>
+<li>The effect is small.</li>
+<li>It's unclear for true synonyms.</li>
+<li>AI rated how close the meanings are. We'd want people to check.</li>
+</ul></article><article class="card"><h3>What I propose</h3><ul>
+<li>First, write the predictor paper now, with the data we have.</li>
+<li>I'd make one results table, then get you a full draft by December 18.</li>
+<li>Later, run a marketing study. Can one word be both liked and remembered?</li>
+<li>Hodges found a trade-off: people liked one kind of slogan and remembered another.</li>
+<li>We have a Qualtrics pilot drafted for that stage. I'd fix the word pairs first.</li>
+</ul></article><article class="card ask"><h3>What I need from you</h3><ul class="checks"><li><label><input type="checkbox"/><span>Is the predictor paper worth writing first? Is a known effect with a new test enough for you?</span></label></li><li><label><input type="checkbox"/><span>Which journal would you aim for? I was thinking of <em>Memory</em>.</span></label></li><li><label><input type="checkbox"/><span>Who should be a coauthor?</span></label></li></ul></article></section><section id="asks"><h2>Likely questions</h2><details class="qa"><summary>"What does concrete mean?"</summary><div class="body"><ul>
+<li>Something you can see, touch or sense. "Paper" is concrete. "Opinion" is abstract.</li>
+</ul></div></details><details class="qa"><summary>"How small is the effect?"</summary><div class="body"><ul>
+<li>About 0.4 percentage points in recall per standard deviation of concreteness, in our data.</li>
+<li>It's statistically significant: p = .004 after correction. Under our original method, it would be .09.</li>
+</ul></div></details><details class="qa"><summary>"Did you try other predictors?"</summary><div class="body"><ul>
+<li>Yes. 91 word features and 895 logged tests in PEERS. More searching would look like fishing.</li>
+</ul></div></details><details class="qa"><summary>"How is this different from Hodges?"</summary><div class="body"><ul>
+<li>They studied whole slogans. We study single words.</li>
+<li>In their slogans, rarer words were remembered more. In our pairs, common words usually win.</li>
+<li>They usually changed frequency and concreteness together. Our later study would separate them.</li>
+</ul></div></details><details class="qa"><summary>"Isn't this your dissertation again?"</summary><div class="body"><ul>
+<li>The idea is. The synonym pairs and the two-dataset test are new analyses.</li>
+<li>Some of the data is from the dissertation, so we'd disclose the overlap.</li>
+</ul></div></details><details class="qa"><summary>"What if I want a marketing angle?"</summary><div class="body"><ul>
+<li>Then we add a student experiment in the spring, with better-matched synonyms and a question about liking.</li>
+<li>That makes it a three-study paper, so we'd submit later.</li>
+<li>I'd need to know who can recruit, and whether our Fall 2025 IRB protocol covers it.</li>
+</ul></div></details><details class="qa"><summary>"What does the Qualtrics pilot do?"</summary><div class="body"><ul>
+<li>Students study words, do some math and type what they remember.</li>
+<li>Then they tell us what other words mean, and whether swapping two words changes a sentence.</li>
+<li>It has 48 pairs. Many of the most concrete words also have a second meaning, like "desert" and "abandon."</li>
+<li>It doesn't ask about liking yet, and it needs IRB approval.</li>
+</ul></div></details></section><section id="steps"><h2>Next steps</h2><div class="prose steps"><ul>
+<li><strong>Agree on the paper (Wednesday, December 9)</strong>
+<ul>
+<li>Do: agree on the question, the journal and the coauthors</li>
+
+<li>Done when: the decisions are written down</li>
+</ul>
+</li>
+<li><strong>Make one results table (December 10–11)</strong>
+<ul>
+<li>Do: compare frequency alone, then add word length, then add concreteness, sensory experience and free association, all on the same pairs</li>
+<li>Report how much the prediction error drops, with uncertainty. Show strict synonyms, and the results without words shared with PEERS</li>
+
+<li>Done when: the table shows whether the predictors help, whatever the answer</li>
+</ul>
+</li>
+<li><strong>Choose the story from the table</strong>
+<ul>
+<li>They help: write about which features predict the recall gap</li>
+<li>They add little, and we can say so precisely: write about how far frequency alone gets you</li>
+<li>Too uncertain: fix the Qualtrics pilot and collect data</li>
+</ul>
+</li>
+<li><strong>Check that it's new (same week)</strong>
+<ul>
+<li>Do: search for studies of synonym pairs and recall, and of concreteness in marketing</li>
+<li>Done when: the closest papers are listed, with what each leaves open</li>
+</ul>
+</li>
+<li><strong>Have people rate the pairs' meanings</strong>
+<ul>
+<li>Do: plan human ratings for a sample of the pairs. Collecting them needs IRB coverage first</li>
+<li>Done when: Nim and Hillary decide whether the paper needs them before submission</li>
+</ul>
+</li>
+<li><strong>Write the draft (December 14–18)</strong>
+<ul>
+<li>Do: Methods and Results first, then a short Introduction</li>
+<li>Add a table of which data already appeared in the dissertation, preprints and submissions. Use the rebuilt survey data, because the dissertation workbook doesn't match the raw files</li>
+<li>Done when: Hillary has a full draft</li>
+</ul>
+</li>
+<li><strong>Submit (target: January)</strong>
+<ul>
+<li>Done when: coauthors approve and Nim says to submit</li>
+</ul>
+</li>
+</ul>
+</div></section><section id="docs"><h2>One-page summary</h2><details class="doc" id="one-pager"><summary><span class="tt">Sticky Words one-pager</span><span class="sub">One page</span></summary><div class="body prose"><p>December 8, 2026 | Existing data analyzed | Next: agree on the paper with Hillary</p>
+<p><strong>In one sentence:</strong> when two words mean nearly the same thing, can we predict which one people will remember, and by how much?</p>
+<h4>What we did</h4>
+<ul>
+<li>Looked for predictors in PEERS, a public memory dataset: about 90 word features and 257 word pairs.</li>
+<li>Tested the best one on 1,012 word pairs from our own studies.</li>
+</ul>
+<h4>What we found</h4>
+<ul>
+<li><strong>Common words win.</strong> How common a word is predicts recall best.</li>
+<li><strong>Concrete words get a small extra boost.</strong> About 0.4 percentage points in recall per standard deviation (p = .004 after correction).</li>
+<li><strong>Our model doesn't beat frequency</strong> at picking the winner: 75% vs. 76% on the 117 clearest pairs.</li>
+</ul>
+<h4>What looks new</h4>
+<p>Concrete words being easier to remember is old news. Comparing near-synonyms, and testing one dataset's predictors on another, looks new. I still need a full search.</p>
+<h4>Weak spots</h4>
+<ul>
+<li>The effect is small, and its significance depends on the method (p = .09 under our first one).</li>
+<li>It's unclear for true synonyms.</li>
+<li>AI rated how close the meanings are, so people should check.</li>
+</ul>
+<h4>How we finish</h4>
+<div aria-label="Table" class="tw" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>December 9</td>
+<td>We agree to write the predictor paper first</td>
+</tr>
+<tr>
+<td>December 10–11</td>
+<td>One results table: do the other features predict how big the recall gap is?</td>
+</tr>
+<tr>
+<td>December 14–18</td>
+<td>Full draft to Hillary</td>
+</tr>
+<tr>
+<td>January</td>
+<td>Submit</td>
+</tr>
+</tbody>
+</table></div>
+<p>Later: a student study on whether one word can be both liked and remembered.</p>
+<h4>Ask Hillary</h4>
+<ol>
+<li>Is a known effect with a new test enough?</li>
+<li>Which journal? I was thinking of <em>Memory</em>.</li>
+<li>Who should be a coauthor?</li>
+</ol>
+<p><a href="#top">What to read aloud, with backup answers</a></p>
+</div></details></section><section id="recap"><h2>Goals and next steps (recap)</h2><div class="prose"><p><strong>Goals for this meeting</strong></p>
+<ol>
+<li>We agree to write the predictor paper first, using the data we already have.</li>
+<li>We agree that a known effect with a new test is enough to publish.</li>
+<li>We pick a target journal (<em>Memory</em>?) and the coauthors.</li>
+</ol>
+<p><strong>Suggested next steps</strong></p>
+<ul>
+<li>December 10–11: one results table that adds the predictors to frequency, on the same pairs.</li>
+<li>Same week: the novelty search.</li>
+<li>By December 18: a full draft to you.</li>
+<li>January: submit, once the coauthors approve.</li>
+<li>Later: the liking-and-memory study with the Qualtrics pilot, after fixing the pairs and checking the IRB.</li>
+</ul>
+</div></section></main></div><script>(function(){
+var root=document.documentElement,size=17;
+function set(n){size=Math.max(14,Math.min(26,n));root.style.setProperty('--size',size+'px');}
+document.getElementById('bigger').onclick=function(){set(size+1.5);};
+document.getElementById('smaller').onclick=function(){set(size-1.5);};
+document.getElementById('print').onclick=function(){window.print();};
+function openTarget(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var e=document.getElementById(id);if(!e)return;
+for(var n=e;n;n=n.parentElement){if(n.tagName==='DETAILS')n.open=true;}e.scrollIntoView();}
+window.addEventListener('hashchange',openTarget);
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){ev.preventDefault();openTarget();}});
+openTarget();
+var opened=[];
+window.addEventListener('beforeprint',function(){opened=[];document.querySelectorAll('#asks details:not([open]),#studies details:not([open])').forEach(function(d){d.open=true;opened.push(d);});});
+window.addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false;});});
+})();
+</script></body></html>
