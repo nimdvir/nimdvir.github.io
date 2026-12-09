@@ -270,7 +270,7 @@ var root=document.documentElement,size=17;
 function set(n){size=Math.max(14,Math.min(26,n));root.style.setProperty('--size',size+'px');}
 document.getElementById('bigger').onclick=function(){set(size+1.5);};
 document.getElementById('smaller').onclick=function(){set(size-1.5);};
-document.getElementById('print').onclick=function(){window.print();};
+
 function openTarget(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var e=document.getElementById(id);if(!e)return;
 for(var n=e;n;n=n.parentElement){if(n.tagName==='DETAILS')n.open=true;}e.scrollIntoView();}
 window.addEventListener('hashchange',openTarget);
