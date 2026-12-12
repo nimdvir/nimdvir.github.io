@@ -4,7 +4,7 @@ date: "2026-12-11"
 summary: "JeffreyDB is a database that runs in the browser and shows students the SQL behind every click."
 tags: ["Teaching", "Databases", "Design"]
 draft: false
-image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1797045342/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/query-designer.png"
+image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1797087533/PersonalSite/Portfolio/research/jeffreydb/query-designer.png"
 imageAlt: "JeffreyDB query designer: fields and criteria chosen visually, with the generated SQL beside them"
 imageCaption: "The query designer. Click the fields, and the SQL appears on the right, where it can be checked."
 cardImage: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_720,h_450,c_pad,b_white/v1797043124/database-book-v2/General/nim-jeffrey-sql-pair-coding.svg"
@@ -23,7 +23,7 @@ Students create tables, draw relationships and build queries by clicking, much a
 Before anything ships, more than 400 automated tests have to pass. Not bad for a side project.
 
 <figure class="inline-figure shot-figure">
-<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797045338/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/table-designer.png" alt="JeffreyDB table designer: defining fields and keys, with the SQL that creates the table" width="1440" height="900" loading="lazy" decoding="async" />
+<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797087497/PersonalSite/Portfolio/research/jeffreydb/table-designer.png" alt="JeffreyDB table designer: defining fields and keys, with the SQL that creates the table" width="1440" height="900" loading="lazy" decoding="async" />
 <figcaption>Designing a table. The SQL writes itself, and then it waits to be read.</figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ JDB is the companion database for my textbook, whose [second edition](/blog/data
 Graphical tools make it easy to get the right answer without knowing why it's right. Putting the SQL on the screen, next to the click that produced it, is meant to close that gap.
 
 <figure class="inline-figure shot-figure">
-<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797045340/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/relationships.png" alt="JeffreyDB relationships view: related tables connected by key lines" width="1440" height="900" loading="lazy" decoding="async" />
+<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797087529/PersonalSite/Portfolio/research/jeffreydb/relationships.png" alt="JeffreyDB relationships view: related tables connected by key lines" width="1440" height="900" loading="lazy" decoding="async" />
 <figcaption>Relationships, drawn as lines between tables. Less romantic than it sounds.</figcaption>
 </figure>
 

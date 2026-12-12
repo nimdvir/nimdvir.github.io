@@ -6,9 +6,9 @@ category: 'Educational technology'
 status: "Tool online · study at protocol stage"
 tags: ['Databases', 'Education', 'HCI', 'Experimentation']
 summary: "A relational database that runs in the browser and pairs each visual action with the PostgreSQL behind it, with a planned study of whether seeing the SQL helps students write their own."
-image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1797045342/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/query-designer.png'
+image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1797087533/PersonalSite/Portfolio/research/jeffreydb/query-designer.png'
 imageAlt: 'JeffreyDB query designer: fields and criteria chosen visually, with the generated SQL beside them'
-cardImage: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_800,h_450,c_fill,g_north/v1797045342/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/query-designer.png'
+cardImage: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_800,h_450,c_fill,g_north/v1797087533/PersonalSite/Portfolio/research/jeffreydb/query-designer.png'
 featured: true
 sortOrder: 1
 researchAreas: ['Database education', 'Multiple representations', 'Human-computer interaction']
@@ -44,21 +44,21 @@ JDB runs PostgreSQL inside the browser through PGlite, a WebAssembly build of Po
 Two demo databases, a music catalogue and a sample store, open as fresh copies each time. Releases are checked against an automated suite of more than 400 tests.
 
 <figure class="inline-figure shot-figure">
-<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797045338/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/table-designer.png" alt="JeffreyDB table designer: defining fields and keys, with the SQL that creates the table" width="1440" height="900" loading="lazy" decoding="async" />
+<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797087497/PersonalSite/Portfolio/research/jeffreydb/table-designer.png" alt="JeffreyDB table designer: defining fields and keys, with the SQL that creates the table" width="1440" height="900" loading="lazy" decoding="async" />
 <figcaption>Table design: fields and keys on one side, the statement that creates them on the other.</figcaption>
 </figure>
 
 <figure class="inline-figure shot-figure">
-<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797045340/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/relationships.png" alt="JeffreyDB relationships view: related tables connected by key lines" width="1440" height="900" loading="lazy" decoding="async" />
+<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797087529/PersonalSite/Portfolio/research/jeffreydb/relationships.png" alt="JeffreyDB relationships view: related tables connected by key lines" width="1440" height="900" loading="lazy" decoding="async" />
 <figcaption>Relationships: how the tables in a schema connect.</figcaption>
 </figure>
 
 <figure class="inline-figure shot-figure">
-<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797045342/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/query-designer.png" alt="JeffreyDB query designer: choosing fields and criteria visually, with the generated SQL" width="1440" height="900" loading="lazy" decoding="async" />
+<img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797087533/PersonalSite/Portfolio/research/jeffreydb/query-designer.png" alt="JeffreyDB query designer: choosing fields and criteria visually, with the generated SQL" width="1440" height="900" loading="lazy" decoding="async" />
 <figcaption>Visual queries: fields and criteria chosen by clicking, with the generated SQL beside them.</figcaption>
 </figure>
 
-Screens are from the development build, with synthetic sample data.
+These screenshots show the Sample store demo in JeffreyDB.
 
 ## Teaching design
 

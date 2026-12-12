@@ -28,7 +28,7 @@ export const homeGallery: HomeGallerySlide[] = [
     linkLabel: "Read the post",
   },
   {
-    image: "v1797045342/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/query-designer.png",
+    image: "v1797087533/PersonalSite/Portfolio/research/jeffreydb/query-designer.png",
     alt: "JeffreyDB query designer, with fields and criteria chosen visually and the generated SQL beside them",
     kicker: "JeffreyDB, 2026",
     title: "A database I built for my students. Click a few fields, get the SQL. Then check it.",
@@ -60,7 +60,7 @@ export const homeGallery: HomeGallerySlide[] = [
     linkLabel: "Teaching",
   },
   {
-    image: "v1797045343/PersonalSite/Portfolio/research/using-data-edition-2/PersonalSite/Portfolio/research/using-data-edition-2/cover.jpg",
+    image: "v1797087536/PersonalSite/Portfolio/research/using-data-edition-2/cover.jpg",
     alt: "Cover of Using Data to Drive Business Performance, second edition, by Dr. Nimrod Dvir, with data points and tables flowing through a funnel into a rising arrow",
     kicker: "Textbook, 2026",
     title: "The second edition of my database textbook. The arrow only goes up, as is customary.",
@@ -82,6 +82,14 @@ export const homeGallery: HomeGallerySlide[] = [
     title: "My name, Sarah Jessica Parker and the word “sex,” on one poster. It should happen more often.",
     href: "/blog/sex-and-the-city-2-poster/",
     linkLabel: "Read the post",
+  },
+  {
+    image: "v1797087529/PersonalSite/Portfolio/research/jeffreydb/relationships.png",
+    alt: "JeffreyDB relationships view, with related tables joined by key lines",
+    kicker: "JeffreyDB, 2026",
+    title: "Four tables, three foreign keys.",
+    href: "/research/jeffreydb/",
+    linkLabel: "About JeffreyDB",
   },
   {
     image: "v1795465092/PersonalSite/Portfolio/research/sticky-words/dissertation-talk.jpg",
