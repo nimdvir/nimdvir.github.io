@@ -1,0 +1,40 @@
+---
+// A short, silent, looping video used in place of a still cover. The poster
+// shows first; readers who ask for reduced motion keep the still poster.
+interface Props {
+  src: string;
+  poster: string;
+  label: string;
+  class?: string;
+  width?: number;
+  height?: number;
+}
+const { src, poster, label, class: className, width = 720, height = 1280 } = Astro.props;
+---
+
+<video
+  class:list={["cover-video", className]}
+  src={src}
+  poster={poster}
+  aria-label={label}
+  width={width}
+  height={height}
+  muted
+  loop
+  playsinline
+  preload="metadata"
+  data-cover-video
+></video>
+
+<script>
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)");
+  for (const video of document.querySelectorAll<HTMLVideoElement>("[data-cover-video]")) {
+    video.muted = true;
+    const sync = () => {
+      if (still.matches) video.pause();
+      else video.play().catch(() => {});
+    };
+    sync();
+    still.addEventListener("change", sync);
+  }
+</script>

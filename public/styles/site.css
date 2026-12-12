@@ -4584,3 +4584,177 @@ a {
   max-height: min(500px, 48vh);
   margin-bottom: 0;
 }
+
+/* Cover videos (the textbook's moving cover) sit where a still cover would. */
+.cover-video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+video.hero-image {
+  max-height: 500px;
+  object-fit: contain;
+  background: #ece9de;
+}
+.editorial-cover .cover-video {
+  max-height: 560px;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #ece9de;
+}
+
+/* Figures inside research pages and posts. */
+.inline-figure {
+  margin: 32px 0;
+}
+.inline-figure img {
+  display: block;
+  margin: 0 auto;
+}
+.inline-figure-art img {
+  width: min(100%, 420px);
+  height: auto;
+  border-radius: 0;
+}
+.inline-figure figcaption,
+.bar-figure figcaption {
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+  padding-top: 8px;
+}
+.content table,
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 0.92rem;
+}
+@media (max-width: 650px) {
+  .content table,
+  .prose table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+.content th,
+.content td,
+.prose th,
+.prose td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+.content th,
+.prose th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Horizontal bar figures: one series, one hue, values labeled in text ink. */
+.bar-figure {
+  margin: 32px 0;
+  padding: 22px 24px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+.bar-figure figcaption {
+  text-align: left;
+  padding: 0 0 14px;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+.bar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.bar-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 3.6rem;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-size: 0.88rem;
+}
+.bar-track {
+  height: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.bar {
+  display: block;
+  height: 100%;
+  width: var(--v);
+  min-width: 2px;
+  background: var(--link);
+  border-radius: 0 4px 4px 0;
+}
+.bar-list li:hover .bar {
+  background: var(--gold);
+}
+.bar-value {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  color: var(--text);
+}
+.figure-note {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+@media (max-width: 650px) {
+  .bar-list li {
+    grid-template-columns: minmax(0, 1fr) 3.2rem;
+    row-gap: 4px;
+  }
+  .bar-label {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Home: the textbook's second edition. */
+.home-book .book-band-inner {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+}
+.home-book-art {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 360px);
+}
+.home-book-art .book-cover {
+  width: min(78%, 260px);
+}
+.home-book-art .cover-video {
+  border-radius: 4px 8px 8px 4px;
+  rotate: y -14deg;
+  box-shadow:
+    -10px 0 0 -4px rgb(0 0 0 / 0.35),
+    0 40px 70px -24px rgb(0 0 0 / 0.85),
+    0 0 90px -20px rgb(227 194 124 / 0.35);
+}
+.home-book-friends {
+  position: absolute;
+  right: -12%;
+  bottom: -10%;
+  width: 58%;
+  height: auto;
+  filter: drop-shadow(0 18px 24px rgb(0 0 0 / 0.45));
+}
+.home-book .link-row {
+  margin-top: 14px;
+}
+@media (max-width: 900px) {
+  .home-book .book-band-inner {
+    grid-template-columns: 1fr;
+  }
+  .home-book-friends {
+    right: -4%;
+  }
+}

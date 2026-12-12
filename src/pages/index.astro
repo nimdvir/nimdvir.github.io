@@ -3,6 +3,7 @@ import Layout from "../layouts/Layout.astro";
 import PostList from "../components/PostList.astro";
 import ProfileIcon from "../components/ProfileIcon.astro";
 import HomeGallery from "../components/HomeGallery.astro";
+import CoverVideo from "../components/CoverVideo.astro";
 import { getPosts } from "../utils/editorial";
 import { cvUrl, socialLinks } from "../data/profile";
 const posts = await getPosts();
@@ -71,6 +72,60 @@ const posts = await getPosts();
     </section>
   </div>
   <HomeGallery />
+  <section class="section band band-night book-band home-book" aria-labelledby="home-book-heading">
+    <div class="book-band-inner">
+      <div class="book-band-text">
+        <p class="eyebrow">Textbook · Second edition</p>
+        <h2 id="home-book-heading">Using Data to Drive Business Performance</h2>
+        <p class="book-band-sub">Databases and Management Information Systems</p>
+        <p>
+          The second edition of my database textbook and courseware: a Start
+          Here unit and 16 chapters for business students, with labs, SQL
+          practice and a companion database called JeffreyDB (Jeffrey is the
+          chameleon). I planned it with five studies, from 63 course documents
+          to about 600 students in my own classroom.
+        </p>
+        <div class="button-row">
+          <a class="button button-gold" href="/research/using-data-to-drive-business-performance/">
+            The research behind it
+          </a>
+          <a class="button" href="/blog/database-book-second-edition/">
+            Read the blog post
+          </a>
+        </div>
+        <p class="link-row">
+          <a class="text-link" href="https://data-v2.dimapub.com/">
+            Open the second edition ↗
+          </a>
+        </p>
+      </div>
+      <div class="home-book-art">
+        <a
+          class="book-cover"
+          href="/research/using-data-to-drive-business-performance/"
+          tabindex="-1"
+          aria-hidden="true"
+        >
+          <CoverVideo
+            src="https://res.cloudinary.com/dkndq6lyz/video/upload/q_auto,w_540/v1797019879/database-book-v2/General/edition-2-cover-preview_j2qnow.mp4"
+            poster="https://res.cloudinary.com/dkndq6lyz/video/upload/so_0,w_540,q_auto,f_jpg/v1797019879/database-book-v2/General/edition-2-cover-preview_j2qnow.jpg"
+            label="Cover of Using Data to Drive Business Performance, second edition"
+            width={540}
+            height={960}
+          />
+        </a>
+        <img
+          class="home-book-friends"
+          src="https://res.cloudinary.com/dkndq6lyz/image/upload/v1797042283/database-book-v2/General/nim-jeffrey-book-highfive.svg"
+          alt="Animated illustration of Nim Dvir and Jeffrey the chameleon sharing a high-five over the second edition"
+          width="500"
+          height="557"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </div>
+  </section>
   <div class="home-updates">
     {posts.length > 0 && (
       <section aria-labelledby="latest-posts-heading">
@@ -99,7 +154,7 @@ const posts = await getPosts();
       </article>
       <article class="plain-card" data-particle-field>
         <h3>
-          <a href="/teaching/#courseware">
+          <a href="/research/using-data-to-drive-business-performance/">
             Using Data to Drive Business Performance
           </a>
         </h3>

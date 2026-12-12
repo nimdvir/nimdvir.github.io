@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
+import CoverVideo from "../../components/CoverVideo.astro";
 import { verifiedResearch } from "../../data/profile";
 export async function getStaticPaths() {
   return (await getCollection("research"))
@@ -27,7 +28,14 @@ const { Content } = await entry.render();
     <a class="back-link" href="/research/">
       ← All research
     </a>
-    {entry.data.image && (
+    {entry.data.heroVideo && entry.data.image ? (
+      <CoverVideo
+        class="hero-image"
+        src={entry.data.heroVideo}
+        poster={entry.data.image}
+        label={entry.data.imageAlt ?? entry.data.title}
+      />
+    ) : entry.data.image && (
       <img
         class="hero-image"
         src={entry.data.image}

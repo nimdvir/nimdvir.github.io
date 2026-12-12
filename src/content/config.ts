@@ -44,6 +44,8 @@ const blog = defineCollection({
       imageCaption: z.string().optional(),
       // A ready-sized 720x450 Cloudinary URL for post cards; falls back to image.
       cardImage: z.string().optional(),
+      // A short looping video shown in place of the cover image; image is its poster.
+      heroVideo: z.string().optional(),
     })
     .superRefine(editorialChecks),
 });
@@ -63,6 +65,10 @@ const research = defineCollection({
     methods: z.array(z.string()).optional(),
     relatedPublicationSlugs: z.array(z.string()).optional(),
     relatedTalkSlugs: z.array(z.string()).optional(),
+    // A ready-sized 16:9 Cloudinary URL for the research card; falls back to image.
+    cardImage: z.string().optional(),
+    // A short looping video shown in place of the hero image; image is its poster.
+    heroVideo: z.string().optional(),
   }),
 });
 

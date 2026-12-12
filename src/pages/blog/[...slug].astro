@@ -4,6 +4,7 @@ import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 import RelatedPosts from "../../components/RelatedPosts.astro";
 import ReadingNav from "../../components/ReadingNav.astro";
+import CoverVideo from "../../components/CoverVideo.astro";
 import { getPosts, formatDate, readingMinutes } from "../../utils/editorial";
 export async function getStaticPaths() {
   return (await getPosts()).map((post) => ({
@@ -81,7 +82,15 @@ const articleSchema = {
     </header>
     {post.data.image && (
       <figure class="editorial-cover">
-        <img src={post.data.image} alt={post.data.imageAlt} />
+        {post.data.heroVideo ? (
+          <CoverVideo
+            src={post.data.heroVideo}
+            poster={post.data.image}
+            label={post.data.imageAlt ?? post.data.title}
+          />
+        ) : (
+          <img src={post.data.image} alt={post.data.imageAlt} />
+        )}
         {post.data.imageCaption && (
           <figcaption>{post.data.imageCaption}</figcaption>
         )}
