@@ -1,11 +1,12 @@
-// The home gallery: the rotating photo gallery on the home page (src/components/HomeGallery.astro).
+// The home gallery: the rotating gallery on the home page (src/components/HomeGallery.astro).
 //
-// To add a photo, add an entry below; slides show in this order.
+// To add a slide, add an entry below; slides show in this order.
 // - image: the Cloudinary path after /image/upload/ (version and public ID), no transformations.
 // - crop: optional Cloudinary crop applied first, for example "c_crop,x_0,y_590,w_1125,h_465".
 // - alt: what the photo shows. kicker: a short label. title: the caption.
 // - href and linkLabel: optional link to the page the photo belongs to.
-// Photos are shown whole over a blurred copy of themselves, so portrait and landscape both work.
+// - youtubeId: for video slides, use a Cloudinary poster and a YouTube ID instead of href.
+// Images are shown whole over a blurred copy of themselves, so portrait and landscape both work.
 
 export interface HomeGallerySlide {
   image: string;
@@ -13,6 +14,7 @@ export interface HomeGallerySlide {
   alt: string;
   kicker: string;
   title: string;
+  youtubeId?: string;
   href?: string;
   linkLabel?: string;
 }
@@ -36,12 +38,27 @@ export const homeGallery: HomeGallerySlide[] = [
     linkLabel: "About JeffreyDB",
   },
   {
-    image: "v1795472277/PersonalSite/Interviews/W122-aaron-eckhart-yvonne-strahovski/ynet-video-frame-nim-dvir.jpg",
-    alt: "Nim Dvir asking a question beside an I, Frankenstein poster, with a Ynet caption showing his name",
-    kicker: "Ynet, 2014",
-    title: "Interviewing Aaron Eckhart. I got a name strap; he got a poster.",
-    href: "/articles/aaron-eckhart-yvonne-strahovski/",
+    image: "v1795368162/PersonalSite/Interviews/W004-lady-gaga/lead-photo.jpg",
+    alt: "Lady Gaga dancing in a diner in the Telephone music video",
+    kicker: "Ynet interview · 2009",
+    title: "Lady Gaga called from Tokyo. I reminded her we’d been at NYU together.",
+    href: "/articles/lady-gaga/",
     linkLabel: "Read the interview",
+  },
+  {
+    image: "v1795465092/PersonalSite/Portfolio/research/less-is-more/cover.jpg",
+    alt: "Illustration of a person at a computer surrounded by charts and devices",
+    kicker: "Research · Less Is More",
+    title: "Would you leave your email address on the long page or the short one?",
+    href: "/research/less-is-more/",
+    linkLabel: "Read the study",
+  },
+  {
+    image: "v1797088561/PersonalSite/Media/dictator-2012.jpg",
+    alt: "Sacha Baron Cohen in costume at a bank of microphones in front of gold curtains",
+    kicker: "Video · New York, 2012",
+    title: "I went to a press conference with Sacha Baron Cohen. He came as the Dictator.",
+    youtubeId: "-ZLoYBUchmI",
   },
   {
     image: "v1795472870/PersonalSite/Blog/2023-05-23-commencement/hooding.jpg",
@@ -52,12 +69,28 @@ export const homeGallery: HomeGallerySlide[] = [
     linkLabel: "Read the post",
   },
   {
+    image: "v1795472277/PersonalSite/Interviews/W122-aaron-eckhart-yvonne-strahovski/ynet-video-frame-nim-dvir.jpg",
+    alt: "Nim Dvir asking a question beside an I, Frankenstein poster, with a Ynet caption showing his name",
+    kicker: "Ynet, 2014",
+    title: "Interviewing Aaron Eckhart. I got a name strap; he got a poster.",
+    href: "/articles/aaron-eckhart-yvonne-strahovski/",
+    linkLabel: "Read the interview",
+  },
+  {
     image: "v1795465095/PersonalSite/Portfolio/teaching/lecture/lecture-hall.jpg",
     alt: "Nim Dvir teaching a large lecture class",
     kicker: "Teaching",
     title: "A full lecture hall at UAlbany. Voluntarily, as far as I know.",
     href: "/teaching/",
     linkLabel: "Teaching",
+  },
+  {
+    image: "v1795368166/PersonalSite/Interviews/W186-ryan-gosling/lead-photo.jpg",
+    alt: "Ryan Gosling in a plaid shirt, resting his chin on his hand",
+    kicker: "Ynet interview · 2013",
+    title: "Ryan Gosling had the first question. How was Israel’s motorcycle bandit doing?",
+    href: "/articles/ryan-gosling/",
+    linkLabel: "Read the interview",
   },
   {
     image: "v1797087536/PersonalSite/Portfolio/research/using-data-edition-2/cover.jpg",
@@ -76,6 +109,14 @@ export const homeGallery: HomeGallerySlide[] = [
     linkLabel: "Read the post",
   },
   {
+    image: "v1797088557/PersonalSite/Media/profile-2016.jpg",
+    crop: "c_crop,x_0,y_0,w_1280,h_604",
+    alt: "Nim Dvir and three other panelists at the round table on Israeli television",
+    kicker: "Video · Israeli TV, 2016",
+    title: "On Profile, talking about Donald Trump. English subtitles included.",
+    youtubeId: "0cPdG0gx3fM",
+  },
+  {
     image: "v1795474492/PersonalSite/Interviews/W106-sex-and-the-city-2/photo-by-nim-dvir-israeli-poster.jpg",
     alt: "The Israeli Sex and the City 2 poster, with a highlighted quote from Nim Dvir and Dana Darvinsky's review above Kristin Davis and Sarah Jessica Parker",
     kicker: "nrg, 2010",
@@ -92,6 +133,14 @@ export const homeGallery: HomeGallerySlide[] = [
     linkLabel: "About JeffreyDB",
   },
   {
+    image: "v1795368163/PersonalSite/Interviews/W006-rupaul/lead-photo.jpg",
+    alt: "RuPaul in a white wig and an iridescent jacket",
+    kicker: "Ynet interview · 2009",
+    title: "RuPaul’s tip for false lashes? Cut them into four pieces.",
+    href: "/articles/rupaul/",
+    linkLabel: "Read the interview",
+  },
+  {
     image: "v1795465092/PersonalSite/Portfolio/research/sticky-words/dissertation-talk.jpg",
     alt: "Nim Dvir at the lectern with the Sticky Words dissertation title on two screens",
     kicker: "Research",
@@ -106,6 +155,14 @@ export const homeGallery: HomeGallerySlide[] = [
     title: "The sign says “One of the greats.” It was talking about the Yorkies.",
     href: "/blog/commencement-2023/",
     linkLabel: "Read the post",
+  },
+  {
+    image: "v1795465094/PersonalSite/Portfolio/research/information-engagement/cover.jpg",
+    alt: "Illustration of a phone with a feed of people, messages and reactions",
+    kicker: "Research · Information Engagement",
+    title: "You saw the post. You read it. At what point were you engaged?",
+    href: "/research/information-engagement/",
+    linkLabel: "Explore the research",
   },
   {
     image: "v1795474493/PersonalSite/Blog/2025-10-10-cehc-sign/cehc-sign.jpg",

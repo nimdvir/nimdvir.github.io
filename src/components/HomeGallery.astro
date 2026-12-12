@@ -11,7 +11,7 @@ const srcset = (s: (typeof homeGallery)[number]) =>
 const n = homeGallery.length;
 ---
 
-<section class="home-gallery" id="home-gallery" aria-roledescription="carousel" aria-label="Photo gallery" data-home-gallery>
+<section class="home-gallery" id="home-gallery" aria-roledescription="carousel" aria-label="Research, interviews, videos and photos" data-home-gallery>
   <div class="hg-stage" aria-live="off" data-hg-stage>
     {
       homeGallery.map((s, i) => (
@@ -42,7 +42,21 @@ const n = homeGallery.length;
           <figcaption class="hg-caption">
             <span class="hg-kicker">{s.kicker}</span>
             <span class="hg-title">{s.title}</span>
-            {s.href && (
+            {s.youtubeId ? (
+              <a
+                class="hg-link hg-watch"
+                href={`https://youtu.be/${s.youtubeId}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-hg-video={s.youtubeId}
+                aria-haspopup="dialog"
+              >
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M3 1.5v13L14 8Z" />
+                </svg>
+                Watch video
+              </a>
+            ) : s.href && (
               <a class="hg-link" href={s.href}>
                 {s.linkLabel ?? "More"} <span aria-hidden="true">→</span>
               </a>
@@ -51,13 +65,13 @@ const n = homeGallery.length;
         </figure>
       ))
     }
-    <div class="hg-progress" role="group" aria-label="Choose a photo">
+    <div class="hg-progress" role="group" aria-label="Choose a slide">
       {
         homeGallery.map((s, i) => (
           <button
             type="button"
             class={`hg-seg${i === 0 ? " is-current" : ""}`}
-            aria-label={`Photo ${i + 1}: ${s.title}`}
+            aria-label={`Slide ${i + 1}: ${s.title}`}
             aria-current={i === 0 ? "true" : undefined}
             data-hg-go={i}
           >
@@ -67,18 +81,29 @@ const n = homeGallery.length;
       }
     </div>
     <div class="hg-controls">
-      <button type="button" class="hg-btn" aria-label="Previous photo" data-hg-prev>
+      <button type="button" class="hg-btn" aria-label="Previous slide" data-hg-prev>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
       </button>
       <button type="button" class="hg-btn" aria-label="Pause the gallery" data-hg-toggle>
         <svg class="hg-icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14" /></svg>
         <svg class="hg-icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" /></svg>
       </button>
-      <button type="button" class="hg-btn" aria-label="Next photo" data-hg-next>
+      <button type="button" class="hg-btn" aria-label="Next slide" data-hg-next>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
       </button>
     </div>
   </div>
+  <dialog class="hg-player" aria-label="Video player">
+    <div class="hg-player-bar">
+      <a target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+      <form method="dialog">
+        <button class="hg-btn" aria-label="Close video" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+        </button>
+      </form>
+    </div>
+    <div class="video-embed"></div>
+  </dialog>
 </section>
 
 <script>
@@ -105,6 +130,31 @@ const n = homeGallery.length;
       on ? holds.add(why) : holds.delete(why);
       render();
     };
+
+    // Only contact YouTube when a visitor explicitly opens a clip.
+    const player = root.querySelector<HTMLDialogElement>(".hg-player")!;
+    const screen = player.querySelector(".video-embed")!;
+    for (const link of root.querySelectorAll<HTMLAnchorElement>("[data-hg-video]")) {
+      link.addEventListener("click", (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !player.showModal) return;
+        event.preventDefault();
+        hold("video", true);
+        const frame = document.createElement("iframe");
+        frame.title = link.closest("figure")!.querySelector(".hg-title")!.textContent!;
+        frame.allow = "autoplay; fullscreen; picture-in-picture";
+        frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.hgVideo}?autoplay=1`;
+        player.querySelector("a")!.href = link.href;
+        screen.replaceChildren(frame);
+        player.showModal();
+      });
+    }
+    player.addEventListener("close", () => {
+      screen.replaceChildren();
+      hold("video", false);
+    });
+    player.addEventListener("click", (event) => {
+      if (event.target === player) player.close();
+    });
 
     const restartFill = () => {
       segs.forEach((seg, i) => {
@@ -165,6 +215,7 @@ const n = homeGallery.length;
       if (!root.contains(e.relatedTarget as Node)) hold("focus", false);
     });
     root.addEventListener("keydown", (e) => {
+      if (player.open) return;
       if (e.key === "ArrowRight") go(index + 1, "next");
       if (e.key === "ArrowLeft") go(index - 1, "prev");
     });
@@ -188,7 +239,7 @@ const n = homeGallery.length;
       threshold: 0.35,
     }).observe(stage);
 
-    // Warm the next photo so the wipe never reveals a blank frame.
+    // Warm the next slide so the wipe never reveals a blank frame.
     const warm = () => {
       for (const img of slides[(index + 1) % slides.length].querySelectorAll("img")) img.loading = "eager";
     };

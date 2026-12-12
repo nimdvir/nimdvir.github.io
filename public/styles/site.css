@@ -1138,8 +1138,8 @@ main:focus {
   z-index: 1;
   pointer-events: none;
   background:
-    linear-gradient(to top, rgb(5 7 12 / 0.86) 0%, rgb(5 7 12 / 0.35) 34%, transparent 58%),
-    linear-gradient(to bottom, rgb(5 7 12 / 0.45), transparent 22%);
+    linear-gradient(to top, #071328 0%, rgb(7 19 40 / 0.76) 23%, transparent 55%),
+    linear-gradient(to bottom, rgb(7 19 40 / 0.62), transparent 17%);
 }
 .hg-backdrop,
 .hg-photo {
@@ -1185,13 +1185,24 @@ main:focus {
   animation-delay: calc(var(--hg-t) * 0.45 + 140ms);
 }
 .hg-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-family: var(--mono);
   font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #d9c8ff;
+  color: #ffda80;
+  text-shadow: 0 1px 4px #071328;
+}
+.hg-kicker::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: currentColor;
 }
 .hg-title {
+  max-width: 38ch;
   font-size: clamp(1.15rem, 2.4vw, 1.9rem);
   font-weight: 750;
   line-height: 1.15;
@@ -1200,6 +1211,10 @@ main:focus {
   text-shadow: 0 2px 18px rgb(0 0 0 / 0.5);
 }
 .hg-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
   margin-top: 6px;
   padding: 7px 14px;
   border-radius: 999px;
@@ -1216,6 +1231,41 @@ main:focus {
 .hg-link:focus-visible {
   background: rgb(255 255 255 / 0.26);
   color: #fff;
+}
+.hg-watch {
+  background: #ffda80;
+  color: #071328;
+}
+.hg-watch:hover,
+.hg-watch:focus-visible {
+  background: #ffeab8;
+  color: #071328;
+}
+.hg-player {
+  width: min(94vw, 140vh, 1040px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: #071328;
+  color: #fff;
+}
+.hg-player::backdrop {
+  background: rgb(4 11 24 / 0.84);
+}
+.hg-player-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px 8px 20px;
+}
+.hg-player-bar a {
+  color: #ffda80;
+  font-size: 0.9rem;
+}
+.hg-player .video-embed {
+  border-radius: 0;
+  background: #000;
 }
 .hg-progress {
   position: absolute;
@@ -1246,7 +1296,7 @@ main:focus {
   height: 4px;
   margin-top: -4px;
   border-radius: 4px;
-  background: #fff;
+  background: #ffda80;
   box-shadow: 0 0 10px rgb(255 255 255 / 0.6);
   transform: scaleX(0);
   transform-origin: left;
@@ -1385,15 +1435,31 @@ main:focus {
   }
   .hg-stage {
     aspect-ratio: 4 / 5;
+    min-height: 29rem;
     max-height: none;
     border-radius: 20px;
   }
+  .hg-slide::after {
+    background:
+      linear-gradient(to top, #071328 0 210px, transparent 270px),
+      linear-gradient(to bottom, rgb(7 19 40 / 0.64), transparent 18%);
+  }
   .hg-photo {
-    object-position: 50% 22%;
+    top: 30px;
+    height: calc(100% - 254px);
+    filter: none;
   }
   .hg-caption {
     right: 18px;
     bottom: 76px;
+  }
+  .hg-progress {
+    gap: 3px;
+    top: 4px;
+  }
+  .hg-kicker {
+    font-size: 0.68rem;
+    letter-spacing: 0.09em;
   }
   .hg-controls {
     left: 18px;
@@ -1403,9 +1469,6 @@ main:focus {
   .hg-btn {
     width: 40px;
     height: 40px;
-  }
-  .hg-photo {
-    filter: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {
