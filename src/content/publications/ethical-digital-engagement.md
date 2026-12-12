@@ -1,7 +1,7 @@
 ---
 title: "Promoting Ethical Digital Engagement: Educators’ Insights on Using Case Studies in Digital Citizenship Pedagogy"
 year: "2023"
-authors: ["Nim Dvir"]
+authors: ["Nimrod Dvir"]
 venue: "Educational Technology, Media & Library Science eJournal, 7(6)"
 type: "Working paper / SSRN"
 tags: ["Digital Citizenship", "Teaching", "Education"]

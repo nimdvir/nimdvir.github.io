@@ -87,7 +87,8 @@ def build(out):
         if not path.is_file():
             continue
         key = path.relative_to(DIST).as_posix()
-        if key.startswith(('share/', 'design/')) or key in {'.nojekyll', 'CNAME'}:
+        # A separate Pages project owns /dima-publishing/. The local legacy lab is not served there.
+        if key.startswith(('share/', 'design/', 'dima-publishing/')) or key in {'.nojekyll', 'CNAME'}:
             excluded.append(key)
             continue
         data = path.read_bytes()
@@ -122,7 +123,7 @@ def build(out):
     for key, data in sorted(sources.items()):
         check(all(part and not part.startswith('.') for part in key.split('/')), 'Hidden asset')
         check(Path(key).suffix.lower() in {'.html', '.jpg', '.webp', '.svg', '.png', '.gif', '.js',
-              '.css', '.txt', '.xml', '.pdf', '.accdb', '.md', '.diff', '.example'}, 'Review file type ' + key)
+              '.css', '.txt', '.xml', '.pdf', '.md', '.diff', '.example'}, 'Review file type ' + key)
         check(len(data) <= 25 * 1024 * 1024 and not SECRET.search(data), 'Flagged asset ' + key)
         if FINGERPRINT.fullmatch(key):
             headers += f'/{key}\n  Cache-Control: public, max-age=31536000, immutable\n'

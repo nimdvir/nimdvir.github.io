@@ -1,5 +1,5 @@
 ---
-url: "https://doi.org/10/ggjhjw"
+url: "https://doi.org/10.28945/4338"
 title: 'Systematic improvement of user engagement with academic titles using computational linguistics'
 year: '2019'
 authors: ["Nim Dvir", "Ruti Gafni"]

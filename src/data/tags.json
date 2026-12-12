@@ -181,7 +181,9 @@
       "label": "Design",
       "group": "Culture and journalism",
       "aliases": [],
-      "description": "Design outside or across the more specific design tags."
+      "description": "Design outside or across the more specific design tags.",
+      "searchTitle": "Designing Software, Websites and Everyday Objects",
+      "searchDescription": "Read how Nim Dvir built JeffreyDB and rebuilt his own website, then explore his interview with industrial designer Karim Rashid from the journalism archive."
     },
     {
       "slug": "fashion",
@@ -197,7 +199,9 @@
       "aliases": [
         "Literature"
       ],
-      "description": "Books, authors and literary criticism."
+      "description": "Books, authors and literary criticism.",
+      "searchTitle": "Database Textbooks, Courseware and Books on Running",
+      "searchDescription": "Read about the second edition of Nim Dvir’s database textbook, the work behind it and an earlier piece on Haruki Murakami’s writing about running."
     },
     {
       "slug": "comedy",
@@ -307,7 +311,9 @@
       "label": "AI Literacy",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Understanding, evaluating and using AI."
+      "description": "Understanding, evaluating and using AI.",
+      "searchTitle": "AI Literacy in the Classroom and Faculty Workshops",
+      "searchDescription": "Explore how Nim Dvir uses AI agents with faculty and helps business students check generated queries, interpret results and explain their work."
     },
     {
       "slug": "hci",
@@ -316,7 +322,9 @@
       "aliases": [
         "Human-Computer Interaction"
       ],
-      "description": "Human-computer interaction."
+      "description": "Human-computer interaction.",
+      "searchTitle": "Human-Computer Interaction and Engagement",
+      "searchDescription": "Explore how readers respond to information online and how students use a visual database tool to see the SQL behind the queries they build."
     },
     {
       "slug": "ux",
@@ -334,28 +342,36 @@
       "aliases": [
         "User Research"
       ],
-      "description": "Research methods and findings used to understand users."
+      "description": "Research methods and findings used to understand users.",
+      "searchTitle": "UX Research for Shopping, Health and Tracking Apps",
+      "searchDescription": "Explore UX research for shopping, glucose monitoring and location tracking, including student projects on Costco and Dexcom advised by Nim Dvir."
     },
     {
       "slug": "product-design",
       "label": "Product Design",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Design of products and digital experiences."
+      "description": "Design of products and digital experiences.",
+      "searchTitle": "Product Design, Prototypes and Client Projects",
+      "searchDescription": "See examples from Nim Dvir’s product work and projects he advised, including ClaimFame, Golf Buddy, student prototypes and a website proposal for Zang Toi."
     },
     {
       "slug": "content-strategy",
       "label": "Content Strategy",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Planning and organizing useful content."
+      "description": "Planning and organizing useful content.",
+      "searchTitle": "Content Strategy, Landing Pages and UX Projects",
+      "searchDescription": "Explore research on landing page length and projects on website content for clients, museums and nonprofits, including work by students Nim Dvir advised."
     },
     {
       "slug": "computational-linguistics",
       "label": "Computational Linguistics",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Computational study and analysis of language."
+      "description": "Computational study and analysis of language.",
+      "searchTitle": "Computational Linguistics and the READ Model",
+      "searchDescription": "Explore Nim Dvir’s dissertation and related papers on word choice, cognitive biases and the use of linguistic features to predict engagement."
     },
     {
       "slug": "nlp",
@@ -364,7 +380,9 @@
       "aliases": [
         "Natural Language Processing"
       ],
-      "description": "Natural language processing."
+      "description": "Natural language processing.",
+      "searchTitle": "Natural Language Processing and Word Choice",
+      "searchDescription": "Explore Nim Dvir’s work on language in legal instructions, research on synonyms and a model for predicting which English words engage readers."
     },
     {
       "slug": "information-behavior",
@@ -378,7 +396,9 @@
       "label": "Information Engagement",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Engagement with information and its linguistic presentation."
+      "description": "Engagement with information and its linguistic presentation.",
+      "searchTitle": "Information Engagement and the Sticky Words Studies",
+      "searchDescription": "Read Nim Dvir’s dissertation research and preprints on how language affects what people select, remember and do when reading digital content."
     },
     {
       "slug": "user-engagement",
@@ -394,14 +414,18 @@
       "aliases": [
         "Decision Making"
       ],
-      "description": "Judgment and decision processes."
+      "description": "Judgment and decision processes.",
+      "searchTitle": "Decision-Making, Word Choice and Digital Trust",
+      "searchDescription": "Nim Dvir studies how readers choose between synonyms, what they recall and how explaining the use of personal information affects online decisions."
     },
     {
       "slug": "consumer-behavior",
       "label": "Consumer Behavior",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Consumer responses, choices and behavior."
+      "description": "Consumer responses, choices and behavior.",
+      "searchTitle": "Consumer Behavior and Landing Page Experiments",
+      "searchDescription": "Does a longer landing page make people more willing to share an email address? See the two experiments, their results and the published paper."
     },
     {
       "slug": "marketing",
@@ -429,14 +453,18 @@
       "label": "Teaching",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Teaching practice and learning activities."
+      "description": "Teaching practice and learning activities.",
+      "searchTitle": "Teaching SQL, Designing Courseware and Using AI",
+      "searchDescription": "How does a visual query become SQL? Read about JeffreyDB, the teaching choices behind a database textbook and an AI workshop for faculty."
     },
     {
       "slug": "education",
       "label": "Education",
       "group": "Research, teaching and professional topics",
       "aliases": [],
-      "description": "Educational contexts and systems."
+      "description": "Educational contexts and systems.",
+      "searchTitle": "Business Education, SQL and University Life",
+      "searchDescription": "Read about teaching databases with JeffreyDB and interactive courseware, along with personal accounts of commencement and campus life at UAlbany."
     },
     {
       "slug": "academic-communication",
@@ -453,7 +481,9 @@
         "Experiments",
         "Experiment"
       ],
-      "description": "Experimental methods, design and findings."
+      "description": "Experimental methods, design and findings.",
+      "searchTitle": "Experiments in Online Behavior and SQL Learning",
+      "searchDescription": "Compare published experiments on landing page length with a planned study of how visual query practice may affect students’ ability to write SQL."
     },
     {
       "slug": "predictive-models",
@@ -487,7 +517,9 @@
       "aliases": [
         "Behavioral design"
       ],
-      "description": "Design informed by behavioral evidence."
+      "description": "Design informed by behavioral evidence.",
+      "searchTitle": "Behavioral Design in Mental Health Treatment Courts",
+      "searchDescription": "How does the wording of a court instruction affect what a participant understands? Read about Nim Dvir’s ongoing study with a Nevada treatment court."
     },
     {
       "slug": "it-strategy",
@@ -513,7 +545,9 @@
         "Database",
         "SQL"
       ],
-      "description": "Database concepts, database teaching and SQL."
+      "description": "Database concepts, database teaching and SQL.",
+      "searchTitle": "Teaching Databases and SQL with JeffreyDB",
+      "searchDescription": "Explore JeffreyDB, a visual PostgreSQL tool for students, and the second edition of Nim Dvir’s business database textbook, with labs and SQL practice."
     },
     {
       "slug": "israel",

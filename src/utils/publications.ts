@@ -12,11 +12,21 @@ export async function getPublications() {
 // Reuse the same author order and identifiers on study and publication pages.
 export function scholarlyArticle(entry: CollectionEntry<"publications">, site: URL) {
   const paper = entry.data;
+  // A number of older records only have a DOI resolver URL.
+  const doi = paper.doi ?? paper.url?.match(/^https:\/\/doi\.org\/(10\.\d+\/.+)$/i)?.[1];
+  const periodical = paper.journal ? { "@type": "Periodical", name: paper.journal } : undefined;
+  const volume = periodical && paper.volume
+    ? { "@type": "PublicationVolume", volumeNumber: paper.volume, isPartOf: periodical }
+    : periodical;
+  const journal = volume && paper.issue
+    ? { "@type": "PublicationIssue", issueNumber: paper.issue, isPartOf: volume }
+    : volume;
   const pageUrl = paper.pageReady
     ? new URL(`/publications/${entry.slug}/`, site).href
     : paper.url;
   return {
     "@type": "ScholarlyArticle",
+    mainEntityOfPage: paper.pageReady ? { "@id": pageUrl + "#webpage" } : undefined,
     "@id": paper.pageReady ? `${pageUrl}#paper` : paper.url,
     url: pageUrl,
     headline: paper.title,
@@ -36,24 +46,19 @@ export function scholarlyArticle(entry: CollectionEntry<"publications">, site: U
     })),
     datePublished: paper.publicationDate ?? paper.year,
     creativeWorkStatus: paper.status,
-    sameAs: [...new Set([paper.url, paper.doi && `https://doi.org/${paper.doi}`].filter(Boolean))],
-    ...(paper.doi
+    sameAs: [...new Set([paper.url, doi && `https://doi.org/${doi}`].filter(Boolean))],
+    ...(doi
       ? {
           identifier: {
             "@type": "PropertyValue",
             propertyID: "DOI",
-            value: paper.doi,
+            value: doi,
           },
         }
       : {}),
-    ...(paper.journal || paper.conference
-      ? {
-          isPartOf: {
-            "@type": paper.journal ? "Periodical" : "CreativeWork",
-            name: paper.journal ?? paper.conference,
-          },
-        }
-      : {}),
+    pageStart: paper.firstPage,
+    pageEnd: paper.lastPage,
+    isPartOf: journal ?? (paper.conference ? { "@type": "CreativeWork", name: paper.conference } : undefined),
     ...(paper.pdf
       ? {
           encoding: {

@@ -50,6 +50,8 @@ def audit():
     check(fingerprint(inventory(DIST)) == m['pages'], 'Pages build changed')
     check('noindex' not in (OUT / 'candidate/_headers').read_text(), 'Preview policy leaked')
     root = OUT / 'preview'
+    check(not any(key.startswith(('design/', 'share/', 'dima-publishing/')) for key in m['files']),
+          'Unlisted or shadowed file in preview')
     links = 0
     for p in root.rglob('*.html'):
         key = p.relative_to(root).as_posix()
@@ -167,7 +169,8 @@ def verify(origin, m):
     pages = ['/', '/cv/', '/research/', '/media/', '/blog/', '/teaching/', '/articles/jim-carrey/',
              '/journalism/', '/work-with-me/', '/speaking/', '/contact/', '/articles/jennifer-lopez/',
              '/projects/costco-mobile-app/', '/business-analytics-certificate/', '/tags/review/', '/tags/content-strategy/',
-             '/cce-2026/', '/cce-2026/examples/syllabus/']
+             '/publications/when-less-is-more/', '/publications/words-that-stick/', '/articles/spike-lee/',
+             '/tags/hci/', '/cce-2026/', '/cce-2026/examples/syllabus/']
     for path in pages:
         asset(path)
     redirect('/cv', 307, '/cv/')
@@ -181,8 +184,9 @@ def verify(origin, m):
         asset(path, mime=mime)
     for name in ['robots.txt', 'llms.txt', 'llms-full.txt', 'rss.xml', 'sitemap.xml', 'sitemap-index.xml', 'sitemap-0.xml']:
         asset('/' + name, mime='text/plain' if name.endswith('.txt') else 'application/xml|text/xml|application/rss+xml')
-    missing = get('/missing-' + secrets.token_hex(10), 404)[0]
-    check(missing == (root / '404.html').read_bytes() and b'Dima looked everywhere' in missing, 'Wrong 404')
+    for path in ['/missing-' + secrets.token_hex(10), '/design/', '/dima-publishing/']:
+        missing = get(path, 404)[0]
+        check(missing == (root / '404.html').read_bytes() and b'Dima looked everywhere' in missing, 'Wrong 404')
     print('PASS pages, assets, canonical URLs, discovery files, workshop, cache, headers, GA4 isolation and 404')
     destinations = set()
     for src, dest in m['redirects'].items():

@@ -76,7 +76,7 @@ Planned randomized study of whether showing executable SQL during visual query p
 
 ### Books
 
-1. **Dvir, N.** (2026). *Using Data to Drive Business Performance: Databases and Management Information Systems* (2nd ed.). DIMA Publishing. Interactive edition: [https://dbook.dimapub.com](https://dbook.dimapub.com/). [Research behind the edition](/research/using-data-to-drive-business-performance/).
+1. **Dvir, N.** (2026). *Using Data to Drive Business Performance: Databases and Management Information Systems* (2nd ed.). Dima Publishing. Interactive edition: [https://dbook.dimapub.com](https://dbook.dimapub.com/). [Research behind the edition](/research/using-data-to-drive-business-performance/).
 2. **Dvir, N.** *Using Data to Drive Business Performance.* The September 2026 CV listed a manuscript under review at Cengage Learning. The [interactive second edition](https://dbook.dimapub.com/) is published by Dima Publishing and includes [JeffreyDB](/research/jeffreydb/).
 
 ### Working papers and manuscripts
@@ -86,9 +86,9 @@ Status as of September 16, 2026. Target journals indicate intended submissions.
 #### Business Problem-Solving and User Experience Research (UXR) with Analytics and AI
 
 1. Putnam, K., & **Dvir, N.** (under review). Beyond compliance: Digital accessibility as a strategic imperative for New York businesses. *Business & Society*.
-2. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). The ways of words: The impact of word choice on information engagement and decision making. *Decision Support Systems*. [https://doi.org/10.48550/arXiv.2305.09798](https://doi.org/10.48550/arXiv.2305.09798)
-3. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). Words that stick: Predicting decision making and synonym engagement using cognitive biases and computational linguistics. *The Journal of Computational Creativity*. [https://doi.org/10.48550/arXiv.2307.14511](https://doi.org/10.48550/arXiv.2307.14511)
-4. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). A predictive model of digital information engagement: Forecasting user engagement with English words by incorporating cognitive biases, computational linguistics, and natural language processing. *Cognitive Computation*. [https://doi.org/10.48550/arXiv.2307.14500](https://doi.org/10.48550/arXiv.2307.14500)
+2. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). [The ways of words: The impact of word choice on information engagement and decision making](/publications/ways-of-words/). *Decision Support Systems*. [https://doi.org/10.48550/arXiv.2305.09798](https://doi.org/10.48550/arXiv.2305.09798)
+3. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). [Words that stick: Predicting decision making and synonym engagement using cognitive biases and computational linguistics](/publications/words-that-stick/). *The Journal of Computational Creativity*. [https://doi.org/10.48550/arXiv.2307.14511](https://doi.org/10.48550/arXiv.2307.14511)
+4. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). [A predictive model of digital information engagement: Forecasting user engagement with English words by incorporating cognitive biases, computational linguistics, and natural language processing](/publications/predictive-model-information-engagement/). *Cognitive Computation*. [https://doi.org/10.48550/arXiv.2307.14500](https://doi.org/10.48550/arXiv.2307.14500)
 5. **Dvir, N.** (Under review). Trust, credibility, or complexity? The effect of transparency in online marketing. *Journal of Interactive Marketing*. [https://doi.org/10.13140/RG.2.2.14206.56642](https://doi.org/10.13140/RG.2.2.14206.56642)
 6. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Final editing, target submission: Information Systems Research [ISR], [special issue on Analytical Creativity](https://pubsonline.informs.org/page/isre/calls-for-papers)). Phrasing for success: Optimizing information engagement using artificial intelligence and computational linguistics.
 7. **Dvir, N.** (Final editing, target submission: Journal of the Association for Information Science and Technology [JASIST]). Towards a unified understanding of information engagement: A literature review of information engagement in the context of user engagement and information behavior theories.
@@ -116,14 +116,14 @@ Status as of September 16, 2026. Target journals indicate intended submissions.
 ### Articles, proceedings, dissertation, and preprints
 
 1. **Dvir, N.** (2023). Promoting Ethical Digital Engagement: Educators' Insights on Using Case Studies in Digital Citizenship Pedagogy. *Educational Technology, Media & Library Science eJournal*, *7*(6). [https://doi.org/10.2139/ssrn.4532611](https://doi.org/10.2139/ssrn.4532611)
-2. **Dvir, N.** (2022). Sticky Words: A Computational Linguistics Approach to Assessment and Manipulation of Information Engagement - ProQuest [Doctoral dissertation, State University of New York at Albany]. [https://www.proquest.com/docview/2753692156](https://www.proquest.com/docview/2753692156)
+2. **Dvir, N.** (2022). [Sticky Words: A Computational Linguistics Approach to Assessment and Manipulation of Information Engagement](/research/sticky-words/) [Doctoral dissertation, State University of New York at Albany]. [https://www.proquest.com/docview/2753692156](https://www.proquest.com/docview/2753692156)
 3. **Dvir, N.** (2020). Process of information engagement: Integrating information behavior and user engagement. *Proceedings of the Association for Information Science and Technology*, *57*(1). [https://doi.org/10.1002/pra2.407](https://doi.org/10.1002/pra2.407)
-4. **Dvir, N.,** & Gafni, R. (2019). Systematic improvement of user engagement with academic titles using computational linguistics. *Proceedings of The Informing Science and Information Technology Education Conference*, 501–512. [https://doi.org/10/ggjhjw](https://doi.org/10/ggjhjw)
+4. **Dvir, N.,** & Gafni, R. (2019). Systematic improvement of user engagement with academic titles using computational linguistics. *Proceedings of The Informing Science and Information Technology Education Conference*, 501–512. [https://doi.org/10.28945/4338](https://doi.org/10.28945/4338)
 5. **Dvir, N.** (2018). Sticky words: Evaluation and optimization of information interactions based on linguistic analysis. *Proceedings of the Association for Information Science and Technology*, *55*(1), 797–798. [https://doi.org/10.1002/pra2.2018.14505501121](https://doi.org/10.1002/pra2.2018.14505501121)
-6. **Dvir, N.,** & Gafni, R. (2018). When less is more: Empirical study of the relation between consumer behavior and information sharing on commercial landing pages. *Informing Science: The International Journal of an Emerging Transdiscipline*, *21*, 019--039. [https://doi.org/10.28945/4015](https://doi.org/10.28945/4015)
-7. Gafni, R., & **Dvir, N.** (2018). How content volume on landing pages influences consumer behavior: Empirical evidence. *Proceedings of the Informing Science and Information Technology Education Conference, La Verne, California*, 035–053. [https://doi.org/10.28945/4016](https://doi.org/10.28945/4016)
+6. **Dvir, N.,** & Gafni, R. (2018). [When less is more: Empirical study of the relation between consumer behavior and information provision on commercial landing pages](/publications/when-less-is-more/). *Informing Science: The International Journal of an Emerging Transdiscipline*, *21*, 19–39. [https://doi.org/10.28945/4015](https://doi.org/10.28945/4015)
+7. Gafni, R., & **Dvir, N.** (2018). How content volume on landing pages influences consumer behavior: Empirical evidence. *Proceedings of the Informing Science and Information Technology Education Conference, La Verne, California*, 35–53. [https://doi.org/10.28945/4016](https://doi.org/10.28945/4016)
 8. **Dvir, N.** (2018). What is user engagement? An interdisciplinary perspective on users' interactions with information technology. [https://doi.org/10.13140/RG.2.2.26789.81122](https://doi.org/10.13140/RG.2.2.26789.81122)
-9. **Dvir, N.** (2017). Mitigating challenges of open government data. *Informatics*. [https://doi.org/10.20944/preprints201712.0182.v1](https://doi.org/10.20944/preprints201712.0182.v1)
+9. **Dvir, N.** (2017). Mitigating challenges of open government data. *Preprints*. [https://doi.org/10.20944/preprints201712.0182.v1](https://doi.org/10.20944/preprints201712.0182.v1)
 
 ### Conference presentations and invited talks (\* presenter)
 
@@ -143,18 +143,18 @@ Status as of September 16, 2026. Target journals indicate intended submissions.
 13. **Dvir, N.\*** (2018). Automatic development of engaging content using natural language processing techniques. New Trends in Information Studies conference (NTIR). Albany, NY
 14. **Dvir, N.\*** (2018, May). *Teaching E-commerce to STEM students: Leveraging evidence from a large-scale survey*. Presented at the Conference on Instruction & Technology (CIT), Cortland, New York.
 15. **Dvir, N.\*** (2017). *Rules of engagement: A framework for online user engagement based on content strategy.* The annual conference of the Israeli Association for Information Systems, Bar-Ilan University, Israel
-16. **Dvir, N.\*** and Buchan, K. (2016). *Language-based method for systematic development of engaging content.* New Trends in Information Studies conference (NT*IR),* Albany, NY
+16. **Dvir, N.\*** and Buchan, K. (2016). *Language-based method for systematic development of engaging content.* New Trends in Information Studies conference (NTIR), Albany, NY
 17. **Dvir, N.\*** (2015). Suggested model for user engagement and online interactions with textual information. New Trends in Information Studies conference (NTIR), Albany, NY
 
 ## Teaching Experience
 
 Teaching includes information systems, databases, SQL, Python, business analytics, digital citizenship, and user experience research. Assignments include AI-assisted coding and evaluation of model outputs.
 
-BITM 330: twelve semesters through Fall 2026, with 150 or more students per section and approximately 600 undergraduates per year.
+BITM 330: twelve semesters through Fall 2026, with 150 or more students in large lecture sections and approximately 600 undergraduates per year.
 
 ### Instructional Materials and Courseware
 
-* Developer of the companion interactive courseware ([https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)), providing interactive exercises, quizzes, and applied examples in databases, SQL, business intelligence, and information systems; used in BITM 330.
+* Developer of the first edition’s interactive courseware ([https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)), providing interactive exercises, quizzes, and applied examples in databases, SQL, business intelligence, and information systems; used in BITM 330.
 * Author of the second edition of *Using Data to Drive Business Performance* (2026), an interactive edition with a Start Here unit and 16 chapters, labs, and SQL practice ([https://dbook.dimapub.com](https://dbook.dimapub.com/)), planned with syllabus, textbook, employment, market, and classroom research.
 * Developer of JeffreyDB (JDB), the textbook's companion database: a relational database that runs in the browser, pairing visual table, relationship, and query design with the PostgreSQL behind each action ([https://jdb.dimapub.com](https://jdb.dimapub.com/)).
 * Developed assignments using generative AI and evaluation of its outputs in BITM 330 and BITM 522.
@@ -162,7 +162,7 @@ BITM 330: twelve semesters through Fall 2026, with 150 or more students per sect
 ### Online Course Development
 
 * Lead developer of fully asynchronous BITM 330 (Online BSBA Program), aligned with AACSB Assurance of Learning standards and CATLOE instructional design practices (2025–27).
-* Developed graduate-level fully online courses (BITM 522, INF 401, INF 462/562).
+* Developed fully online undergraduate and graduate courses (BITM 522, INF 401, INF 462/562).
 * Participant in the Online Faculty Forum and Online BSBA program development.
 
 ### Instructor
@@ -186,12 +186,12 @@ BITM 330: twelve semesters through Fall 2026, with 150 or more students per sect
 * **INF 308 - Programming for Informatics: Advanced Python** (course development). University at Albany. Taught in Spring '17, Winter '18, Spring '19, Fall '20, Spring '20, Fall '21 (online).
 * **INF 496 - User Experience (UX) in E-Commerce: Principles, Methods, and Technologies** (course development). Academic College of Tel Aviv-Yaffo; University at Albany. Taught in Summer '17, Summer '18, Summer '19, Summer '20 (online).
 * **INF 200 - Research Methods for Information Studies** (course development). University at Albany. Taught in Spring '18 (in person), Fall '18, Spring '19 (online).
-* **INF 100 - Information in the 21st Century**. University at Albany. Taught in Summer '19, Winter '19..
+* **INF 100 - Information in the 21st Century**. University at Albany. Taught in Summer '19, Winter '19.
 * **Database Management and Programming** (course development). Academic College of Tel Aviv-Yaffo. Taught in Summer '17 (in person).
 
 ### Teaching Assistant / Co-Instructor
 
-* **BITM 522 - Managing Information Technology** (graduate level, B.A. course). University at Albany. Taught in Fall '18 (online).
+* **BITM 522 - Managing Information Technology** (graduate course). University at Albany. Taught in Fall '18 (online).
 * **INF 1018 - Programming for Problem Solving: Introduction to Python**. University at Albany. Taught in Fall '15, Spring '16, Fall '16, Spring '17, Fall '17 (in person).
 * **INF 308 - Programming for Informatics: Advanced Python**. University at Albany. Taught in Fall '15, Spring '16, Fall '16, Spring '17, Fall '17 (in person).
 

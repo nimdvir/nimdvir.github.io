@@ -13,12 +13,13 @@ const clean = (text = "") => text.replace(/\s+/g, " ").trim();
 const item = (title: string, path: string, note?: string) =>
   `- [${clean(title)}](${link(path)})${note ? `: ${clean(note)}` : ""}`;
 // Content bodies, minus HTML and image lines, for the full guide.
-const plainBody = (body: string) =>
+const plainBody = (body: string, levelOffset = 2) =>
   body
+    .replace(/<span class="bar-value">/g, " ")
     .replace(/<[^>]+>/g, "")
     .replace(/^## Project visuals$/gm, "")
     .replace(/^\[?!\[.*$/gm, "")
-    .replace(/^(#{1,3}) /gm, (_, h) => `${"#".repeat(h.length + 2)} `)
+    .replace(/^(#{1,6}) /gm, (_, h) => `${"#".repeat(Math.min(6, h.length + levelOffset))} `)
     .replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${link(path)})`)
     .replace(/\n{3,}/g, "\n\n")
     .trim();
@@ -55,7 +56,7 @@ const mainPages = [
   item("Teaching", "/teaching/", "Courses in databases, analytics, programming and digital citizenship, student feedback and course materials"),
   item("Undergraduate Business Analytics Certificate", "/business-analytics-certificate/", "Requirements and FAQ for UAlbany’s certificate"),
   item("Blog", "/blog/", "Posts on teaching, research and the occasional poster with his name on it"),
-  item("Topics", "/tags/", "Every page on the site grouped by topic"),
+  item("Topics", "/tags/", "Articles, blog posts, research, projects and publications grouped by topic"),
   item("Contact", "/contact/", "ndvir@albany.edu"),
 ];
 
@@ -147,7 +148,8 @@ export async function llmsFullTxt() {
               p.data.status ? `Status: ${p.data.status}` : "",
               p.data.highlight ? `Key finding: ${clean(p.data.highlight)}` : "",
               p.data.dataset ? `Dataset: [${p.data.dataset.title}](https://doi.org/${p.data.dataset.doi})` : "",
-              p.data.doi ? `DOI: ${p.data.doi}` : "",
+              p.data.doi ? `DOI: https://doi.org/${p.data.doi}` : "",
+              p.data.pdf || p.data.pdfSource ? `Full text: ${link(p.data.pdf ?? p.data.pdfSource!)}` : "",
             ],
             p.data.abstract ?? p.data.summary ?? "",
           ),
@@ -170,7 +172,7 @@ export async function llmsFullTxt() {
         .map((p) => entry(p.data.title, `/blog/${p.slug}/`, [`Date: ${p.data.date}`], p.data.summary))
         .join("\n\n"),
     ),
-    section("Academic curriculum vitae", plainBody(cv)),
+    section("Academic curriculum vitae", plainBody(cv, 1)),
     "",
   ].join("\n\n");
 }

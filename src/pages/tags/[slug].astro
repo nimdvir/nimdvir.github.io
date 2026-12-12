@@ -36,6 +36,19 @@ for (const e of tag.entries)
     related.set(t.slug, cur);
   }
 const relatedTopics = [...related.values()].sort((a, b) => b.n - a.n || a.label.localeCompare(b.label)).slice(0, 10);
+const items = groups.flatMap((group) => group.entries);
+const itemList = {
+  "@type": "ItemList",
+  "@id": new URL("#entries", Astro.url).href,
+  name: tag.label,
+  numberOfItems: items.length,
+  itemListElement: items.map((entry, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: entry.title,
+    url: new URL(entry.url, Astro.site).href,
+  })),
+};
 const description = tag.description
   ? `${tag.description} ${count} ${count === 1 ? "page is" : "pages are"} tagged ${tag.label}.`
   : `${count} ${count === 1 ? "page" : "pages"} on this site tagged ${tag.label}.`;
@@ -45,8 +58,9 @@ const description = tag.description
   pageType="CollectionPage"
   noindex={!indexTopic(tag)}
   image={tag.entries.find((entry) => entry.image)?.image}
-  title={`${tag.label} · Topic`}
-  description={description}
+  title={tag.searchTitle ?? `${tag.label} · Topic`}
+  description={tag.searchDescription ?? description}
+  structuredData={[itemList]}
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Topics", path: "/tags/" },

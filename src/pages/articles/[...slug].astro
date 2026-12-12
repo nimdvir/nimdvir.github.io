@@ -70,6 +70,17 @@ const minutes = readingMinutes(article.body);
 const celebrate = isPersonPiece(article) && !d.thirdPartyCoverage;
 const personName = d.interviewee || d.subjects[0] || "";
 // Retain the published headline on the page and identify the interview in search.
+// Avoid repeating names and headlines, especially for joint interviews.
+const shortTitles: Record<string, string> = {
+  "aaron-eckhart-yvonne-strahovski": "Aaron Eckhart and Yvonne Strahovski on I, Frankenstein",
+  "fantastic-four": "Fantastic Four cast interview in 2005 | One Big Super Family",
+  "gila-gamliel": "Gila Gamliel on The Handmaid’s Tale and Israel | Nim Dvir",
+  "matthew-broderick": "Matthew Broderick on Tower Heist and New York | Nim Dvir",
+  "mel-b": "Mel B interview in 2011 | Life after the Spice Girls",
+  "raja-ram": "Raja Ram interview in 2010 | Playing trance parties at 70",
+  "smash-interview": "Megan Hilty and Katharine McPhee on Smash and Broadway",
+  "spike-lee": "Spike Lee and Elizabeth Olsen on Oldboy | 2013 interview",
+};
 const searchTitle = d.interviewee && !d.title.includes(d.interviewee)
   ? `${d.interviewee} interview (${d.date.slice(0, 4)}) | ${d.title}`
   : d.title;
@@ -83,6 +94,7 @@ const upNext =
 
 <Layout
   title={searchTitle}
+  fullTitle={shortTitles[article.slug]}
   description={d.summary}
   type="article"
   image={d.image}

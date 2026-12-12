@@ -1,13 +1,12 @@
 ---
 url: "https://doi.org/10.13140/RG.2.2.26789.81122"
-title: 'What is user engagement? Interdisciplinary perspective on interactions with IT'
+title: "What is user engagement? An interdisciplinary perspective on users’ interactions with information technology"
 year: '2018'
 authors: ["Nim Dvir"]
-venue: 'Interdisciplinary perspective on interactions with IT'
+venue: 'ResearchGate'
 summary: 'A synthesis of how user engagement is defined and operationalized across adjacent fields.'
 tags: ['User Engagement', 'Theory']
-type: 'scholarly article'
-status: 'published'
+type: 'Research paper'
 sortOrder: 5
 ---
 
