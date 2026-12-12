@@ -1,0 +1,28 @@
+name: Verify private Workers preview
+on:
+  push:
+    branches: [migrate-to-cloudflare-workers]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - run: npm run cf:preview
+      - run: npx --no-install wrangler deploy -c wrangler.preview.jsonc --dry-run
+        env:
+          WRANGLER_SEND_METRICS: "false"
