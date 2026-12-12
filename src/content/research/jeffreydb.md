@@ -10,7 +10,7 @@ image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c
 imageAlt: 'JeffreyDB query designer: fields and criteria chosen visually, with the generated SQL beside them'
 cardImage: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_800,h_450,c_fill,g_north/v1797045342/PersonalSite/Portfolio/research/jeffreydb/PersonalSite/Portfolio/research/jeffreydb/query-designer.png'
 featured: true
-sortOrder: 7
+sortOrder: 1
 researchAreas: ['Database education', 'Multiple representations', 'Human-computer interaction']
 methods: ['Design science', 'Software development', 'Randomized experiment (planned)']
 ---

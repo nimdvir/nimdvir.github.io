@@ -11,7 +11,7 @@ imageAlt: 'Cover of Using Data to Drive Business Performance, second edition, by
 cardImage: 'https://res.cloudinary.com/dkndq6lyz/video/upload/so_0,w_800,h_450,c_pad,b_rgb:ece9de,q_auto,f_jpg/v1797019879/database-book-v2/General/edition-2-cover-preview_j2qnow.jpg'
 heroVideo: 'https://res.cloudinary.com/dkndq6lyz/video/upload/q_auto,w_720/v1797019879/database-book-v2/General/edition-2-cover-preview_j2qnow.mp4'
 featured: true
-sortOrder: 8
+sortOrder: 2
 researchAreas: ['Information systems education', 'Curriculum design', 'Database pedagogy']
 methods: ['Secondary data analysis', 'Syllabus content analysis', 'Textbook audit', 'Job-posting analysis', 'Classroom testing']
 ---

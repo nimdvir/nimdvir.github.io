@@ -9,7 +9,7 @@ summary: "Two online experiments compared how people responded to landing pages 
 image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465092/PersonalSite/Portfolio/research/less-is-more/cover.jpg'
 imageAlt: 'Illustration of a person at a computer surrounded by charts and devices'
 featured: true
-sortOrder: 2
+sortOrder: 4
 researchAreas: ['Landing pages', 'Conversion behavior', 'Content strategy']
 methods: ['Online experiments', 'Behavioral analytics', 'A/B testing']
 ---

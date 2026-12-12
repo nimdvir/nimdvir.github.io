@@ -8,7 +8,7 @@ tags: ['Marketing', 'Transparency', 'Decision-Making']
 summary: "A study of disclosure, trust, and consumer responses to online marketing."
 image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465090/PersonalSite/Portfolio/research/sticky-words/artwork-2.webp'
 featured: false
-sortOrder: 5
+sortOrder: 7
 researchAreas: ['Consumer trust', 'Disclosure design', 'Digital persuasion']
 methods: ['Behavioral studies', 'Field experiments', 'Content analysis']
 ---

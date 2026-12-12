@@ -8,7 +8,7 @@ tags: ['AI Literacy', 'Teaching', 'Digital Citizenship']
 summary: "Studies in preparation on AI-assisted coursework, academic advising, and student learning."
 image: '/images/about/ualbany-campus-west.webp'
 featured: false
-sortOrder: 6
+sortOrder: 8
 researchAreas: ['AI literacy', 'Curriculum design', 'Responsible use']
 methods: ['Course design', 'Classroom observation', 'Student feedback analysis']
 ---

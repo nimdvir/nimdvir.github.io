@@ -9,7 +9,7 @@ summary: "My doctoral research examined how word choice relates to information e
 image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465088/PersonalSite/Portfolio/research/sticky-words/cover.webp'
 imageAlt: 'The word Words rendered in sticky dripping material.'
 featured: true
-sortOrder: 1
+sortOrder: 3
 galleryImages:
   - 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465088/PersonalSite/Portfolio/research/sticky-words/cover.webp'
   - 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465089/PersonalSite/Portfolio/research/sticky-words/artwork-1.webp'
