@@ -3,6 +3,7 @@ import Layout from "../layouts/Layout.astro";
 import PostList from "../components/PostList.astro";
 import ProfileIcon from "../components/ProfileIcon.astro";
 import HomeGallery from "../components/HomeGallery.astro";
+import EvaluationCarousel from "../components/EvaluationCarousel.astro";
 import CoverVideo from "../components/CoverVideo.astro";
 import { getPosts } from "../utils/editorial";
 import { cvUrl, socialLinks } from "../data/profile";
@@ -162,6 +163,13 @@ const posts = await getPosts();
         />
       </div>
     </div>
+  </section>
+  <section class="section band band-soft" id="home-teaching" aria-labelledby="home-teaching-heading">
+    <div class="section-head">
+      <h2 id="home-teaching-heading">Teaching</h2>
+      <a href="/teaching/">Courses and student feedback<span aria-hidden="true">&nbsp;→</span></a>
+    </div>
+    <EvaluationCarousel compact />
   </section>
   <div class="home-updates">
     {posts.length > 0 && (

@@ -1,8 +1,13 @@
 ---
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
 const agreement = ["Strongly agree", "Agree", "Disagree", "Strongly disagree", "Not applicable"];
 const results = [
   {
     title: "High standards",
+    featured: true,
     source: "INF 308 · Course evaluations",
     description: "said I held them to high standards very often or almost always.",
     item: "Held you to high standards of performance",
@@ -23,6 +28,7 @@ const results = [
   },
   {
     title: "Intellectual challenge",
+    featured: true,
     source: "BITM 330 · Midcourse survey",
     description: "agreed or strongly agreed that the course challenged them to think.",
     item: "This course is challenging me to think.",
@@ -36,12 +42,13 @@ const results = [
   const positive = result.counts[0] + result.counts[1];
   return { ...result, total, positive, percent: (100 * positive) / total };
 });
+const highlights = compact ? results.filter((result) => result.featured) : results;
 ---
 
 <div class="survey">
   <h3 class="eyebrow">Selected student survey results</h3>
   <div class="columns">
-    {results.map(({ title, source, description, positive, total, percent }) => (
+    {highlights.map(({ title, source, description, positive, total, percent }) => (
       <div class="metric">
         <div class="ring">
           <svg viewBox="0 0 100 100" aria-hidden="true">
@@ -59,7 +66,7 @@ const results = [
       </div>
     ))}
   </div>
-  <details>
+  {!compact && <details>
     <summary>Survey questions and response counts</summary>
     <div class="columns">
       {results.map(({ title, source, sections, item, labels, counts, total }) => (
@@ -84,7 +91,7 @@ const results = [
         </div>
       ))}
     </div>
-  </details>
+  </details>}
 </div>
 
 <style>
@@ -209,7 +216,10 @@ const results = [
   @keyframes grow {
     from { transform: scaleX(0); }
   }
-  @media (max-width: 760px) {
+  .survey {
+    container-type: inline-size;
+  }
+  @container (max-width: 704px) {
     .columns {
       grid-template-columns: minmax(0, 1fr);
       row-gap: 24px;

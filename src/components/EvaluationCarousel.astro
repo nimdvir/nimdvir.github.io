@@ -1,7 +1,11 @@
 ---
 import SurveyResults from "./SurveyResults.astro";
 
-const comments = [
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
+const evaluations = [
   ["BITM 330", "Learning to use SQL queries is really rewarding, especially when I see how it successfully organizes data into structured rows and columns through labs."],
   ["BITM 522", "Students came away with better AI literacy and the ability to follow the process for creating an IT solution that aligns with business priorities."],
   ["INF 100", "Dvir was a great instructor that made me feel comfortable learning something completely new."],
@@ -10,12 +14,14 @@ const comments = [
   ["INF 495", "Professor Dvir has always been a great Professor! He explains things well in his video presentations for his coursework."],
   ["BITM 330", "The course materials are well organized, and having access to the online textbook makes it easier to study at my own pace."],
 ];
+// The homepage highlights three comments about the instructor.
+const comments = compact ? evaluations.slice(2, 5) : evaluations;
 ---
 
-<div class="evaluations">
-  <SurveyResults />
+<div class:list={["evaluations", { compact }]}>
+  <SurveyResults compact={compact} />
 
-  <div class="comments" role="region" aria-labelledby="comments-heading" data-evaluations>
+  <div class:list={["comments", { "band-dark": compact }]} role="region" aria-labelledby="comments-heading" data-evaluations>
     <h3 class="eyebrow" id="comments-heading">Selected comments from course evaluations</h3>
     <div class="quotes" aria-live="polite" aria-atomic="true">
       {comments.map(([course, quote], i) => (
@@ -65,16 +71,29 @@ const comments = [
     grid-column: 1 / -1;
     display: grid;
     gap: clamp(28px, 4vw, 48px);
+  }
+  .evaluations:not(.compact) {
     border-top: 1px solid var(--border);
     padding-top: clamp(28px, 4vw, 50px);
+  }
+  @media (min-width: 761px) {
+    .evaluations.compact {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
   .comments {
     min-width: 0;
     position: relative;
     padding: clamp(20px, 3vw, 36px);
     border-radius: 20px;
-    background: var(--surface);
     border: 1px solid var(--border);
+  }
+  .compact .comments {
+    display: flex;
+    flex-direction: column;
+  }
+  .comments:not(.band-dark) {
+    background: var(--surface);
   }
   .eyebrow {
     margin: 0 0 18px;
@@ -82,6 +101,7 @@ const comments = [
   }
   .quotes {
     display: grid;
+    flex: 1;
     gap: 24px;
   }
   figure {
