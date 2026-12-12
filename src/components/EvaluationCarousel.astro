@@ -1,4 +1,6 @@
 ---
+import SurveyResults from "./SurveyResults.astro";
+
 const comments = [
   ["BITM 330", "Learning to use SQL queries is really rewarding, especially when I see how it successfully organizes data into structured rows and columns through labs."],
   ["BITM 522", "Students came away with better AI literacy and the ability to follow the process for creating an IT solution that aligns with business priorities."],
@@ -8,23 +10,10 @@ const comments = [
   ["INF 495", "Professor Dvir has always been a great Professor! He explains things well in his video presentations for his coursework."],
   ["BITM 330", "The course materials are well organized, and having access to the online textbook makes it easier to study at my own pace."],
 ];
-
-// Agree and strongly agree on the same item in two BITM 330 sections.
-// The totals include everyone who answered the item, including "not applicable".
-const agreed = (45 + 32) + (56 + 42);
-const responses = 84 + 108;
 ---
 
 <div class="evaluations">
-  <div class="survey">
-    <h3 class="eyebrow">BITM 330 · Midcourse survey</h3>
-    <p>
-      <strong>{Math.round((agreed / responses) * 100)}%</strong>
-      agreed or strongly agreed with the statement
-      “This course is challenging me to think.”
-    </p>
-    <p class="small">{agreed} of {responses} responses across two sections</p>
-  </div>
+  <SurveyResults />
 
   <div class="comments" role="region" aria-labelledby="comments-heading" data-evaluations>
     <h3 class="eyebrow" id="comments-heading">Selected comments from course evaluations</h3>
@@ -75,22 +64,9 @@ const responses = 84 + 108;
   .evaluations {
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: subgrid;
-    row-gap: 24px;
+    gap: clamp(28px, 4vw, 48px);
     border-top: 1px solid var(--border);
     padding-top: clamp(28px, 4vw, 50px);
-  }
-  .survey p {
-    margin: 0.6rem 0 0;
-    line-height: 1.5;
-  }
-  .survey strong {
-    display: block;
-    font-size: clamp(3.5rem, 6vw, 5rem);
-    line-height: 1;
-    letter-spacing: -0.055em;
-    color: var(--gold);
-    margin-bottom: 12px;
   }
   .comments {
     min-width: 0;
@@ -122,6 +98,7 @@ const responses = 84 + 108;
     visibility: hidden;
   }
   blockquote {
+    max-width: 62ch;
     margin: 0;
     padding: 0;
     background: none;

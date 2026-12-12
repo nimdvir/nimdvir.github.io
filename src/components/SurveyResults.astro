@@ -1,0 +1,233 @@
+---
+const agreement = ["Strongly agree", "Agree", "Disagree", "Strongly disagree", "Not applicable"];
+const results = [
+  {
+    title: "High standards",
+    source: "INF 308 · Course evaluations",
+    description: "said I held them to high standards very often or almost always.",
+    item: "Held you to high standards of performance",
+    labels: ["Almost always", "Very often", "As often as not", "Seldom", "Almost never", "Don’t know or not applicable"],
+    // Item 7 in four Advanced Python sections, highest rating first.
+    counts: [3 + 7 + 11 + 11, 3 + 1 + 5 + 1, 1, 0, 1, 1],
+    sections: 4,
+  },
+  {
+    title: "Clear grading criteria",
+    source: "BITM 330 · Midcourse survey",
+    description: "agreed or strongly agreed that I explained the grading criteria in advance.",
+    item: "The instructor states in advance precisely how my performance on course assignments and assessments will be evaluated.",
+    labels: agreement,
+    // Items 15 and 17 in the same two lecture sections.
+    counts: [36 + 53, 40 + 49, 3 + 5, 4 + 2, 1],
+    sections: 2,
+  },
+  {
+    title: "Intellectual challenge",
+    source: "BITM 330 · Midcourse survey",
+    description: "agreed or strongly agreed that the course challenged them to think.",
+    item: "This course is challenging me to think.",
+    labels: agreement,
+    counts: [45 + 56, 32 + 42, 3 + 7, 3 + 3, 1],
+    sections: 2,
+  },
+].map((result) => {
+  // Pool responses, including non-applicable answers, before rounding.
+  const total = result.counts.reduce((sum, n) => sum + n, 0);
+  const positive = result.counts[0] + result.counts[1];
+  return { ...result, total, positive, percent: (100 * positive) / total };
+});
+---
+
+<div class="survey">
+  <h3 class="eyebrow">Selected student survey results</h3>
+  <div class="columns">
+    {results.map(({ title, source, description, positive, total, percent }) => (
+      <div class="metric">
+        <div class="ring">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" />
+            <circle class="arc" cx="50" cy="50" r="46" pathLength="100"
+              stroke-dasharray="100" stroke-dashoffset={100 - percent} />
+          </svg>
+          <strong>{Math.round(percent)}%</strong>
+        </div>
+        <div>
+          <h4>{title}</h4>
+          <p class="small">{source}</p>
+          <p><b>{positive} of {total}</b> respondents {description}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+  <details>
+    <summary>Survey questions and response counts</summary>
+    <div class="columns">
+      {results.map(({ title, source, sections, item, labels, counts, total }) => (
+        <div class="breakdown">
+          <h4>{title}</h4>
+          <p class="small">{source}</p>
+          <p>“{item}”</p>
+          <dl>
+            {labels.map((label, i) => (
+              <div class="answer">
+                <dt>{label}</dt>
+                <dd>
+                  {counts[i]}
+                  <span class="track" aria-hidden="true">
+                    <span style={{ width: (100 * counts[i]) / total + "%" }}></span>
+                  </span>
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p class="small">{total} responses across {sections} sections</p>
+        </div>
+      ))}
+    </div>
+  </details>
+</div>
+
+<style>
+  .eyebrow {
+    margin: 0 0 28px;
+    line-height: 1.5;
+  }
+  .columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: clamp(24px, 4vw, 60px);
+  }
+  .ring {
+    position: relative;
+    width: clamp(106px, 10vw, 132px);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+    font-size: clamp(1.8rem, 3vw, 2.3rem);
+    letter-spacing: -0.05em;
+    font-variant-numeric: tabular-nums;
+  }
+  .ring svg {
+    position: absolute;
+    inset: 0;
+    transform: rotate(-90deg);
+    fill: none;
+    stroke: var(--border);
+    stroke-width: 5;
+  }
+  .arc {
+    stroke: var(--gold);
+  }
+  h4 {
+    margin: 0;
+    font-size: clamp(1.12rem, 1.8vw, 1.35rem);
+    line-height: 1.25;
+  }
+  p {
+    margin: 12px 0 0;
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+  .small {
+    margin-top: 5px;
+  }
+  details {
+    margin: 24px 0 0;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    background: transparent;
+  }
+  summary {
+    padding: 10px 0;
+    color: var(--gold);
+    width: fit-content;
+    line-height: 1.5;
+  }
+  summary:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  details .columns {
+    margin-top: 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  .breakdown {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  dl {
+    margin: 18px 0 0;
+  }
+  .answer {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+  dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+  .track {
+    position: absolute;
+    inset: auto 0 0;
+    background: var(--border);
+    height: 5px;
+    border-radius: 5px;
+  }
+  .track span {
+    display: block;
+    background: var(--gold);
+    border-radius: inherit;
+    height: 100%;
+    transform-origin: left;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .arc {
+        animation: draw linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 100%;
+      }
+    }
+    details[open] .track span {
+      animation: grow 450ms ease-out;
+    }
+  }
+  @keyframes draw {
+    from { stroke-dashoffset: 100; }
+  }
+  @keyframes grow {
+    from { transform: scaleX(0); }
+  }
+  @media (max-width: 760px) {
+    .columns {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 24px;
+    }
+    .metric {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: clamp(14px, 4vw, 24px);
+      align-items: start;
+    }
+    .ring {
+      width: clamp(68px, 21vw, 100px);
+      font-size: clamp(1.2rem, 5.6vw, 1.7rem);
+      margin: 0;
+    }
+    .breakdown {
+      display: block;
+      grid-row: auto;
+    }
+  }
+</style>
