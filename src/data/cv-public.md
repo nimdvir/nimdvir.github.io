@@ -23,7 +23,7 @@ Massry School of Business, BB397, University at Albany
 
 ## Education
 
-* **Ph.D. in Computer and Information Science,** The State University of New York at Albany, NY, USA (Nov 2022)
+* **Ph.D. in Computer and Information Science,** The State University of New York at Albany, NY, USA (degree conferred December 2022, [commencement in May 2023](/blog/commencement-2023/))
   + Specializations in Human-Computer Interaction (HCI) and Management Information Systems (MIS).
   + Dissertation: "Sticky Words: A Computational Linguistics Approach"
   + Awarded *Distinguished Dissertation* and *Excellence in Research*.
@@ -76,8 +76,8 @@ Planned randomized study of whether showing executable SQL during visual query p
 
 ### Books
 
-1. **Dvir, N.** (2026). *Using Data to Drive Business Performance: Databases and Management Information Systems* (2nd ed.). DIMA Publishing. Interactive edition: [https://data-v2.dimapub.com](https://data-v2.dimapub.com/). [Research behind the edition](/research/using-data-to-drive-business-performance/).
-2. **Dvir, N.** (Under review). *Using Data to Drive Business Performance.* Cengage Learning. Companion interactive courseware: [https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)
+1. **Dvir, N.** (2026). *Using Data to Drive Business Performance: Databases and Management Information Systems* (2nd ed.). DIMA Publishing. Interactive edition: [https://dbook.dimapub.com](https://dbook.dimapub.com/). [Research behind the edition](/research/using-data-to-drive-business-performance/).
+2. **Dvir, N.** (Manuscript under review as of September 2026). *Using Data to Drive Business Performance.* Cengage Learning. Earlier courseware: [https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)
 
 ### Working papers and manuscripts
 
@@ -85,7 +85,7 @@ Status as of September 16, 2026. Target journals indicate intended submissions.
 
 #### Business Problem-Solving and User Experience Research (UXR) with Analytics and AI
 
-1. Putnam, K., & **Dvir, N.** (under review). Beyond compliance: Digital accessibility as a strategic imperative for New York businesses*.* Business & Society.
+1. Putnam, K., & **Dvir, N.** (under review). Beyond compliance: Digital accessibility as a strategic imperative for New York businesses. *Business & Society*.
 2. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). The ways of words: The impact of word choice on information engagement and decision making. *Decision Support Systems*. [https://doi.org/10.48550/arXiv.2305.09798](https://doi.org/10.48550/arXiv.2305.09798)
 3. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). Words that stick: Predicting decision making and synonym engagement using cognitive biases and computational linguistics. *The Journal of Computational Creativity*. [https://doi.org/10.48550/arXiv.2307.14511](https://doi.org/10.48550/arXiv.2307.14511)
 4. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). A predictive model of digital information engagement: Forecasting user engagement with English words by incorporating cognitive biases, computational linguistics, and natural language processing. *Cognitive Computation*. [https://doi.org/10.48550/arXiv.2307.14500](https://doi.org/10.48550/arXiv.2307.14500)
@@ -99,7 +99,7 @@ Status as of September 16, 2026. Target journals indicate intended submissions.
 
 #### Information Systems Design and Use
 
-1. Heslin, M. R., & **Dvir, N**. (Under review). The double-edged screen: Balancing benefits and risks of social media in digital citizenship*. Computers in Human Behavior*. [https://doi.org/10.2139/ssrn.4701695](https://doi.org/10.2139/ssrn.4701695)
+1. Heslin, M. R., & **Dvir, N.** (Under review). The double-edged screen: Balancing benefits and risks of social media in digital citizenship. *Computers in Human Behavior*. [https://doi.org/10.2139/ssrn.4701695](https://doi.org/10.2139/ssrn.4701695)
 2. Auby, C., Jones, C., Haraish, I., Chellappan, V., Zhu, B., & **Dvir, N.** (In preparation, target journal: Sport Technology Journal). From concept to course: A digital product design case study on developing GOLF BUDDY, an innovative golf application. [https://nimdvir.com/projects/golf-buddy/](https://nimdvir.com/projects/golf-buddy/)
 3. Bowley, S., Foley, H., Jahn, A., Krokos, J., Whelan, J., Rieth, B., & **Dvir, N.** (In preparation, target journal: Journal of Consumer Research). Enhancing consumer engagement at Costco: The role of mobile technology in streamlining checkout and encouraging in-store activity. [https://nimdvir.com/projects/costco-mobile-app/](https://nimdvir.com/projects/costco-mobile-app/)
 4. Dunn, M., Hickok, J., Kondak, T., Moisidis, N., Neumann, C., & **Dvir, N.** (In preparation, target journal: Journal of Medical Internet Research [JMIR]). Optimizing diabetes management: UX research findings and innovations for the Dexcom G7+ application. [https://nimdvir.com/projects/dexcom-g7-plus/](https://nimdvir.com/projects/dexcom-g7-plus/)
@@ -122,12 +122,13 @@ Status as of September 16, 2026. Target journals indicate intended submissions.
 5. **Dvir, N.** (2018). Sticky words: Evaluation and optimization of information interactions based on linguistic analysis. *Proceedings of the Association for Information Science and Technology*, *55*(1), 797–798. [https://doi.org/10.1002/pra2.2018.14505501121](https://doi.org/10.1002/pra2.2018.14505501121)
 6. **Dvir, N.,** & Gafni, R. (2018). When less is more: Empirical study of the relation between consumer behavior and information sharing on commercial landing pages. *Informing Science: The International Journal of an Emerging Transdiscipline*, *21*, 019--039. [https://doi.org/10.28945/4015](https://doi.org/10.28945/4015)
 7. Gafni, R., & **Dvir, N.** (2018). How content volume on landing pages influences consumer behavior: Empirical evidence. *Proceedings of the Informing Science and Information Technology Education Conference, La Verne, California*, 035–053. [https://doi.org/10.28945/4016](https://doi.org/10.28945/4016)
-8. **Dvir, N.** (2018). What is user engagement? An interdisciplinary perspective on users' interactions wih information technology. [https://doi.org/10.13140/RG.2.2.26789.81122](https://doi.org/10.13140/RG.2.2.26789.81122)
+8. **Dvir, N.** (2018). What is user engagement? An interdisciplinary perspective on users' interactions with information technology. [https://doi.org/10.13140/RG.2.2.26789.81122](https://doi.org/10.13140/RG.2.2.26789.81122)
 9. **Dvir, N.** (2017). Mitigating challenges of open government data. *Informatics*. [https://doi.org/10.20944/preprints201712.0182.v1](https://doi.org/10.20944/preprints201712.0182.v1)
 
 ### Conference presentations and invited talks (\* presenter)
 
-1. **Dvir, N.\*** (2026, October, forthcoming). *Interactive courseware for data-driven business education: Using Data to Drive Business Performance.* Invited presentation, Cengage Computing Experience (CCE), Fort Lauderdale, FL.
+1. **Dvir, N.\*** (2026, October). [*AI Agents in VS Code for Academic Work*](https://nimdvir.com/cce-2026/). Workshop, Cengage Computing Experience (CCE), Fort Lauderdale, FL.
+   + Invited presentation listed in the September 2026 CV: *Interactive courseware for data-driven business education: Using Data to Drive Business Performance.*
 2. **Dvir, N.\*,** Commuri, S., Chengalur-Smith, S., Yang, F., Romano, J., Friedman, E. (2023, July). Does phrasing matter? *Using generative text to improve information engagement and user experience.* The 17th annual Israel Association for Information Systems (ILAIS) conference. Academic College of Tel Aviv- Yaffo, Israel
 3. **Dvir, N.\*,** Commuri, S., Chengalur-Smith, S., Yang, F., Romano, J. (2021, July). *What do users read? A predictive model of information engagement.* The 15th annual Israel Association for Information Systems (ILAIS) conference. The Open University of Israel.
 4. **Dvir, N.\*** (2019, May). *Using text analysis and computational linguistics to systematically evaluate and improve information interactions, user experience (UX), knowledge acquisition and decision making*. The annual Informing Science and information technology education conference. Jerusalem, Israel.
@@ -153,9 +154,8 @@ BITM 330: twelve semesters through Fall 2026, with 150 or more students per sect
 
 ### Instructional Materials and Courseware
 
-* Author of *Using Data to Drive Business Performance*, a textbook on databases, analytics, business intelligence, and information systems (under review, Cengage Learning).
 * Developer of the companion interactive courseware ([https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)), providing interactive exercises, quizzes, and applied examples in databases, SQL, business intelligence, and information systems; used in BITM 330.
-* Author of the second edition of *Using Data to Drive Business Performance* (2026), an interactive edition with a Start Here unit and 16 chapters, labs, and SQL practice ([https://data-v2.dimapub.com](https://data-v2.dimapub.com/)), planned with syllabus, textbook, employment, market, and classroom research.
+* Author of the second edition of *Using Data to Drive Business Performance* (2026), an interactive edition with a Start Here unit and 16 chapters, labs, and SQL practice ([https://dbook.dimapub.com](https://dbook.dimapub.com/)), planned with syllabus, textbook, employment, market, and classroom research.
 * Developer of JeffreyDB (JDB), the textbook's companion database: a relational database that runs in the browser, pairing visual table, relationship, and query design with the PostgreSQL behind each action ([https://jdb.dimapub.com](https://jdb.dimapub.com/)).
 * Developed assignments using generative AI and evaluation of its outputs in BITM 330 and BITM 522.
 

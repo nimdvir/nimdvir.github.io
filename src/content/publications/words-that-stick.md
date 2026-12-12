@@ -20,6 +20,9 @@ license: "CC BY 4.0"
 licenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 draft: false
 pageReady: true
+image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465088/PersonalSite/Portfolio/research/sticky-words/cover.webp'
+imageAlt: 'The word Words rendered in sticky dripping material.'
+imageCaption: "The READ model considers how well a word represents an idea, how easy it is to understand, how it makes people feel and how often they encounter it."
 abstract: >-
   This research draws upon cognitive psychology and information systems studies to anticipate user engagement and decision-making on digital platforms. By employing natural language processing (NLP) techniques and insights from cognitive bias research, we delve into user interactions with synonyms within digital content. Our methodology synthesizes four cognitive biasesRepresentativeness, Ease-of-use, Affect, and Distributioninto the READ model. Through a comprehensive user survey, we assess the model's ability to predict user engagement, discovering that synonyms that accurately represent core ideas, are easy to understand, elicit emotional responses, and are commonly encountered, promote greater user engagement. Crucially, our work offers a fresh lens on human-computer interaction, digital behaviors, and decision-making processes. Our results highlight the promise of cognitive biases as potent indicators of user engagement, underscoring their significance in designing effective digital content across fields like education and marketing.
 ---

@@ -11,22 +11,31 @@ class Document(HTMLParser):
     def __init__(self, path):
         super().__init__(convert_charrefs=True)
         self.ids=set(); self.references=[]; self.image_errors=[]; self.h1=0; self.main=0
+        self.in_main = False; self.visual = False
         self.feed(path.read_text(encoding='utf-8'))
     def handle_starttag(self, tag, attrs):
         attrs=dict(attrs)
         if 'id' in attrs:self.ids.add(attrs['id'])
         if 'name' in attrs:self.ids.add(attrs['name'])
         if tag=='h1':self.h1+=1
-        if tag=='main':self.main+=1
+        if tag=='main':
+            self.main+=1
+            self.in_main=True
+        if self.in_main and ((tag=='img' and attrs.get('src')) or (tag=='video' and attrs.get('poster'))):
+            self.visual=True
         if tag=='img' and 'alt' not in attrs:self.image_errors.append(attrs.get('src','unknown image'))
         for key in ('href','src'):
             if attrs.get(key):self.references.append(attrs[key])
+    def handle_endtag(self, tag):
+        if tag=='main':self.in_main=False
 if not ROOT.exists():sys.exit('Build dist/ first with npm run build.')
 files=sorted(ROOT.rglob('*.html'))
 parsed={p.resolve():Document(p) for p in files}
 errors=[]
 for file,doc in parsed.items():
     label=str(file.relative_to(ROOT))
+    if ('primary-nav' in doc.ids or label=='business-analytics-certificate/index.html') and not doc.visual:
+        errors.append(f'{label}: main content needs an image or video poster')
     for image in doc.image_errors:errors.append(f'{label}: missing alt text: {image}')
     for value in doc.references:
         url=urlsplit(value)

@@ -5,7 +5,7 @@ subtitle: 'A visual database that shows its SQL'
 category: 'Educational technology'
 status: "Tool online · study at protocol stage"
 tags: ['Databases', 'Education', 'HCI', 'Experimentation']
-summary: "A relational database that runs in the browser and pairs each visual action with the PostgreSQL behind it, with a planned study of whether seeing the SQL helps students write their own."
+summary: "JeffreyDB is a free, browser-based SQL learning tool for business students. Its visual query builder shows the PostgreSQL behind each query."
 image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1797087533/PersonalSite/Portfolio/research/jeffreydb/query-designer.png'
 imageAlt: 'JeffreyDB query designer: fields and criteria chosen visually, with the generated SQL beside them'
 cardImage: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_800,h_450,c_fill,g_north/v1797087533/PersonalSite/Portfolio/research/jeffreydb/query-designer.png'
@@ -65,6 +65,20 @@ These screenshots show the Sample store demo in JeffreyDB.
 Business database courses still rely heavily on Microsoft Access: in the syllabus study behind the textbook, Access was named in 47% of the 19 closest business-database and business-core courses. Access runs only on Windows. JDB keeps the way of working those courses expect (tables, relationship diagrams, a query designer, forms and reports) and moves it to a browser that runs on any laptop.
 
 It also adds what a graphical tool usually hides. A student can build a correct query in a visual designer without knowing what the query does. Showing the SQL next to each visual action is meant to connect the two: students can stay with the visual tools while they learn, and read or write the SQL when they are ready. JDB is the textbook's companion database.
+
+## Questions from instructors
+
+### How does JeffreyDB compare with Microsoft Access and DB Browser for SQLite?
+
+Access users will recognize the table designer, relationships, forms and reports. JeffreyDB runs PostgreSQL in the browser. DB Browser for SQLite is a desktop application for working with SQLite files. If students need to submit an Access application or a SQLite file, plan the final exercise in the required application. SQL dialects and file formats differ.
+
+### What can I try in the first ten minutes?
+
+Open the [Sample store demo](https://jdb.dimapub.com/). Ask students to choose two fields and predict which records a filter will keep. Have them build the query visually, find the condition in the generated `WHERE` clause and change one value. Before they run it again, ask which rows should disappear.
+
+### How do students submit their work?
+
+The database stays in that browser. Students can export the SQL history for review or save a project backup to continue on a different computer. Have them make a backup before clearing browser data.
 
 ## Research
 

@@ -1,5 +1,6 @@
 ---
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465073/PersonalSite/Portfolio/projects/claimfame/cover.png"
+imageAlt: "The ClaimFame sign-up page explaining how to find roles and submit an audition"
 title: "ClaimFame"
 summary: "UX research and development work on an online learning platform for entertainment professionals."
 category: "Product Design"

@@ -1,5 +1,6 @@
 ---
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465088/PersonalSite/Portfolio/projects/trackimo/cover.png"
+imageAlt: "A cyclist on a wooded trail beside a close-up of a Trackimo tracker"
 title: "Trackimo"
 summary: "A 2015 study of GPS-tracker use, customer attitudes, and product messaging."
 category: "UX Research"

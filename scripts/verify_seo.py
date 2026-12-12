@@ -9,6 +9,7 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import json
+import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1] / 'dist'
@@ -38,7 +39,9 @@ class Document(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'title': self._title = False
         if tag == 'script' and self._schema is not None:
-            self.schemas.append(json.loads(self._schema)); self._schema = None
+            payload = json.loads(self._schema)
+            self.schemas.extend(payload.get('@graph', [payload]))
+            self._schema = None
     def one(self, key):
         values = self.meta.get(key, [])
         return values[0] if len(values) == 1 else None
@@ -63,6 +66,11 @@ for file, doc in docs.items():
             t = target(link['href']).resolve()
             require(t.exists(), f'{label}: missing absolute internal URL {link["href"]}')
             if url.fragment and t in docs: require(unquote(url.fragment) in docs[t].ids, f'{label}: missing absolute anchor {link["href"]}')
+    if label.startswith('tags/') and label != 'tags/index.html':
+        html = file.read_text(encoding='utf-8')
+        count = re.search(r'(\d+) pages? across \d+\s+sections?', html)
+        require(count is not None and (int(count[1]) < 4) == noindex, f'{label}: wrong tag index policy')
+        if noindex: require(doc.one('robots') == 'noindex, follow', f'{label}: tag links must stay followable')
     if not doc.main or noindex: continue
     require(doc.h1 == 1, f'{label}: expected one h1')
     require(len(canon) == 1, f'{label}: missing canonical')
@@ -82,7 +90,19 @@ for file, doc in docs.items():
     require(types.get('Person', {}).get('@id') == SITE + '/#person', f'{label}: stable Person identity')
     require(types.get('Person', {}).get('image') == SITE + '/images/nim-dvir-cce.jpg', f'{label}: Person image is not a portrait')
     require(types.get('WebSite', {}).get('url') == SITE + '/', f'{label}: WebSite domain')
-    if label == 'cv/index.html': require(types.get('ProfilePage', {}).get('mainEntity', {}).get('@id') == SITE + '/#person', 'CV: ProfilePage mainEntity')
+    if label in ('index.html', 'cv/index.html'):
+        require(types.get('ProfilePage', {}).get('mainEntity', {}).get('@id') == SITE + '/#person', f'{label}: ProfilePage mainEntity')
+        require('Nimrod Dvir' in types.get('Person', {}).get('alternateName', []), f'{label}: full name')
+    for kind, path, anchor in [('Book', 'using-data-to-drive-business-performance', 'textbook'), ('SoftwareApplication', 'jeffreydb', 'jeffreydb')]:
+        if label in ('index.html', f'research/{path}/index.html'):
+            work = types.get(kind, {})
+            require(work.get('@id') == SITE + '/#' + anchor and work.get('author', {}).get('@id') == SITE + '/#person', f'{label}: {kind} identity')
+    if label == 'index.html':
+        require(types.get('Book', {}).get('bookEdition') == '2nd Edition', 'Homepage: book edition')
+        require(types.get('SoftwareApplication', {}).get('offers', {}).get('price') == '0', 'Homepage: JeffreyDB free offer')
+    if label in ('research/index.html', 'research/sticky-words/index.html', 'research/information-engagement/index.html', 'research/less-is-more/index.html') or label.startswith('publications/'):
+        papers = [s for s in doc.schemas if s.get('@type') == 'ScholarlyArticle']
+        require(papers and all(p.get('sameAs') for p in papers), f'{label}: scholarly source links')
     parts = file.relative_to(ROOT).parts
     if len(parts) == 3 and parts[0] in ('projects', 'research', 'blog', 'publications'):
         crumbs = types.get('BreadcrumbList', {}).get('itemListElement', [])
@@ -91,7 +111,7 @@ for file, doc in docs.items():
     if parts[0] == 'blog' and len(parts) == 3:
         article = types.get('BlogPosting', {})
         require(article.get('url') == canonical and article.get('headline') in doc.title, f'{label}: blog article identity')
-        require(article.get('datePublished') and article.get('author', {}).get('url') == SITE + '/cv/', f'{label}: article date/byline')
+        require(article.get('datePublished') and article.get('author', {}).get('@id') == SITE + '/#person' and article['author'].get('url') == SITE + '/', f'{label}: article date/byline')
     if parts[0] == 'publications':
         publications.append(label)
         for key in ('citation_title', 'citation_publication_date', 'citation_abstract_html_url'):
@@ -109,16 +129,19 @@ for file, doc in docs.items():
 
 ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 urls = [e.text for e in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc', ns)]
+chunks = [e.text for e in ET.parse(ROOT/'sitemap-index.xml').findall('s:sitemap/s:loc', ns)]
+chunk_urls = [e.text for chunk in chunks for e in ET.parse(target(chunk)).findall('s:url/s:loc', ns)]
+require(chunk_urls == urls, 'Sitemap index and alias must agree')
 require(len(urls) == len(set(urls)), 'Duplicate sitemap URLs')
 require(set(urls) == set(indexed), 'Sitemap must match indexable canonical pages exactly')
 robots = (ROOT/'robots.txt').read_text(encoding='utf-8')
 require('User-agent: *\nAllow: /\n' in robots and 'Disallow' not in robots, 'robots.txt must allow every crawler')
-require(f'\nSitemap: {SITE}/sitemap.xml\n' in robots, 'robots.txt sitemap line')
-for bot in ('GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended'):
+require(f'\nSitemap: {SITE}/sitemap-index.xml\n' in robots, 'robots.txt sitemap line')
+for bot in ('GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended'):
     require(f'User-agent: {bot}\nAllow: /\n' in robots, f'robots.txt allows {bot}')
 for guide in ('llms.txt', 'llms-full.txt'):
     text = (ROOT/guide).read_text(encoding='utf-8') if (ROOT/guide).exists() else ''
-    require(text.startswith('# Nim Dvir\n') and f'{SITE}/cv/' in text, f'{guide} content')
+    require(text.startswith('# Nim Dvir (Nimrod Dvir), PhD\n') and f'{SITE}/cv/' in text, f'{guide} content')
 feed = ET.parse(ROOT/'rss.xml').getroot(); items = feed.findall('channel/item')
 guids = [item.findtext('guid') for item in items]
 require(len(guids) == len(set(guids)), 'RSS duplicate GUIDs')
@@ -130,6 +153,14 @@ for item in items:
     date = parsedate_to_datetime(item.findtext('pubDate')); dates.append(date)
     require(date.date() <= datetime.now(ZoneInfo('America/New_York')).date(), 'Future item in RSS')
 require(dates == sorted(dates, reverse=True), 'RSS must be newest first')
+posts = [item.findtext('link') for item in items]
+archive = [l['href'] for l in indexed[SITE + '/blog/'].links]
+homepage = [l['href'] for l in indexed[SITE + '/'].links]
+for index, post in enumerate(posts):
+    path = urlsplit(post).path
+    require(path in archive, f'RSS post missing from blog archive: {path}')
+    if index < 3: require(path in homepage, f'Recent RSS post missing from home: {path}')
+require(set(posts) == {url for url in indexed if url.startswith(SITE + '/blog/') and url != SITE + '/blog/'}, 'RSS and published posts differ')
 if errors:
     print('\n'.join(errors)); sys.exit(1)
 print(f'PASS: {len(indexed)} canonical pages, unique titles/descriptions, structured data, {len(publications)} scholarly pages, {len(items)} RSS items, sitemap, robots, and absolute internal links.')

@@ -7,6 +7,7 @@ tags: ["Product Design"]
 sortOrder: 5
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795464925/PersonalSite/Portfolio/projects/golf-buddy/cover.png"
+imageAlt: "The green golfer and blue golf ball in the Golf Buddy logo"
 ---
 
 ## Context and my role

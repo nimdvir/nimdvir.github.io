@@ -32,7 +32,7 @@ export const GET: APIRoute = ({ site }) => {
     "Allow: /",
     "",
     ...aiCrawlers.flatMap((agent) => [`User-agent: ${agent}`, "Allow: /", ""]),
-    `Sitemap: ${new URL("sitemap.xml", site)}`,
+    `Sitemap: ${new URL("sitemap-index.xml", site)}`,
     "",
   ];
   return new Response(lines.join("\n"), {

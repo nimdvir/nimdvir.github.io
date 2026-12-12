@@ -6,7 +6,8 @@ category: 'Language and behavioral design'
 status: "Research in progress"
 summary: "Research on legal language and participant understanding in mental health treatment courts."
 tags: ['NLP', 'Legal language', 'Behavioral design']
-image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465089/PersonalSite/Portfolio/research/sticky-words/artwork-1.webp'
+image: "/images/research/court.webp"
+imageAlt: "A court form and pencil in front of a courthouse"
 sortOrder: 6
 ---
 

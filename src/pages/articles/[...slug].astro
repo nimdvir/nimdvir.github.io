@@ -36,12 +36,11 @@ const authorSchema = d.thirdPartyCoverage
   : d.coauthored
     ? d.authors.map((name) =>
         name === "Nimrod Dvir"
-          ? { "@type": "Person", "@id": personId, name: "Nim Dvir", url: new URL("/cv/", Astro.site).href }
+          ? { "@type": "Person", "@id": personId, name: "Nim Dvir", url: Astro.site!.href }
           : { "@type": "Person", name },
       )
-    : [{ "@type": "Person", "@id": personId, name: "Nim Dvir", url: new URL("/cv/", Astro.site).href }];
+    : [{ "@type": "Person", "@id": personId, name: "Nim Dvir", url: Astro.site!.href }];
 const articleSchema = {
-  "@context": "https://schema.org",
   "@type": "Article",
   "@id": `${url}#article`,
   headline: d.title,

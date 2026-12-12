@@ -6,7 +6,8 @@ category: 'Digital Trust'
 status: "Under review · September 2026"
 tags: ['Marketing', 'Transparency', 'Decision-Making']
 summary: "A study of disclosure, trust, and consumer responses to online marketing."
-image: 'https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465090/PersonalSite/Portfolio/research/sticky-words/artwork-2.webp'
+image: "/images/research/disclosures.webp"
+imageAlt: "A magnifying glass over the disclosure on a shopping page"
 featured: false
 sortOrder: 7
 researchAreas: ['Consumer trust', 'Disclosure design', 'Digital persuasion']

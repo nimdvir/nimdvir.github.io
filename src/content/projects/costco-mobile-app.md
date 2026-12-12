@@ -7,6 +7,7 @@ tags: ["UX Research"]
 sortOrder: 1
 featured: true
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465018/PersonalSite/Portfolio/projects/costco-mobile-app/cover.jpg"
+imageAlt: "A phone displaying the Costco shopping app in a store"
 ---
 
 ## Context and my role

@@ -7,6 +7,7 @@ tags: ["Content Strategy"]
 sortOrder: 3
 featured: true
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795464998/PersonalSite/Portfolio/projects/barrier-free-living/cover.png"
+imageAlt: "The multicolored star in the Barrier Free Living logo"
 ---
 
 ## Context and my role

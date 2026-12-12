@@ -2,7 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
-import { tagArchives, canonicalTags } from "../../utils/tags";
+import { tagArchives, canonicalTags, thumbnail } from "../../utils/tags";
 import { getArticles } from "../../utils/articles";
 
 export async function getStaticPaths() {
@@ -36,11 +36,14 @@ for (const e of tag.entries)
   }
 const relatedTopics = [...related.values()].sort((a, b) => b.n - a.n || a.label.localeCompare(b.label)).slice(0, 10);
 const description = tag.description
-  ? `${tag.description} ${count} ${count === 1 ? "page" : "pages"} on this site are tagged ${tag.label}.`
+  ? `${tag.description} ${count} ${count === 1 ? "page is" : "pages are"} tagged ${tag.label}.`
   : `${count} ${count === 1 ? "page" : "pages"} on this site tagged ${tag.label}.`;
 ---
 
 <Layout
+  pageType="CollectionPage"
+  noindex={count < 4}
+  image={tag.entries.find((entry) => entry.image)?.image}
   title={`${tag.label} · Topic`}
   description={description}
   breadcrumbs={[
@@ -88,9 +91,14 @@ const description = tag.description
       <div class="section-head">
         <h2>{group.name}</h2>
       </div>
-      <ul class="dated-list tag-list">
+      <ul class="dated-list post-list-thumbs topic-entries">
         {group.entries.map((entry) => (
           <li>
+            {entry.image && (
+              <a href={entry.url} class="post-thumb" tabindex="-1" aria-hidden="true">
+                <img src={thumbnail(entry.image)} alt="" width="240" height="150" loading="lazy" decoding="async" />
+              </a>
+            )}
             <span class="tag-list-date">{entry.date}</span>
             <div>
               <h3>

@@ -10,7 +10,7 @@ cardImage: "https://res.cloudinary.com/dkndq6lyz/image/upload/c_crop,x_0,y_590,w
 draft: false
 ---
 
-My PhD in Computer and Information Science from the University at Albany was conferred in November 2022. This month I finally walked at Commencement, floppy velvet cap and all.
+My PhD in Computer and Information Science from the University at Albany was conferred in December 2022. This month I finally walked at Commencement, floppy velvet cap and all.
 
 I got hooded on stage, posed with my dissertation advisor, [Suraj Commuri](https://www.albany.edu/business/faculty/suraj-commuri), and stepped into the UAlbany Magazine photo booth with the dogs, who dressed for the occasion.
 

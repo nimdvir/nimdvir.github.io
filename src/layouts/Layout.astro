@@ -2,11 +2,10 @@
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 import { asset } from "../utils/asset";
-import { socialLinks } from "../data/profile";
+import JsonLd from "../components/JsonLd.astro";
 
 const base = import.meta.env.BASE_URL;
 const siteUrl = Astro.site!;
-const personId = new URL("#person", siteUrl).href;
 const siteName = "Nim Dvir";
 
 const {
@@ -19,7 +18,10 @@ const {
   noindex = false,
   fullTitle,
   canonicalPath = Astro.url.pathname,
-  profilePage = false,
+  pageType = "WebPage",
+  includeBook = false,
+  includeSoftware = false,
+  nofollow = false,
   structuredData = [],
   breadcrumbs = [],
   particles = "subtle",
@@ -48,93 +50,6 @@ const ogImageAlt =
 const canonicalURL = new URL(canonicalPath, siteUrl).href;
 const ogImage = new URL(image, siteUrl).href;
 
-// JSON-LD structured data
-const websiteSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": new URL("#website", siteUrl).href,
-  name: siteName,
-  url: siteUrl,
-  description:
-    "Research, teaching, projects, and writing by Nim Dvir, a lecturer at the University at Albany.",
-  inLanguage: "en",
-  publisher: { "@id": personId },
-};
-
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": personId,
-  alternateName: "Nimrod Dvir",
-  name: "Nim Dvir",
-  givenName: "Nimrod",
-  familyName: "Dvir",
-  honorificSuffix: "PhD",
-  url: siteUrl,
-  image: new URL("/images/nim-dvir-cce.jpg", siteUrl).href,
-  description:
-    "Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany (SUNY). Studies language, information engagement and decision-making; teaches databases, business analytics and programming; former journalist and UX researcher.",
-  jobTitle: "Lecturer in Information Systems and Business Analytics",
-  worksFor: {
-    "@type": "CollegeOrUniversity",
-    name: "University at Albany, SUNY",
-    url: "https://www.albany.edu",
-    department: {
-      "@type": "Organization",
-      name: "Department of Information Systems and Business Analytics, Massry School of Business",
-      url: "https://www.albany.edu/business",
-    },
-  },
-  alumniOf: [
-    { "@type": "CollegeOrUniversity", name: "University at Albany, SUNY" },
-    { "@type": "CollegeOrUniversity", name: "Baruch College, City University of New York" },
-    { "@type": "CollegeOrUniversity", name: "New York University" },
-    { "@type": "CollegeOrUniversity", name: "Open University of Israel" },
-  ],
-  hasCredential: {
-    "@type": "EducationalOccupationalCredential",
-    credentialCategory: "degree",
-    name: "Ph.D. in Computer and Information Science",
-  },
-  knowsAbout: [
-    "Information Systems",
-    "Business Analytics",
-    "Databases",
-    "UX Research",
-    "Human-Computer Interaction",
-    "Information Engagement",
-    "Computational Linguistics",
-    "Natural Language Processing",
-    "Artificial Intelligence in Education",
-    "Journalism",
-  ],
-  knowsLanguage: ["en", "he"],
-  sameAs: socialLinks
-    .map((link) => link.href)
-    .filter((href) => href.startsWith("https://") && !href.startsWith(String(siteUrl).replace(/\/$/, ""))),
-};
-const pageSchemas = [...structuredData];
-if (profilePage)
-  pageSchemas.push({
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "@id": `${canonicalURL}#profile`,
-    url: canonicalURL,
-    name: pageTitle,
-    mainEntity: personSchema,
-  });
-if (breadcrumbs.length)
-  pageSchemas.push({
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: breadcrumbs.map((crumb, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: crumb.name,
-      item: new URL(crumb.path, siteUrl).href,
-    })),
-  });
-const jsonLd = (data) => JSON.stringify(data).replace(/</g, "\\u003c");
 ---
 
 <!doctype html>
@@ -155,7 +70,7 @@ const jsonLd = (data) => JSON.stringify(data).replace(/</g, "\\u003c");
     <meta name="description" content={metaDescription} />
     <link rel="canonical" href={canonicalURL} />
     {noindex ? (
-      <meta name="robots" content="noindex, nofollow" />
+      <meta name="robots" content={nofollow ? "noindex, nofollow" : "noindex, follow"} />
     ) : (
       <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     )}
@@ -187,18 +102,23 @@ const jsonLd = (data) => JSON.stringify(data).replace(/</g, "\\u003c");
     <meta name="twitter:image:alt" content={ogImageAlt} />
 
     <!-- Structured Data -->
-    <script type="application/ld+json" set:html={jsonLd(websiteSchema)} />
-    <script type="application/ld+json" set:html={jsonLd(personSchema)} />
-    {pageSchemas.map((schema) => (
-      <script type="application/ld+json" set:html={jsonLd(schema)} />
-    ))}
+    <JsonLd
+      canonicalUrl={canonicalURL}
+      {pageTitle}
+      {description}
+      {pageType}
+      {includeBook}
+      {includeSoftware}
+      {structuredData}
+      {breadcrumbs}
+    />
     <link
       rel="alternate"
       type="application/rss+xml"
       title="Nim Dvir: blog and news"
       href={new URL("/rss.xml", siteUrl).href}
     />
-    <link rel="sitemap" type="application/xml" href={new URL("/sitemap.xml", siteUrl).href} />
+    <link rel="sitemap" type="application/xml" href={new URL("/sitemap-index.xml", siteUrl).href} />
     <slot name="head" />
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

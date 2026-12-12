@@ -38,7 +38,7 @@ async function load() {
   return { research, projects, publications, posts, articles };
 }
 
-const header = `# Nim Dvir
+const header = `# Nim Dvir (Nimrod Dvir), PhD
 
 > Nim Dvir (Nimrod Dvir, Ph.D.) is a Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany, SUNY. He studies how people read, interpret and use information, with a focus on language, information engagement and decision-making. He teaches information systems, databases, business analytics and programming. Before academia he worked as a journalist and editor in Israel and New York, and in digital product development and UX research.
 
@@ -46,9 +46,9 @@ Key facts:
 
 - Name: Nim Dvir. Also written Nimrod Dvir, or Nimrod (Nim) Dvir, Ph.D.
 - Position: Lecturer, Department of Information Systems and Business Analytics, Massry School of Business, University at Albany, SUNY (since August 2025; Visiting Assistant Professor there 2021 to 2025).
-- Education: Ph.D. in Computer and Information Science, University at Albany (2022), dissertation "Sticky Words: A Computational Linguistics Approach"; M.B.A., Baruch College, CUNY; B.A., New York University; B.A., Open University of Israel.
+- Education: Ph.D. in Computer and Information Science, University at Albany (December 2022, commencement May 2023), dissertation "Sticky Words: A Computational Linguistics Approach"; M.B.A., Baruch College, CUNY; B.A., New York University; B.A., Open University of Israel.
 - Research areas: information engagement, computational linguistics and NLP, human-computer interaction, UX research, AI in teaching and learning, and language in mental health treatment courts.
-- Teaching: BITM 330 (Improving Business Performance with Information Technologies), BITM 522 (Managing Information Technology), ISBA 434 (Business Analytics Practicum), INF 401/501 (Case Studies in Digital Citizenship), Python programming. Directs UAlbany's Undergraduate Certificate in Business Analytics.
+- Teaching: BITM 330 (Improving Business Performance with Information Technologies), BITM 522 (Managing Information Technology), BITM 434 / ISBA 434 (Business Analytics Practicum), INF 401/501 (Case Studies in Digital Citizenship), Python programming. Directs UAlbany's Undergraduate Certificate in Business Analytics.
 - Languages: English and Hebrew.
 - The journalism on this site is English translation of articles first published in Hebrew; each page links the original.`;
 
@@ -56,12 +56,12 @@ const mainPages = [
   item("Home", "/", "Overview, current work and recent posts"),
   item("CV", "/cv/", "Complete curriculum vitae: appointments, education, publications, teaching, awards, service and media"),
   item("Research and projects", "/research/", "Current research, publications, working papers, talks, and UX and design projects"),
-  item("Teaching", "/teaching/", "Courses, courseware, student projects and the business analytics certificate"),
+  item("Teaching", "/teaching/", "BITM 330, BITM 522, ISBA 434, INF 401 and other courses, student feedback and the business analytics certificate"),
   item("Undergraduate Business Analytics Certificate", "/business-analytics-certificate/", "Requirements and FAQ for UAlbany's certificate, which Nim directs"),
   item("Media", "/media/", "Journalism, interviews and television appearances, translated from Hebrew"),
   item("Blog", "/blog/", "Posts on teaching, research and the occasional poster with his name on it"),
   item("Topics", "/tags/", "Every page on the site grouped by topic"),
-  item("Contact", "/contact/", "How to reach Nim"),
+  item("Contact", "/contact/", "ndvir@albany.edu"),
 ];
 
 const profiles = socialLinks
@@ -69,33 +69,34 @@ const profiles = socialLinks
   .map((l) => `- [${l.label}](${l.href})`);
 
 export async function llmsTxt() {
-  const { research, projects, publications, posts, articles } = await load();
+  const { publications, posts } = await load();
   return [
-    header,
-    "## Main pages",
+    "# Nim Dvir (Nimrod Dvir), PhD",
+    "> Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany, SUNY. I study information engagement, human-computer interaction, UX, computational linguistics and AI in higher education.",
+    "## Core pages",
     mainPages.join("\n"),
-    "## Research",
-    research.map((r) => item(r.data.title, `/research/${r.slug}/`, r.data.summary)).join("\n"),
-    "## Publications",
-    publications
-      .map((p) => item(p.data.title, `/publications/${p.slug}/`, `${p.data.authors.join(", ")} (${p.data.year}). ${p.data.venue}.`))
-      .join("\n"),
-    "## Design and UX projects",
-    projects.map((p) => item(p.data.title, `/projects/${p.slug}/`, p.data.summary)).join("\n"),
-    "## Blog",
-    posts.map((p) => item(p.data.title, `/blog/${p.slug}/`, `${p.data.date}. ${p.data.summary}`)).join("\n"),
-    "## Journalism (selected, translated from Hebrew)",
-    articles
-      .slice(0, 25)
-      .map((a) => item(a.data.title, `/articles/${a.slug}/`, `${articleKindLabel(a.data.kind)}, ${a.data.source}, ${a.data.date.slice(0, 4)}`))
-      .join("\n"),
-    `All ${articles.length} articles are listed on the [Media page](${link("/media/")}) and in [llms-full.txt](${link("/llms-full.txt")}).`,
-    "## Profiles elsewhere",
+    "## Flagship projects",
+    [
+      item("Using Data to Drive Business Performance, second edition", "/research/using-data-to-drive-business-performance/", "Dima Publishing. Database and MIS textbook, chapter list, instructor resources and five studies behind the course design."),
+      item("Read the textbook", "https://dbook.dimapub.com/"),
+      item("JeffreyDB", "/research/jeffreydb/", "Free visual query builder that runs PostgreSQL in the browser. The teaching study is planned."),
+      item("Open JeffreyDB", "https://jdb.dimapub.com/"),
+      item("Language in mental health treatment courts", "/research/words-on-trial/", "Ongoing FRAP-B research with Nevada’s Eighth Judicial District Court."),
+      item("Information engagement", "/research/information-engagement/", "How wording and content length affect decisions, including the Less Is More experiments."),
+      item("Sticky Words", "/research/sticky-words/", "Dissertation, the READ model and related preprints."),
+      item("AI agents in VS Code", "/research/ai-pedagogy/#ai-agents-in-vs-code", "Faculty tutorial and CCE workshop materials."),
+      item("Design and UX projects", "/research/#projects"),
+    ].join("\n"),
+    "## Papers and preprints",
+    publications.map((p) => item(p.data.title, `/publications/${p.slug}/`, p.data.url)).join("\n"),
+    "## Recent posts",
+    posts.slice(0, 3).map((p) => item(p.data.title, `/blog/${p.slug}/`, p.data.date)).join("\n"),
+    "## Academic and professional profiles",
     profiles.join("\n"),
     "## Optional",
     [
-      item("llms-full.txt", "/llms-full.txt", "The full CV and every research, project, blog and article summary in one file"),
-      item("Sitemap", "/sitemap.xml"),
+      item("Full guide", "/llms-full.txt", "CV, research, projects, blog and journalism"),
+      item("Sitemap", "/sitemap-index.xml"),
       item("RSS feed", "/rss.xml"),
     ].join("\n"),
     "",

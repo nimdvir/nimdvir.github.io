@@ -7,6 +7,7 @@ tags: ["Product Design"]
 sortOrder: 7
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465022/PersonalSite/Portfolio/projects/zang-toi/cover.png"
+imageAlt: "The ornate black and white Zang Toi logo"
 ---
 
 ## Context

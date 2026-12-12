@@ -1,0 +1,21 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  entry: CollectionEntry<"research">;
+  fragment?: string;
+}
+
+const { entry, fragment = "" } = Astro.props;
+const { image, imageAlt, cardImage, title } = entry.data;
+const src = cardImage ?? image?.replace(
+  /\/image\/upload\/[^/]*c_limit\//,
+  "/image/upload/f_auto,q_auto,w_800,h_450,c_fill,g_auto/",
+);
+---
+
+{src && (
+  <a class="research-card-visual" href={`/research/${entry.slug}/${fragment}`} tabindex="-1" aria-hidden="true">
+    <img src={src} alt={imageAlt ?? title} width="800" height="450" loading="lazy" decoding="async" />
+  </a>
+)}

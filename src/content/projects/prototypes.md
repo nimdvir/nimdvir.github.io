@@ -1,5 +1,6 @@
 ---
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465080/PersonalSite/Portfolio/projects/prototypes/screen-01.webp"
+imageAlt: "A grid of mobile shopping interface prototypes"
 title: "E-Commerce Prototypes"
 summary: "Two student e-commerce prototypes from INF 495."
 category: "Product Design"

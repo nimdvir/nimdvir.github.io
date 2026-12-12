@@ -16,9 +16,44 @@ researchAreas: ['Information systems education', 'Curriculum design', 'Database 
 methods: ['Secondary data analysis', 'Syllabus content analysis', 'Textbook audit', 'Job-posting analysis', 'Classroom testing']
 ---
 
-*Using Data to Drive Business Performance: Databases and Management Information Systems* is a textbook and interactive courseware for undergraduate business students. It teaches students to organize data, build and query relational databases, check their results and turn them into a recommendation, with AI as an assistant whose work they learn to verify. The [second edition](https://data-v2.dimapub.com/) has a Start Here unit and 16 chapters mapped to a 15-week semester.
+*Using Data to Drive Business Performance: Databases and Management Information Systems* is a textbook and interactive courseware for undergraduate business students. It teaches students to organize data, build and query relational databases, check their results and turn them into a recommendation, with AI as an assistant whose work they learn to verify. The [second edition](https://dbook.dimapub.com/) has a Start Here unit and 16 chapters mapped to a 15-week semester.
 
 This page reports the research I did to plan the second edition. A shorter and less formal account is on the blog: [The second edition, with a chameleon](/blog/database-book-second-edition/).
+
+## Book and edition
+
+Dvir, N. (2026). [*Using Data to Drive Business Performance: Databases and Management Information Systems*](https://dbook.dimapub.com/) (2nd ed.). Dima Publishing. Interactive web textbook in English.
+
+## For instructors
+
+### Can I use part of the book?
+
+For a data literacy course, start with chapters 1 through 8. For a course on database design and business intelligence, use chapters 9 through 16 with students who already know basic SQL. The Access appendix also works as a separate skills sequence.
+
+### How can I review or adopt it?
+
+[Request an instructor review copy](https://dimapub.com/contact/?topic=instructor) to see the reader, labs and assessments. For a specific course, [contact Dima Publishing about adoption](https://dimapub.com/contact/?topic=adoption). You can try the companion [JeffreyDB query builder](/research/jeffreydb/) without installing software.
+
+## Chapters
+
+The [publisher’s guide](https://dimapub.com/books/using-data-to-drive-business-performance/) opens with a Start Here unit, followed by these chapters.
+
+1. From Data to Decisions
+2. Foundations of Information Systems
+3. Data Fundamentals
+4. Introduction to Databases
+5. SQL Foundations
+6. The Relational Model
+7. Normalization
+8. Midpoint Review
+9. Database Design
+10. Advanced SQL for Business Analysis
+11. Database Administration
+12. Business Intelligence & Reporting
+13. Strategy & Judgment
+14. Data Infrastructure for the AI Era
+15. Capstone Project
+16. Your Career in Data
 
 ## Background
 

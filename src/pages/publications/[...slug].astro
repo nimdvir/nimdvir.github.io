@@ -3,7 +3,7 @@ import { existsSync } from "node:fs";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
-import { getPublications } from "../../utils/publications";
+import { getPublications, scholarlyArticle } from "../../utils/publications";
 export async function getStaticPaths() {
   return (await getPublications())
     .filter((entry) => entry.data.pageReady)
@@ -42,56 +42,6 @@ const citationTags = [
     paper.pdf ? new URL(paper.pdf, Astro.site).href : undefined,
   ],
 ].filter(([, value]) => value);
-const scholarlyArticle = {
-  "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
-  "@id": `${pageUrl}#paper`,
-  url: pageUrl,
-  headline: paper.title,
-  name: paper.title,
-  description: paper.summary,
-  abstract: paper.abstract,
-  author: paper.authors.map((name) => ({
-    "@type": "Person",
-    name,
-    ...(["Nim Dvir", "Nimrod Dvir"].includes(name)
-      ? {
-          "@id": new URL("#person", Astro.site).href,
-          url: new URL("/cv/", Astro.site).href,
-        }
-      : {}),
-  })),
-  datePublished: paper.publicationDate,
-  creativeWorkStatus: paper.status,
-  sameAs: paper.url,
-  ...(paper.doi
-    ? {
-        identifier: {
-          "@type": "PropertyValue",
-          propertyID: "DOI",
-          value: paper.doi,
-        },
-      }
-    : {}),
-  ...(paper.journal || paper.conference
-    ? {
-        isPartOf: {
-          "@type": paper.journal ? "Periodical" : "CreativeWork",
-          name: paper.journal ?? paper.conference,
-        },
-      }
-    : {}),
-  ...(paper.pdf
-    ? {
-        encoding: {
-          "@type": "MediaObject",
-          contentUrl: new URL(paper.pdf, Astro.site).href,
-          encodingFormat: "application/pdf",
-        },
-      }
-    : {}),
-  ...(paper.licenseUrl ? { license: paper.licenseUrl } : {}),
-};
 const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. ${paper.venue}${paper.volume ? `, ${paper.volume}` : ""}${paper.issue ? `(${paper.issue})` : ""}${paper.firstPage ? `, ${paper.firstPage}${paper.lastPage ? `–${paper.lastPage}` : ""}` : ""}.`;
 ---
 
@@ -99,7 +49,9 @@ const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. $
   title={paper.title}
   description={paper.summary}
   type="article"
-  structuredData={[scholarlyArticle]}
+  image={paper.image}
+  imageAlt={paper.imageAlt}
+  structuredData={[scholarlyArticle(entry, Astro.site!)]}
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Research", path: "/research/" },
@@ -129,6 +81,12 @@ const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. $
       </TitleCard>
       <TagChips tags={paper.tags} />
     </header>
+    {paper.image && (
+      <figure class="paper-figure">
+        <img src={paper.image} alt={paper.imageAlt ?? paper.title} width="640" height="360" />
+        <figcaption>{paper.imageCaption}</figcaption>
+      </figure>
+    )}
     <section
       class="prose publication-abstract"
       aria-labelledby="abstract-title"

@@ -1,11 +1,12 @@
 ---
+import ResearchVisual from "../components/ResearchVisual.astro";
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
 import TopicTicker from "../components/TopicTicker.astro";
 import SectionMenu from "../components/SectionMenu.astro";
 import { topicsIn } from "../utils/tags";
 import { getCollection } from "astro:content";
-import { getPublications } from "../utils/publications";
+import { getPublications, scholarlyArticle } from "../utils/publications";
 import { verifiedResearch, cvUrl } from "../data/profile";
 const projects = (await getCollection("projects")).sort(
   (a, b) => (a.data.sortOrder ?? 99) - (b.data.sortOrder ?? 99),
@@ -47,15 +48,11 @@ const manuscripts = [
     "",
   ],
 ];
-// Research card pictures: crop a Cloudinary image to the card's 16:10 frame.
-const cardCrop = (src: string) =>
-  src.replace(
-    /\/image\/upload\/[^/]*c_limit\//,
-    "/image/upload/f_auto,q_auto,w_720,h_450,c_fill,g_auto/",
-  );
 ---
 
 <Layout
+  pageType="CollectionPage"
+  structuredData={allPublications.map((paper) => scholarlyArticle(paper, Astro.site!))}
   title="Research and Projects | Language, Information Engagement and UX"
   description="Research by Nim Dvir on language, information engagement, digital learning, and decision-making, with his UX research and design projects and student projects he advised."
 >
@@ -105,18 +102,7 @@ const cardCrop = (src: string) =>
     <div class="research-grid">
       {research.map((r) => (
         <article class="plain-card research-card">
-          {r.data.image && (
-            <a class="research-card-visual" href={`/research/${r.slug}/`} tabindex="-1" aria-hidden="true">
-              <img
-                src={r.data.cardImage ?? cardCrop(r.data.image)}
-                alt={r.data.imageAlt ?? r.data.title}
-                width="720"
-                height="450"
-                loading="lazy"
-                decoding="async"
-              />
-            </a>
-          )}
+          <ResearchVisual entry={r} />
           <p class="eyebrow">{r.data.category}</p>
           <h3>
             <a href={`/research/${r.slug}/`}>{r.data.title}</a>
@@ -259,12 +245,14 @@ const cardCrop = (src: string) =>
     <div>
       <ul class="reading-list">
         <li>
-          <p class="small">CCE · October 21–23, 2026 · Upcoming</p>
+          <p class="small">CCE · Presented in October 2026</p>
           <h3>
-            <a href="https://nimdvir.github.io/cce-2026/">
-              AI Agents in VS Code for Academic Work ↗
-            </a>
+            <a href="/research/ai-pedagogy/#ai-agents-in-vs-code">AI Agents in VS Code for Academic Work</a>
           </h3>
+          <p class="link-row">
+            <a href="https://nimdvir.com/cce-2026/live.html">Session recap ↗</a>
+            <a href="https://github.com/nimdvir/cce-2026">GitHub repository ↗</a>
+          </p>
         </li>
         <li>
           <p class="small">ILAIS · July 2023</p>

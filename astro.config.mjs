@@ -1,4 +1,5 @@
 // @ts-check
+import { readFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
@@ -28,6 +29,23 @@ function markQaPrompts() {
   };
 }
 
+// Read the built tag page so the sitemap follows the same index policy as its metadata.
+const unlisted = new Set();
+const collectUnlisted = {
+  name: "unlisted-topics",
+  hooks: {
+    "astro:build:done": (/** @type {import('astro').HookParameters<'astro:build:done'>} */ { dir, pages }) => {
+      unlisted.clear();
+      for (const { pathname } of pages) {
+        if (!/^\/?tags\/[^/]+\/?$/.test(pathname)) continue;
+        const route = pathname.replace(/^\/|\/$/g, "");
+        const html = readFileSync(new URL(`${route}/index.html`, dir), "utf8");
+        if (html.includes('name="robots" content="noindex')) unlisted.add(`/${route}/`);
+      }
+    },
+  },
+};
+
 // https://astro.build/config
 export default defineConfig({
   site: "https://nimdvir.com",
@@ -47,8 +65,12 @@ export default defineConfig({
     "/interviews/michael-fassbender/": "/articles/michael-fassbender/",
   },
   integrations: [
+    collectUnlisted,
     sitemap({
-      filter: (page) => !new URL(page).pathname.startsWith("/design/"),
+      filter: (page) => {
+        const { pathname } = new URL(page);
+        return !pathname.startsWith("/design/") && !unlisted.has(pathname);
+      },
       // Static page in public/, so the sitemap needs it listed explicitly.
       customPages: ["https://nimdvir.com/business-analytics-certificate/"],
     }),

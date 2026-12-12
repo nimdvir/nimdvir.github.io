@@ -20,6 +20,9 @@ license: "CC BY 4.0"
 licenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 draft: false
 pageReady: true
+image: "/images/research/read-model.webp"
+imageAlt: "A ring of 50 marks, with 42 highlighted to show 84% accuracy"
+imageCaption: "The READ model predicted the more engaging word in 84% of the 50 synonym pairs tested."
 abstract: >-
   This study introduces and empirically tests a novel predictive model for digital information engagement (IE) - the READ model, an acronym for the four pivotal attributes of engaging information: Representativeness, Ease-of-use, Affect, and Distribution. Conceptualized within the theoretical framework of Cumulative Prospect Theory, the model integrates key cognitive biases with computational linguistics and natural language processing to develop a multidimensional perspective on information engagement. A rigorous testing protocol was implemented, involving 50 randomly selected pairs of synonymous words (100 words in total) from the WordNet database. These words' engagement levels were evaluated through a large-scale online survey (n = 80,500) to derive empirical IE metrics. The READ attributes for each word were then computed and their predictive efficacy examined. The findings affirm the READ model's robustness, accurately predicting a word's IE level and distinguishing the more engaging word from a pair of synonyms with an 84% accuracy rate. The READ model's potential extends across various domains, including business, education, government, and healthcare, where it could enhance content engagement and inform AI language model development and generative text work. Future research should address the model's scalability and adaptability across different domains and languages, thereby broadening its applicability and efficacy.
 ---

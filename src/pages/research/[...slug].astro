@@ -1,9 +1,10 @@
 ---
-import { getCollection } from "astro:content";
+import { getCollection, getEntry } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 import CoverVideo from "../../components/CoverVideo.astro";
+import { scholarlyArticle } from "../../utils/publications";
 import { verifiedResearch } from "../../data/profile";
 export async function getStaticPaths() {
   return (await getCollection("research"))
@@ -12,9 +13,17 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const { Content } = await entry.render();
+const papers = await Promise.all((entry.data.relatedPublicationSlugs ?? []).map(async (slug: string) => {
+  const paper = await getEntry("publications", slug);
+  if (!paper || paper.data.draft) throw new Error(`Missing published research reference: ${slug}`);
+  return scholarlyArticle(paper, Astro.site!);
+}));
 ---
 
 <Layout
+  includeBook={entry.slug === "using-data-to-drive-business-performance"}
+  includeSoftware={entry.slug === "jeffreydb"}
+  structuredData={papers}
   title={entry.data.title}
   breadcrumbs={[
     { name: "Home", path: "/" },
@@ -23,6 +32,7 @@ const { Content } = await entry.render();
   ]}
   description={entry.data.summary}
   image={entry.data.image}
+  imageAlt={entry.data.imageAlt}
 >
   <article class="post">
     <a class="back-link" href="/research/">

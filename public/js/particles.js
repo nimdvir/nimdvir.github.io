@@ -1377,11 +1377,10 @@ var pJS = function(tag_id, params){
     pJS.fn.canvasInit();
     pJS.fn.canvasSize();
     pJS.fn.canvasPaint();
+    /* Density adjustment can draw immediately when motion is disabled. */
+    pJS.particles.line_linked.color_rgb_line = hexToRgb(pJS.particles.line_linked.color);
     pJS.fn.particlesCreate();
     pJS.fn.vendors.densityAutoParticles();
-
-    /* particles.line_linked - convert hex colors to rgb */
-    pJS.particles.line_linked.color_rgb_line = hexToRgb(pJS.particles.line_linked.color);
 
   };
 

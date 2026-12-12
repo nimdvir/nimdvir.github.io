@@ -20,6 +20,9 @@ license: "CC BY-NC 4.0"
 licenseUrl: "https://creativecommons.org/licenses/by-nc/4.0/"
 draft: false
 pageReady: true
+image: "/images/research/landing-pages.webp"
+imageAlt: "Two landing pages with the same form and different amounts of text"
+imageCaption: "Both pages asked for the same information. Visitors were more likely to complete the form on the shorter page."
 abstract: |-
   Aim/Purpose: This paper describes an empirical examination of how users’ willingness to disclose personal data is influenced by the amount of information provided on landing pages – standalone web pages created explicitly for marketing or advertising campaigns.
 

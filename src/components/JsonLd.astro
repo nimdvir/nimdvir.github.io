@@ -1,0 +1,142 @@
+---
+import { socialLinks } from "../data/profile";
+
+interface Props {
+  canonicalUrl: string;
+  pageTitle: string;
+  description: string;
+  pageType: "WebPage" | "ProfilePage" | "CollectionPage" | "ContactPage";
+  includeBook: boolean;
+  includeSoftware: boolean;
+  structuredData: Record<string, unknown>[];
+  breadcrumbs: { name: string; path: string }[];
+}
+
+const { canonicalUrl, pageTitle, description, pageType, includeBook, includeSoftware, structuredData, breadcrumbs } = Astro.props;
+const siteUrl = Astro.site!;
+const siteName = "Nim Dvir";
+const personId = new URL("#person", siteUrl).href;
+const person = { "@id": personId };
+
+// JSON-LD structured data
+const websiteSchema = {
+  "@type": "WebSite",
+  "@id": new URL("#website", siteUrl).href,
+  name: siteName,
+  url: siteUrl,
+  description:
+    "Research, teaching, projects, and writing by Nim Dvir, a lecturer at the University at Albany.",
+  inLanguage: "en",
+  publisher: person,
+};
+
+const personSchema = {
+  "@type": "Person",
+  "@id": personId,
+  alternateName: ["Nimrod Dvir", "Dr. Nimrod Dvir", "Nim Dvir, PhD"],
+  name: "Nim Dvir",
+  givenName: "Nimrod",
+  familyName: "Dvir",
+  email: "mailto:ndvir@albany.edu",
+  honorificSuffix: "PhD",
+  url: siteUrl,
+  image: new URL("/images/nim-dvir-cce.jpg", siteUrl).href,
+  description:
+    "Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany (SUNY). Studies language, information engagement and decision-making; teaches databases, business analytics and programming; former journalist and UX researcher.",
+  jobTitle: "Lecturer in Information Systems and Business Analytics",
+  worksFor: {
+    "@type": "CollegeOrUniversity",
+    name: "University at Albany, SUNY",
+    url: "https://www.albany.edu",
+    department: {
+      "@type": "Organization",
+      name: "Department of Information Systems and Business Analytics, Massry School of Business",
+      url: "https://www.albany.edu/business",
+    },
+  },
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "University at Albany, SUNY" },
+    { "@type": "CollegeOrUniversity", name: "Baruch College, City University of New York" },
+    { "@type": "CollegeOrUniversity", name: "New York University" },
+    { "@type": "CollegeOrUniversity", name: "Open University of Israel" },
+  ],
+  hasCredential: {
+    "@type": "EducationalOccupationalCredential",
+    credentialCategory: "degree",
+    name: "Ph.D. in Computer and Information Science",
+  },
+  knowsAbout: [
+    "Management Information Systems",
+    "Business Analytics",
+    "Databases and SQL",
+    "User Experience Research",
+    "Human-Computer Interaction",
+    "Information Engagement",
+    "Computational Linguistics",
+    "Natural Language Processing",
+    "AI in Higher Education",
+    "Journalism",
+  ],
+  knowsLanguage: ["en", "he"],
+  sameAs: socialLinks
+    .map((link) => link.href)
+    .filter((href) => href.startsWith("https://") && !href.startsWith(String(siteUrl).replace(/\/$/, ""))),
+};
+
+const book = {
+  "@type": "Book",
+  "@id": new URL("#textbook", siteUrl).href,
+  name: "Using Data to Drive Business Performance: Databases and Management Information Systems",
+  bookEdition: "2nd Edition",
+  datePublished: "2026",
+  inLanguage: "en",
+  author: person,
+  publisher: { "@type": "Organization", name: "Dima Publishing", url: "https://dimapub.com/" },
+  url: "https://dbook.dimapub.com/",
+  sameAs: "https://dimapub.com/books/using-data-to-drive-business-performance/",
+  description: "An interactive textbook for business students on relational databases, SQL, analytics and management information systems.",
+};
+const software = {
+  "@type": "SoftwareApplication",
+  "@id": new URL("#jeffreydb", siteUrl).href,
+  name: "JeffreyDB",
+  alternateName: "JDB",
+  author: person,
+  url: "https://jdb.dimapub.com/",
+  applicationCategory: "EducationalApplication",
+  operatingSystem: "Web",
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  description: "A browser-based database tool that shows students the PostgreSQL behind each visual query.",
+};
+const works: Record<string, unknown>[] = [
+  ...(includeBook ? [book] : []),
+  ...(includeSoftware ? [software] : []),
+  ...structuredData,
+];
+const references = works.filter((work) => work["@id"]).map((work) => ({ "@id": work["@id"] }));
+const page = {
+  "@type": pageType,
+  "@id": canonicalUrl + "#webpage",
+  url: canonicalUrl,
+  name: pageTitle,
+  description,
+  isPartOf: { "@id": websiteSchema["@id"] },
+  author: person,
+  ...(pageType === "ProfilePage"
+    ? { mainEntity: person, about: person, mentions: references.length ? references : undefined }
+    : { mainEntity: references.length ? references : undefined }),
+};
+const graph: Record<string, unknown>[] = [websiteSchema, personSchema, page, ...works];
+if (breadcrumbs.length)
+  graph.push({
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbs.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: new URL(crumb.path, siteUrl).href,
+    })),
+  });
+const json = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
+---
+<script type="application/ld+json" set:html={json} />

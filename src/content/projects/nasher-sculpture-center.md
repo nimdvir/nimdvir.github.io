@@ -7,6 +7,7 @@ tags: ["Content Strategy"]
 sortOrder: 4
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465001/PersonalSite/Portfolio/projects/nasher-sculpture-center/cover.jpg"
+imageAlt: "An outdoor sculpture in the Nasher Sculpture Center garden"
 ---
 
 ## Context and my role

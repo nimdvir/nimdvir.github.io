@@ -12,6 +12,7 @@ export interface TagInfo {
 }
 
 export interface TaggedEntry {
+  image?: string;
   title: string;
   url: string;
   summary: string;
@@ -20,6 +21,11 @@ export interface TaggedEntry {
   date: string;
   sortKey: string;
   tags: string[];
+}
+
+// Keep an entry’s existing art direction on the smaller topic cards.
+export function thumbnail(src: string) {
+  return src.replace(/\/image\/upload\/[^/]*c_limit\//, "/image/upload/f_auto,q_auto,w_480,c_limit/");
 }
 
 export function tagSlug(label: string): string {
@@ -79,6 +85,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
   for (const a of await getArticles()) {
     entries.push({
       title: a.data.title,
+      image: a.data.thumb ?? a.data.image,
       url: `/articles/${a.slug}/`,
       summary: a.data.summary,
       collection: "Articles",
@@ -91,6 +98,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
   for (const post of await getPosts()) {
     entries.push({
       title: post.data.title,
+      image: post.data.cardImage ?? post.data.image,
       url: `/blog/${post.slug}/`,
       summary: post.data.summary,
       collection: "Blog",
@@ -104,6 +112,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
     if (!verifiedResearch.includes(r.slug)) continue;
     entries.push({
       title: r.data.title,
+      image: r.data.cardImage ?? r.data.image,
       url: `/research/${r.slug}/`,
       summary: r.data.summary,
       collection: "Research",
@@ -116,6 +125,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
   for (const p of await getCollection("projects")) {
     entries.push({
       title: p.data.title,
+      image: p.data.image,
       url: `/projects/${p.slug}/`,
       summary: p.data.summary,
       collection: "Projects",
@@ -129,6 +139,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
     if (pub.data.draft || !pub.data.pageReady) continue;
     entries.push({
       title: pub.data.title,
+      image: pub.data.image,
       url: `/publications/${pub.slug}/`,
       summary: pub.data.summary ?? pub.data.venue,
       collection: "Publications",

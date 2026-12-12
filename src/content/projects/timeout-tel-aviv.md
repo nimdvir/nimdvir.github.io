@@ -7,6 +7,7 @@ tags: ["Content Strategy"]
 sortOrder: 9
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465076/PersonalSite/Portfolio/projects/timeout-tel-aviv/cover.png"
+imageAlt: "A magazine layout with a stream above a row of stories"
 ---
 
 ## Project archive

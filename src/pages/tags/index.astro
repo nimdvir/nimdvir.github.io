@@ -1,9 +1,14 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
-import { tagArchives, tagGroups } from "../../utils/tags";
+import { tagArchives, tagGroups, thumbnail } from "../../utils/tags";
 
 const archives = await tagArchives();
+const featured = ["legal-language", "databases", "interview"].flatMap((slug) => {
+  const tag = archives.find((item) => item.slug === slug);
+  const image = tag?.entries.find((entry) => entry.image)?.image;
+  return tag && image ? [{ ...tag, image: thumbnail(image) }] : [];
+});
 const total = new Set(archives.flatMap((a) => a.entries.map((e) => e.url))).size;
 const groups = tagGroups
   .map((group) => ({
@@ -25,6 +30,7 @@ const groupNames: Record<string, string> = {
 ---
 
 <Layout
+  pageType="CollectionPage"
   title="Topics"
   description={`Browse ${total} pages on this site by topic: articles, blog posts, research, projects, and publications grouped under ${archives.length} tags.`}
   breadcrumbs={[
@@ -42,6 +48,14 @@ const groupNames: Record<string, string> = {
       and publications on this site. Pick a topic to see everything filed under
       it.
     </p>
+    <nav class="topic-picks" aria-label="Featured topics">
+      {featured.map((tag) => (
+        <a href={`/tags/${tag.slug}/`}>
+          <img src={tag.image} width="320" height="180" alt="" />
+          {tag.label}
+        </a>
+      ))}
+    </nav>
   </header>
 
   {groups.map(({ group, tags }) => (

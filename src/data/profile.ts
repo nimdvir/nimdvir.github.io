@@ -42,6 +42,11 @@ export const socialLinks = [
     icon: "fa-brands fa-researchgate",
   },
   {
+    label: "alphaXiv",
+    href: "https://www.alphaxiv.org/@nimrod-dvir",
+    icon: "fa-solid fa-book",
+  },
+  {
     label: "Web of Science",
     href: "https://www.webofscience.com/wos/author/record/G-5372-2016",
     icon: "fa-solid fa-book",

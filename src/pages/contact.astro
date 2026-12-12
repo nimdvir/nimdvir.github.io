@@ -5,15 +5,20 @@ import ProfileIcon from "../components/ProfileIcon.astro";
 ---
 
 <Layout
+  pageType="ContactPage"
   title="Contact"
+  image="/images/about/ualbany-campus-east.webp"
+  imageAlt="Fountains on the University at Albany campus"
   description="Email Nim Dvir or find his University at Albany faculty profile."
 >
-  <header class="page-intro">
-    <TitleCard><h1>Contact</h1></TitleCard>
-    <p class="lede">
-      You can reach me at <a href="mailto:ndvir@albany.edu">ndvir@albany.edu</a>
-      .
-    </p>
+  <header class="page-intro contact-intro">
+    <div>
+      <TitleCard><h1>Contact</h1></TitleCard>
+      <p class="lede">
+        You can reach me at <a href="mailto:ndvir@albany.edu">ndvir@albany.edu</a>.
+      </p>
+    </div>
+    <img src="/images/about/ualbany-campus-east.webp" alt="Fountains on the University at Albany campus" width="480" height="285" />
   </header>
   <section class="contact-card" aria-labelledby="email-heading">
     <h2 id="email-heading">Email me</h2>

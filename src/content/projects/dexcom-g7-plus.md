@@ -7,6 +7,7 @@ tags: ["UX Research"]
 sortOrder: 2
 featured: true
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465015/PersonalSite/Portfolio/projects/dexcom-g7-plus/cover.png"
+imageAlt: "Blood glucose readings on a Dexcom receiver, phone and watch"
 ---
 
 ## Context and my role

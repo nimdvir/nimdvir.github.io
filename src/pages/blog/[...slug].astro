@@ -23,7 +23,6 @@ const next =
     : undefined;
 const articleUrl = new URL(`/blog/${post.slug}/`, Astro.site).href;
 const articleSchema = {
-  "@context": "https://schema.org",
   "@type": "BlogPosting",
   "@id": `${articleUrl}#article`,
   headline: post.data.title,
@@ -37,7 +36,7 @@ const articleSchema = {
     "@type": "Person",
     "@id": new URL("#person", Astro.site).href,
     name: "Nim Dvir",
-    url: new URL("/cv/", Astro.site).href,
+    url: Astro.site!.href,
   },
   ...(post.data.image
     ? { image: new URL(post.data.image, Astro.site).href }
