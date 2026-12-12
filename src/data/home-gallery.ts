@@ -101,6 +101,14 @@ export const homeGallery: HomeGallerySlide[] = [
     linkLabel: "About the book",
   },
   {
+    image: "v1763929039/PersonalSite/Interviews/W002-jim-carrey/lead-photo.jpg",
+    alt: "Jim Carrey smiling in a black jacket against a white background",
+    kicker: "Ynet interview · 2006",
+    title: "Téa Leoni fit Sonny’s clothes perfectly. That left Jim Carrey as Cher.",
+    href: "/articles/jim-carrey/",
+    linkLabel: "Read the interview",
+  },
+  {
     image: "v1795472871/PersonalSite/Blog/2023-05-23-commencement/with-suraj-commuri.jpg",
     alt: "Nim Dvir in a purple doctoral gown and cap next to Suraj Commuri, in front of a wall of greenery and white flowers",
     kicker: "Commencement 2023",
@@ -163,6 +171,14 @@ export const homeGallery: HomeGallerySlide[] = [
     title: "You saw the post. You read it. At what point were you engaged?",
     href: "/research/information-engagement/",
     linkLabel: "Explore the research",
+  },
+  {
+    image: "v1795379164/PersonalSite/Interviews/W052-jennifer-lopez/lead-photo.jpg",
+    alt: "Jennifer Lopez in a black leather coat with her hair blowing in the wind",
+    kicker: "Ynet interview · 2005",
+    title: "Jennifer Lopez’s mother visited the set. She’d come to see Robert Redford.",
+    href: "/articles/jennifer-lopez/",
+    linkLabel: "Read the interview",
   },
   {
     image: "v1795474493/PersonalSite/Blog/2025-10-10-cehc-sign/cehc-sign.jpg",
