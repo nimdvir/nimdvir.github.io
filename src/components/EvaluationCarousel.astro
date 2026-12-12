@@ -1,0 +1,178 @@
+---
+const comments = [
+  ["BITM 330", "Learning to use SQL queries is really rewarding, especially when I see how it successfully organizes data into structured rows and columns through labs."],
+  ["BITM 522", "Students came away with better AI literacy and the ability to follow the process for creating an IT solution that aligns with business priorities."],
+  ["INF 100", "Dvir was a great instructor that made me feel comfortable learning something completely new."],
+  ["BITM 330", "He was always excited about the topic, I rarely see that in teachers. His passion made me curious and was part of what motivated my interest in pursuing ISBA in my career."],
+  ["INF 108", "Very fair and interesting class that taught me everything I needed to know about Python, was very receptive and easy to reach."],
+  ["INF 495", "Professor Dvir has always been a great Professor! He explains things well in his video presentations for his coursework."],
+  ["BITM 330", "The course materials are well organized, and having access to the online textbook makes it easier to study at my own pace."],
+];
+
+// Agree and strongly agree on the same item in two BITM 330 sections.
+// The totals include everyone who answered the item, including "not applicable".
+const agreed = (45 + 32) + (56 + 42);
+const responses = 84 + 108;
+---
+
+<div class="evaluations">
+  <div class="survey">
+    <h3 class="eyebrow">BITM 330 · Midcourse survey</h3>
+    <p>
+      <strong>{Math.round((agreed / responses) * 100)}%</strong>
+      agreed or strongly agreed with the statement
+      “This course is challenging me to think.”
+    </p>
+    <p class="small">{agreed} of {responses} responses across two sections</p>
+  </div>
+
+  <div class="comments" role="region" aria-labelledby="comments-heading" data-evaluations>
+    <h3 class="eyebrow" id="comments-heading">Selected comments from course evaluations</h3>
+    <div class="quotes" aria-live="polite" aria-atomic="true">
+      {comments.map(([course, quote], i) => (
+        <figure>
+          <blockquote>“{quote}”</blockquote>
+          <figcaption>
+            {course}
+            <span class="position">{i + 1} of {comments.length}</span>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <div class="controls" hidden>
+      <button type="button" aria-label="Previous evaluation" data-step="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7M3 12h18" /></svg>
+      </button>
+      <button type="button" aria-label="Next evaluation" data-step="1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5 7 7-7 7M21 12H3" /></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>("[data-evaluations]")) {
+    const quotes = [...root.querySelectorAll("figure")];
+    let index = 0;
+    const move = (step: number) => {
+      index = (index + step + quotes.length) % quotes.length;
+      quotes.forEach((quote, i) => quote.toggleAttribute("inert", i !== index));
+    };
+    for (const button of root.querySelectorAll<HTMLButtonElement>("[data-step]")) {
+      button.addEventListener("click", () => move(Number(button.dataset.step)));
+    }
+    root.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") move(-1);
+      if (event.key === "ArrowRight") move(1);
+    });
+    root.setAttribute("aria-roledescription", "carousel");
+    move(0);
+    root.querySelector<HTMLElement>(".controls")!.hidden = false;
+  }
+</script>
+
+<style>
+  .evaluations {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    row-gap: 24px;
+    border-top: 1px solid var(--border);
+    padding-top: clamp(28px, 4vw, 50px);
+  }
+  .survey p {
+    margin: 0.6rem 0 0;
+    line-height: 1.5;
+  }
+  .survey strong {
+    display: block;
+    font-size: clamp(3.5rem, 6vw, 5rem);
+    line-height: 1;
+    letter-spacing: -0.055em;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .comments {
+    min-width: 0;
+    position: relative;
+    padding: clamp(20px, 3vw, 36px);
+    border-radius: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+  .eyebrow {
+    margin: 0 0 18px;
+    line-height: 1.5;
+  }
+  .quotes {
+    display: grid;
+    gap: 24px;
+  }
+  figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .comments[aria-roledescription] figure {
+    grid-area: 1 / 1;
+  }
+  figure[inert] {
+    visibility: hidden;
+  }
+  blockquote {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    font-size: clamp(1.1rem, 1.7vw, 1.45rem);
+    line-height: 1.45;
+    text-wrap: pretty;
+  }
+  figcaption {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    padding-right: 106px;
+    min-height: 44px;
+    font-size: 0.9rem;
+    font-weight: 650;
+    color: var(--text);
+  }
+  .position {
+    color: var(--muted);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+  .controls {
+    position: absolute;
+    right: clamp(20px, 3vw, 36px);
+    bottom: clamp(20px, 3vw, 36px);
+    display: flex;
+    gap: 8px;
+  }
+  button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--soft);
+    color: var(--text);
+  }
+  button:hover, button:focus-visible {
+    color: #0f1a33;
+    background: var(--gold);
+  }
+  svg {
+    width: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+</style>

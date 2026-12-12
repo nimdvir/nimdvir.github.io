@@ -171,7 +171,7 @@ BITM 330: twelve semesters through Fall 2026, with 150 or more students per sect
 
 * **BITM 522 - Managing Information Technology**. University at Albany. Taught in Spring '22, Spring '23, Spring '24 (online), Spring '25 (online), Spring '26 (online).
 * **INF 501 - Case Studies in Digital Citizenship**. University at Albany. Taught in Fall '22, Fall '23, Fall '24, Fall '25, Fall '26.
-* **BITM 534 - Field Study in Information Systems and Business Analytics** (course development). University at Albany. Taught in Fall '22.
+* **BITM 691 - Field Study in Information Systems and Business Analytics** (course development). University at Albany. Taught in Fall '22.
 * **INFO 646 - Digital Product Design (Advanced User Experience Design)** (course development). Pratt Institute, New York, NY. Taught in Fall '19.
 * **INFO 642 - Content Strategy** (course development). Pratt Institute, New York, NY. Taught in Fall '19.
 

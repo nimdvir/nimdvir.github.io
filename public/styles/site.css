@@ -1974,26 +1974,86 @@ pre code {
   object-fit: cover;
   border-radius: 16px;
 }
+.course-group {
+  margin: 36px 0;
+}
 .course-list {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0 28px;
   list-style: none;
   padding: 0;
 }
 .course-list li {
   border-top: 1px solid var(--border);
-  padding: 22px 0;
   margin: 0;
+}
+.course-list details {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+.course-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  list-style: none;
+  padding: 20px 0;
+  font-weight: 400;
+}
+.course-list summary::-webkit-details-marker {
+  display: none;
+}
+.course-list summary::after {
+  content: "";
+  flex: none;
+  width: 34px;
+  height: 34px;
+  color: var(--link);
+  border-radius: 50%;
+  background:
+    linear-gradient(currentColor 0 0) center / 14px 2px no-repeat,
+    linear-gradient(currentColor 0 0) center / 2px 14px no-repeat,
+    var(--soft);
+}
+.course-list details[open] summary::after {
+  background-size: 14px 2px, 0 0;
+}
+.course-list summary:hover strong,
+.course-list details[open] strong {
+  color: var(--link);
+}
+.course-list .status-label {
+  font-weight: 700;
+  font-size: 0.8rem;
 }
 .course-list strong {
   font-size: 1.02rem;
   display: block;
   line-height: 1.5;
 }
-.course-list span {
+.course-context {
+  display: block;
+  margin-top: 4px;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.course-list details p {
+  margin: 0 0 24px;
+  padding-left: 16px;
+  border-left: 3px solid var(--gold);
+}
+#student-feedback .gallery {
+  grid-template-columns: 1fr;
+}
+#student-feedback .prose blockquote:first-child {
+  margin-top: 0;
+}
+#student-feedback blockquote p:last-child {
+  margin-bottom: 0;
 }
 .about-photo {
   width: 100%;
