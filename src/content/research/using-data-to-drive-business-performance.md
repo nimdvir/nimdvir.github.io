@@ -11,7 +11,7 @@ imageAlt: 'Cover of Using Data to Drive Business Performance, second edition, by
 cardImage: 'https://res.cloudinary.com/dkndq6lyz/video/upload/so_0,w_800,h_450,c_pad,b_rgb:ece9de,q_auto,f_jpg/v1797019879/database-book-v2/General/edition-2-cover-preview_j2qnow.jpg'
 heroVideo: 'https://res.cloudinary.com/dkndq6lyz/video/upload/q_auto,w_720/v1797019879/database-book-v2/General/edition-2-cover-preview_j2qnow.mp4'
 featured: true
-sortOrder: 7
+sortOrder: 8
 researchAreas: ['Information systems education', 'Curriculum design', 'Database pedagogy']
 methods: ['Secondary data analysis', 'Syllabus content analysis', 'Textbook audit', 'Job-posting analysis', 'Classroom testing']
 ---
@@ -144,7 +144,7 @@ Every semester I hear some version of the same sentence from students: "I unders
 | Leading textbooks open with database foundations | Opens with business performance and data literacy before database theory |
 | Students learn the terms but not how they connect | One arc from data to decisions, and a working database used before students design their own |
 
-The second edition also includes JeffreyDB, a companion database tool in the browser where students design tables, connect relationships and build queries visually while seeing the PostgreSQL behind each action.
+The second edition also includes [JeffreyDB](/research/jeffreydb/), a companion database tool in the browser where students design tables, connect relationships and build queries visually while seeing the PostgreSQL behind each action.
 
 ## Limitations
 

@@ -27,7 +27,7 @@ The second edition has a Start Here unit and 16 chapters, mapped to a 15-week se
 
 ## Meet Jeffrey
 
-The book also has a mascot: Jeffrey, a chameleon. He has his own companion database, JeffreyDB, where students design tables, connect them and build queries in the browser while the PostgreSQL behind each click shows up on screen. Not bad for a lizard.
+The book also has a mascot: Jeffrey, a chameleon. He has his own companion database, [JeffreyDB](/blog/building-jeffreydb/), where students design tables, connect them and build queries in the browser while the PostgreSQL behind each click shows up on screen. Not bad for a lizard.
 
 <figure class="inline-figure inline-figure-art">
 <img src="https://res.cloudinary.com/dkndq6lyz/image/upload/v1797042277/database-book-v2/General/nim-jeffrey-book-reading.svg" alt="Animated illustration of Nim Dvir reading the second edition while Jeffrey the chameleon, perched on his shoulder, turns the pages with his tongue" width="500" height="551" loading="lazy" decoding="async" />

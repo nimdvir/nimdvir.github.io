@@ -59,5 +59,6 @@ export const verifiedResearch = [
   "words-on-trial",
   "transparency-in-online-marketing",
   "ai-pedagogy",
+  "jeffreydb",
   "using-data-to-drive-business-performance",
 ];

@@ -71,9 +71,13 @@ My research examines language, information engagement, decision-making, user exp
 **Language, Participation, and Engagement in Mental Health Treatment Courts** (2024–present).
 Interdisciplinary collaboration with Nevada's Eighth Judicial District Court examining how legal language framing influences participant comprehension, compliance, and engagement in mental health diversion courts. Combines behavioral design, NLP, and applied predictive modeling. Supported by a FRAP-B award (Spring 2026).
 
+**JeffreyDB: Visual Database Practice and Independent SQL Writing** (2026–present).
+Planned randomized study of whether showing executable SQL during visual query practice changes students' later ability to write SQL on an unfamiliar schema, using JeffreyDB, a browser-based relational database I developed. Protocol stage; no participant data collected. [Project page](/research/jeffreydb/).
+
 ### Books
 
-1. **Dvir, N.** (Under review). *Using Data to Drive Business Performance.* Cengage Learning. Companion interactive courseware: [https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)
+1. **Dvir, N.** (2026). *Using Data to Drive Business Performance: Databases and Management Information Systems* (2nd ed.). DIMA Publishing. Interactive edition: [https://data-v2.dimapub.com](https://data-v2.dimapub.com/). [Research behind the edition](/research/using-data-to-drive-business-performance/).
+2. **Dvir, N.** (Under review). *Using Data to Drive Business Performance.* Cengage Learning. Companion interactive courseware: [https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)
 
 ### Working papers and manuscripts
 
@@ -151,6 +155,8 @@ BITM 330: twelve semesters through Fall 2026, with 150 or more students per sect
 
 * Author of *Using Data to Drive Business Performance*, a textbook on databases, analytics, business intelligence, and information systems (under review, Cengage Learning).
 * Developer of the companion interactive courseware ([https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)), providing interactive exercises, quizzes, and applied examples in databases, SQL, business intelligence, and information systems; used in BITM 330.
+* Author of the second edition of *Using Data to Drive Business Performance* (2026), an interactive edition with a Start Here unit and 16 chapters, labs, and SQL practice ([https://data-v2.dimapub.com](https://data-v2.dimapub.com/)), planned with syllabus, textbook, employment, market, and classroom research.
+* Developer of JeffreyDB (JDB), the textbook's companion database: a relational database that runs in the browser, pairing visual table, relationship, and query design with the PostgreSQL behind each action ([https://jdb.dimapub.com](https://jdb.dimapub.com/)).
 * Developed assignments using generative AI and evaluation of its outputs in BITM 330 and BITM 522.
 
 ### Online Course Development
