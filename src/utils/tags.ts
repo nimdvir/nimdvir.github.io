@@ -178,6 +178,21 @@ export interface TagArchive extends TagInfo {
   entries: TaggedEntry[];
 }
 
+const coreTopics = new Set([
+  "information-engagement", "computational-linguistics", "ux-research", "decision-making",
+  "content-strategy", "nlp", "ai-literacy", "behavioral-design", "consumer-behavior",
+  "databases", "hci",
+]);
+
+export function indexTopic(tag: TagArchive): boolean {
+  if (coreTopics.has(tag.slug)) return true;
+  // The 2010 poster post, like the translated pieces, belongs to the journalism archive.
+  const archiveOnly = tag.entries.every((entry) =>
+    entry.collection === "Articles" || entry.url === "/blog/sex-and-the-city-2-poster/",
+  );
+  return tag.entries.length >= 3 && !archiveOnly;
+}
+
 // Tags that have at least one public entry, with their entries.
 export async function tagArchives(): Promise<TagArchive[]> {
   const tagged = await collectTagged();

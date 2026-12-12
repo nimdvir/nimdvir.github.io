@@ -1,4 +1,4 @@
-name: Verify private Workers preview
+name: Verify Workers preview
 on:
   push:
     branches: [migrate-to-cloudflare-workers]

@@ -3,14 +3,18 @@ import ThemePicker from "./ThemePicker.astro";
 const links = [
   { href: "/", label: "Home" },
   { href: "/research/", label: "Research" },
+  { href: "/work-with-me/", label: "Work with me" },
+  { href: "/media/", label: "Media" },
+  { href: "/speaking/", label: "Speaking" },
   { href: "/teaching/", label: "Teaching" },
-  { href: "/research/#projects", label: "Projects", also: "/projects/" },
-  { href: "/cv/", label: "CV" },
-  { href: "/media/", label: "Media", also: "/articles/" },
-  { href: "/blog/", label: "Blog" },
+  { href: "/cv/", label: "CV", drawer: true },
+  { href: "/blog/", label: "Blog", drawer: true },
+  { href: "/research/#projects", label: "Projects", also: "/projects/", drawer: true },
+  { href: "/journalism/", label: "Journalism", also: "/articles/", drawer: true },
+  { href: "/rss.xml", label: "RSS", drawer: true },
 ];
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
-// Article pages live under /articles/ but belong to the Media section.
+// Archived articles keep their original URLs.
 const inSection = (link: (typeof links)[number]) =>
   link.href === "/"
     ? path === "/"
@@ -44,6 +48,7 @@ const inSection = (link: (typeof links)[number]) =>
       {links.map((link) => (
         <a
           href={link.href}
+          class:list={[{ "drawer-only": link.drawer }]}
           aria-current={inSection(link) ? "page" : undefined}
         >
           {link.href === "/" && (
@@ -92,3 +97,12 @@ const inSection = (link: (typeof links)[number]) =>
     window.addEventListener("resize", setHeaderHeight);
   }
 </script>
+
+<style>
+  @media (min-width: 1101px) {
+    .primary-nav a.drawer-only { display: none; }
+  }
+  @media (max-width: 1100px) {
+    .primary-nav.is-open { max-height: 75svh; overflow-y: auto; }
+  }
+</style>

@@ -52,9 +52,9 @@ export const socialLinks = [
     icon: "fa-solid fa-book",
   },
   {
-    label: "nimdvir.com",
-    href: "https://nimdvir.com",
-    icon: "fa-solid fa-globe",
+    label: "YouTube",
+    href: "https://www.youtube.com/c/NimrodDvir",
+    icon: "fa-brands fa-youtube",
   },
 ];
 export const verifiedResearch = [

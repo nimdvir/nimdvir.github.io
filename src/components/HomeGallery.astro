@@ -1,13 +1,11 @@
 ---
+import CloudinaryImage from "./CloudinaryImage.astro";
 // The home gallery. Slides live in src/data/home-gallery.ts.
 import { homeGallery } from "../data/home-gallery";
+import { cloudinaryBase } from "../utils/cloudinary";
 
-const BASE = "https://res.cloudinary.com/dkndq6lyz/image/upload/";
 const url = (s: (typeof homeGallery)[number], tx: string) =>
-  BASE + (s.crop ? s.crop + "/" : "") + tx + "/" + s.image;
-const widths = [640, 960, 1400, 1900];
-const srcset = (s: (typeof homeGallery)[number]) =>
-  widths.map((w) => url(s, "f_auto,q_auto,w_" + w + ",c_limit") + " " + w + "w").join(", ");
+  cloudinaryBase + (s.crop ? s.crop + "/" : "") + tx + "/" + s.image;
 const n = homeGallery.length;
 ---
 
@@ -27,17 +25,19 @@ const n = homeGallery.length;
             class="hg-backdrop"
             src={url(s, "w_480,c_limit/e_blur:900,f_auto,q_auto:low")}
             alt=""
-            loading={i === 0 ? "eager" : "lazy"}
+            width="480"
+            height="270"
+            loading="lazy"
             decoding="async"
           />
-          <img
+          <CloudinaryImage
             class="hg-photo"
             src={url(s, "f_auto,q_auto,w_1400,c_limit")}
-            srcset={srcset(s)}
+            widths={[400, 800, 1200, 1900]}
+            width="1400"
+            height="788"
             sizes="(max-width: 1220px) 100vw, 1180px"
             alt={s.alt}
-            loading={i === 0 ? "eager" : "lazy"}
-            decoding="async"
           />
           <figcaption class="hg-caption">
             <span class="hg-kicker">{s.kicker}</span>

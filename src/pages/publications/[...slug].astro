@@ -1,5 +1,6 @@
 ---
 import { existsSync } from "node:fs";
+import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
@@ -13,6 +14,29 @@ const { entry } = Astro.props;
 const paper = entry.data;
 const pagePath = `/publications/${entry.slug}/`;
 const pageUrl = new URL(pagePath, Astro.site).href;
+const article = scholarlyArticle(entry, Astro.site!);
+const dataset = paper.dataset;
+const records = dataset ? [
+  article,
+  {
+    "@type": "Dataset",
+    "@id": `https://doi.org/${dataset.doi}`,
+    url: `https://doi.org/${dataset.doi}`,
+    name: dataset.title,
+    description: dataset.description,
+    identifier: { "@type": "PropertyValue", propertyID: "DOI", value: dataset.doi },
+    datePublished: dataset.year,
+    creator: { "@id": new URL("#person", Astro.site).href },
+    includedInDataCatalog: {
+      "@type": "DataCatalog",
+      name: "Harvard Dataverse",
+      url: "https://dataverse.harvard.edu/",
+    },
+    license: "https://creativecommons.org/publicdomain/zero/1.0/",
+    isAccessibleForFree: true,
+    about: { "@id": article["@id"] },
+  },
+] : [article];
 if (
   paper.pdf &&
   (!paper.pdf.startsWith(pagePath) ||
@@ -47,11 +71,12 @@ const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. $
 
 <Layout
   title={paper.title}
-  description={paper.summary}
+  fullTitle={paper.searchTitle}
+  description={paper.searchDescription ?? paper.summary}
   type="article"
   image={paper.image}
   imageAlt={paper.imageAlt}
-  structuredData={[scholarlyArticle(entry, Astro.site!)]}
+  structuredData={records}
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Research", path: "/research/" },
@@ -81,9 +106,15 @@ const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. $
       </TitleCard>
       <TagChips tags={paper.tags} />
     </header>
+    {paper.highlight && (
+      <section class="highlight-panel" aria-labelledby="paper-highlight">
+        <h2 id="paper-highlight">Key finding</h2>
+        <p>{paper.highlight}</p>
+      </section>
+    )}
     {paper.image && (
       <figure class="paper-figure">
-        <img src={paper.image} alt={paper.imageAlt ?? paper.title} width="640" height="360" />
+        <CloudinaryImage src={paper.image} alt={paper.imageAlt ?? paper.title} width="640" height="360" sizes="(max-width: 650px) 100vw, 400px" priority />
         <figcaption>{paper.imageCaption}</figcaption>
       </figure>
     )}
@@ -111,6 +142,16 @@ const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. $
         </a>
       )}
     </div>
+    {dataset && (
+      <section class="prose" aria-labelledby="replication-data">
+        <h2 id="replication-data">Replication data</h2>
+        <p>{dataset.description}</p>
+        <p>
+          Nimrod Dvir ({dataset.year}). <a href={`https://doi.org/${dataset.doi}`}>{dataset.title}</a>.
+          Harvard Dataverse · DOI {dataset.doi} · CC0.
+        </p>
+      </section>
+    )}
     <section class="prose" aria-labelledby="citation-title">
       <h2 id="citation-title">Citation</h2>
       {paper.manuscriptStatus && <p class="small">{paper.manuscriptStatus}</p>}

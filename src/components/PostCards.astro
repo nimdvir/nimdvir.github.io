@@ -1,4 +1,5 @@
 ---
+import CloudinaryImage from "./CloudinaryImage.astro";
 // Blog posts as photo cards (the Blog page and "More to read" on each post).
 import type { CollectionEntry } from "astro:content";
 import { formatDate, readingMinutes } from "../utils/editorial";
@@ -26,7 +27,15 @@ const sized = (src: string) =>
       <li class="post-card">
         <a class="post-card-visual" href={`/blog/${post.slug}/`} tabindex="-1" aria-hidden="true">
           {img ? (
-            <img src={img} alt={post.data.imageAlt ?? post.data.title} width="720" height="450" loading="lazy" decoding="async" />
+            <CloudinaryImage
+              src={img}
+              alt={post.data.imageAlt ?? post.data.title}
+              width="720"
+              height="450"
+              sizes={columns === 3
+                ? "(max-width: 900px) 100vw, (max-width: 1220px) 33vw, 380px"
+                : "(max-width: 700px) 100vw, (max-width: 1220px) 50vw, 580px"}
+            />
           ) : (
             <span class="post-card-mark">{post.data.title.slice(0, 1)}</span>
           )}

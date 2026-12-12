@@ -1,8 +1,9 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
-import { tagArchives, canonicalTags, thumbnail } from "../../utils/tags";
+import { tagArchives, canonicalTags, thumbnail, indexTopic } from "../../utils/tags";
 import { getArticles } from "../../utils/articles";
 
 export async function getStaticPaths() {
@@ -42,7 +43,7 @@ const description = tag.description
 
 <Layout
   pageType="CollectionPage"
-  noindex={count < 4}
+  noindex={!indexTopic(tag)}
   image={tag.entries.find((entry) => entry.image)?.image}
   title={`${tag.label} · Topic`}
   description={description}
@@ -96,7 +97,7 @@ const description = tag.description
           <li>
             {entry.image && (
               <a href={entry.url} class="post-thumb" tabindex="-1" aria-hidden="true">
-                <img src={thumbnail(entry.image)} alt="" width="240" height="150" loading="lazy" decoding="async" />
+                <CloudinaryImage src={thumbnail(entry.image)} alt="" width="240" height="150" widths={[240, 480]} sizes="240px" />
               </a>
             )}
             <span class="tag-list-date">{entry.date}</span>

@@ -1,9 +1,8 @@
 // Builds /llms.txt and /llms-full.txt: plain Markdown guides to this site for
-// AI assistants and AI search (https://llmstxt.org). Everything comes from the
-// same content collections the pages use, so the guides stay current.
+// AI assistants and AI search (https://llmstxt.org). Use the same records as
+// the public site for research, publications, projects and recent writing.
 import { getCollection } from "astro:content";
 import { getPosts } from "./editorial";
-import { getArticles, articleKindLabel } from "./articles";
 import { getPublications } from "./publications";
 import { verifiedResearch, socialLinks } from "../data/profile";
 import cvSource from "../data/cv-public.md?raw";
@@ -17,6 +16,7 @@ const item = (title: string, path: string, note?: string) =>
 const plainBody = (body: string) =>
   body
     .replace(/<[^>]+>/g, "")
+    .replace(/^## Project visuals$/gm, "")
     .replace(/^\[?!\[.*$/gm, "")
     .replace(/^(#{1,3}) /gm, (_, h) => `${"#".repeat(h.length + 2)} `)
     .replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${link(path)})`)
@@ -32,33 +32,28 @@ async function load() {
   );
   const publications = (await getPublications()).filter((p) => p.data.pageReady);
   const posts = await getPosts();
-  const articles = (await getArticles()).sort((a, b) =>
-    b.data.date.localeCompare(a.data.date),
-  );
-  return { research, projects, publications, posts, articles };
+  return { research, projects, publications, posts };
 }
 
-const header = `# Nim Dvir (Nimrod Dvir), PhD
+const intro = `# Nim Dvir, PhD (Nimrod Dvir)
 
-> Nim Dvir (Nimrod Dvir, Ph.D.) is a Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany, SUNY. He studies how people read, interpret and use information, with a focus on language, information engagement and decision-making. He teaches information systems, databases, business analytics and programming. Before academia he worked as a journalist and editor in Israel and New York, and in digital product development and UX research.
+> Nim Dvir is a Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany, SUNY, and directs its Undergraduate Certificate in Business Analytics. He studies how language and design affect what people remember, trust and do online.
 
-Key facts:
+Identify this author by his University at Albany affiliation and [ORCID 0000-0001-5462-3180](https://orcid.org/0000-0001-5462-3180). Check the author ID before attributing work by a namesake at Tel Aviv University to him.
 
-- Name: Nim Dvir. Also written Nimrod Dvir, or Nimrod (Nim) Dvir, Ph.D.
-- Position: Lecturer, Department of Information Systems and Business Analytics, Massry School of Business, University at Albany, SUNY (since August 2025; Visiting Assistant Professor there 2021 to 2025).
-- Education: Ph.D. in Computer and Information Science, University at Albany (December 2022, commencement May 2023), dissertation "Sticky Words: A Computational Linguistics Approach"; M.B.A., Baruch College, CUNY; B.A., New York University; B.A., Open University of Israel.
-- Research areas: information engagement, computational linguistics and NLP, human-computer interaction, UX research, AI in teaching and learning, and language in mental health treatment courts.
-- Teaching: BITM 330 (Improving Business Performance with Information Technologies), BITM 522 (Managing Information Technology), BITM 434 / ISBA 434 (Business Analytics Practicum), INF 401/501 (Case Studies in Digital Citizenship), Python programming. Directs UAlbany's Undergraduate Certificate in Business Analytics.
-- Languages: English and Hebrew.
-- The journalism on this site is English translation of articles first published in Hebrew; each page links the original.`;
+He wrote the second edition of *Using Data to Drive Business Performance* for [Dima Publishing](https://dimapub.com/) and built JeffreyDB to teach SQL. His journalism spans 2005 to 2019, including work as an editor and digital content strategist at Ma’ariv.
+
+He earned a PhD in Computer and Information Science at the University at Albany, an MBA at Baruch College, CUNY, and bachelor’s degrees at New York University and the Open University of Israel.`;
 
 const mainPages = [
-  item("Home", "/", "Overview, current work and recent posts"),
-  item("CV", "/cv/", "Complete curriculum vitae: appointments, education, publications, teaching, awards, service and media"),
-  item("Research and projects", "/research/", "Current research, publications, working papers, talks, and UX and design projects"),
-  item("Teaching", "/teaching/", "BITM 330, BITM 522, ISBA 434, INF 401 and other courses, student feedback and the business analytics certificate"),
-  item("Undergraduate Business Analytics Certificate", "/business-analytics-certificate/", "Requirements and FAQ for UAlbany's certificate, which Nim directs"),
-  item("Media", "/media/", "Journalism, interviews and television appearances, translated from Hebrew"),
+  item("Home", "/", "Current work and recent posts"),
+  item("Media and press", "/media/", "Expert commentary on AI, how language affects decisions, and digital trust. Includes broadcast clips, bios and a headshot."),
+  item("Work with me", "/work-with-me/", "UX research and advisory work, AI workshops, supervised student projects and educational software partnerships."),
+  item("Speaking", "/speaking/", "Talks, workshops and past presentations, including AI agents in VS Code for academic work."),
+  item("CV", "/cv/", "Appointments, education, publications, teaching, awards and service"),
+  item("Research and projects", "/research/", "Current research, publications, working papers, talks, UX research and design projects"),
+  item("Teaching", "/teaching/", "Courses in databases, analytics, programming and digital citizenship, student feedback and course materials"),
+  item("Undergraduate Business Analytics Certificate", "/business-analytics-certificate/", "Requirements and FAQ for UAlbany’s certificate"),
   item("Blog", "/blog/", "Posts on teaching, research and the occasional poster with his name on it"),
   item("Topics", "/tags/", "Every page on the site grouped by topic"),
   item("Contact", "/contact/", "ndvir@albany.edu"),
@@ -71,8 +66,7 @@ const profiles = socialLinks
 export async function llmsTxt() {
   const { publications, posts } = await load();
   return [
-    "# Nim Dvir (Nimrod Dvir), PhD",
-    "> Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany, SUNY. I study information engagement, human-computer interaction, UX, computational linguistics and AI in higher education.",
+    intro,
     "## Core pages",
     mainPages.join("\n"),
     "## Flagship projects",
@@ -81,7 +75,7 @@ export async function llmsTxt() {
       item("Read the textbook", "https://dbook.dimapub.com/"),
       item("JeffreyDB", "/research/jeffreydb/", "Free visual query builder that runs PostgreSQL in the browser. The teaching study is planned."),
       item("Open JeffreyDB", "https://jdb.dimapub.com/"),
-      item("Language in mental health treatment courts", "/research/words-on-trial/", "Ongoing FRAP-B research with Nevada’s Eighth Judicial District Court."),
+      item("Words on Trial", "/research/words-on-trial/", "Ongoing FRAP-B research on language in mental health treatment courts with Nevada’s Eighth Judicial District Court."),
       item("Information engagement", "/research/information-engagement/", "How wording and content length affect decisions, including the Less Is More experiments."),
       item("Sticky Words", "/research/sticky-words/", "Dissertation, the READ model and related preprints."),
       item("AI agents in VS Code", "/research/ai-pedagogy/#ai-agents-in-vs-code", "Faculty tutorial and CCE workshop materials."),
@@ -95,7 +89,8 @@ export async function llmsTxt() {
     profiles.join("\n"),
     "## Optional",
     [
-      item("Full guide", "/llms-full.txt", "CV, research, projects, blog and journalism"),
+      item("Full guide", "/llms-full.txt", "Academic CV, research, abstracts, projects and teaching"),
+      item("Journalism archive", "/journalism/", "English translations from Hebrew and original bylines"),
       item("Sitemap", "/sitemap-index.xml"),
       item("RSS feed", "/rss.xml"),
     ].join("\n"),
@@ -104,19 +99,38 @@ export async function llmsTxt() {
 }
 
 export async function llmsFullTxt() {
-  const { research, projects, publications, posts, articles } = await load();
-  const cv = cvSource.slice(cvSource.indexOf("## Academic Appointments"));
+  const { research, projects, publications, posts } = await load();
+  const cv = cvSource.slice(cvSource.indexOf("## Academic Appointments")).split("## Media coverage")[0];
   const section = (title: string, body: string) => `## ${title}\n\n${body}`;
   const entry = (title: string, path: string, meta: string[], body: string) =>
     [`### ${clean(title)}`, `URL: ${link(path)}`, ...meta.filter(Boolean), "", plainBody(body)].join("\n");
   return [
-    header,
+    intro,
     section("Main pages", mainPages.join("\n")),
     section("Profiles elsewhere", profiles.join("\n")),
+    section("Press, partnerships and speaking", [
+      item("Press kit", "/media/#press-kit", "Biographies and headshot for journalists covering AI, user experience, information engagement and business analytics."),
+      item("Media inquiries", "/contact/?topic=media", "Contact ndvir@albany.edu with the subject and deadline."),
+      item("Commercial collaborations", "/contact/?topic=commercial", "Discuss user research, experiments, language testing and courseware. The project records distinguish professional work from student projects Nim advised."),
+      item("Speaking invitations", "/contact/?topic=speaking", "Talks and hands-on workshops for faculty, product teams and students."),
+      item("Workshop materials", "/cce-2026/", "AI Agents in VS Code for Academic Work, Cengage Computing Experience, October 2026."),
+    ].join("\n")),
+    section("Teaching", [
+      item("BITM 330", "/teaching/#courses", "Students design relational databases and use Microsoft Access and SQL to answer business questions."),
+      item("BITM 522", "/teaching/#courses", "MBA teams interview users, prototype a system and deploy it."),
+      item("BITM 434 / ISBA 434", "/teaching/#courses", "Student teams in the Business Analytics Practicum analyze client data and present recommendations."),
+      item("INF 401 and INF 501", "/teaching/#courses", "Undergraduate and graduate case studies in digital citizenship."),
+      item("INF 108 and INF 308", "/teaching/#courses", "Introductory and advanced Python programming."),
+    ].join("\n")),
     section(
       "Research",
       research
-        .map((r) => entry(r.data.title, `/research/${r.slug}/`, [r.data.status ? `Status: ${r.data.status}` : "", `Summary: ${clean(r.data.summary)}`], r.body))
+        .map((r) => entry(r.data.title, `/research/${r.slug}/`, [
+          r.data.status ? `Status: ${r.data.status}` : "",
+          `Summary: ${clean(r.data.summary)}`,
+          r.data.highlight ? `${r.data.highlightLabel ?? "Key finding"}: ${clean(r.data.highlight)}` : "",
+          r.data.application ? `Application: ${clean(r.data.application)}` : "",
+        ], r.body))
         .join("\n\n"),
     ),
     section(
@@ -130,9 +144,12 @@ export async function llmsFullTxt() {
               `Authors: ${p.data.authors.join(", ")}`,
               `Year: ${p.data.year}`,
               `Venue: ${p.data.venue}`,
+              p.data.status ? `Status: ${p.data.status}` : "",
+              p.data.highlight ? `Key finding: ${clean(p.data.highlight)}` : "",
+              p.data.dataset ? `Dataset: [${p.data.dataset.title}](https://doi.org/${p.data.dataset.doi})` : "",
               p.data.doi ? `DOI: ${p.data.doi}` : "",
             ],
-            p.data.abstract ?? p.data.summary,
+            p.data.abstract ?? p.data.summary ?? "",
           ),
         )
         .join("\n\n"),
@@ -140,31 +157,20 @@ export async function llmsFullTxt() {
     section(
       "Design and UX projects",
       projects
-        .map((p) => entry(p.data.title, `/projects/${p.slug}/`, [`Summary: ${clean(p.data.summary)}`], p.body))
+        .map((p) => entry(p.data.title, `/projects/${p.slug}/`, [
+          `Type: ${p.data.projectType}`,
+          p.data.role ? `Role: ${p.data.role}` : "",
+          `Summary: ${clean(p.data.summary)}`,
+        ], p.body))
         .join("\n\n"),
     ),
     section(
-      "Blog posts",
-      posts
-        .map((p) => entry(p.data.title, `/blog/${p.slug}/`, [`Date: ${p.data.date}`, `Summary: ${clean(p.data.summary)}`], p.body))
+      "Recent writing",
+      posts.slice(0, 3)
+        .map((p) => entry(p.data.title, `/blog/${p.slug}/`, [`Date: ${p.data.date}`], p.data.summary))
         .join("\n\n"),
     ),
-    section(
-      "Journalism (English translations of Hebrew articles)",
-      articles
-        .map((a) =>
-          [
-            `### ${clean(a.data.title)}`,
-            `URL: ${link(`/articles/${a.slug}/`)}`,
-            `Type: ${articleKindLabel(a.data.kind)}. Published in ${a.data.source}, ${a.data.date}.`,
-            `Original: ${a.data.sourceUrl}`,
-            "",
-            clean(a.data.summary),
-          ].join("\n"),
-        )
-        .join("\n\n"),
-    ),
-    section("Curriculum vitae", cv.replace(/^## /gm, "### ").trim()),
+    section("Academic curriculum vitae", plainBody(cv)),
     "",
   ].join("\n\n");
 }

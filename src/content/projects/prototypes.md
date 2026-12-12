@@ -8,6 +8,9 @@ role: "Student project advising"
 tags: ["Product Design"]
 sortOrder: 12
 featured: false
+projectType: "Faculty-advised project"
+searchTitle: "E-Commerce Prototypes | Student Product Design in Figma"
+searchDescription: "Two student projects from INF 495 explore e-commerce interface design. View the Figma prototypes and screenshots from the course advised by Nim Dvir."
 ---
 
 ## Course and my role

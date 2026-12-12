@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 import RelatedArticles from "../../components/RelatedArticles.astro";
@@ -28,18 +29,15 @@ const d = article.data;
 const url = new URL(`/articles/${article.slug}/`, Astro.site).href;
 const personId = new URL("#person", Astro.site).href;
 const byline = articleByline(article);
-const authorSchema = d.thirdPartyCoverage
-  ? (d.authors.length ? d.authors : [d.author]).map((name) => ({
-      "@type": "Person",
-      name,
-    }))
-  : d.coauthored
-    ? d.authors.map((name) =>
-        name === "Nimrod Dvir"
-          ? { "@type": "Person", "@id": personId, name: "Nim Dvir", url: Astro.site!.href }
-          : { "@type": "Person", name },
-      )
-    : [{ "@type": "Person", "@id": personId, name: "Nim Dvir", url: Astro.site!.href }];
+const credits = d.authors.length ? d.authors : [d.author];
+const contributor = / \(contributor\)$/i;
+const authorSchema = credits.filter((name) => !contributor.test(name)).map((name) =>
+  !d.thirdPartyCoverage && ["Nimrod Dvir", "Nim Dvir"].includes(name)
+    ? { "@type": "Person", "@id": personId, name: "Nim Dvir", url: Astro.site!.href }
+    : { "@type": / staff$/i.test(name) ? "Organization" : "Person", name },
+);
+const contributors = credits.filter((name) => contributor.test(name))
+  .map((name) => ({ "@type": "Person", name: name.replace(contributor, "") }));
 const articleSchema = {
   "@type": "Article",
   "@id": `${url}#article`,
@@ -47,15 +45,17 @@ const articleSchema = {
   alternativeHeadline: d.subtitle,
   description: d.summary,
   url,
-  mainEntityOfPage: url,
+  mainEntityOfPage: { "@id": `${url}#webpage` },
   inLanguage: "en",
   datePublished: d.date,
   author: authorSchema,
+  contributor: contributors.length ? contributors : undefined,
   isBasedOn: d.sourceUrl,
   translationOfWork: {
     "@type": "Article",
     headline: d.originalTitle,
     inLanguage: d.originalLanguage,
+    author: authorSchema,
     url: d.sourceUrl,
     publisher: { "@type": "Organization", name: d.source },
     datePublished: d.date,
@@ -69,6 +69,10 @@ const minutes = readingMinutes(article.body);
 // Interviews put the person's name in large type under the picture.
 const celebrate = isPersonPiece(article) && !d.thirdPartyCoverage;
 const personName = d.interviewee || d.subjects[0] || "";
+// Retain the published headline on the page and identify the interview in search.
+const searchTitle = d.interviewee && !d.title.includes(d.interviewee)
+  ? `${d.interviewee} interview (${d.date.slice(0, 4)}) | ${d.title}`
+  : d.title;
 
 // Side navigation: what to read next (the stops come from ReadingNav).
 const all = await getArticles();
@@ -78,7 +82,7 @@ const upNext =
 ---
 
 <Layout
-  title={d.title}
+  title={searchTitle}
   description={d.summary}
   type="article"
   image={d.image}
@@ -87,13 +91,13 @@ const upNext =
   structuredData={[articleSchema]}
   breadcrumbs={[
     { name: "Home", path: "/" },
-    { name: "Media", path: "/media/" },
+    { name: "Journalism", path: "/journalism/" },
     { name: d.title, path: `/articles/${article.slug}/` },
   ]}
 >
   <article class={`editorial-article journalism-article${celebrate ? " person-article" : ""}`}>
     <div class="article-topbar">
-      <a class="back-link" href="/media/">← Media</a>
+      <a class="back-link" href="/journalism/">← Journalism archive</a>
       {d.hebrewSource && (
         <a class="hebrew-link" href={d.hebrewSource} target="_blank" rel="noopener noreferrer">
           Archived Hebrew ↗
@@ -103,8 +107,9 @@ const upNext =
 
     {d.image ? (
       <figure class="editorial-cover article-cover article-hero">
-        <div class="cover-frame" style={`--cover: url("${d.image}")`}>
-          <img src={d.image} alt={d.imageAlt ?? d.title} loading="eager" />
+        <div class="cover-frame" style={`--cover: url("${d.thumb ?? d.image}")`}>
+          <CloudinaryImage src={d.image} alt={d.imageAlt ?? d.title} width={1200} height={675}
+            sizes="(max-width: 1220px) 100vw, 1180px" priority />
         </div>
         <figcaption>
           {d.imageCaption && <span>{d.imageCaption}</span>}
@@ -168,6 +173,11 @@ const upNext =
 
       <footer class="article-source">
         <div class="source-box">
+          <p class="small">
+            From the <a href="/journalism/">2005–2019 journalism archive</a>.
+            For current work, see <a href="/media/">expert commentary</a>,
+            the <a href="/media/#press-kit">press kit</a> and <a href="/research/">research</a>.
+          </p>
           <h2>Original publication</h2>
           <p>
             <span lang="he" dir="rtl" class="original-title">{d.originalTitle}</span>

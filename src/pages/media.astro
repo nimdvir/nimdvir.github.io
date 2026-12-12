@@ -1,218 +1,292 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
-import InterviewWall from "../components/InterviewWall.astro";
-import TopicTicker from "../components/TopicTicker.astro";
-import SectionMenu from "../components/SectionMenu.astro";
-import { getArticles, articleGroup } from "../utils/articles";
-import { topicsIn } from "../utils/tags";
+import CloudinaryImage from "../components/CloudinaryImage.astro";
+import { homeGallery } from "../data/home-gallery";
+import { cloudinaryBase } from "../utils/cloudinary";
 
-type Article = Awaited<ReturnType<typeof getArticles>>[number];
-const articles = await getArticles();
-const inGroup = (g: string) => articles.filter((a) => articleGroup(a) === g);
-
-// The six interviews from the live site lead the wall, then the other
-// interviews with a photo, then the rest (each newest first).
-const featured = [
-  "lady-gaga",
-  "jamie-foxx",
-  "julia-louis-dreyfus",
-  "jim-carrey",
-  "rupaul",
-  "michael-fassbender",
-];
-const wallRank = (a: Article) => {
-  const f = featured.indexOf(a.slug);
-  return f >= 0 ? f : a.data.image ? featured.length : featured.length + 1;
-};
-const withPhotosFirst = (list: Article[]) =>
-  list
-    .map((a, i) => ({ a, i }))
-    .sort((x, y) => wallRank(x.a) - wallRank(y.a) || x.i - y.i)
-    .map(({ a }) => a);
-const newestFirst = (a: Article, b: Article) => b.data.date.localeCompare(a.data.date);
-
-const international = withPhotosFirst(inGroup("international-interview"));
-const israeli = withPhotosFirst(inGroup("israeli-interview"));
-const isSetVisit = (a: Article) => a.data.tags.some((t) => t.toLowerCase() === "set visit");
-const features = inGroup("feature");
-
-const sections = [
+const topics = [
   {
-    id: "set-visits",
-    label: "Set visits",
-    lede: "Behind the scenes on television and film shoots.",
-    items: features.filter(isSetVisit),
+    title: "Word choice and AI",
+    questions: "If an AI rewrites a button label, will people act on it? How would you test whether two synonyms work equally well?",
+    link: "Sticky Words", href: "/research/sticky-words/",
   },
   {
-    id: "features-reviews",
-    label: "Features and reviews",
-    lede: "Profiles and reporting from New York, and film, television and books, judged in print.",
-    items: [...features.filter((a) => !isSetVisit(a)), ...inGroup("review")].sort(newestFirst),
+    title: "AI agents at work",
+    questions: "What can someone with no coding experience build with an agent? Who checks what it changed?",
+    link: "The VS Code workshop", href: "/research/ai-pedagogy/#ai-agents-in-vs-code",
   },
   {
-    id: "columns",
-    label: "Columns",
-    lede: "First-person columns and opinion, mostly from New York.",
-    items: inGroup("column"),
+    title: "AI in the classroom",
+    questions: "If a student can generate a database query in seconds, what should an exam measure? How can you tell if the answer makes sense?",
+    link: "JeffreyDB in the classroom", href: "/research/jeffreydb/",
   },
   {
-    id: "in-the-press",
-    label: "In the press",
-    lede: "Pieces by other journalists in which I am the subject. Included for the record, with their original bylines.",
-    items: inGroup("about-me"),
+    title: "Forms, privacy and trust",
+    questions: "When does extra information get in the way? How much will someone read before handing over an email address?",
+    link: "Two landing page experiments", href: "/research/less-is-more/",
   },
-].filter((s) => s.items.length > 0);
-
-const subnav = [
-  { id: "television", label: "Television" },
-  ...(international.length ? [{ id: "international-interviews", label: "International interviews" }] : []),
-  ...(israeli.length ? [{ id: "israeli-interviews", label: "Israeli interviews" }] : []),
-  ...sections.map((s) => ({ id: s.id, label: s.label })),
+  {
+    title: "The language of the courts",
+    questions: "What does a participant in a treatment court need to understand? How can a court check whether its instructions are clear?",
+    link: "Words on Trial, a study in progress", href: "/research/words-on-trial/",
+  },
 ];
 
-const own = articles.filter((a) => !a.data.thirdPartyCoverage);
-const sources = [...new Set(own.map((a) => a.data.source))];
-const years = own.map((a) => Number(a.data.date.slice(0, 4)));
-const first = Math.min(...years);
-const last = Math.max(...years);
+const bios = [
+  `Nim Dvir teaches information systems and business analytics at the University at Albany, SUNY. He studies how word choice affects what people understand and do online. A former journalist and editor, he created JeffreyDB, a database tool that lets students see the SQL behind their queries right in the browser.`,
+  `Nim Dvir, PhD, is a lecturer in Information Systems and Business Analytics at the University at Albany’s Massry School of Business. He studies how the words people encounter online shape their decisions. In one study, he and a colleague tested whether changing the length of a web page affected visitors’ willingness to share an email address. He directs the university’s Undergraduate Certificate in Business Analytics, wrote Using Data to Drive Business Performance and built JeffreyDB, a database tool for students that runs in a browser. Before entering academia, Dvir worked as a journalist and editor in Israel and New York.`,
+  `Nim Dvir, PhD, is a lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany, SUNY. He directs the Undergraduate Certificate in Business Analytics and teaches students how to use databases to answer business questions.
 
-// Topics used by more than one article, most used first.
-const topics = (await topicsIn(["Articles"])).filter((t) => t.count > 1);
+Dvir studies what happens between reading a message and acting on it. In two experiments, he and a colleague showed visitors different versions of a web page. The form stayed the same. Visitors who saw the shorter page were more likely to share an email address. His dissertation, Sticky Words, examined how people respond to words with similar meanings. His current research with Nevada’s Eighth Judicial District Court looks at how participants in mental health treatment courts understand written instructions.
+
+Dvir wrote Using Data to Drive Business Performance, a textbook on databases and management information systems. He built its companion tool, JeffreyDB, to show students the PostgreSQL behind each action they take. As students build a query visually, they can read the corresponding code and check the result. He also teaches faculty to use AI agents to prepare and check coursework.
+
+Before entering academia, Dvir worked in journalism, editing and digital product development in Israel and New York. He interviewed actors and musicians, wrote about film and television and reported from New York for the Israeli press.
+
+Dvir earned his doctorate in Computer and Information Science at the University at Albany, an MBA at Baruch College and bachelor’s degrees at New York University and the Open University of Israel.`,
+];
+
+// These are the clip dates documented in the CV. The original YouTube upload times are unknown.
+const clips = [
+  {
+    id: "0cPdG0gx3fM",
+    name: "On Donald Trump, for Israeli television",
+    description: "On the Israeli TV show Profile, I joined a panel discussing Donald Trump’s public behavior. This four-and-a-half-minute excerpt has English subtitles.",
+    date: "2016-09-26",
+  },
+  {
+    id: "-ZLoYBUchmI",
+    name: "The Dictator press conference",
+    description: "I went to a press conference in New York to ask Sacha Baron Cohen a question. He turned up in character as the Dictator.",
+    date: "2012-05-08",
+    coverage: "/articles/dictator-coverage/",
+  },
+].map((clip) => {
+  const still = homeGallery.find((item) => item.youtubeId === clip.id)!;
+  const crop = still.crop ? still.crop + "/" : "";
+  return {
+    ...clip,
+    thumbnail: cloudinaryBase + crop + "f_auto,q_auto,w_1200,c_limit/" + still.image,
+    url: "https://youtu.be/" + clip.id,
+    embed: "https://www.youtube-nocookie.com/embed/" + clip.id,
+  };
+});
+const videos = clips.map((clip) => ({
+  "@type": "VideoObject",
+  "@id": new URL("/media/#video-" + clip.id, Astro.site).href,
+  name: clip.name,
+  description: clip.description,
+  datePublished: clip.date,
+  thumbnailUrl: clip.thumbnail,
+  embedUrl: clip.embed,
+  url: clip.url,
+  contributor: { "@id": new URL("#person", Astro.site).href },
+}));
+const headshot = "/images/headshot2025.jpg";
 ---
 
 <Layout
-  pageType="CollectionPage"
-  title="Media"
-  description={`Journalism, interviews and television appearances from Nim Dvir's years as a journalist and editor in Israel and New York, ${first} to ${last}, translated from the published Hebrew.`}
-  breadcrumbs={[
-    { name: "Home", path: "/" },
-    { name: "Media", path: "/media/" },
-  ]}
+  title="Media interviews, expert commentary and press kit"
+  description="Contact Nim Dvir at the University at Albany for interviews on AI, language and online decisions. Download a headshot, copy a bio or watch television clips."
+  image={headshot}
+  imageAlt="Nim Dvir in a black shirt against a gray background"
+  structuredData={videos}
+  breadcrumbs={[{ name: "Home", path: "/" }, { name: "Media", path: "/media/" }]}
 >
-  <header class="page-intro archive-intro intro-with-topics" id="journalism">
-    <div class="intro-text">
+  <header class="page-intro press-intro">
+    <div>
       <TitleCard>
-        <p class="eyebrow">Journalism · {first} to {last}</p>
-        <h1>Journalism and interviews</h1>
+        <p class="eyebrow">For journalists and producers</p>
+        <h1>Media and press kit</h1>
       </TitleCard>
       <p class="lede">
-        I worked as a journalist and editor in Israel and New York before
-        moving into academia. This page collects interviews, articles, and
-        television appearances from that period. Everything is translated
-        from the published Hebrew, with the original linked on every page.
+        Would you give a website your email address? In two experiments,
+        visitors were more likely to fill out the form on the shorter page.
+        At the University at Albany, I study how people read and make decisions
+        online. I also spent fourteen years on the other side of the interview.
+      </p>
+      <div class="button-row">
+        <a class="button button-primary" href="/contact/?topic=media">Request an interview</a>
+        <a class="button" href="#press-kit">Bios and headshot</a>
+      </div>
+      <p class="small">
+        On deadline? Send your question, outlet and deadline with time zone to
+        <a href="mailto:ndvir@albany.edu">ndvir@albany.edu</a>.
       </p>
     </div>
-    <TopicTicker topics={topics} />
+    <img src={headshot} width="1280" height="852" alt="Nim Dvir" fetchpriority="high" loading="eager" decoding="sync" />
   </header>
 
-  <SectionMenu items={subnav} label="Media sections" />
-
-  <section class="section archive-section media-tv" id="television" aria-labelledby="television-heading">
+  <section class="section" id="commentary" aria-labelledby="commentary-heading">
     <div class="section-head">
-      <div>
-        <h2 id="television-heading">Television</h2>
-      </div>
+      <h2 id="commentary-heading">Questions I can speak to</h2>
+      <a href="/speaking/">Talks and workshops →</a>
     </div>
-    <div class="grid-2">
-      <article>
-        <div class="video-embed">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/0cPdG0gx3fM"
-            title="Nim Dvir on Donald Trump, Profile, Israeli television, 2016"
-            loading="lazy"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <h3>On Donald Trump, for the Israeli TV show Profile</h3>
-        <p class="small">
-          A guest on the Profile panel, I talked about Donald Trump's public
-          behavior and where it comes from. The clip runs four and a half
-          minutes, edited, with English subtitles.
-        </p>
-        <p class="small">
-          September 26, 2016 ·{" "}
-          <a href="https://youtu.be/0cPdG0gx3fM" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
-        </p>
-      </article>
-      <article>
-        <div class="video-embed">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/-ZLoYBUchmI"
-            title="Nim Dvir at The Dictator press conference with Sacha Baron Cohen, 2012"
-            loading="lazy"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <h3>The Dictator press conference</h3>
-        <p class="small">
-          With Sacha Baron Cohen, in character, in New York.{" "}
-          <a href="/articles/dictator-coverage/">How the Israeli press covered it</a>.
-        </p>
-        <p class="small">
-          May 8, 2012 ·{" "}
-          <a href="https://youtu.be/-ZLoYBUchmI" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
-        </p>
-      </article>
+    <div class="grid-3">
+      {topics.map((topic) => (
+        <article class="plain-card press-topic">
+          <h3>{topic.title}</h3>
+          <p>{topic.questions}</p>
+          <a class="text-link" href={topic.href}>{topic.link} →</a>
+        </article>
+      ))}
+      <aside class="plain-card press-topic press-news">
+        <h3>At the university</h3>
+        <p>For help arranging an interview with a faculty member, contact UAlbany’s media relations team.</p>
+        <a href="tel:+15189568150">518-956-8150</a>
+        <a href="mailto:mediarelations@albany.edu">mediarelations@albany.edu</a>
+        <a class="text-link" href="https://www.albany.edu/news-center/contact-university-albany-news" target="_blank" rel="noopener noreferrer">UAlbany News ↗</a>
+      </aside>
     </div>
   </section>
 
-  {international.length > 0 && (
-    <InterviewWall
-      id="international-interviews"
-      eyebrow="Celebrity interviews"
-      heading="International"
-      lede="Hotel suites, junket tables and transatlantic phone lines. Click a face to read the interview."
-      articles={international}
-      tone="dark"
-    />
-  )}
-
-  {israeli.length > 0 && (
-    <InterviewWall
-      id="israeli-interviews"
-      eyebrow="Celebrity interviews"
-      heading="Israeli"
-      lede="Singers, actors, politicians and television people, in Tel Aviv and in New York."
-      articles={israeli}
-      tone="light"
-    />
-  )}
-
-  {sections.map((s, i) => (
-    <InterviewWall
-      id={s.id}
-      eyebrow="Journalism"
-      heading={s.label}
-      lede={s.lede}
-      articles={s.items}
-      tone="light"
-      variant="stories"
-    />
-  ))}
-
-  <section class="section archive-notes">
+  <section class="section band band-dark" id="television" aria-labelledby="television-heading">
     <div class="section-head">
-      <h2>About this archive</h2>
+      <h2 id="television-heading">On television and behind the microphone</h2>
     </div>
     <div class="grid-2">
-      <div>
-        <h3>Translations</h3>
-        <p class="small">
-          Every article was translated from the verified Hebrew text, keeping
-          each paragraph, question and answer in its original order and in my
-          own voice. Quotes are translations of what was published in Hebrew,
-          not recovered English transcripts. Publications represented: {sources.join(", ")}.
-        </p>
-      </div>
-      <div>
-        <h3>Images and sources</h3>
-        <p class="small">
-          Photos are the ones that ran with the original articles, credited as
-          published, or come from my own archive. Each page links to the
-          original article and to the archived Hebrew text.
-        </p>
-      </div>
+      {clips.map((clip) => (
+        <article id={"video-" + clip.id}>
+          <div class="video-embed">
+            <a class="clip" href={clip.url} target="_blank" rel="noopener noreferrer"
+              data-embed={clip.embed} data-name={clip.name} aria-label={"Play " + clip.name}>
+              <CloudinaryImage src={clip.thumbnail} alt="" width={1200} height={675} sizes="(max-width: 740px) 100vw, 560px" />
+              <span aria-hidden="true">▶</span>
+            </a>
+          </div>
+          <h3>{clip.name}</h3>
+          <p>{clip.description} {clip.coverage && <a href={clip.coverage}>Read Ynet’s coverage.</a>}</p>
+          <p class="small">
+            <time datetime={clip.date}>{new Date(clip.date).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}</time>
+            {" · "}<a href={clip.url} target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+          </p>
+        </article>
+      ))}
     </div>
+  </section>
+
+  <section class="section grid-2" id="press-kit" aria-labelledby="kit-heading">
+    <div>
+      <h2 id="kit-heading">Press kit</h2>
+      <p><strong>Nim Dvir, PhD</strong><br />
+        Lecturer in Information Systems and Business Analytics<br />
+        Massry School of Business, University at Albany, SUNY
+      </p>
+      <p>I publish my research as Nimrod Dvir.</p>
+      <div class="button-row">
+        <a class="button button-primary" href={headshot} download="Nim-Dvir.jpg">Download headshot</a>
+        <a class="button" href="/cv/">Full CV</a>
+      </div>
+      <p class="small">Portrait at the top of this page · JPG · 1280 × 852 pixels</p>
+    </div>
+    <div>
+      <h3>Short and long bios</h3>
+      {bios.map((bio, i) => {
+        const length = bio.split(/\s+/).length;
+        return (
+          <details class="bio" open={i === 0}>
+            <summary>{length} words</summary>
+            <div data-bio>{bio.split("\n\n").map((paragraph) => <p>{paragraph}</p>)}</div>
+            <button hidden type="button" class="button" data-copy-bio aria-label={`Copy ${length}-word bio`}>Copy bio</button>
+            <span class="small" role="status"></span>
+          </details>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="section band band-soft" aria-labelledby="archive-title">
+    <p class="eyebrow">From the archive · 2005 to 2019</p>
+    <h2 id="archive-title">When I asked the questions</h2>
+    <p class="lede">
+      <a href="/articles/lady-gaga/">Lady Gaga</a> called from Tokyo.
+      <a href="/articles/jim-carrey/">Jim Carrey</a> got serious. The interviews,
+      features and columns I wrote for the Israeli press are available in English,
+      each with a link to the original Hebrew.
+    </p>
+    <a class="button" href="/journalism/">Browse the journalism archive →</a>
   </section>
 </Layout>
+
+<script>
+  // Preserve links to the interview walls that used to live on this page.
+  function followArchiveLink() {
+    if (/^#(journalism|international-interviews|israeli-interviews|set-visits|features-reviews|columns|in-the-press)(-heading)?$/.test(location.hash)) {
+      location.replace("/journalism/" + location.search + location.hash);
+    }
+  }
+  followArchiveLink();
+  window.addEventListener("hashchange", followArchiveLink);
+
+  for (const clip of document.querySelectorAll<HTMLAnchorElement>("[data-embed]")) {
+    clip.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const player = document.createElement("iframe");
+      player.src = clip.dataset.embed + "?autoplay=1";
+      player.title = clip.dataset.name!;
+      player.allow = "autoplay; encrypted-media; picture-in-picture";
+      player.allowFullscreen = true;
+      clip.replaceWith(player);
+      player.focus();
+    });
+  }
+
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-copy-bio]")) {
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      const content = button.parentElement!.querySelector<HTMLElement>("[data-bio]")!;
+      const status = button.nextElementSibling!;
+      try {
+        await navigator.clipboard.writeText(content.innerText.trim());
+        status.textContent = "Bio copied.";
+      } catch {
+        window.getSelection()?.selectAllChildren(content);
+        status.textContent = "Select and copy the bio above.";
+      }
+    });
+  }
+</script>
+
+<style>
+  .press-intro {
+    max-width: none;
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(20px, 4vw, 54px);
+    overflow-wrap: anywhere;
+  }
+  .press-intro img { border-radius: var(--radius); }
+  .press-intro .small { margin-bottom: 0; }
+  .press-topic { display: flex; flex-direction: column; overflow-wrap: anywhere; }
+  .press-topic h3 { margin-top: 0; }
+  .press-topic .text-link { margin-top: auto; }
+  .press-news { background: var(--soft); }
+  .press-news .text-link { padding-top: 1rem; }
+  .video-embed { margin-bottom: 1.35rem; }
+  .clip { position: relative; display: grid; place-items: center; height: 100%; }
+  .clip:focus-visible { outline-offset: -5px; }
+  .clip :global(img) { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+  .clip span {
+    position: relative;
+    background: #d9ab3f;
+    color: #0f1a33;
+    border-radius: 50%;
+    padding-left: .15em;
+    display: grid;
+    place-items: center;
+    font-size: 1.35rem;
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+  .clip:hover span { background: white; }
+  .bio { padding-block: 1rem; border-top: 1px solid var(--border); }
+  .bio summary { font-weight: 650; cursor: pointer; }
+  .bio[open] summary { margin-bottom: 1rem; }
+  .bio [role="status"] { margin-inline-start: .75rem; }
+  @media (max-width: 820px) {
+    .press-intro { grid-template-columns: 1fr; }
+  }
+</style>

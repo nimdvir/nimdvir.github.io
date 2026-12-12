@@ -13,6 +13,10 @@ sortOrder: 5
 relatedPublicationSlugs: ['process-of-information-engagement', 'what-is-user-engagement']
 researchAreas: ['Information behavior', 'User engagement', 'Digital content']
 methods: ['Conceptual synthesis', 'Interdisciplinary review', 'Applied UX translation']
+highlightLabel: "The framework"
+highlight: "My 2020 paper connects how people look for information with how they use it. A later study measured three separate responses to words. We asked people to rate them, choose them and recall them."
+application: "For a checkout flow, measure whether people can explain the delivery terms, select an option and remember when the order will arrive. A click answers only one of those questions."
+searchTitle: "Information Engagement | How People Use Digital Text"
 ---
 
 ## What counts as engagement?
@@ -33,7 +37,7 @@ In [Sticky Words](/research/sticky-words/), I studied how two words with similar
 
 ### Content length
 
-In [When Less Is More](/publications/when-less-is-more/), Ruti Gafni and I tested two versions of commercial landing pages. The form stayed the same. The amount of text changed. Across two experiments with 535 and 27,900 visitors, the shorter pages had higher submission rates. [See the page designs](/research/less-is-more/) and the [related conference paper](https://doi.org/10.28945/4016).
+In [When Less Is More](/publications/when-less-is-more/), Ruti Gafni and I tested two versions of commercial landing pages. The form stayed the same. The amount of text changed. Across two experiments with 535 and 27,083 visitors, the shorter pages had higher submission rates. [See the page designs](/research/less-is-more/) and the [related conference paper](https://doi.org/10.28945/4016).
 
 ## Questions from designers
 

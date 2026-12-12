@@ -1,0 +1,86 @@
+---
+import { getEntry } from "astro:content";
+import ServicePage from "../components/ServicePage.astro";
+
+const project = await getEntry("projects", "claimfame");
+if (!project?.data.image || !project.data.imageAlt) throw new Error("Missing ClaimFame project cover");
+const services = [
+  {
+    name: "UX research and AI advisory",
+    audience: "Product, marketing and agency teams",
+    description: "Bring a page, a prototype or a set of AI-generated answers. I can audit the wording, interview users and design A/B tests. We can also build a set of examples to check where a language model gives readers the wrong idea.",
+    link: "/research/information-engagement/",
+    label: "How I measure information engagement",
+  },
+  {
+    name: "Hands-on AI agent workshops",
+    audience: "Companies and universities",
+    description: "We’ll take a task your team repeats, such as updating a report from a spreadsheet. We’ll give an agent in VS Code a copy of the files and work out which numbers, sources and edits a person needs to check.",
+    link: "/speaking/",
+    label: "See the workshop topics and slides",
+  },
+  {
+    name: "Sponsored student projects and applied research",
+    audience: "Businesses and nonprofits",
+    description: "A UAlbany student team can investigate a question, analyze data or test a prototype under faculty supervision. I’ve taught the analytics practicum (ISBA 434), IT management (BITM 522) and field study (BITM 691). We can discuss which course fits.",
+    link: "/teaching/#student-projects",
+    label: "Read about student projects",
+  },
+  {
+    name: "Interactive courseware",
+    audience: "Education publishers and instructors",
+    description: "I wrote the second edition of Using Data to Drive Business Performance for Dima Publishing and built JeffreyDB so students could see the SQL behind a visual query. I’m interested in building lessons and browser tools together.",
+    link: "/research/jeffreydb/",
+    label: "See how JeffreyDB works",
+  },
+];
+---
+
+<ServicePage
+  title="Work with Me on UX Research, AI and Courseware"
+  heading="Work with me"
+  description="Work with Nim Dvir on UX research, AI evaluation, hands-on workshops, supervised student projects at UAlbany or interactive database courseware."
+  image={project.data.image}
+  imageAlt={project.data.imageAlt}
+  intro="A visitor gets as far as the sign-up form and leaves. Is it the wording, the information you’re asking for or the form itself? I help teams separate those questions and test the answers."
+  topic="commercial"
+  action="Discuss a project"
+  sectionTitle="Ways to work together"
+  services={services}
+>
+  <section class="split-section band band-white" aria-labelledby="work-title">
+    <h2 id="work-title">Selected work</h2>
+    <div>
+      <h3>Product and editorial work</h3>
+      <p>
+        At <a href="/projects/claimfame/">ClaimFame</a>, I worked on user research
+        and development for an online learning platform for entertainment professionals.
+        User retention rose by 70%. At WZO, I managed the development of customer
+        relationship management systems and digital services.
+      </p>
+      <p>
+        As chief digital content strategist at Ma’ariv Media Group, I led a
+        team of more than 50 media professionals.
+        My <a href="/projects/zang-toi/">website proposal for Zang Toi</a> covers
+        the designer’s collections, press coverage and customer activity.
+      </p>
+      <h3>Applied research</h3>
+      <p>
+        At UAlbany, my collaborations on information systems and prototypes
+        have included Goldman Sachs Ayco, Con Edison and Pearson.
+        <a href="https://www.albany.edu/sites/default/files/resumes/Dvir_N.pdf">Industry and research experience (UAlbany CV, PDF) ↗</a>
+      </p>
+      <h3>Student work I advised</h3>
+      <p>
+        One team designed a checkout concept for the <a href="/projects/costco-mobile-app/">Costco app</a>.
+        Another interviewed patients and caregivers about using <a href="/projects/dexcom-g7-plus/">Dexcom</a>.
+        The proposals and prototypes are the students’ work.
+      </p>
+      <p>
+        Other teams studied how people donate to <a href="/projects/barrier-free-living/">Barrier Free Living</a>
+        and how museum visitors buy a membership at the <a href="/projects/nasher-sculpture-center/">Nasher Sculpture Center</a>.
+      </p>
+      <a class="text-link" href="/research/#projects">View the project archive</a>
+    </div>
+  </section>
+</ServicePage>

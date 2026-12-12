@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
@@ -15,12 +16,13 @@ const { Content } = await project.render();
 
 <Layout
   title={project.data.title}
+  fullTitle={project.data.searchTitle}
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Research and projects", path: "/research/" },
     { name: project.data.title, path: `/projects/${project.slug}/` },
   ]}
-  description={project.data.summary}
+  description={project.data.searchDescription ?? project.data.summary}
   image={project.data.image}
   imageAlt={project.data.imageAlt}
 >
@@ -29,8 +31,10 @@ const { Content } = await project.render();
       ← All projects
     </a>
     {project.data.image && (
-      <img
+      <CloudinaryImage
         class="hero-image"
+        sizes="(max-width: 900px) 100vw, 900px"
+        priority
         src={project.data.image}
         alt={project.data.imageAlt ?? project.data.title}
         width="900"
@@ -38,7 +42,7 @@ const { Content } = await project.render();
       />
     )}
     <TitleCard class="detail-title">
-      <p class="eyebrow">{project.data.category}</p>
+      <p class="eyebrow">{project.data.projectType} · {project.data.category}</p>
       <h1>{project.data.title}</h1>
       <p class="summary">{project.data.summary}</p>
       <ul class="meta">
@@ -55,6 +59,7 @@ const { Content } = await project.render();
       <a class="button" href="/research/#projects">
         ← All projects
       </a>
+      <a class="button" href="/work-with-me/">Discuss a project</a>
     </div>
   </article>
 </Layout>

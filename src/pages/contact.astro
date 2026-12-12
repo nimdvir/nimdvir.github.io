@@ -2,54 +2,100 @@
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
 import ProfileIcon from "../components/ProfileIcon.astro";
+
+const topics = [
+  {
+    id: "media",
+    label: "Media and press",
+    subject: "[Media Inquiry]",
+    tip: "Please include your outlet, the question you’re working on and your deadline with the time zone.",
+  },
+  {
+    id: "commercial",
+    label: "Consulting and advisory work",
+    subject: "[Consulting Inquiry]",
+    tip: "What decision is your team trying to make? A link to the product and a rough timeline would help.",
+  },
+  {
+    id: "speaking",
+    label: "Speaking and workshops",
+    subject: "[Speaking Invitation]",
+    tip: "Please include the event date, audience, location or online format, and how much time we’ll have.",
+  },
+  {
+    id: "research",
+    label: "Research collaboration",
+    subject: "[Research Collaboration]",
+    tip: "Tell me the research question, what you’ve tried so far and what you’d like us to work on together.",
+  },
+  {
+    id: "students",
+    label: "Students and academic questions",
+    subject: "[Academic Inquiry]",
+    tip: "If you’re in one of my classes, please include the course number and section. Use your university email for course questions.",
+  },
+];
 ---
 
 <Layout
   pageType="ContactPage"
-  title="Contact"
+  title="Contact for Media, Speaking and Research Inquiries"
+  breadcrumbs={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact/" }]}
   image="/images/about/ualbany-campus-east.webp"
   imageAlt="Fountains on the University at Albany campus"
-  description="Email Nim Dvir or find his University at Albany faculty profile."
+  description="Email Nim Dvir at the University at Albany for media interviews, speaking invitations, UX consulting, research collaborations or course questions."
 >
   <header class="page-intro contact-intro">
     <div>
       <TitleCard><h1>Contact</h1></TitleCard>
       <p class="lede">
-        You can reach me at <a href="mailto:ndvir@albany.edu">ndvir@albany.edu</a>.
+        You can reach me at <a href="mailto:ndvir@albany.edu" data-compose>ndvir@albany.edu</a>.
       </p>
     </div>
-    <img src="/images/about/ualbany-campus-east.webp" alt="Fountains on the University at Albany campus" width="480" height="285" />
+    <img src="/images/about/ualbany-campus-east.webp" alt="Fountains on the University at Albany campus" width="480" height="285" loading="eager" fetchpriority="high" decoding="sync" />
   </header>
   <section class="contact-card" aria-labelledby="email-heading">
     <h2 id="email-heading">Email me</h2>
-    <p class="contact-email">ndvir@albany.edu</p>
-    <p>Choose where to write your message.</p>
+    <fieldset hidden id="inquiries">
+      <legend>Choose a topic to fill in the subject line.</legend>
+      <div class="topic-options">
+        {topics.map(({ id, label, subject }) => (
+          <label>
+            <input type="radio" name="topic" value={id} data-subject={subject} />
+            {label}
+          </label>
+        ))}
+      </div>
+    </fieldset>
+    <div aria-live="polite" aria-atomic="true">
+      {topics.map(({ id, tip }) => (
+        <p data-tip={id} hidden>
+          {tip}
+          {id === "media" && (
+            <> On deadline? You can also call <a href="tel:+15189568150">UAlbany Media Relations at 518-956-8150</a>.</>
+          )}
+        </p>
+      ))}
+    </div>
     <div class="button-row">
-      <a
-        class="button button-primary"
-        href="mailto:ndvir@albany.edu"
-        target="_self"
-      >
+      <a class="button button-primary" href="mailto:ndvir@albany.edu" data-compose>
         Open email app
       </a>
       <a
         class="button"
         href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ndvir%40albany.edu"
+        data-compose="su"
       >
         Gmail ↗
       </a>
       <a
         class="button"
         href="https://outlook.office.com/mail/deeplink/compose?to=ndvir%40albany.edu"
+        data-compose
       >
         Outlook ↗
       </a>
-      <button
-        class="button"
-        type="button"
-        data-copy-email="ndvir@albany.edu"
-        hidden
-      >
+      <button class="button" type="button" data-copy-email="ndvir@albany.edu" hidden>
         Copy email address
       </button>
     </div>
@@ -72,3 +118,77 @@ import ProfileIcon from "../components/ProfileIcon.astro";
     </a>
   </section>
 </Layout>
+
+<script>
+  const inquiries = document.querySelector<HTMLFieldSetElement>("#inquiries")!;
+  const requested = new URLSearchParams(location.search).get("topic");
+
+  function selectTopic(input: HTMLInputElement) {
+    for (const tip of document.querySelectorAll<HTMLElement>("[data-tip]")) {
+      tip.hidden = tip.dataset.tip !== input.value;
+    }
+    for (const link of document.querySelectorAll<HTMLAnchorElement>("[data-compose]")) {
+      const url = new URL(link.href);
+      url.searchParams.set(link.dataset.compose || "subject", input.dataset.subject!);
+      // Mail clients can read '+' literally in a subject line.
+      link.href = url.href.replaceAll("+", "%20");
+    }
+  }
+
+  for (const input of inquiries.querySelectorAll<HTMLInputElement>("input")) {
+    input.checked = input.value === requested;
+    if (input.checked) selectTopic(input);
+    input.addEventListener("change", () => {
+      selectTopic(input);
+      const url = new URL(location.href);
+      url.searchParams.set("topic", input.value);
+      history.replaceState(history.state, "", url);
+    });
+  }
+  inquiries.hidden = false;
+</script>
+
+<style>
+  .contact-intro, .contact-card {
+    max-width: none;
+  }
+  fieldset {
+    min-width: 0;
+    border: 0;
+    margin: 0 0 1.3rem;
+    padding: 0;
+  }
+  legend {
+    padding: 0;
+  }
+  .topic-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    gap: 0.65rem;
+    margin-top: 1rem;
+  }
+  .topic-options label {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0.85rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+  }
+  .topic-options input {
+    flex: 0 0 auto;
+    margin: 0;
+    accent-color: var(--link);
+  }
+  .topic-options label:hover, .topic-options label:has(input:checked) {
+    background: var(--soft);
+    border-color: var(--link);
+  }
+  [data-tip] {
+    max-width: 72ch;
+  }
+</style>

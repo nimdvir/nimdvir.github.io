@@ -20,8 +20,8 @@ const engagement = await getEntry("research", "information-engagement");
   includeBook
   includeSoftware
   particles="full"
-  fullTitle="Nim Dvir | Information Systems, Research and Teaching"
-  description="Nim Dvir (Nimrod Dvir) teaches information systems and business analytics at the University at Albany and studies language and information engagement."
+  fullTitle="Nim Dvir, PhD | AI, User Experience and Information Engagement"
+  description="Nim Dvir (Nimrod Dvir) studies how language shapes decisions, teaches business analytics at UAlbany and builds tools for learning SQL, including JeffreyDB."
 >
   <div class="home-top">
     <section class="home-hero" aria-labelledby="home-title" data-particle-scope>
@@ -33,7 +33,9 @@ const engagement = await getEntry("research", "information-engagement");
           src="/images/nim-dvir-cce.jpg"
           alt="Nim Dvir"
           width="800"
-          height="800"
+          height="734"
+          loading="eager"
+          decoding="sync"
           fetchpriority="high"
         />
       </figure>
@@ -44,20 +46,17 @@ const engagement = await getEntry("research", "information-engagement");
           Massry School of Business · University at Albany, SUNY
         </p>
         <p class="intro">
-          I’m Nim Dvir (Nimrod Dvir). I study how word choice affects what
-          people understand and what they do next. My research in human-computer
-          interaction ranges from online forms to instructions people receive
-          in court. I teach business students to turn a question into a database
-          query and check the answer. I previously worked in journalism and
-          digital product development.
+          I’m Nimrod (Nim) Dvir. I study how changing a word affects what
+          people remember and what they do next. I direct UAlbany’s
+          <a href="/business-analytics-certificate/">Undergraduate Certificate in Business Analytics</a>
+          and wrote <a href="/research/using-data-to-drive-business-performance/"><em>Using Data to Drive Business Performance</em></a>.
+          I built <a href="/research/jeffreydb/">JeffreyDB</a> so my students can see the SQL behind each click.
         </p>
         <div class="button-row">
-          <a class="button button-primary" href={cvUrl}>
-            CV
-          </a>
-          <a class="button" href="/contact/">
-            Email
-          </a>
+          <a class="button button-primary" href="/work-with-me/">Work with me</a>
+          <a class="button" href="/media/">Media &amp; press</a>
+          <a class="button" href="/speaking/">Speaking</a>
+          <a class="button" href={cvUrl}>CV</a>
         </div>
         <nav class="social-links" aria-label="Professional profiles">
           {socialLinks
@@ -83,6 +82,12 @@ const engagement = await getEntry("research", "information-engagement");
       </a>
     </section>
   </div>
+  <nav class="record" aria-label="Selected work in numbers">
+    <a href="/publications/ways-of-words/"><strong>8,561</strong>students in a study of word choice and engagement</a>
+    <a href="/research/using-data-to-drive-business-performance/"><strong>16 chapters</strong>in the second edition, with SQL practice in JeffreyDB</a>
+    <a href="/journalism/"><strong>14 years</strong>of interviews, reviews and columns, translated from Hebrew</a>
+    <a href="/teaching/#student-feedback"><strong>93%</strong>of 45 INF 308 respondents said I held them to high standards very often or almost always</a>
+  </nav>
   <section class="section" id="home-research" aria-labelledby="home-research-heading">
     <div class="section-head">
       <h2 id="home-research-heading">Research</h2>
@@ -219,7 +224,6 @@ const engagement = await getEntry("research", "information-engagement");
     </div>
     <EvaluationCarousel compact />
   </section>
-  <HomeGallery />
   <div class="home-updates">
     {posts.length > 0 && (
       <section aria-labelledby="latest-posts-heading">
@@ -231,9 +235,46 @@ const engagement = await getEntry("research", "information-engagement");
       </section>
     )}
   </div>
+  <HomeGallery />
 </Layout>
 
 <script>
   import { mountTitleCards } from "../scripts/title-card";
   mountTitleCards();
 </script>
+
+<style>
+  .record {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-bottom: 1px solid var(--border);
+    padding-block: clamp(24px, 4vw, 52px);
+    gap: 1.75rem 0;
+  }
+  .record a {
+    padding-inline: clamp(16px, 2.2vw, 32px);
+    border-left: 1px solid var(--border);
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .92rem;
+    line-height: 1.55;
+  }
+  .record a:first-child { border: 0; padding-left: 0; }
+  .record strong {
+    display: block;
+    color: var(--text);
+    font: 500 clamp(1.7rem, 2.5vw, 2.25rem)/1.2 Fraunces, serif;
+    letter-spacing: -.03em;
+    margin-bottom: .5rem;
+  }
+  .record a:is(:hover, :focus-visible) strong { color: var(--link); text-decoration: underline; }
+  @media (max-width: 860px) {
+    .record { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .record a:nth-child(odd) { border: 0; padding-left: 0; }
+    .record a:nth-child(even) { padding-right: 0; }
+  }
+  @media (max-width: 420px) {
+    .record strong { font-size: 1.5rem; }
+    .record a { font-size: .85rem; }
+  }
+</style>

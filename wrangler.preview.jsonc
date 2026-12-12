@@ -2,14 +2,10 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "nimdvir-com-preview",
   "compatibility_date": "2026-12-08",
-  "main": "scripts/cloudflare/gate.js",
   "workers_dev": true,
   "preview_urls": false,
-  "observability": { "enabled": false },
   "assets": {
     "directory": "./.wrangler/trial/preview",
-    "binding": "ASSETS",
-    "run_worker_first": true,
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   }

@@ -13,6 +13,10 @@ sortOrder: 4
 relatedPublicationSlugs: ['when-less-is-more', 'content-volume-landing-pages']
 researchAreas: ['Landing pages', 'Conversion behavior', 'Content strategy']
 methods: ['Online experiments', 'Behavioral analytics', 'A/B testing']
+highlight: "On commercial landing pages, visitors were more likely to share an email address when the page was shorter. In the larger 2018 experiment with 27,083 visitors, 42% submitted the short page’s form and 29% submitted the long page’s form."
+application: "Keep the form, offer and audience the same when testing two versions of a sign-up page. Count completed sign-ups and ask people what they understood they were signing up for."
+searchTitle: "Less Is More | How Landing Page Length Affects Sign-Ups"
+searchDescription: "Two field experiments with identical forms tested how the amount of text on a landing page affects whether visitors share an email address."
 ---
 
 ## Research question

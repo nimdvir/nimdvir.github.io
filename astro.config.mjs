@@ -50,11 +50,14 @@ const collectUnlisted = {
 export default defineConfig({
   site: "https://nimdvir.com",
   base: "/",
+  trailingSlash: "always",
+  prefetch: true,
   redirects: {
     "/about/": "/cv/",
     // Old Google Sites address, still requested by search engines.
     "/home/": "/",
-    "/articles/": "/media/",
+    "/articles/": "/journalism/",
+    "/portfolio/projects/": "/research/#projects",
     "/news/": "/blog/",
     "/projects/": "/research/#projects",
     "/interviews/jamie-foxx/": "/articles/jamie-foxx/",

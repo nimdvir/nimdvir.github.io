@@ -1,0 +1,80 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+
+const talks = [
+  {
+    name: "AI agents in VS Code",
+    audience: "Workshop for faculty and business teams",
+    description: "Give an AI agent an old syllabus and a new calendar. You’ll compare the two files, review the changes and check whether the agent just scheduled a class on a holiday. Then we’ll use the same process to check a chart against its source data.",
+    link: "/research/ai-pedagogy/",
+    label: "Try the workshop exercises",
+  },
+  {
+    name: "Which words stick?",
+    audience: "Keynote for UX, editorial and product teams",
+    description: "A button could say “help” or “assist.” How would you choose? We’ll look at experiments with pairs of words, then design a test that tells you what happens when readers see those words on your page.",
+    link: "/research/sticky-words/",
+    label: "Read about Sticky Words",
+  },
+  {
+    name: "How much should a landing page say?",
+    audience: "Talk or working session for marketing teams",
+    description: "In two experiments, more visitors shared their email address on the shorter page. We’ll look at what stayed the same, what changed and how to run an A/B test that separates the effect of the text from the design of the form.",
+    link: "/research/less-is-more/",
+    label: "See the two landing pages",
+  },
+  {
+    name: "Where did the missing orders go?",
+    audience: "Live demo for business analytics instructors",
+    description: "We’ll build a query in JeffreyDB, inspect the SQL and count the orders before and after a join. You’ll leave with an exercise students can run in a browser to explain why a plausible total can be wrong.",
+    link: "/research/jeffreydb/",
+    label: "Explore JeffreyDB",
+  },
+];
+
+const pastTalks = [
+  ["October 2026", "Cengage Computing Experience · Fort Lauderdale, Florida", "AI Agents in VS Code for Academic Work"],
+  ["July 2023", "ILAIS · Tel Aviv–Yaffo, Israel", "Does phrasing matter? Using generative text to improve information engagement and user experience"],
+  ["July 2021", "ILAIS · The Open University of Israel", "What do users read? A predictive model of information engagement"],
+  ["December 2019", "ICIS · Munich, Germany", "Interactive content experience"],
+  ["May 2019", "Informing Science · Jerusalem, Israel", "What is user engagement? A suggested model for successful user interaction with digital information"],
+  ["December 2018", "ICIS · San Francisco, California", "Mark my words"],
+  ["June 2018", "UXPA International · Rio Mar, Puerto Rico", "Less is more"],
+];
+---
+
+<ServicePage
+  title="Speaking and Workshops on AI, UX and Analytics"
+  heading="Speaking"
+  description="Invite Nim Dvir to give a keynote, talk or hands-on workshop on AI agents, UX research, word choice or teaching SQL. Browse past talks and slides."
+  image="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795465092/PersonalSite/Portfolio/research/sticky-words/dissertation-talk.jpg"
+  imageAlt="Nim Dvir at the lectern with the title of his Sticky Words dissertation on two screens"
+  intro="I give talks and workshops on how people read, make decisions and use technology. If you’re planning a session, tell me who’ll be in the room and what you’d like them to be able to do afterward."
+  topic="speaking"
+  action="Invite me to speak"
+  sectionTitle="Keynotes, talks and workshops"
+  services={talks}
+>
+  <section class="split-section band band-white" id="past-talks" aria-labelledby="past-title">
+    <div>
+      <h2 id="past-title">Past talks</h2>
+      <p><a href="/cv/">Full list in my CV</a></p>
+    </div>
+    <ol class="timeline">
+      {pastTalks.map(([date, event, title]) => (
+        <li>
+          <span class="date">{date}</span>
+          <h3>{title}</h3>
+          <p>{event}</p>
+          {event.startsWith("Cengage Computing Experience") && (
+            <p class="link-row">
+              <a href="https://nimdvir.com/cce-2026/">Workshop site ↗</a>
+              <a href="https://nimdvir.com/cce-2026/assets/cce-2026-slides.pdf">Slides (PDF) ↗</a>
+              <a href="https://github.com/nimdvir/cce-2026">Demos on GitHub ↗</a>
+            </p>
+          )}
+        </li>
+      ))}
+    </ol>
+  </section>
+</ServicePage>

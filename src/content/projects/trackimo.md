@@ -8,6 +8,9 @@ role: "Mixed-method market and user research"
 tags: ["UX Research"]
 sortOrder: 11
 featured: false
+projectType: "Research project"
+searchTitle: "Trackimo | GPS Tracker User Research and Market Study"
+searchDescription: "A 2015 study of GPS trackers draws on product reviews, forum discussions and a survey to compare owners’ experiences with potential customers’ needs."
 ---
 
 ## Research question

@@ -8,6 +8,9 @@ sortOrder: 1
 featured: true
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465018/PersonalSite/Portfolio/projects/costco-mobile-app/cover.jpg"
 imageAlt: "A phone displaying the Costco shopping app in a store"
+projectType: "Faculty-advised project"
+searchTitle: "Costco Mobile App | Student UX Research and Prototype"
+searchDescription: "A student team advised by Nim Dvir designed and prototyped a Costco app concept with Scan & Go checkout and a treasure hunt for in-store offers."
 ---
 
 ## Context and my role

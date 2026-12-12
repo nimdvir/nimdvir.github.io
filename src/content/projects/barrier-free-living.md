@@ -8,6 +8,9 @@ sortOrder: 3
 featured: true
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795464998/PersonalSite/Portfolio/projects/barrier-free-living/cover.png"
 imageAlt: "The multicolored star in the Barrier Free Living logo"
+projectType: "Faculty-advised project"
+searchTitle: "Barrier Free Living | Donation Page UX and Accessibility"
+searchDescription: "Students advised by Nim Dvir audited a New York nonprofit’s website, interviewed staff and volunteers, and proposed a more accessible donation page."
 ---
 
 ## Context and my role

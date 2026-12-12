@@ -8,6 +8,9 @@ sortOrder: 9
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465076/PersonalSite/Portfolio/projects/timeout-tel-aviv/cover.png"
 imageAlt: "A magazine layout with a stream above a row of stories"
+projectType: "Industry project"
+searchTitle: "Time Out Tel Aviv | Website Design and Editorial Structure"
+searchDescription: "The Time Out Tel Aviv website archive includes a wireframe and a map of the magazine’s content categories, with a proposal for organizing stories."
 ---
 
 ## Project archive

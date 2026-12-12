@@ -1,0 +1,103 @@
+---
+import Layout from "../layouts/Layout.astro";
+import CloudinaryImage from "./CloudinaryImage.astro";
+import TitleCard from "./TitleCard.astro";
+
+interface Props {
+  title: string;
+  heading: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+  intro: string;
+  topic: "commercial" | "speaking";
+  action: string;
+  sectionTitle: string;
+  services: {
+    name: string;
+    audience: string;
+    description: string;
+    link: string;
+    label: string;
+  }[];
+}
+
+const { title, heading, description, image, imageAlt, intro, topic, action, sectionTitle, services } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site!).href;
+const provider = { "@id": new URL("#person", Astro.site!).href };
+const service = {
+  "@type": "Service",
+  "@id": url + "#service",
+  url,
+  name: title,
+  description,
+  provider,
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    "@id": url + "#offers",
+    name: sectionTitle,
+    itemListElement: services.map(({ name, description }) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name, description, provider },
+    })),
+  },
+};
+---
+
+<Layout
+  title={title}
+  description={description}
+  image={image}
+  imageAlt={imageAlt}
+  structuredData={[service]}
+  breadcrumbs={[{ name: "Home", path: "/" }, { name: heading, path: Astro.url.pathname }]}
+>
+  <header class="page-intro contact-intro service-intro" id="service">
+    <div>
+      <TitleCard><h1>{heading}</h1></TitleCard>
+      <p class="lede">{intro}</p>
+      <a class="button button-primary" href={`/contact/?topic=${topic}`}>{action}</a>
+    </div>
+    <CloudinaryImage
+      src={image}
+      alt={imageAlt}
+      width={1200}
+      height={675}
+      sizes="(max-width: 650px) 90vw, (max-width: 1180px) 42vw, 440px"
+      priority
+    />
+  </header>
+
+  <section class="section band band-soft" id="offers" aria-labelledby="offers-title">
+    <div class="section-head"><h2 id="offers-title">{sectionTitle}</h2></div>
+    <div class="grid-2">
+      {services.map(({ name, audience, description, link, label }) => (
+        <article class="card">
+          <div class="card-body">
+            <p class="eyebrow">{audience}</p>
+            <h3>{name}</h3>
+            <p>{description}</p>
+            <a class="text-link" href={link}>{label}</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+  <slot />
+</Layout>
+
+<style>
+  .service-intro {
+    max-width: none;
+  }
+  .service-intro .button {
+    margin-top: 1.4rem;
+  }
+  .service-intro h1 {
+    font-size: clamp(2rem, 4vw, 3.75rem);
+    text-wrap: balance;
+  }
+  .card-body p:not(.eyebrow) {
+    font-size: 1rem;
+  }
+</style>

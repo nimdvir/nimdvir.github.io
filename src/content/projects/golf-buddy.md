@@ -8,6 +8,9 @@ sortOrder: 5
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795464925/PersonalSite/Portfolio/projects/golf-buddy/cover.png"
 imageAlt: "The green golfer and blue golf ball in the Golf Buddy logo"
+projectType: "Faculty-advised project"
+searchTitle: "Golf Buddy | Student App Design and Interactive Prototype"
+searchDescription: "Students advised by Nim Dvir designed an app for golfers that combines a GPS rangefinder with club selection, scoring and course reviews."
 ---
 
 ## Context and my role

@@ -1,13 +1,10 @@
-"""GET-based acceptance checks. Never forward review credentials to a redirect target."""
-import base64
-import getpass
+"""GET-based acceptance checks. Check the password-free static preview without following redirects."""
 import json
 import os
 import secrets
 import socket
 import subprocess
 import sys
-import tempfile
 import time
 from contextlib import contextmanager
 from pathlib import Path
@@ -42,10 +39,10 @@ class Links(HTMLParser):
 
 def audit():
     config = json.loads((ROOT / 'wrangler.preview.jsonc').read_text())
-    check(config['name'] == 'nimdvir-com-preview' and config['main'] == 'scripts/cloudflare/gate.js'
+    check(config['name'] == 'nimdvir-com-preview' and 'main' not in config
           and config['workers_dev'] is True and config['preview_urls'] is False
           and not any(k in config for k in ('route', 'routes', 'env', 'triggers', 'account_id'))
-          and config['assets']['run_worker_first'] is True and config['assets']['binding'] == 'ASSETS'
+          and 'run_worker_first' not in config['assets'] and 'binding' not in config['assets']
           and config['assets']['directory'] == './.wrangler/trial/preview', 'Unsafe preview configuration')
     m = json.loads((OUT / 'manifest.json').read_text())
     for stage in ['candidate', 'preview']:
@@ -79,48 +76,40 @@ def runtime():
         sock.bind(('127.0.0.1', 0))
         port = sock.getsockname()[1]
     origin = f'http://127.0.0.1:{port}'
-    with tempfile.TemporaryDirectory() as tmp:
-        password = secrets.token_hex(24)
-        env = Path(tmp) / 'local.env'
-        env.write_text('PREVIEW_PASSWORD=' + password + '\n')
-        with (OUT / 'runtime.log').open('w') as log:
-            proc = subprocess.Popen([
-                'node', 'node_modules/wrangler/bin/wrangler.js', 'dev', '-c', 'wrangler.preview.jsonc',
-                '--local', '--ip', '127.0.0.1', '--port', str(port), '--inspector-port', '0',
-                '--env-file', str(env), '--show-interactive-dev-session=false',
-            ], cwd=ROOT, stdout=log, stderr=log, env={**os.environ, 'WRANGLER_SEND_METRICS': 'false'})
-            try:
-                for _ in range(120):
-                    check(proc.poll() is None, 'Wrangler stopped. See .wrangler/trial/runtime.log')
-                    try:
-                        with socket.create_connection(('127.0.0.1', port), timeout=.2):
-                            break
-                    except OSError:
-                        time.sleep(.2)
-                else:
-                    raise TimeoutError('Wrangler did not bind in time')
-                yield origin, password
-            finally:
-                if proc.poll() is None:
-                    proc.terminate()
-                    try:
-                        proc.wait(timeout=8)
-                    except subprocess.TimeoutExpired:
-                        proc.kill()
-                        proc.wait()
-
-
-def verify(origin, password, m):
+    with (OUT / 'runtime.log').open('w') as log:
+        proc = subprocess.Popen([
+            'node', 'node_modules/wrangler/bin/wrangler.js', 'dev', '-c', 'wrangler.preview.jsonc',
+            '--local', '--ip', '127.0.0.1', '--port', str(port), '--inspector-port', '0',
+            '--show-interactive-dev-session=false',
+        ], cwd=ROOT, stdout=log, stderr=log, env={**os.environ, 'WRANGLER_SEND_METRICS': 'false'})
+        try:
+            for _ in range(120):
+                check(proc.poll() is None, 'Wrangler stopped. See .wrangler/trial/runtime.log')
+                try:
+                    with socket.create_connection(('127.0.0.1', port), timeout=.2):
+                        break
+                except OSError:
+                    time.sleep(.2)
+            else:
+                raise TimeoutError('Wrangler did not bind in time')
+            yield origin
+        finally:
+            if proc.poll() is None:
+                proc.terminate()
+                try:
+                    proc.wait(timeout=8)
+                except subprocess.TimeoutExpired:
+                    proc.kill()
+                    proc.wait()
+def verify(origin, m):
     root = OUT / 'preview'
     opener = build_opener(FirstHop())
     total = 0
 
-    def get(path, code=200, auth=password):
+    def get(path, code=200):
         nonlocal total
         check(path.startswith('/') and not path.startswith('//'), 'Unexpected path')
         headers = {'User-Agent': AGENT, 'Accept-Encoding': 'identity'}
-        if auth:
-            headers['Authorization'] = 'Basic ' + base64.b64encode(('nimdvir:' + auth).encode()).decode()
         req = Request(origin + path, headers=headers)
         for attempt in range(3):
             try:
@@ -138,12 +127,17 @@ def verify(origin, password, m):
         with response:
             status, h, body = response.status, response.headers, response.read()
         check(status == code, f'{path}: got {status}, expected {code}')
+        check(h.get('WWW-Authenticate') is None, f'Unexpected password prompt on {path}')
+        # Static _redirects and HTML normalization run before Cloudflare applies _headers.
+        if code in (301, 307):
+            total += 1
+            return body, h
         for key, value in {'X-Robots-Tag': 'noindex, nofollow', 'X-Content-Type-Options': 'nosniff',
                            'Referrer-Policy': 'strict-origin-when-cross-origin', 'X-Frame-Options': 'SAMEORIGIN',
                            'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'}.items():
             check(h.get_all(key) == [value], f'{path}: unexpected {key}')
         hashed = FINGERPRINT.fullmatch(path[1:]) and code == 200
-        policy = 'private, max-age=31536000, immutable' if hashed else 'private, no-store'
+        policy = 'public, max-age=31536000, immutable' if hashed else 'public, max-age=0, must-revalidate'
         check(h.get_all('Cache-Control') == [policy], f'{path}: incorrect cache policy')
         total += 1
         return body, h
@@ -170,12 +164,8 @@ def verify(origin, password, m):
               'Incorrect first hop ' + path + ' -> ' + str(h.get('Location')))
 
     fingerprinted = next('/' + key for key in m['files'] if FINGERPRINT.fullmatch(key) and key.endswith('.css'))
-    for route in ['/', '/news/', '/robots.txt', '/llms-full.txt', '/cce-2026/', fingerprinted, '/cv/', '/missing']:
-        body, h = get(route, 401, None)
-        check(not body and h.get('WWW-Authenticate', '').startswith('Basic'), 'Anonymous content ' + route)
-    check(not get('/', 401, 'incorrect')[0], 'Incorrect password returned content')
-    print('PASS 8 anonymous probes and an invalid credential denied')
     pages = ['/', '/cv/', '/research/', '/media/', '/blog/', '/teaching/', '/articles/jim-carrey/',
+             '/journalism/', '/work-with-me/', '/speaking/', '/contact/', '/articles/jennifer-lopez/',
              '/projects/costco-mobile-app/', '/business-analytics-certificate/', '/tags/review/', '/tags/content-strategy/',
              '/cce-2026/', '/cce-2026/examples/syllabus/']
     for path in pages:
@@ -211,10 +201,9 @@ def verify(origin, password, m):
 if __name__ == '__main__':
     manifest = audit()
     if sys.argv[1:] == ['--remote']:
-        password = getpass.getpass('Private Worker password: ')
-        verify(REMOTE, password, manifest)
+        verify(REMOTE, manifest)
     elif not sys.argv[1:]:
         with runtime() as session:
-            verify(*session, manifest)
+            verify(session, manifest)
     else:
         sys.exit('Use no argument for local checks, or --remote for the fixed review host')

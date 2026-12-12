@@ -1,4 +1,4 @@
-"""Build separate static and private review packages from the verified Pages build."""
+"""Build separate static and review packages from the verified Pages build."""
 import hashlib
 import json
 import re

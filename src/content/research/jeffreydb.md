@@ -13,6 +13,9 @@ featured: true
 sortOrder: 1
 researchAreas: ['Database education', 'Multiple representations', 'Human-computer interaction']
 methods: ['Design science', 'Software development', 'Randomized experiment (planned)']
+highlightLabel: "What students can test"
+highlight: "Students can build a query visually, inspect the PostgreSQL beside it and see what changes when they edit a condition. The tool is available now. A study of how it affects learning is still in preparation."
+searchTitle: "JeffreyDB | Visual SQL Query Builder for Business Students"
 ---
 
 [JeffreyDB](https://jdb.dimapub.com/) (JDB) is a visual relational database that runs entirely in the browser. Students create tables, connect relationships and build queries with graphical tools, and the PostgreSQL behind each supported operation appears beside them. I built it as the companion database for my textbook, [*Using Data to Drive Business Performance*](/research/using-data-to-drive-business-performance/), and as the platform for a study of how students learn SQL.
