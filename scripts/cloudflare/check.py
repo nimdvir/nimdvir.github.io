@@ -176,7 +176,7 @@ def verify(origin, password, m):
     check(not get('/', 401, 'incorrect')[0], 'Incorrect password returned content')
     print('PASS 8 anonymous probes and an invalid credential denied')
     pages = ['/', '/cv/', '/research/', '/media/', '/blog/', '/teaching/', '/articles/jim-carrey/',
-             '/projects/costco-mobile-app/', '/business-analytics-certificate/', '/tags/review/',
+             '/projects/costco-mobile-app/', '/business-analytics-certificate/', '/tags/review/', '/tags/content-strategy/',
              '/cce-2026/', '/cce-2026/examples/syllabus/']
     for path in pages:
         asset(path)

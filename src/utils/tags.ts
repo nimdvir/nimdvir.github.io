@@ -122,7 +122,9 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
       tags: r.data.tags,
     });
   }
-  for (const p of await getCollection("projects")) {
+  // Keep projects with the same date in a stable order across independent builds.
+  const projects = await getCollection("projects");
+  for (const p of projects.sort((a, b) => a.slug.localeCompare(b.slug))) {
     entries.push({
       title: p.data.title,
       image: p.data.image,
