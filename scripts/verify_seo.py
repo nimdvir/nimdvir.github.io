@@ -3,7 +3,7 @@ Run after npm run build. Uses only the Python standard library.
 """
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlsplit, unquote
+from urllib.parse import urljoin, urlsplit, unquote
 from xml.etree import ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime
@@ -27,7 +27,7 @@ CORE_ROUTES = ('/', '/media/', '/journalism/', '/work-with-me/', '/speaking/', '
 class Document(HTMLParser):
     def __init__(self, path):
         super().__init__(convert_charrefs=True)
-        self.meta = {}; self.links = []; self.ids = set(); self.schemas = []
+        self.meta = {}; self.links = []; self.anchors = []; self.ids = set(); self.schemas = []
         self.title = ''; self.h1 = 0; self.main = 0; self.base = False
         self._title = False; self._schema = None
         self.feed(path.read_text(encoding='utf-8'))
@@ -40,6 +40,7 @@ class Document(HTMLParser):
         if a.get('id'): self.ids.add(a['id'])
         if tag == 'meta': self.meta.setdefault(a.get('name', a.get('property', '')), []).append(a.get('content', ''))
         if tag in ('a', 'link') and a.get('href'): self.links.append(a)
+        if tag == 'a' and a.get('href'): self.anchors.append(a['href'])
         if tag == 'script' and a.get('type') == 'application/ld+json': self._schema = ''
     def handle_data(self, data):
         if self._title: self.title += data
@@ -86,6 +87,14 @@ for file, doc in docs.items():
         require(expected == noindex, f'{label}: wrong tag index policy')
         require(not re.search(r'\b1 page are tagged', html), f'{label}: singular tag description')
         if noindex: require(doc.one('robots') == 'noindex, follow', f'{label}: tag links must stay followable')
+        listing = next((item for item in doc.schemas if item.get('@type') == 'ItemList'), {})
+        listed = listing.get('itemListElement', [])
+        require(listing.get('numberOfItems') == len(entries) == len(listed)
+                and {e.get('url') for e in listed} == {SITE + path for path in entries}
+                and [e.get('position') for e in listed] == list(range(1, len(entries) + 1)),
+                f'{label}: structured topic list differs from visible links')
+    if label.startswith('dima-publishing/'):
+        require(doc.one('robots') == 'noindex, follow', f'{label}: unlisted resource index')
     if label == 'journalism/index.html':
         require(file.read_text(encoding='utf-8').count('Browse by topic') == 1, 'Journalism: expected one topic list')
     if label == 'media/index.html':
@@ -138,6 +147,11 @@ for file, doc in docs.items():
         for key in ('citation_title', 'citation_publication_date', 'citation_abstract_html_url'):
             require(bool(doc.one(key)), f'{label}: missing {key}')
         article = types.get('ScholarlyArticle', {})
+        require(article.get('mainEntityOfPage', {}).get('@id') == canonical + '#webpage',
+                f'{label}: paper is not linked to its abstract page')
+        if doc.one('citation_doi'):
+            require(article.get('identifier', {}).get('value') == doc.one('citation_doi'),
+                    f'{label}: inconsistent DOI')
         require(article.get('headline') == doc.one('citation_title'), f'{label}: citation title mismatch')
         require(article.get('abstract') and 'abstract-title' in doc.ids, f'{label}: visible original abstract')
         require([a['name'] for a in article.get('author', [])] == doc.meta.get('citation_author', []), f'{label}: citation authors mismatch')
@@ -155,6 +169,19 @@ chunk_urls = [e.text for chunk in chunks for e in ET.parse(target(chunk)).findal
 require(chunk_urls == urls, 'Sitemap index and alias must agree')
 require(len(urls) == len(set(urls)), 'Duplicate sitemap URLs')
 require(set(urls) == set(indexed), 'Sitemap must match indexable canonical pages exactly')
+# Follow actual links from the homepage, excluding canonical and feed metadata.
+reachable = set()
+pending = [SITE + '/']
+while pending:
+    current = pending.pop()
+    if current in reachable or current not in indexed: continue
+    reachable.add(current)
+    for href in indexed[current].anchors:
+        url = urlsplit(urljoin(current, href))
+        if url.hostname == 'nimdvir.com':
+            pending.append(SITE + url.path)
+for url in sorted(set(urls) - reachable):
+    errors.append(f'No internal path from homepage to {url}')
 for path in CORE_ROUTES:
     require(SITE + path in indexed, f'Core page missing or not indexable: {path}')
 for slug in CORE_TOPICS:
@@ -182,6 +209,16 @@ for guide in ('llms.txt', 'llms-full.txt'):
         require(word in text, f'{guide}: missing {word}')
     if guide == 'llms-full.txt':
         require(f'{SITE}/articles/' not in text, 'Full guide should omit entertainment archive')
+        for label in publications:
+            paper = docs[ROOT / label]
+            if paper.one('citation_doi'):
+                require('DOI: https://doi.org/' + paper.one('citation_doi') in text, f'{label}: missing DOI in guide')
+            if paper.one('citation_pdf_url'):
+                require('Full text: ' + paper.one('citation_pdf_url') in text, f'{label}: missing PDF in guide')
+        chart = re.compile(r'<span class="bar-label">([^<]+)</span>.*?<span class="bar-value">([^<]+)</span>')
+        for source in (ROOT.parent / 'src/content/research').glob('*.md'):
+            for label, value in chart.findall(source.read_text(encoding='utf-8')):
+                require(f'{label} {value}' in text, f'{source.name}: unreadable chart label in guide: {label}')
     for url in re.findall(r'\]\((https://nimdvir\.com/[^)\s]+)\)', text):
         parts = urlsplit(url)
         if parts.path.startswith('/cce-2026/'): continue

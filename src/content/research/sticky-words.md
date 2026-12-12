@@ -48,7 +48,7 @@ Dvir, N. (2022). [*Sticky Words: A Computational Linguistics Approach to Assessm
 [![Nim Dvir at the lectern with the Sticky Words dissertation title on two screens](https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795465092/PersonalSite/Portfolio/research/sticky-words/dissertation-talk.jpg)](https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto/v1795465092/PersonalSite/Portfolio/research/sticky-words/dissertation-talk.jpg)
 
 - [Evaluation and optimization of information interactions based on linguistic analysis](https://doi.org/10.1002/pra2.2018.14505501121), ASIS&T proceedings (2018).
-- [Systematic improvement of user engagement with academic titles](https://doi.org/10/ggjhjw), InSITE conference (2019).
+- [Systematic improvement of user engagement with academic titles](https://doi.org/10.28945/4338), InSITE conference (2019).
 - [The Ways of Words](/publications/ways-of-words/), preprint. [DOI](https://doi.org/10.48550/arXiv.2305.09798).
 - [Words That Stick](/publications/words-that-stick/), preprint. [DOI](https://doi.org/10.48550/arXiv.2307.14511).
 - [A Predictive Model of Digital Information Engagement](/publications/predictive-model-information-engagement/), preprint. [DOI](https://doi.org/10.48550/arXiv.2307.14500).

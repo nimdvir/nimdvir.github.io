@@ -9,6 +9,8 @@ export interface TagInfo {
   label: string;
   group: string;
   description: string;
+  searchTitle?: string;
+  searchDescription?: string;
 }
 
 export interface TaggedEntry {
@@ -45,6 +47,8 @@ for (const tag of registry.tags) {
     label: tag.label,
     group: tag.group,
     description: tag.description,
+    searchTitle: tag.searchTitle,
+    searchDescription: tag.searchDescription,
   };
   byLabel.set(tag.label.toLowerCase(), info);
   for (const alias of tag.aliases ?? [])
