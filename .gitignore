@@ -53,3 +53,7 @@ images/articles/
 
 # temporary agent worktrees
 .claude/worktrees/
+
+# Private Workers trial, generated packages and local bindings
+.wrangler/
+.dev.vars*

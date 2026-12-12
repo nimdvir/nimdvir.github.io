@@ -6,6 +6,9 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/finalize-sitemap.mjs",
     "preview": "astro preview",
+    "cf:package": "npm run build && python scripts/verify_site.py && python scripts/verify_seo.py && python scripts/cloudflare/package.py",
+    "cf:test": "python scripts/cloudflare/check.py",
+    "cf:preview": "npm run cf:package && npm run cf:test",
     "astro": "astro",
     "cloudinary:upload": "node scripts/cloudinary-upload.mjs",
     "cloudinary:upload:file": "node scripts/cloudinary-upload.mjs"
@@ -18,6 +21,7 @@
   },
   "devDependencies": {
     "cloudinary": "^2.8.0",
-    "dotenv": "^17.2.3"
+    "dotenv": "^17.2.3",
+    "wrangler": "4.173.1"
   }
 }
