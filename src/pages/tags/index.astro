@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import { tagArchives, tagGroups, thumbnail } from "../../utils/tags";
 
@@ -51,7 +52,7 @@ const groupNames: Record<string, string> = {
     <nav class="topic-picks" aria-label="Featured topics">
       {featured.map((tag) => (
         <a href={`/tags/${tag.slug}/`}>
-          <img src={tag.image} width="320" height="180" alt="" />
+          <CloudinaryImage src={tag.image} width="320" height="180" alt="" widths={[320, 640]} sizes="320px" />
           {tag.label}
         </a>
       ))}

@@ -12,6 +12,9 @@ featured: false
 sortOrder: 8
 researchAreas: ['AI literacy', 'Curriculum design', 'Responsible use']
 methods: ['Course design', 'Classroom observation', 'Student feedback analysis']
+highlightLabel: "Workshop takeaway"
+highlight: "At the October 2026 Cengage Computing Experience workshop, I used VS Code to show faculty how to check an AI agent’s work. The examples cover a syllabus, a lesson plan and a data analysis."
+searchTitle: "AI Agents in VS Code for Teaching and Academic Work"
 ---
 
 ## AI agents in VS Code

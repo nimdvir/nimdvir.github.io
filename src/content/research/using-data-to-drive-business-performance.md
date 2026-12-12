@@ -14,6 +14,9 @@ featured: true
 sortOrder: 2
 researchAreas: ['Information systems education', 'Curriculum design', 'Database pedagogy']
 methods: ['Secondary data analysis', 'Syllabus content analysis', 'Textbook audit', 'Job-posting analysis', 'Classroom testing']
+highlight: "I reviewed 63 course documents from 31 institutions for the 2026 edition. Every course description in the business database and core group included data modeling, and 77% included SQL."
+searchTitle: "Using Data to Drive Business Performance, Second Edition"
+searchDescription: "Five studies informed Nim Dvir’s second edition of Using Data to Drive Business Performance, including course reviews and two rounds of classroom testing."
 ---
 
 *Using Data to Drive Business Performance: Databases and Management Information Systems* is a textbook and interactive courseware for undergraduate business students. It teaches students to organize data, build and query relational databases, check their results and turn them into a recommendation, with AI as an assistant whose work they learn to verify. The [second edition](https://dbook.dimapub.com/) has a Start Here unit and 16 chapters mapped to a 15-week semester.

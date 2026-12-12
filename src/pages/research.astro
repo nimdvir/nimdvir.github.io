@@ -1,5 +1,6 @@
 ---
 import ResearchVisual from "../components/ResearchVisual.astro";
+import CloudinaryImage from "../components/CloudinaryImage.astro";
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
 import TopicTicker from "../components/TopicTicker.astro";
@@ -53,8 +54,8 @@ const manuscripts = [
 <Layout
   pageType="CollectionPage"
   structuredData={allPublications.map((paper) => scholarlyArticle(paper, Astro.site!))}
-  title="Research and Projects | Language, Information Engagement and UX"
-  description="Research by Nim Dvir on language, information engagement, digital learning, and decision-making, with his UX research and design projects and student projects he advised."
+  title="Language, Information Engagement and UX Research"
+  description="Explore Nim Dvir’s research on word choice, decision-making and digital learning, with papers, UX case studies and the student projects he advised."
 >
   <header class="page-intro intro-with-topics">
     <div class="intro-text">
@@ -146,7 +147,13 @@ const manuscripts = [
             aria-hidden="true"
           >
             {p.data.image ? (
-              <img src={p.data.image} alt={p.data.imageAlt ?? p.data.title} width="640" height="400" loading="lazy" />
+              <CloudinaryImage
+                src={p.data.image}
+                alt={p.data.imageAlt ?? p.data.title}
+                width="640"
+                height="400"
+                sizes="(max-width: 650px) 100px, (max-width: 980px) 50vw, 380px"
+              />
             ) : (
               <span class="project-monogram">
                 {String(i + 1).padStart(2, "0")} / {p.data.title.slice(0, 2).toUpperCase()}
@@ -154,7 +161,7 @@ const manuscripts = [
             )}
           </a>
           <div class="card-body">
-            <p class="eyebrow">{p.data.category}</p>
+            <p class="eyebrow">{p.data.projectType} · {p.data.category}</p>
             <h3>
               <a href={`/projects/${p.slug}/`}>{p.data.title}</a>
             </h3>
@@ -276,7 +283,7 @@ const manuscripts = [
         </li>
       </ul>
       <p>
-        <a href={cvUrl}>Full publication and talk list</a>
+        <a href="/speaking/">Talks and workshops</a> · <a href={cvUrl}>Full publication and talk list</a>
       </p>
     </div>
   </section>

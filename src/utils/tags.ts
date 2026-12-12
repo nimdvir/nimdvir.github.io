@@ -122,7 +122,9 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
       tags: r.data.tags,
     });
   }
-  for (const p of await getCollection("projects")) {
+  // Keep projects with the same date in a stable order across independent builds.
+  const projects = await getCollection("projects");
+  for (const p of projects.sort((a, b) => a.slug.localeCompare(b.slug))) {
     entries.push({
       title: p.data.title,
       image: p.data.image,
@@ -174,6 +176,21 @@ export async function topicsIn(collections: string[]) {
 
 export interface TagArchive extends TagInfo {
   entries: TaggedEntry[];
+}
+
+const coreTopics = new Set([
+  "information-engagement", "computational-linguistics", "ux-research", "decision-making",
+  "content-strategy", "nlp", "ai-literacy", "behavioral-design", "consumer-behavior",
+  "databases", "hci",
+]);
+
+export function indexTopic(tag: TagArchive): boolean {
+  if (coreTopics.has(tag.slug)) return true;
+  // The 2010 poster post, like the translated pieces, belongs to the journalism archive.
+  const archiveOnly = tag.entries.every((entry) =>
+    entry.collection === "Articles" || entry.url === "/blog/sex-and-the-city-2-poster/",
+  );
+  return tag.entries.length >= 3 && !archiveOnly;
 }
 
 // Tags that have at least one public entry, with their entries.

@@ -8,6 +8,9 @@ sortOrder: 7
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465022/PersonalSite/Portfolio/projects/zang-toi/cover.png"
 imageAlt: "The ornate black and white Zang Toi logo"
+projectType: "Design proposal"
+searchTitle: "Zang Toi | Website Proposal and Digital Content Strategy"
+searchDescription: "A proposal for fashion designer Zang Toi’s website outlines how to organize brand information, press coverage, marketing and customer activity."
 ---
 
 ## Context

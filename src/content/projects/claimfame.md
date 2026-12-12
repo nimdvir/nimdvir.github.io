@@ -8,15 +8,22 @@ role: "UX Researcher & Development Manager · 2014–2015"
 tags: ["Product Design"]
 sortOrder: 8
 featured: false
+projectType: "Industry leadership"
+searchTitle: "ClaimFame | Product Development and UX Research by Nim Dvir"
+searchDescription: "Nim Dvir worked on ClaimFame’s online learning platform for entertainment professionals. See the landing pages and the reported 70% rise in retention."
 ---
 
-## My role
+## Context
 
-I worked as UX Researcher and Development Manager at ClaimFame in 2014–2015, contributing to the launch of an online learning platform for entertainment professionals.
+ClaimFame was launching an online learning platform for entertainment professionals. I worked there as UX researcher and development manager from November 2014 to July 2015.
 
-## Work completed
+## Methods
 
-My role included user experience, marketing, and product development. The design below is part of the project archive.
+My work covered user experience, marketing and product development. The two versions of the landing page below show different ways of explaining how to find a role and submit an audition.
+
+## Outcome
+
+My [CV at the University at Albany](https://www.albany.edu/sites/default/files/resumes/Dvir_N.pdf) reports a **70% increase in user retention** at ClaimFame. That figure covers the broader product work. The screenshots alone can’t tell us how much of the change came from the landing page.
 
 ## Project visuals
 

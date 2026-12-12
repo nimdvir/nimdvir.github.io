@@ -77,7 +77,7 @@ Planned randomized study of whether showing executable SQL during visual query p
 ### Books
 
 1. **Dvir, N.** (2026). *Using Data to Drive Business Performance: Databases and Management Information Systems* (2nd ed.). DIMA Publishing. Interactive edition: [https://dbook.dimapub.com](https://dbook.dimapub.com/). [Research behind the edition](/research/using-data-to-drive-business-performance/).
-2. **Dvir, N.** (Manuscript under review as of September 2026). *Using Data to Drive Business Performance.* Cengage Learning. Earlier courseware: [https://database-textbook.dimapublishing.com](https://database-textbook.dimapublishing.com/)
+2. **Dvir, N.** *Using Data to Drive Business Performance.* The September 2026 CV listed a manuscript under review at Cengage Learning. The [interactive second edition](https://dbook.dimapub.com/) is published by Dima Publishing and includes [JeffreyDB](/research/jeffreydb/).
 
 ### Working papers and manuscripts
 
@@ -89,7 +89,7 @@ Status as of September 16, 2026. Target journals indicate intended submissions.
 2. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). The ways of words: The impact of word choice on information engagement and decision making. *Decision Support Systems*. [https://doi.org/10.48550/arXiv.2305.09798](https://doi.org/10.48550/arXiv.2305.09798)
 3. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). Words that stick: Predicting decision making and synonym engagement using cognitive biases and computational linguistics. *The Journal of Computational Creativity*. [https://doi.org/10.48550/arXiv.2307.14511](https://doi.org/10.48550/arXiv.2307.14511)
 4. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Under review). A predictive model of digital information engagement: Forecasting user engagement with English words by incorporating cognitive biases, computational linguistics, and natural language processing. *Cognitive Computation*. [https://doi.org/10.48550/arXiv.2307.14500](https://doi.org/10.48550/arXiv.2307.14500)
-5. **Dvir, N.** (Under review). Trust, credibility, or complexity? The effect of transparency in online marketing. *Journal of Interactive Marketing*. [http://dx.doi.org/10.13140/RG.2.2.14206.56642](http://dx.doi.org/10.13140/RG.2.2.14206.56642)
+5. **Dvir, N.** (Under review). Trust, credibility, or complexity? The effect of transparency in online marketing. *Journal of Interactive Marketing*. [https://doi.org/10.13140/RG.2.2.14206.56642](https://doi.org/10.13140/RG.2.2.14206.56642)
 6. **Dvir, N.**, Friedman, E., Commuri, S., Yang, F., & Romano, J. (Final editing, target submission: Information Systems Research [ISR], [special issue on Analytical Creativity](https://pubsonline.informs.org/page/isre/calls-for-papers)). Phrasing for success: Optimizing information engagement using artificial intelligence and computational linguistics.
 7. **Dvir, N.** (Final editing, target submission: Journal of the Association for Information Science and Technology [JASIST]). Towards a unified understanding of information engagement: A literature review of information engagement in the context of user engagement and information behavior theories.
 8. **Dvir, N.**, & O'Brien, H. (Final editing. Target submission: ASIST). Sticky words: How phrasing stimulates the different dimensions of information engagement.

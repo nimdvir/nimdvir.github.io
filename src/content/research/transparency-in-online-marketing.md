@@ -12,11 +12,12 @@ featured: false
 sortOrder: 7
 researchAreas: ['Consumer trust', 'Disclosure design', 'Digital persuasion']
 methods: ['Behavioral studies', 'Field experiments', 'Content analysis']
+highlightLabel: "Research question"
+highlight: "When a page tells readers who paid for a message, do they trust it more? This study examines whether additional detail helps people judge a source or makes that judgment harder."
+application: "Give readers an actual disclosure. Ask who paid for the message and what the sponsor gets in return. Their answers show where a rewrite might help."
+searchTitle: "Transparency in Online Marketing | Credibility and Trust"
+searchDescription: "Nim Dvir’s research on online marketing asks how disclosures about the source and purpose of a message affect trust and consumer decisions."
 ---
-
-## Research question
-
-How do people respond to information about the source or purpose of online marketing? The study examines transparency, credibility, and consumer decisions.
 
 ## Current stage
 

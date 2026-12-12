@@ -4,6 +4,7 @@ import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 import RelatedPosts from "../../components/RelatedPosts.astro";
 import ReadingNav from "../../components/ReadingNav.astro";
+import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import CoverVideo from "../../components/CoverVideo.astro";
 import { getPosts, formatDate, readingMinutes } from "../../utils/editorial";
 export async function getStaticPaths() {
@@ -30,6 +31,7 @@ const articleSchema = {
   url: articleUrl,
   mainEntityOfPage: articleUrl,
   datePublished: post.data.date,
+  dateModified: post.data.date,
   inLanguage: "en",
   isPartOf: { "@id": new URL("#website", Astro.site).href },
   author: {
@@ -88,7 +90,7 @@ const articleSchema = {
             label={post.data.imageAlt ?? post.data.title}
           />
         ) : (
-          <img src={post.data.image} alt={post.data.imageAlt} />
+          <CloudinaryImage src={post.data.image} alt={post.data.imageAlt ?? post.data.title} width="1000" height="667" sizes="(max-width: 900px) 100vw, 800px" priority />
         )}
         {post.data.imageCaption && (
           <figcaption>{post.data.imageCaption}</figcaption>

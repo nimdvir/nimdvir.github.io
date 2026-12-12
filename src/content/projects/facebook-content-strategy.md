@@ -8,6 +8,9 @@ sortOrder: 10
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465078/PersonalSite/Portfolio/projects/facebook-content-strategy/cover.png"
 imageAlt: "Two Facebook page setup screens showing progress through a checklist"
+projectType: "Research project"
+searchTitle: "Facebook Content Strategy | UX Research and Mockups"
+searchDescription: "Nim Dvir’s research into how people find content on Facebook combines interviews and survey data with mockups of a proposed page setup process."
 ---
 
 ## Research question

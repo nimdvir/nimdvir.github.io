@@ -15,7 +15,7 @@ url: "https://doi.org/10.28945/4015"
 publicationDate: "2018"
 doi: "10.28945/4015"
 abstractSource: "https://www.informingscience.org/Publications/4015"
-pdfSource: "http://www.inform.nu/Articles/Vol21/ISJv21p019-039Dvir4542.pdf"
+pdfSource: "https://www.inform.nu/Articles/Vol21/ISJv21p019-039Dvir4542.pdf"
 license: "CC BY-NC 4.0"
 licenseUrl: "https://creativecommons.org/licenses/by-nc/4.0/"
 draft: false
@@ -41,4 +41,7 @@ abstract: |-
   Impact on Society: Understanding how information drives behavior has implications in many domains (civic engagement, health, education, and more). This has relevance to system design and public communication in both online and offline contexts.
 
   Future Research: Using this research as a starting point, future research can examine the impact of content in other contexts, as well as other behavioral drivers (such as demographic data). This can lead to theoretical, methodological, and practical recommendations.
+highlight: "In the larger of two 2018 experiments, 42% of visitors submitted the form on the short landing page, compared with 29% on the long page. Table 4 reports 27,083 visitors across both versions."
+searchTitle: "When Less Is More | Consumer Behavior on Landing Pages"
+searchDescription: "In two online experiments, Nim Dvir and Ruti Gafni tested whether visitors were more likely to share an email address on a short or a long landing page."
 ---

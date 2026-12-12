@@ -49,11 +49,17 @@ const blog = defineCollection({
     })
     .superRefine(editorialChecks),
 });
+const searchFields = {
+  searchTitle: z.string().optional(),
+  searchDescription: z.string().optional(),
+};
+
 const research = defineCollection({
   type: "content",
   schema: z.object({
     title: z.string(),
     year: z.string(),
+    ...searchFields,
     ...taxonomyFields,
     summary: z.string(),
     subtitle: z.string().optional(),
@@ -63,6 +69,9 @@ const research = defineCollection({
     galleryImages: z.array(z.string()).optional(),
     researchAreas: z.array(z.string()).optional(),
     methods: z.array(z.string()).optional(),
+    highlight: z.string().optional(),
+    highlightLabel: z.string().optional(),
+    application: z.string().optional(),
     relatedPublicationSlugs: z.array(z.string()).optional(),
     relatedTalkSlugs: z.array(z.string()).optional(),
     // A ready-sized 16:9 Cloudinary URL for the research card; falls back to image.
@@ -151,12 +160,14 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
+    ...searchFields,
     ...taxonomyFields,
     category: z.string(),
     year: z.string().optional(),
     status: z.string().optional(),
     client: z.string().optional(),
     imageAlt: z.string().optional(),
+    projectType: z.enum(["Faculty-advised project", "Industry leadership", "Research project", "Industry project", "Design proposal"]),
     role: z.string().optional(),
     outcome: z.string().optional(),
     researchSlug: z.string().optional(),
@@ -172,6 +183,7 @@ const publications = defineCollection({
       authors: z.array(z.string()).default([]),
       venue: z.string(),
       summary: z.string().optional(),
+      ...searchFields,
       ...taxonomyFields,
       type: z.string().optional(),
       status: z.string().optional(),
@@ -187,6 +199,13 @@ const publications = defineCollection({
       publicationDate: z.string().optional(),
       doi: z.string().optional(),
       arxivId: z.string().optional(),
+      highlight: z.string().optional(),
+      dataset: z.object({
+        title: z.string(),
+        doi: z.string(),
+        description: z.string(),
+        year: z.string(),
+      }).optional(),
       journal: z.string().optional(),
       conference: z.string().optional(),
       institution: z.string().optional(),

@@ -8,6 +8,9 @@ sortOrder: 2
 featured: true
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465015/PersonalSite/Portfolio/projects/dexcom-g7-plus/cover.png"
 imageAlt: "Blood glucose readings on a Dexcom receiver, phone and watch"
+projectType: "Faculty-advised project"
+searchTitle: "Dexcom G7+ | Student Research on Diabetes App Design"
+searchDescription: "Students advised by Nim Dvir used interviews, surveys and usability tests to study how people with diabetes and their caregivers use a mobile app."
 ---
 
 ## Context and my role

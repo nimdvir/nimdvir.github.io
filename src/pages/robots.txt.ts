@@ -2,7 +2,12 @@ import type { APIRoute } from "astro";
 
 // Search engines and AI assistants are all welcome. The AI crawlers are named
 // so the permission is explicit for each, not only implied by the wildcard.
-const aiCrawlers = [
+const crawlers = [
+  "Googlebot",
+  "Meta-WebIndexer",
+  "Meta-ExternalFetcher",
+  "Amzn-SearchBot",
+  "MistralAI-Index",
   "GPTBot",
   "OAI-SearchBot",
   "ChatGPT-User",
@@ -31,7 +36,7 @@ export const GET: APIRoute = ({ site }) => {
     "User-agent: *",
     "Allow: /",
     "",
-    ...aiCrawlers.flatMap((agent) => [`User-agent: ${agent}`, "Allow: /", ""]),
+    ...crawlers.flatMap((agent) => [`User-agent: ${agent}`, "Allow: /", ""]),
     `Sitemap: ${new URL("sitemap-index.xml", site)}`,
     "",
   ];

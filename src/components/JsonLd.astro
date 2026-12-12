@@ -8,15 +8,19 @@ interface Props {
   pageType: "WebPage" | "ProfilePage" | "CollectionPage" | "ContactPage";
   includeBook: boolean;
   includeSoftware: boolean;
+  author?: Record<string, unknown> | Record<string, unknown>[];
   structuredData: Record<string, unknown>[];
   breadcrumbs: { name: string; path: string }[];
 }
 
-const { canonicalUrl, pageTitle, description, pageType, includeBook, includeSoftware, structuredData, breadcrumbs } = Astro.props;
+const { canonicalUrl, pageTitle, description, pageType, includeBook, includeSoftware, structuredData, breadcrumbs, author } = Astro.props;
 const siteUrl = Astro.site!;
 const siteName = "Nim Dvir";
 const personId = new URL("#person", siteUrl).href;
 const person = { "@id": personId };
+const publisher = { "@type": "Organization", name: "Dima Publishing", url: "https://dimapub.com/" };
+const service = structuredData.find((entry) => entry["@type"] === "Service");
+const catalog = service?.hasOfferCatalog as { "@id"?: string } | undefined;
 
 // JSON-LD structured data
 const websiteSchema = {
@@ -33,27 +37,42 @@ const websiteSchema = {
 const personSchema = {
   "@type": "Person",
   "@id": personId,
-  alternateName: ["Nimrod Dvir", "Dr. Nimrod Dvir", "Nim Dvir, PhD"],
+  alternateName: ["Nimrod Dvir", "Dr. Nim Dvir", "Dr. Nimrod Dvir", "Nim Dvir, PhD"],
   name: "Nim Dvir",
   givenName: "Nimrod",
   familyName: "Dvir",
   email: "mailto:ndvir@albany.edu",
-  honorificSuffix: "PhD",
+  honorificPrefix: "Dr.",
+  honorificSuffix: "PhD, MBA",
+  identifier: { "@type": "PropertyValue", propertyID: "ORCID", value: "0000-0001-5462-3180" },
+  disambiguatingDescription:
+    "University at Albany researcher in human-computer interaction and computational linguistics, creator of JeffreyDB and author of Using Data to Drive Business Performance.",
   url: siteUrl,
   image: new URL("/images/nim-dvir-cce.jpg", siteUrl).href,
   description:
     "Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany (SUNY). Studies language, information engagement and decision-making; teaches databases, business analytics and programming; former journalist and UX researcher.",
-  jobTitle: "Lecturer in Information Systems and Business Analytics",
+  jobTitle: [
+    "Lecturer in Information Systems and Business Analytics",
+    "Program Director, Undergraduate Certificate in Business Analytics",
+  ],
   worksFor: {
     "@type": "CollegeOrUniversity",
     name: "University at Albany, SUNY",
     url: "https://www.albany.edu",
-    department: {
-      "@type": "Organization",
-      name: "Department of Information Systems and Business Analytics, Massry School of Business",
-      url: "https://www.albany.edu/business",
-    },
+    department: [
+      {
+        "@type": "Organization",
+        name: "Department of Information Systems and Business Analytics, Massry School of Business",
+        url: "https://www.albany.edu/business",
+      },
+      {
+        "@type": "Organization",
+        name: "College of Emergency Preparedness, Homeland Security, and Cybersecurity",
+      },
+    ],
   },
+  affiliation: publisher,
+  hasOfferCatalog: catalog?.["@id"] ? { "@id": catalog["@id"] } : undefined,
   alumniOf: [
     { "@type": "CollegeOrUniversity", name: "University at Albany, SUNY" },
     { "@type": "CollegeOrUniversity", name: "Baruch College, City University of New York" },
@@ -74,13 +93,18 @@ const personSchema = {
     "Information Engagement",
     "Computational Linguistics",
     "Natural Language Processing",
+    "Artificial Intelligence",
+    "Behavioral Economics",
+    "Content Strategy",
+    "Digital Citizenship",
+    "Database Management",
     "AI in Higher Education",
     "Journalism",
-  ],
+  ].map((name) => ({ "@type": "DefinedTerm", name })),
   knowsLanguage: ["en", "he"],
   sameAs: socialLinks
     .map((link) => link.href)
-    .filter((href) => href.startsWith("https://") && !href.startsWith(String(siteUrl).replace(/\/$/, ""))),
+    .filter((href) => href.startsWith("https://") && !href.startsWith(siteUrl.origin) && href !== publisher.url),
 };
 
 const book = {
@@ -91,7 +115,7 @@ const book = {
   datePublished: "2026",
   inLanguage: "en",
   author: person,
-  publisher: { "@type": "Organization", name: "Dima Publishing", url: "https://dimapub.com/" },
+  publisher,
   url: "https://dbook.dimapub.com/",
   sameAs: "https://dimapub.com/books/using-data-to-drive-business-performance/",
   description: "An interactive textbook for business students on relational databases, SQL, analytics and management information systems.",
@@ -104,7 +128,7 @@ const software = {
   author: person,
   url: "https://jdb.dimapub.com/",
   applicationCategory: "EducationalApplication",
-  operatingSystem: "Web",
+  operatingSystem: "Web browser",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   description: "A browser-based database tool that shows students the PostgreSQL behind each visual query.",
 };
@@ -120,16 +144,19 @@ const page = {
   url: canonicalUrl,
   name: pageTitle,
   description,
+  inLanguage: "en",
   isPartOf: { "@id": websiteSchema["@id"] },
-  author: person,
+  author: author ?? person,
+  breadcrumb: breadcrumbs.length ? { "@id": canonicalUrl + "#breadcrumb" } : undefined,
   ...(pageType === "ProfilePage"
-    ? { mainEntity: person, about: person, mentions: references.length ? references : undefined }
+    ? { mainEntity: person, about: person, dateModified: "2026-12-12", mentions: references.length ? references : undefined }
     : { mainEntity: references.length ? references : undefined }),
 };
 const graph: Record<string, unknown>[] = [websiteSchema, personSchema, page, ...works];
 if (breadcrumbs.length)
   graph.push({
     "@type": "BreadcrumbList",
+    "@id": canonicalUrl + "#breadcrumb",
     itemListElement: breadcrumbs.map((crumb, index) => ({
       "@type": "ListItem",
       position: index + 1,

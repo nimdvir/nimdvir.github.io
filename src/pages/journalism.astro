@@ -1,0 +1,173 @@
+---
+import Layout from "../layouts/Layout.astro";
+import TitleCard from "../components/TitleCard.astro";
+import InterviewWall from "../components/InterviewWall.astro";
+import TopicTicker from "../components/TopicTicker.astro";
+import SectionMenu from "../components/SectionMenu.astro";
+import { getArticles, articleGroup } from "../utils/articles";
+import { topicsIn } from "../utils/tags";
+
+type Article = Awaited<ReturnType<typeof getArticles>>[number];
+const articles = await getArticles();
+const inGroup = (g: string) => articles.filter((a) => articleGroup(a) === g);
+
+// The six interviews from the live site lead the wall, then the other
+// interviews with a photo, then the rest (each newest first).
+const featured = [
+  "lady-gaga",
+  "jamie-foxx",
+  "julia-louis-dreyfus",
+  "jim-carrey",
+  "rupaul",
+  "michael-fassbender",
+];
+const wallRank = (a: Article) => {
+  const f = featured.indexOf(a.slug);
+  return f >= 0 ? f : a.data.image ? featured.length : featured.length + 1;
+};
+const withPhotosFirst = (list: Article[]) =>
+  list
+    .map((a, i) => ({ a, i }))
+    .sort((x, y) => wallRank(x.a) - wallRank(y.a) || x.i - y.i)
+    .map(({ a }) => a);
+const newestFirst = (a: Article, b: Article) => b.data.date.localeCompare(a.data.date);
+
+const international = withPhotosFirst(inGroup("international-interview"));
+const israeli = withPhotosFirst(inGroup("israeli-interview"));
+const isSetVisit = (a: Article) => a.data.tags.some((t) => t.toLowerCase() === "set visit");
+const features = inGroup("feature");
+
+const sections = [
+  {
+    id: "set-visits",
+    label: "Set visits",
+    lede: "Behind the scenes on television and film shoots.",
+    items: features.filter(isSetVisit),
+  },
+  {
+    id: "features-reviews",
+    label: "Features and reviews",
+    lede: "Profiles and reporting from New York, and film, television and books, judged in print.",
+    items: [...features.filter((a) => !isSetVisit(a)), ...inGroup("review")].sort(newestFirst),
+  },
+  {
+    id: "columns",
+    label: "Columns",
+    lede: "First-person columns and opinion, mostly from New York.",
+    items: inGroup("column"),
+  },
+  {
+    id: "in-the-press",
+    label: "In the press",
+    lede: "Pieces by other journalists in which I am the subject. Included for the record, with their original bylines.",
+    items: inGroup("about-me"),
+  },
+].filter((s) => s.items.length > 0);
+
+const subnav = [
+  ...(international.length ? [{ id: "international-interviews", label: "International interviews" }] : []),
+  ...(israeli.length ? [{ id: "israeli-interviews", label: "Israeli interviews" }] : []),
+  ...sections.map((s) => ({ id: s.id, label: s.label })),
+];
+
+const own = articles.filter((a) => !a.data.thirdPartyCoverage);
+const sources = [...new Set(own.map((a) => a.data.source))];
+const years = own.map((a) => Number(a.data.date.slice(0, 4)));
+const first = Math.min(...years);
+const last = Math.max(...years);
+
+// Topics used by more than one article, most used first.
+const topics = (await topicsIn(["Articles"])).filter((t) => t.count > 1);
+---
+
+<Layout
+  pageType="CollectionPage"
+  fullTitle="Journalism and interviews from Israel and New York | Nim Dvir"
+  image={international[0]?.data.image}
+  imageAlt={international[0]?.data.imageAlt}
+  description={`Read Nim Dvir’s interviews, features, reviews and columns from Israel and New York, published from ${first} to ${last} and translated from Hebrew into English.`}
+  breadcrumbs={[
+    { name: "Home", path: "/" },
+    { name: "Journalism", path: "/journalism/" },
+  ]}
+>
+  <header class="page-intro archive-intro intro-with-topics" id="journalism">
+    <div class="intro-text">
+      <TitleCard>
+        <p class="eyebrow">Journalism · {first} to {last}</p>
+        <h1>Journalism and interviews</h1>
+      </TitleCard>
+      <p class="lede">
+        From {first} to {last}, I wrote about film, television and life in New York
+        for the Israeli press. These English translations link back to the original Hebrew.
+        The <a href="#in-the-press">pieces about me</a> carry their authors’ bylines.
+      </p>
+      <div class="button-row" id="television">
+        <a class="button" href="/media/#television">Watch the television clips</a>
+        <a class="button" href="/media/#press-kit">Press kit and contact</a>
+      </div>
+    </div>
+    <TopicTicker topics={topics} />
+  </header>
+
+  <SectionMenu items={subnav} label="Journalism sections" />
+
+  {international.length > 0 && (
+    <InterviewWall
+      id="international-interviews"
+      eyebrow="Celebrity interviews"
+      heading="International"
+      lede="Hotel suites, junket tables and transatlantic phone lines. Click a face to read the interview."
+      articles={international}
+      tone="dark"
+    />
+  )}
+
+  {israeli.length > 0 && (
+    <InterviewWall
+      id="israeli-interviews"
+      eyebrow="Celebrity interviews"
+      heading="Israeli"
+      lede="Singers, actors, politicians and television people, in Tel Aviv and in New York."
+      articles={israeli}
+      tone="light"
+    />
+  )}
+
+  {sections.map((s) => (
+    <InterviewWall
+      id={s.id}
+      eyebrow="Journalism"
+      heading={s.label}
+      lede={s.lede}
+      articles={s.items}
+      tone="light"
+      variant="stories"
+    />
+  ))}
+
+  <section class="section archive-notes">
+    <div class="section-head">
+      <h2>About this archive</h2>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3>Translations</h3>
+        <p class="small">
+          Every article was translated from the verified Hebrew text, keeping
+          each paragraph, question and answer in its original order and in my
+          own voice. Quotes are translations of what was published in Hebrew,
+          not recovered English transcripts. Publications represented: {sources.join(", ")}.
+        </p>
+      </div>
+      <div>
+        <h3>Images and sources</h3>
+        <p class="small">
+          Photos are the ones that ran with the original articles, credited as
+          published, or come from my own archive. Each page links to the
+          original article and to the archived Hebrew text.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>

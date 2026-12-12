@@ -15,6 +15,14 @@ import sys
 ROOT = Path(__file__).resolve().parents[1] / 'dist'
 SITE = 'https://nimdvir.com'
 INTERNAL_HOSTS = {'nimdvir.com', 'www.nimdvir.com', 'nimdvir.github.io'}
+CORE_TOPICS = {
+    'information-engagement', 'computational-linguistics', 'ux-research', 'decision-making',
+    'content-strategy', 'nlp', 'ai-literacy', 'behavioral-design', 'consumer-behavior',
+    'databases', 'hci',
+}
+CORE_ROUTES = ('/', '/media/', '/journalism/', '/work-with-me/', '/speaking/', '/research/',
+               '/teaching/', '/blog/', '/cv/', '/contact/')
+
 
 class Document(HTMLParser):
     def __init__(self, path):
@@ -69,8 +77,21 @@ for file, doc in docs.items():
     if label.startswith('tags/') and label != 'tags/index.html':
         html = file.read_text(encoding='utf-8')
         count = re.search(r'(\d+) pages? across \d+\s+sections?', html)
-        require(count is not None and (int(count[1]) < 4) == noindex, f'{label}: wrong tag index policy')
+        slug = file.parent.name
+        # Count actual listed pages, excluding repeated thumbnail links, navigation and other topics.
+        entries = {a['href'] for a in doc.links if re.fullmatch(r'/(articles|blog|projects|research|publications)/[^/#?]+/', a['href'])}
+        require(count and int(count[1]) == len(entries), f'{label}: wrong topic count')
+        archive_only = all(path.startswith('/articles/') or path == '/blog/sex-and-the-city-2-poster/' for path in entries)
+        expected = slug not in CORE_TOPICS and (len(entries) < 3 or archive_only)
+        require(expected == noindex, f'{label}: wrong tag index policy')
+        require(not re.search(r'\b1 page are tagged', html), f'{label}: singular tag description')
         if noindex: require(doc.one('robots') == 'noindex, follow', f'{label}: tag links must stay followable')
+    if label == 'journalism/index.html':
+        require(file.read_text(encoding='utf-8').count('Browse by topic') == 1, 'Journalism: expected one topic list')
+    if label == 'media/index.html':
+        require({'television', 'press-kit'} <= doc.ids, 'Media: missing video or press kit anchor')
+    if not doc.main and 'http-equiv="refresh"' in file.read_text(encoding='utf-8'):
+        require(doc.one('robots') == 'noindex, follow' and len(canon) == 1, f'{label}: redirect metadata')
     if not doc.main or noindex: continue
     require(doc.h1 == 1, f'{label}: expected one h1')
     require(len(canon) == 1, f'{label}: missing canonical')
@@ -134,14 +155,40 @@ chunk_urls = [e.text for chunk in chunks for e in ET.parse(target(chunk)).findal
 require(chunk_urls == urls, 'Sitemap index and alias must agree')
 require(len(urls) == len(set(urls)), 'Duplicate sitemap URLs')
 require(set(urls) == set(indexed), 'Sitemap must match indexable canonical pages exactly')
+for path in CORE_ROUTES:
+    require(SITE + path in indexed, f'Core page missing or not indexable: {path}')
+for slug in CORE_TOPICS:
+    require(f'{SITE}/tags/{slug}/' in indexed, f'Core topic missing or not indexable: {slug}')
+for path in ('costco', 'dexcom', 'golf-buddy', 'barrier-free-living', 'nasher-sculpture-center'):
+    stub = target(f'/portfolio/projects/{path}/')
+    move = re.search(r'<meta http-equiv="refresh" content="0;\s*url=([^"]+)"', stub.read_text() if stub.exists() else '')
+    require(move and move[1].startswith('/projects/') and SITE + move[1] in indexed, f'Missing project redirect for {path}')
+for path, destination in [('/news/', '/blog/'), ('/articles/', '/journalism/')]:
+    stub = target(path)
+    require(stub.exists() and f'url={destination}"' in stub.read_text(), f'Wrong archive redirect for {path}')
 robots = (ROOT/'robots.txt').read_text(encoding='utf-8')
 require('User-agent: *\nAllow: /\n' in robots and 'Disallow' not in robots, 'robots.txt must allow every crawler')
 require(f'\nSitemap: {SITE}/sitemap-index.xml\n' in robots, 'robots.txt sitemap line')
-for bot in ('GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended'):
+for bot in ('Googlebot', 'Bingbot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot',
+            'DuckAssistBot', 'Meta-WebIndexer', 'Amzn-SearchBot', 'MistralAI-Index', 'ChatGPT-User',
+            'Claude-User', 'Perplexity-User', 'Meta-ExternalFetcher', 'GPTBot', 'ClaudeBot',
+            'Google-Extended', 'CCBot'):
     require(f'User-agent: {bot}\nAllow: /\n' in robots, f'robots.txt allows {bot}')
 for guide in ('llms.txt', 'llms-full.txt'):
     text = (ROOT/guide).read_text(encoding='utf-8') if (ROOT/guide).exists() else ''
-    require(text.startswith('# Nim Dvir (Nimrod Dvir), PhD\n') and f'{SITE}/cv/' in text, f'{guide} content')
+    require(text.startswith('# Nim Dvir, PhD (Nimrod Dvir)\n'), f'{guide} heading')
+    for word in ('0000-0001-5462-3180', 'vzFELz4AAAAJ', 'ndvir@albany.edu', '/media/',
+                 '/speaking/', '/work-with-me/', '/cv/', '/teaching/', '/research/', 'JeffreyDB'):
+        require(word in text, f'{guide}: missing {word}')
+    if guide == 'llms-full.txt':
+        require(f'{SITE}/articles/' not in text, 'Full guide should omit entertainment archive')
+    for url in re.findall(r'\]\((https://nimdvir\.com/[^)\s]+)\)', text):
+        parts = urlsplit(url)
+        if parts.path.startswith('/cce-2026/'): continue
+        file = target(url).resolve()
+        require(file.exists(), f'{guide}: broken URL {url}')
+        if parts.fragment and file in docs:
+            require(unquote(parts.fragment) in docs[file].ids, f'{guide}: broken anchor {url}')
 feed = ET.parse(ROOT/'rss.xml').getroot(); items = feed.findall('channel/item')
 guids = [item.findtext('guid') for item in items]
 require(len(guids) == len(set(guids)), 'RSS duplicate GUIDs')

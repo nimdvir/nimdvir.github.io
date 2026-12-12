@@ -1,4 +1,4 @@
-import { copyFile, readdir } from 'node:fs/promises';
+import { copyFile, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -20,3 +20,16 @@ const sourceFile = sitemapChunks.length === 1
 await copyFile(sourceFile, aliasPath);
 
 console.log(`Created sitemap alias from ${path.basename(sourceFile)} to sitemap.xml`);
+// Both Astro and the archived Google Sites paths generate small redirect stubs.
+// Keep the links followable while indexing only the destination.
+for (const file of await readdir(distDir, { recursive: true })) {
+	if (path.basename(file) !== 'index.html') continue;
+	const target = path.join(distDir, file);
+	const html = await readFile(target, 'utf8');
+	if (!html.includes('<meta http-equiv="refresh"')) continue;
+	const robots = '<meta name="robots" content="noindex, follow">';
+	const withRobots = html.includes('<meta name="robots"')
+		? html.replace(/<meta name="robots"[^>]*>/, robots)
+		: html.replace('<meta http-equiv="refresh"', robots + '<meta http-equiv="refresh"');
+	if (withRobots !== html) await writeFile(target, withRobots);
+}

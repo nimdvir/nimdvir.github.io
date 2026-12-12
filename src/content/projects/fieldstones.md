@@ -8,6 +8,9 @@ sortOrder: 6
 featured: false
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,c_limit/v1795465011/PersonalSite/Portfolio/projects/fieldstones/cover.png"
 imageAlt: "The Fieldstones homepage showing a forest stream"
+projectType: "Design proposal"
+searchTitle: "Fieldstones | Website Usability and Content Strategy"
+searchDescription: "Guest interviews and usability tests informed a proposal for the Fieldstones website, covering accommodation, breakfast, Wi-Fi and location."
 ---
 
 ## Context

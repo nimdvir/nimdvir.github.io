@@ -1,5 +1,6 @@
 ---
 import { getCollection, getEntry } from "astro:content";
+import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
@@ -13,27 +14,48 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const { Content } = await entry.render();
-const papers = await Promise.all((entry.data.relatedPublicationSlugs ?? []).map(async (slug: string) => {
+const related = await Promise.all((entry.data.relatedPublicationSlugs ?? []).map(async (slug: string) => {
   const paper = await getEntry("publications", slug);
   if (!paper || paper.data.draft) throw new Error(`Missing published research reference: ${slug}`);
-  return scholarlyArticle(paper, Astro.site!);
+  return paper;
 }));
+const papers = related.map((paper) => scholarlyArticle(paper, Astro.site!));
+const isBook = entry.slug === "using-data-to-drive-business-performance";
+const dissertation = related.find((paper) => paper.data.type === "dissertation")?.data;
+// Describe only the cited work itself. Project overviews are not publication records.
+const citationTags = isBook ? [
+  ["citation_title", "Using Data to Drive Business Performance: Databases and Management Information Systems"],
+  ["citation_author", "Nimrod Dvir"],
+  ["citation_publication_date", entry.data.year],
+  ["citation_publisher", "Dima Publishing"],
+] : dissertation ? [
+  ["citation_title", dissertation.title],
+  ["citation_author", dissertation.authors[0]],
+  ["citation_publication_date", dissertation.year],
+  ["citation_dissertation_institution", "University at Albany, SUNY"],
+] : [];
 ---
 
 <Layout
-  includeBook={entry.slug === "using-data-to-drive-business-performance"}
+  includeBook={isBook}
   includeSoftware={entry.slug === "jeffreydb"}
   structuredData={papers}
   title={entry.data.title}
+  fullTitle={entry.data.searchTitle}
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Research", path: "/research/" },
     { name: entry.data.title, path: `/research/${entry.slug}/` },
   ]}
-  description={entry.data.summary}
+  description={entry.data.searchDescription ?? entry.data.summary}
   image={entry.data.image}
   imageAlt={entry.data.imageAlt}
 >
+  <Fragment slot="head">
+    {citationTags.map(([name, content]) => (
+      <meta name={name} content={content} />
+    ))}
+  </Fragment>
   <article class="post">
     <a class="back-link" href="/research/">
       ← All research
@@ -46,8 +68,10 @@ const papers = await Promise.all((entry.data.relatedPublicationSlugs ?? []).map(
         label={entry.data.imageAlt ?? entry.data.title}
       />
     ) : entry.data.image && (
-      <img
+      <CloudinaryImage
         class="hero-image"
+        sizes="(max-width: 850px) 100vw, 850px"
+        priority
         src={entry.data.image}
         alt={entry.data.imageAlt ?? entry.data.title}
         width="900"
@@ -64,6 +88,12 @@ const papers = await Promise.all((entry.data.relatedPublicationSlugs ?? []).map(
         ))}
       </ul>
     </TitleCard>
+    {entry.data.highlight && (
+      <section class="highlight-panel" aria-labelledby="research-highlight">
+        <h2 id="research-highlight">{entry.data.highlightLabel ?? "Key finding"}</h2>
+        <p>{entry.data.highlight}</p>
+      </section>
+    )}
     <TagChips tags={entry.data.tags} />
     <div class="content">
       <Content />
@@ -74,20 +104,27 @@ const papers = await Promise.all((entry.data.relatedPublicationSlugs ?? []).map(
           .filter((i) => i !== entry.data.image)
           .map((i, n) => (
             <a href={i}>
-              <img
+              <CloudinaryImage
                 src={i}
+                width="420"
+                height="260"
+                sizes="(max-width: 850px) 48vw, 420px"
                 alt={`${entry.data.title} research artwork ${n + 1}`}
-                loading="lazy"
               />
             </a>
           ))}
       </div>
     )}
-    <ul class="tag-list">
-      {entry.data.tags.map((t) => (
-        <li>{t}</li>
-      ))}
-    </ul>
+    {entry.data.application && (
+      <section class="highlight-panel" aria-labelledby="application">
+        <h2 id="application">What I’d test in practice</h2>
+        <p>{entry.data.application}</p>
+        <p class="link-row">
+          <a href="/work-with-me/">Discuss a research project</a>
+          <a href="/media/">Media and expert commentary</a>
+        </p>
+      </section>
+    )}
     <div class="button-row">
       <a class="button" href="/research/">
         ← All research

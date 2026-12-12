@@ -28,6 +28,19 @@ import ProfileIcon from "./ProfileIcon.astro";
   </div>
   <div class="footer-bottom">
     <span>© {new Date().getFullYear()} Nim Dvir</span>
-    <a href={cvUrl}>Curriculum vitae · September 2026</a>
+    <nav class="footer-links" aria-label="More from Nim Dvir">
+      <a href={cvUrl}>CV</a>
+      <a href="/research/#projects">Projects</a>
+      <a href="/blog/">Blog</a>
+      <a href="/journalism/">Journalism archive</a>
+      <a href="https://dimapub.com/" target="_blank" rel="noopener noreferrer">Dima Publishing</a>
+      <a href="/rss.xml">RSS</a>
+      <a href="/llms.txt">AI guide</a>
+    </nav>
   </div>
 </footer>
+
+<style>
+  .footer-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.3rem; }
+  .footer-links a { font-size: .85rem; }
+</style>

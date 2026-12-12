@@ -1,0 +1,29 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { imageSrcset } from "../utils/cloudinary";
+
+interface Props extends HTMLAttributes<"img"> {
+  src: string;
+  alt: string;
+  width: number | string;
+  height: number | string;
+  widths?: number[];
+  priority?: boolean;
+}
+
+const { src, alt, width, height, widths, sizes = "100vw", priority = false, ...attrs } = Astro.props;
+const srcset = imageSrcset(src, widths);
+---
+
+<img
+  {src}
+  {alt}
+  {width}
+  {height}
+  {srcset}
+  sizes={srcset ? sizes : undefined}
+  loading={priority ? "eager" : "lazy"}
+  fetchpriority={priority ? "high" : undefined}
+  decoding={priority ? "sync" : "async"}
+  {...attrs}
+/>
