@@ -1,9 +1,9 @@
-<!-- Visible copy of .agents/plans/2026-11-01-resume-voice-translations.plan.md, kept at the root so it is not forgotten. Delete when the work is done. -->
+<!-- Visible copy of .agents/plans/plan-26-11-01-resume-voice-translations.md, kept at the root so it is not forgotten. Delete when the work is done. -->
 
 # Resume the voice translations and finish the articles archive
 Date: 2026-11-01 | Workspace: nimdvir.github.io (branch website/articles-archive) | Status: draft
 
-Continues `2026-10-31-voice-translation-and-portfolio.plan.md`, which stopped when the account hit its 5-hour usage limit on the night of October 31. Everything below is uncommitted in the working tree on `website/articles-archive`. Nothing has been pushed or published.
+Continues `plan-26-10-31-voice-translation-and-portfolio.md`, which stopped when the account hit its 5-hour usage limit on the night of October 31. Everything below is uncommitted in the working tree on `website/articles-archive`. Nothing has been pushed or published.
 
 ## תוכנית בעברית
 1. להפעיל מחדש את התצוגה המקומית ולבדוק את 21 התרגומים שכבר נכתבו מחדש (גאגא, גוסלינג, פוקס ועוד) ואת עמוד הכתבות החדש עם קיר הפנים.
