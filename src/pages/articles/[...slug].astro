@@ -178,6 +178,12 @@ const upNext =
         </aside>
       )}
 
+      {d.readerNote && (
+        <aside class="article-notice" aria-label="About the subject">
+          <p><strong>{d.readerNoteLabel ?? "Who's who"}.</strong> {d.readerNote}</p>
+        </aside>
+      )}
+
       <div class="prose article-body" data-reading-body>
         <Content />
       </div>

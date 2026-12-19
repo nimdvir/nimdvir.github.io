@@ -358,6 +358,9 @@ def main() -> int:
             data["coauthored"] = True
         if fm.get("editedForSite"):
             data["editedForSite"] = True
+        if fm.get("readerNote"):
+            data["readerNote"] = str(fm["readerNote"]).strip()
+            data["readerNoteLabel"] = str(fm.get("readerNoteLabel") or "Who's who").strip()
         if fm.get("interviewee"):
             data["interviewee"] = str(fm["interviewee"]).strip()
         subjects = [str(s).strip() for s in (fm.get("subjects") or []) if str(s).strip()]

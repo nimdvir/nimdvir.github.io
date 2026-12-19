@@ -114,6 +114,9 @@ const articles = defineCollection({
       thirdPartyCoverage: z.boolean().default(false),
       coauthored: z.boolean().default(false),
       editedForSite: z.boolean().default(false),
+      // Short note above the article saying who the subject is.
+      readerNote: z.string().optional(),
+      readerNoteLabel: z.string().optional(),
       interviewee: z.string().optional(),
       subjects: z.array(z.string()).default([]),
       date: z.string(),

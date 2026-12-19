@@ -1,0 +1,67 @@
+{
+  "articleId": "W203",
+  "englishTitle": "Slow Burn: An Interview with Yuval Scharf",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 53,
+  "translatedTextBlocks": 50,
+  "questionBlocks": 15,
+  "captions": 9,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "15 of the 16 prompts are kept; one was cut, with the harmless half of its answer kept as narration.",
+    "Ages and counts checked: 25, 34, 20, four years, three months, 25 performances a month."
+  ],
+  "voiceChecks": [
+    "The opening joke (not the mysterious one) and its payoff are kept.",
+    "'Billy Elliot meets A Touch Away' and 'collapse, in dance steps' are kept.",
+    "The piece still ends on 'but that will happen too'."
+  ],
+  "israeliTermsRendered": {
+    "חיים אחרים": "Other Lives (Haim Aherim); literal, no official English title confirmed",
+    "מרחק נגיעה": "A Touch Away, the Israeli drama about a romance across the religious divide",
+    "סרוגים": "the series Srugim",
+    "דוסית": "the Orthodox girl",
+    "מתחיל 18": "'starting the Eighteen'; she explains it herself",
+    "ברנז'ה": "the show business crowd",
+    "הורס את הבריאות": "drop-dead gorgeous"
+  },
+  "decisions": [
+    "'שורפת' (burning) puns on her hair and her name; 'Slow Burn' keeps the fire and fits a piece about taking her time.",
+    "'סופגנייה בוערת' (a burning jelly doughnut) has no English life; Zehavi 'gives off a fair amount of heat himself'.",
+    "Haim Aherim is called a Channel 2 series; the air time is dropped."
+  ],
+  "lostInTranslation": [
+    "The burning doughnut, and the Scharf / saraf (burned) pun in the headline."
+  ],
+  "siteEdits": [
+    "The separation is kept light and only in her own words: the subtitle no longer mentions it, and the lines about very hard things the couple was still facing and about a mistake she fought to fix are cut.",
+    "Cut a photographer's claim that she once invited him to take pictures, and her denial. Her remarks on events, the Topshop sale and photographers' texts stay as narration. The caption that repeated the claim is now neutral.",
+    "Cut one sentence quoting another actor on ego.",
+    "Nim's reading of her view of Zehavi is softened from 'veiled criticism' to 'a question mark'.",
+    "'Looks and talks' older became 'talks'."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Yuval_Scharf",
+    "https://en.wikipedia.org/wiki/Footnote_(film)",
+    "https://www.thetvdb.com/series/haim-aherim",
+    "https://www.gorki.de/en/company/shlomi-shaban"
+  ],
+  "editPasses": [
+    "Top editor: rebuilt the subtitle, cut the promo slot from the second paragraph, tightened the plot summary, and turned the privacy line into 'she repels all invaders'.",
+    "American reader: thinned out 'connect', and fixed 'in her face', 'to my taste', 'unripe', 'part of my road' and 'she qualifies'. Then checked again against the Hebrew."
+  ],
+  "sourceProblems": [
+    "The text calls the broadcast day Thursday and 'tomorrow' while the online date is that same Thursday; the air time is dropped."
+  ],
+  "unresolvedQuestions": [
+    "The Oded Davidoff film is not named in the Hebrew and was not identified.",
+    "Spelling of the director Arik Rotstein is a transliteration."
+  ]
+}

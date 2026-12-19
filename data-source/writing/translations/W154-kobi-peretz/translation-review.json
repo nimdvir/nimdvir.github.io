@@ -1,0 +1,86 @@
+{
+  "articleId": "W154",
+  "englishTitle": "Not a King's Son, Just a King",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 43,
+  "translatedTextBlocks": 36,
+  "questionBlocks": 10,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "All figures checked: 33, 20,000, 280,000, 3,000, 450,000, 5,000, 2.5 hours and 2 hours.",
+    "The Hebrew has 11 prompts: 10 in bold and one (the wedding hall review) printed unbolded. 10 are kept, one is cut with its answer."
+  ],
+  "voiceChecks": [
+    "The '(more on that shortly)' aside, the squeaky door, the hand cream brother and the Spielberg riff are kept.",
+    "Nim's follow-ups that corner him on being commercial are kept.",
+    "The piece still ends on 'he's a Peretz, so he already has points with me'."
+  ],
+  "israeliTermsRendered": {
+    "היכל התרבות": "the Culture Palace in Tel Aviv, home of the Israel Philharmonic",
+    "מזרחי / ים תיכוני": "Mizrahi pop, Mizrahi music; explained in the reader note",
+    "פרסי עמ\"י": "the AMI awards, the music channel's prizes",
+    "פנאי פלוס": "Pnai Plus, the magazine the cover was for",
+    "ערב טוב עם גיא פינס": "Good Evening with Guy Pines, the show business news program",
+    "חשופים": "Exposed (literal)",
+    "יום בחיי, דוקוסלב": "two reality series",
+    "ועד עובדים": "workers' union",
+    "ממסדי שממסדי": "establishment, shmestablishment",
+    "קורע את התחת": "work my tail off"
+  },
+  "decisions": [
+    "Headline follows the lyric it plays on: 'Not a King's Son, Just a King'.",
+    "The sung line is described, not quoted, because it is a lyric.",
+    "The blond-hair sentences, which came after a cut exchange, stand on their own with a short narrator's bridge.",
+    "'Kama Ahava' is glossed 'How Much Love', the album's usual English title."
+  ],
+  "lostInTranslation": [
+    "The Hebrew pun on a critic's surname went out with the surname."
+  ],
+  "siteEdits": [
+    "Cut the underwear thrown onstage and the polyester suit; 'done up like a peacock' stays.",
+    "Cut the 'Why?' exchange: remarks about a fashion critic's gender and an insult to that critic.",
+    "Cut his remarks about his own weight and beard in 2002, and the line about bed and body odor.",
+    "The reviewer is not named ('one review'); the insulting puns on the name, 'critics are people who failed in life' and the invitation to the house are cut. His general argument with critics stays.",
+    "'Like a street market' dropped from the second review; the complaint about dancing on the seats stays.",
+    "Cut the accusation about another singer's manager and wedding fees, with the comparison to a singer who performed for free.",
+    "His wife is not named, and the housing development is not named.",
+    "Cut the closing dig that the variety-show effect does not always come off."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Kobi_Peretz",
+    "https://en.wikipedia.org/wiki/Mizrahi_music",
+    "https://www.hamichlol.org.il/פרס_עמי"
+  ],
+  "editPasses": [
+    "Top editor: rebuilt the lede around the hall and the aisles, turned the credits list into one controlled sentence, opened the house scene on 'something winning', and removed the repeated Holon address line.",
+    "American reader: 'deprived' became 'shortchanged', 'slays' became 'tears other people down', 'worldview' became 'philosophy', 'coming and singing' became 'getting up and singing'. Then checked again against the Hebrew for figures and names."
+  ],
+  "sourceProblems": [
+    "One prompt is printed as plain text in the Hebrew; it is bold here.",
+    "Several answers are broken in mid-sentence by page layout; joined here."
+  ],
+  "unresolvedQuestions": [
+    "'Exposed' is a literal title for the series; no official English title was found.",
+    "The download and airplay figures are as printed and were not verified."
+  ],
+  "siteUpdate": {
+    "added": "2026-12-19",
+    "reason": "Requested by Nim: a short update on what happened after publication.",
+    "sources": [
+      "https://www.kan.org.il/content/kan-news/law/241648/",
+      "https://www.i24news.tv/en/news/international/1704376559-south-africa-includes-eyal-golan-lyrics-as-evidence-against-israel-at-icj",
+      "https://www.courthousenews.com/wp-content/uploads/2023/12/South-Africa-v-Israel.pdf",
+      "https://www.ynet.co.il/articles/mobile/0,7340,L-5310154,00.html",
+      "https://www.walla.co.il/news/israel/3173461",
+      "https://en.wikipedia.org/wiki/Kobi_Peretz"
+    ]
+  }
+}

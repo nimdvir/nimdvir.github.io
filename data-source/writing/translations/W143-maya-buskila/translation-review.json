@@ -1,0 +1,70 @@
+{
+  "articleId": "W143",
+  "englishTitle": "\"My Image Shattered\"",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 44,
+  "translatedTextBlocks": 35,
+  "questionBlocks": 9,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "9 of the 11 prompts are kept; two were cut.",
+    "Figures checked: 23 days, 31, four hours, 16 shows, 15,000 copies, three and a half years."
+  ],
+  "voiceChecks": [
+    "'You are reading this after the finale, but the printing presses' is kept.",
+    "The word jugglers and the cave are kept; the target is the media circus.",
+    "The lion's den and 'threatened to get married' are kept."
+  ],
+  "israeliTermsRendered": {
+    "הווילה / הבית": "the Big Brother house",
+    "האח הגדול": "Big Brother; the season was Big Brother VIP (HaAh HaGadol VIP), the first celebrity season, March 2009",
+    "ארץ נהדרת": "Eretz Nehederet, Israel's big sketch comedy show",
+    "מאיה בומבילה": "Maya Bombila, the show's parody of her",
+    "גלגלצ": "the radio",
+    "נשמתי": "Nishmati (\"My Soul\")",
+    "פנינה טורנה": "Pnina Tornai, her English spelling"
+  },
+  "decisions": [
+    "Headline: 'exploded' became 'shattered', because 'my image blew up' now means the opposite in American English.",
+    "A one-line parenthetical explains the sketch show after her answer.",
+    "Spelled Buskila, as in the archive; English Wikipedia also has Bouskilla."
+  ],
+  "lostInTranslation": [
+    "'Daisy Duck eyes' went out with the body commentary."
+  ],
+  "siteEdits": [
+    "Cut the remarks about her eyes, corset and cleavage.",
+    "Cut her line using an ethnic and class stereotype about how a woman from Netanya speaks.",
+    "'One of the big losers' became 'took some of the hardest knocks of the season'.",
+    "Cut two old controversies from the prompt about her career; the sales dip stays.",
+    "From the prompt quoting friends, cut shouting and cursing, and her denial of cursing.",
+    "Cut the section in which she says her ex did not respect her, the suggestion that he used her for fame, her mocking imitation of him, and her account of their breakup. What stays is what she said about coping, and her good wishes for him.",
+    "Cut the exchange about a feud with Pnina Tornai. The closing question on the vote stays.",
+    "The subtitle drops its two lines about the ex and Tornai.",
+    "'Produce the required dose of blood' is cut from the lion's den paragraph; the prompt 'They wanted to see blood' stays, aimed at the show."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Big_Brother_VIP_(Israeli_TV_series)_season_1",
+    "https://en.wikipedia.org/wiki/Maya_Buskila",
+    "https://en.wikipedia.org/wiki/Pnina_Tornai"
+  ],
+  "editPasses": [
+    "Top editor: closed the gaps left by the cuts, moved the sympathy forward, and gave the relief quote its own paragraph so the piece turns generous before the last question.",
+    "American reader: changed the headline, made 'energies' singular, and fixed 'fills up with tears' and 'one more article'. Then checked again against the Hebrew."
+  ],
+  "sourceProblems": [
+    "The text says the interview closed before the winner was known, yet names the ex as the winner in a link added online; both kept.",
+    "Wikipedia lists all housemates as entering on day 1 and her exit as day 24; the article says her ex entered later and that she spent 23 days. Kept as printed."
+  ],
+  "unresolvedQuestions": [
+    "Album sales are as printed and were not verified."
+  ]
+}

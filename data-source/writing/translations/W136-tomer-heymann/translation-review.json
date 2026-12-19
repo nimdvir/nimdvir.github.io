@@ -1,0 +1,55 @@
+{
+  "articleId": "W136",
+  "englishTitle": "Tomer Heymann Goes Home",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 17,
+  "translatedTextBlocks": 13,
+  "questionBlocks": 2,
+  "captions": 2,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "Both prompts kept. The closing air-time line is bold in the Hebrew and was cut."
+  ],
+  "voiceChecks": [
+    "Nim's teasing label for the series ('docu-exhibitionism') is kept as an affectionate tease, not a verdict on the director.",
+    "The relationship with Andreas is told straight and only in Heymann's words."
+  ],
+  "israeliTermsRendered": {
+    "בדרך הביתה": "The Way Home",
+    "תומר והשרוטים": "It Kinda Scares Me",
+    "בובות של נייר": "Paper Dolls"
+  },
+  "siteEdits": [
+    "The prompt about his mother 'in her underwear' became 'So now your mother goes on a world tour?'",
+    "Cut the end of the last answer, about his mother's looks and weight, and 'She's happy about the series', so the piece ends on 'my truth'.",
+    "'Docu-exhibitionism project' became 'exercise in documentary oversharing'.",
+    "Cut the closing air time and channel line, and the channel name in the subtitle."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Tomer_Heymann",
+    "https://forward.com/culture/126394/obsessively-self-filming-his-vicissitudes",
+    "https://berlinale.de/en/2010/programme/20103111.html"
+  ],
+  "editPasses": [
+    "Top editor: headline names the director; the second paragraph turned into one plain sentence on why people watched; promo lines cut; new ending.",
+    "American reader: 'fill up my insides' became 'fill myself back up', 'first supporter' became 'number one supporter', and the lake sentence was made to read in one breath. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "'כגרמני יהודי והומו' rendered 'German, Jewish and gay', which keeps the ambiguity of who is which.",
+    "His own mention of depression after the breakup is kept: it is first person and is the subject of the clip."
+  ],
+  "lostInTranslation": [],
+  "sourceProblems": [
+    "An empty video player line is embedded in the second paragraph; kept as a provenance comment."
+  ],
+  "unresolvedQuestions": [
+    "Not confirmed online: the spelling of the photographer's name, Itay Raziel."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "articleId": "W179",
+  "englishTitle": "Rites of Spring",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 19,
+  "translatedTextBlocks": 19,
+  "questionBlocks": 4,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "Bold prompts: Hebrew 4, English 4. All prompts kept.",
+    "Source photo placeholders: Hebrew 3, English 3, in original order.",
+    "Block counts differ because long answers are split into paragraphs."
+  ],
+  "voiceChecks": [
+    "The stacked 'let alone' opening with its (!) is kept.",
+    "The 'we'll get to her' promise and its payoff are kept.",
+    "Suicide, abortion and rape are named once, straight, as subjects of the play.",
+    "Ends on his line about the theater."
+  ],
+  "israeliTermsRendered": {
+    "תמיד אותו חלום": "Mary Lou, its international title",
+    "קבוצת הצעירים": "Beit Lessin's young company",
+    "גיבורת התרבות": "national heroine"
+  },
+  "siteEdits": [
+    "Dropped a stray video-player caption ('0:00 / 0:00', with a double entendre) that the capture merged into the first paragraph.",
+    "'תבלין נינט' kept as a pinch of Ninet; the target is the press appetite for scandal, not the singer.",
+    "The caption 'Ninet didn't invade' replaced with a neutral one; the line itself is in the interview."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Spring_Awakening_(musical)",
+    "https://he.wikipedia.org/wiki/אביב_מתעורר_(מחזמר)",
+    "https://he.wikipedia.org/wiki/עידו_רוזנברג",
+    "https://en.wikipedia.org/wiki/Ninet_Tayeb",
+    "https://jfi.org/programs/jfi-film-archive/mary-lou",
+    "https://he.wikipedia.org/wiki/תמיד_אותו_חלום"
+  ],
+  "editPasses": [
+    "Top editor: new headline in place of 'Spring Festival: an interview with'; opening sentence rebuilt as an escalating list; paragraphs with two subjects split; the answer interrupted by photos kept continuous.",
+    "American reader: 'youth company' became 'young company', 'return fire' kept, a sentence that could be read as casting Ninet aside rewritten. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Theater spelled the American way; Cameri Theatre keeps its own spelling.",
+    "The author's initialed aside inside a quote is set in brackets."
+  ],
+  "lostInTranslation": [
+    "The video caption's pun."
+  ],
+  "sourceProblems": [
+    "The opening calls the musical German and from 1891, which is true of the play; rendered 'with German roots' and 'goes back to 1891'."
+  ],
+  "unresolvedQuestions": [
+    "Alon Levi and Dana Shrier are transliterated; no established English spellings found."
+  ]
+}

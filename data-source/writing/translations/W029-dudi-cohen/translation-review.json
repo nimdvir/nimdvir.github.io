@@ -1,0 +1,81 @@
+{
+  "articleId": "W029",
+  "englishTitle": "The Celebrity Air Conditioner",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 28,
+  "translatedTextBlocks": 30,
+  "questionBlocks": 8,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph. All 8 interviewer prompts are present in the original order.",
+    "Everything not listed under siteEdits is present."
+  ],
+  "voiceChecks": [
+    "The opening threat and 'I was already getting threats' kept.",
+    "The henna ceremony story and the reality show castoff stay whole, both without names as in the Hebrew.",
+    "Ends on Cohen being confronted at a wedding, with the joke on him."
+  ],
+  "israeliTermsRendered": {
+    "מה ש'תה שומע": "What You Hear",
+    "דבר עם הסוכן שלי": "Talk to My Agent",
+    "מלכוד 24": "Catch-24",
+    "האלופה - חדר הלבשה": "The Champion: Dressing Room",
+    "אסקימו לימון - החגיגה נמשכת": "The Party Goes On, a late sequel in the Lemon Popsicle series",
+    "ארץ נהדרת": "Eretz Nehederet [A Wonderful Country, Israel's top satire show]",
+    "מחיר התהילה": "The Price of Fame, the gossip pages",
+    "טקס החינה": "henna ceremony [a party before the wedding]",
+    "גלי צה\"ל": "Army Radio",
+    "קיציס ופרידמן": "Eyal Kitzis and Tal Friedman, the Israeli comedy duo"
+  },
+  "siteEdits": [
+    "Bar Refaeli: cut Cohen's lines about her undressing, the magazine covers and her former boyfriend. 'She doesn't interest me all that much' and his admiration for Eretz Nehederet remain.",
+    "Cut the Marina Maximilian Blumin example (weight and relationship jokes). The general point stays; the quotation is broken by narration where the example was.",
+    "Cut the comparison of Azar's voice to Dudu Topaz, who died the day after publication.",
+    "Cut the aside about who was at school with Cohen (Noam Tor).",
+    "Caption for Rocco Spirit shortened to 'the fragile one'."
+  ],
+  "readerNoteSources": [
+    "https://www.bizportal.co.il/list/Tags/33322 (read through search results only: Cohen as editor and writer, Channel 24, Bip, Kik and Azar)",
+    "https://en.wikipedia.org/wiki/Assi_Azar",
+    "https://he.wikipedia.org/wiki/אסי_עזר",
+    "https://en.wikipedia.org/wiki/Channel_24_(Israel)"
+  ],
+  "editPasses": [
+    "Top editor: headline and subtitle rebuilt around the air conditioner joke; the list of shows and the division of labor tightened; the cut examples closed up.",
+    "American reader: 'get some perspective, people', 'from the sidelines' and 'license to say' replaced literal phrasings; Israeli shows and the comedy duo explained briefly, with glosses in quotations kept in square brackets. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Show titles are translations; English Wikipedia lists מלכוד 24 as Trapped 24, but Catch-24 keeps the Catch-22 pun.",
+    "Character names Tziki Lavin, Rocco Spirit and Miley Levi are transliterations.",
+    "גלביות rendered 'robes'.",
+    "'פליטת ריאליטי' rendered 'reality show castoff'."
+  ],
+  "lostInTranslation": [
+    "'מזגן מפוצל' (a split air conditioner) puns on split identities; the English keeps the cooling and says 'many identities' in the subtitle."
+  ],
+  "sourceProblems": [
+    "The caption of the Tziki Lavin photo is garbled in the Hebrew; read from the matching quotation in the text.",
+    "The Hebrew says the season was probably the last; Hebrew Wikipedia reports that the show returned in 2013. Kept as printed."
+  ],
+  "unresolvedQuestions": [
+    "The line about Ninet Tayeb ('I'm always making fun of her, how can you not') is mild and kept; it can go if Nim prefers.",
+    "Film databases credit David Cohen as Froike and list Dudi Cohen in the cast without a role; the article's claim is kept but not confirmed."
+  ],
+  "siteUpdate": {
+    "added": "2026-12-19",
+    "reason": "Requested by Nim: a short update on what happened after publication.",
+    "sources": [
+      "https://www.kan.org.il/content/kan-news/local/264815/",
+      "https://www.israelhayom.co.il/celebrities/local-celebrities/article/6909064",
+      "https://www.walla.co.il/entertainment/ontheagenda/3482002",
+      "https://www.haaretz.co.il/gallery/2022-01-05/ty-article/.premium/0000017f-f4a3-ddde-abff-fce71b550000"
+    ]
+  }
+}

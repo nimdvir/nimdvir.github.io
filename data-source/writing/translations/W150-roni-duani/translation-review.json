@@ -1,0 +1,67 @@
+{
+  "articleId": "W150",
+  "englishTitle": "Good Girl: An Interview with Roni Duani",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 57,
+  "translatedTextBlocks": 51,
+  "questionBlocks": 17,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "17 of the 19 prompts are kept; two were cut with their answers.",
+    "Figures checked: 24, 18, 17, 10 to 14, three and a half years, half a million shekels, 500 kids, 2007."
+  ],
+  "voiceChecks": [
+    "'Do you want to talk about the fact that you're getting married?' / 'Not really.' / 'You're not really getting married?' is kept beat for beat.",
+    "The sofa monologue on 'moving forward' and 'groom, bride, rabbi' are kept.",
+    "Nim's challenge on the 500 kids stays."
+  ],
+  "israeliTermsRendered": {
+    "ערוץ הילדים": "the Children's Channel",
+    "ערוץ 24": "Channel 24, the music channel",
+    "המרכז הבינתחומי": "the Interdisciplinary Center in Herzliya",
+    "גיא פינס": "Guy Pines, host of Israel's best-known show business news program",
+    "נסיכת הפופ הציונית": "Israel's princess of pop",
+    "משיח": "Mashiach (\"Messiah\")",
+    "חנונית": "a goody two-shoes",
+    "טפו טפו טפו": "knock on wood"
+  },
+  "decisions": [
+    "Headline translated directly; it matches her own line, 'I'm a good girl'.",
+    "The last section heading came from a cut quote; it is now her line 'I Believe in Pop'.",
+    "The quoted lyric is reduced to two words, 'starting over'."
+  ],
+  "lostInTranslation": [
+    "'Blondini' in the opening line, a pun on blond and coming of age, was a joke about hair color and is out."
+  ],
+  "siteEdits": [
+    "Cut every reference to the transparent shirt, bras, underwear, paparazzi and naked dancers: in the subtitle, the career paragraph, the first answer, the last exchange (prompt and answer) and one caption.",
+    "The piece now ends on her answer about guiding girls through a world of temptations.",
+    "Cut the split-personality joke at the end of the 'good girl' answer.",
+    "Cut the exchange comparing her with her less famous sister, and the mention of the sister's wedding.",
+    "Her fiance is not named, nor is his sister.",
+    "The U-Girl paragraph says only that the business did not last; the lawsuits and her comment on them are cut.",
+    "'Zionist princess of pop' became 'Israel's princess of pop'."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Roni_Superstar"
+  ],
+  "editPasses": [
+    "Top editor: split the private and professional news into clean paragraphs, set up the turn to childhood, renamed the last section and let the piece end on her strongest answer.",
+    "American reader: fixed 'singer is the base', 'expand on', 'digging in on childhood', 'appearance is on your mind' and other literal phrases. Then checked again against the Hebrew."
+  ],
+  "sourceProblems": [
+    "The Hebrew capture has a video player time code in the second line, and stray question marks in place of quotation marks; repaired."
+  ],
+  "unresolvedQuestions": [
+    "Sources disagree on whether the debut album came out in 2003 or 2004, so the note says only that she was still a teenager.",
+    "The half-million-shekel figure is 'reported' in the Hebrew and not verified."
+  ]
+}

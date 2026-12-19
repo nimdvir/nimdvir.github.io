@@ -1,0 +1,71 @@
+{
+  "articleId": "W149",
+  "englishTitle": "Hanna Laslo: \"When All Is Said and Done, I'm One of the People\"",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 65,
+  "translatedTextBlocks": 59,
+  "questionBlocks": 20,
+  "captions": 8,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "20 of the 21 prompts are kept; one was cut with its answer. The closing styling credit is bold in the Hebrew and is a credit line here."
+  ],
+  "voiceChecks": [
+    "The six-sided portrait that ends on the cube is kept; 'on one hand, on the other' became sides so the Rubik's Cube lands.",
+    "Nim's gentle challenges stay: the interview cliché, barking at the crew, high art.",
+    "The article now ends where it did, on her counting her blessings, with the kite just before it."
+  ],
+  "israeliTermsRendered": {
+    "רוקדים עם כוכבים": "Rokdim Im Kokhavim, the Israeli Dancing with the Stars; later Dancing with the Stars",
+    "כוכב נולד": "Kokhav Nolad, Israel's version of American Idol",
+    "קובייה הונגרית": "a Rubik's Cube",
+    "101 כלבים וגנבים": "101 Dalmatians (the Hebrew title means '101 Dogs and Thieves')",
+    "בנות הזהב": "the Israeli Golden Girls",
+    "הצרות שלי עם נשים": "My Troubles with Women",
+    "השירים המשחקים": "The Songs That Play"
+  },
+  "siteEdits": [
+    "Cut her joke comparing her figure with Pamela Anderson's; the rest of the answer is intact.",
+    "Cut the exchange about her weight, and the two remarks about weight in the answer before it.",
+    "Cut one sentence that compared battery farming to the Holocaust.",
+    "Cut the crude idiom about grabbing life from the quote; the subtitle says 'grabbing life with both hands'. The kite line carries the idea in her own words.",
+    "Cut the names of two ex-husbands and the line linking them to human evil; kept only that the late '90s were hard and without work. Cut 'after I got divorced the first time I bought it' from the quote about the apartment.",
+    "Her sons are not named, and their ages and addresses are out. 'For herself and her son' was dropped from the hamburger line.",
+    "The neighborhood names of her two homes were generalized.",
+    "'Deranged psychologist' became 'madcap psychologist'.",
+    "The designers' names in the photo captions were dropped; photographers are kept."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Hana_Laszlo",
+    "https://www.ynet.co.il/articles/0,7340,L-3088600,00.html",
+    "https://www.jta.org/archive/israels-hanna-laslo-took-the-best-actress-prize",
+    "https://en.wikipedia.org/wiki/Free_Zone_(film)",
+    "https://forward.com/schmooze/131884/pamela-andersons-new-israeli-dancing-gig/"
+  ],
+  "editPasses": [
+    "Top editor: lede rebuilt around the six sides; the list of projects set as one controlled sentence; the paragraph about her home trimmed to the flashes, the roof and the hamburgers; air-time details cut to one date.",
+    "American reader: 'My fan opens' became 'My range opens out like a very wide fan', 'in its proper slot' became 'in its place', 'good with myself' became 'at ease with myself', and two fur prompts were made sayable. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Spelling Hanna Laslo (Ynet, JTA and the Cannes coverage); Wikipedia uses Hana Laszlo.",
+    "'עממי' rendered 'the common touch', so that 'one of the people' is saved for the headline line.",
+    "'מהשרוול' rendered 'in my sleep'."
+  ],
+  "lostInTranslation": [
+    "'Yes I do', said in English in the Hebrew text, is no longer a switch of language."
+  ],
+  "sourceProblems": [
+    "The Hebrew has an empty audio/video player line ('0:00 / 0:00') in mid-article; kept as a provenance comment."
+  ],
+  "unresolvedQuestions": [
+    "Not confirmed online: the surname Babiof (the Hebrew could be a nickname) and the role itself, the full cast of the 2010 musical, and the spellings of the stylists' names.",
+    "Nim may want the weight exchange back: her answer ('57 is not 27') is dignified, but it is body commentary."
+  ]
+}

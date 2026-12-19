@@ -1,0 +1,65 @@
+{
+  "articleId": "W140",
+  "englishTitle": "My Luck with Men: Vered Feldman and Ofri Prishkolnik",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 84,
+  "translatedTextBlocks": 76,
+  "questionBlocks": 16,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Prompts: 19 in the Hebrew, 16 in English; the difference is explained in siteEdits.",
+    "Every remaining paragraph, answer and caption compared with the Hebrew after the second edit; departures are listed in siteEdits.",
+    "Block counts include captions and headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "'Hereinafter the trouble' and the short asides kept.",
+    "The duet rhythm of the two voices and the gracious last line kept."
+  ],
+  "israeliTermsRendered": {
+    "הצרות שלי עם נשים": "My Trouble with Women (literal title; no official English title found)",
+    "להכין את הצ'קים?": "Should the guests get their checkbooks ready? (checks are the usual Israeli wedding gift)",
+    "סגרה את הבסטה": "closed the deal"
+  },
+  "decisions": [
+    "The headline keeps the pun on the series title: My Trouble with Women / My Luck with Men.",
+    "Spelling Ofri Prishkolnik follows IMDb (Ofri Prishkolnik Eldad); other spellings exist (Ofry).",
+    "'לטחון' (to grind a subject) rendered 'chew over' so that Ofri's 'I'm a chewer' works in English.",
+    "Square brackets in quotations replace the husband's first name with 'we', 'us' or 'my husband'."
+  ],
+  "lostInTranslation": [
+    "The wedding-blessing phrase 'a healthy home in Israel' in the subtitle.",
+    "'הצרות' as a nickname for the women loses its echo of co-wives."
+  ],
+  "sourceProblems": [
+    "The husband's name is printed with attached prefixes ('לירון', 'שירון'); moot here, since it was removed."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/הצרות_שלי_עם_נשים",
+    "https://www.ynetnews.com/articles/0,7340,L-3919060,00.html",
+    "https://www.imdb.com/name/nm2445908",
+    "https://pro.imdb.com/name/nm2275786"
+  ],
+  "siteEdits": [
+    "Cut: the prompt and answer on smoking during pregnancy, including the praise of smoking, and the clause about drinking and smoking at the wedding.",
+    "Cut: the exchange on masculine and unmasculine professions (actors, women truck drivers), with two prompts, and the kissing remarks before it.",
+    "Cut: foreign workers, the unemployed and 'sado-maso' from the description of Ofri's character.",
+    "Cut: 'it turns me on' about marriage; the subtitle's 'arousing' ceremony became 'suddenly appealing'.",
+    "Cut: Vered's account of her parents, Ofri's description of both sets of parents, and the names of the husband, the daughter and the boyfriend.",
+    "Cut: the air time and channel slot."
+  ],
+  "editPasses": [
+    "Top editor: tightened the lede and the cast paragraph, moved the production history into one parenthetical, sharpened 'reporting from relationships in good working order'.",
+    "American reader: made the long answers sound spoken, changed 'grinder' to 'chewer', fixed the hard-to-follow pregnancy and wedding answer, and compared every quote with the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "Vered says she has been in therapy for years. It is her own statement on the theme of the show, so it was kept; easy to cut.",
+    "'It's sad how trivial it's become' (divorce) is Ofri's view and was kept."
+  ]
+}

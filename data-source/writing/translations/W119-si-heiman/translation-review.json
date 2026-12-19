@@ -1,0 +1,69 @@
+{
+  "articleId": "W119",
+  "englishTitle": "Si Heiman Doesn't Work for Anybody",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 32,
+  "translatedTextBlocks": 36,
+  "questionBlocks": 10,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "Bold prompts: Hebrew 12, English 10. One of the Hebrew bold lines is a photo caption, so 11 prompts; 1 cut (money rumors). The English has one more photo placeholder because the photo that goes with that bold caption has no comment in the Hebrew Markdown (it is in source-record.json).",
+    "Source photo placeholders: Hebrew 4, English 5, in original order.",
+    "Block counts differ because long answers are split into paragraphs."
+  ],
+  "voiceChecks": [
+    "The thought-experiment opening (the flowery room in the law office) and the deadpan 'client list of one: herself' are kept.",
+    "The 'Johnny Tough Guy' callback from her answer into the next paragraph is kept.",
+    "Ends on her own line about a sense of proportion."
+  ],
+  "israeliTermsRendered": {
+    "כוכב נולד": "Kokhav Nolad, the Israeli version of American Idol",
+    "זאפה": "Zappa [the Tel Aviv music club]",
+    "ג'וני בריוני": "Johnny Tough Guy",
+    "ועדי עובדים": "employee committees",
+    "טמירה ירדני": "Tmira Yardeni, the television producer"
+  },
+  "siteEdits": [
+    "Cut the exchange about rumors that she lives beyond her means on her husband's money (gossip, private person).",
+    "Cut the husband's name, the children's names and ages, and the name of her son's father. Inside her quote about the pregnancy only the child's name was removed.",
+    "The bold line that serves as a photo caption (the quote about a mature woman, 'Si and the husband') was replaced with a factual caption; the quote itself stays in her answer.",
+    "Headline: the Hebrew is a quote ('I'm like a free bird, my own master'); replaced with a line built on her hit, as the Hebrew subtitle does.",
+    "'נערת רוק מטופחת' (a pampered rock girl) rendered 'the rock star everybody looked after'."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/סי_היימן",
+    "https://en.wikipedia.org/wiki/Nachum_Heiman",
+    "https://www.hamichlol.org.il/כמו_צמח_בר",
+    "https://last.fm/music/Si+Himan/+wiki"
+  ],
+  "editPasses": [
+    "Top editor: new headline and subtitle; the long opening sentence split so the dancing lands first and the 'client list of one' last; long answers broken into paragraphs; 'Terribly' and other literal intensifiers trimmed.",
+    "American reader: 'closing a bar mitzvah' became 'booking', 'workers' committees' became 'employee committees', 'fantasize' became 'daydream', 'swallowing my audience' became 'devouring my audience'. A gloss that had slipped inside a quotation was removed. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Song titles translated: 'I Don't Work for Anybody', 'Big Hero', 'Like a Wildflower', The Road to Happiness, Dream Big.",
+    "Spelling Si Heiman follows Wikimedia Commons and IMDb; Si Himan also occurs.",
+    "Alisa Shpraga transliterated; she has since performed as Alisa Sharp."
+  ],
+  "lostInTranslation": [
+    "The subtitle's play on the lyric 'לא עובדת בשביל אף אחד, לא לא' survives only in part."
+  ],
+  "sourceProblems": [
+    "The Hebrew gives her age as 47; Wikipedia gives June 10, 1961, which makes her 46 on the publication date. Left as printed.",
+    "The Hebrew says the album is due 'in the coming months, early next year'; rendered 'in the coming months or early next year'.",
+    "The album title appears as 'הדרך לאושר' and in the prompt as 'בדרך לאושר'; one English title used."
+  ],
+  "unresolvedQuestions": [
+    "The photo of the singer with her husband shows a private person (they divorced later, per Wikipedia). Better not to place it on the page.",
+    "The photo at the Tel Aviv Museum rally shows people with psychiatric disabilities; better not to place it either.",
+    "Title A Year From Now (2009) rests on Hebrew Wikipedia only."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "articleId": "W209",
+  "englishTitle": "Six Minutes and Forty Seconds of Fame",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 12,
+  "translatedTextBlocks": 12,
+  "questionBlocks": 5,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Bold blocks: Hebrew 5, English 5. No prompt cut.",
+    "Captions: Hebrew 3, English 3, in the original order.",
+    "Answers, headings and narration follow the Hebrew order; every cut is listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "Kept the parenthetical '(and some who no longer are)', the 640-word tribute, Mautner's fear of not being on stage, and the ending on wanting to go make something."
+  ],
+  "israeliTermsRendered": {
+    "פצ'ה קוצ'ה": "PechaKucha",
+    "איפה דנה": "the group Eifo Dana",
+    "ויטמן": "Vitman ice cream",
+    "מכביה": "the Maccabiah Games",
+    "בצלאל החדש": "the new Bezalel art academy",
+    "ערוץ שתיים": "Channel 2"
+  },
+  "decisions": [
+    "'פצ'ה קוצ'ה' spelled PechaKucha, the organizers' form; inside the quote about the meaning it is two words.",
+    "'מועדון הפצ'ה' has no working English pun; replaced.",
+    "Minimal glosses (academy, ice cream, Games, painter) added inside Mautner's list so the names mean something; nothing else was added to the quote."
+  ],
+  "lostInTranslation": [
+    "The headline pun and the code-switch of English phrases inside the Hebrew quotes."
+  ],
+  "siteEdits": [
+    "In the 'blah blah' answer, the English-in-Hebrew phrase 'cut the bullshit' cut; the second half of the same sentence, 'get to the point', is kept. The photo caption that repeated it now reads 'Get to the point.'",
+    "The promise that 'this article will also be 640 words' now says the Hebrew original was kept to 640 words, because the English runs longer. 'An interview in 640 words' dropped from the subtitle."
+  ],
+  "editPasses": [
+    "Pass 1 (top editor): headline changed from 'The Pecha Club' to a Warhol riff that explains the format, 'catch' for 'trick', stage-fright line tightened so the joke lands, the cut phrase closed up so the 'blah blah' answer still flows.",
+    "Pass 2 (American reader): 'somebody cracked something', 'against the clock', 'At the other end we have', one-word glosses for Bezalel, Vitman and Pichhadze; then checked again against the Hebrew for ages, sizes, prices and the 300 cities."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/PechaKucha",
+    "https://www.npr.org/2010/10/20/130698873/hate-long-rambling-speeches-try-pecha-kucha",
+    "https://israeru.jp/culture/anatsafran-en/",
+    "https://archive.israel21c.org/pecha-kucha-tel-aviv-is-worlds-biggest/",
+    "https://www.timesofisrael.com/israel-festival-announces-new-artistic-director-team/",
+    "https://en.wikipedia.org/wiki/Michal_Rovner",
+    "https://en.wikipedia.org/wiki/Meir_Pichhadze",
+    "https://en.wikipedia.org/wiki/Addam_Yekutieli",
+    "https://linz09.at/en/projekt-2338136/pixelhotel.html",
+    "https://dafnakron.myportfolio.com/eifo-dana"
+  ],
+  "unverifiedFacts": [
+    "Ze'ev Litman's name and credits (the Dan logo, Vitman, Maccabiah).",
+    "English spellings of the production company Faza and of the photographers Alma Machnes-Kaz, Tamar Markovich and Eyal Landesman.",
+    "That the Tel Aviv evening was the biggest in the world in 2010 (it is his claim; israel21c repeated it in 2017)."
+  ],
+  "sourceProblems": [
+    "The Hebrew quotes open new paragraphs without quotation marks.",
+    "Meir Pichhadze died in February 2010, two months before the event."
+  ],
+  "unresolvedQuestions": [
+    "Is the designer's name Litman or Lippmann? The Hebrew prints ליטמן; no online source was found."
+  ]
+}

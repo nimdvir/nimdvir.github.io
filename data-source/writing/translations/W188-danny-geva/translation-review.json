@@ -1,0 +1,69 @@
+{
+  "articleId": "W188",
+  "englishTitle": "Team Player: Danny Geva",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 67,
+  "translatedTextBlocks": 55,
+  "questionBlocks": 15,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Prompts: 18 in the Hebrew, 15 in English; the difference is explained in siteEdits.",
+    "Every remaining paragraph, answer and caption compared with the Hebrew after the second edit; departures are listed in siteEdits.",
+    "Block counts include captions and headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "The team-player opening and the Hummer ending kept.",
+    "Short prompts ('Religion?') kept blunt."
+  ],
+  "israeliTermsRendered": {
+    "כלבת": "Rabies (established English title)",
+    "עוד אני הולך": "Still Walking (established)",
+    "אורים ותומים": "Light and Truth (established)",
+    "לא הבטחתי לך": "Didn't Promise You",
+    "סגנון": "Signon, Maariv's style magazine",
+    "מושב": "moshav (a farming village)"
+  },
+  "decisions": [
+    "'The first Zionist horror film' became 'billed as Israel's first horror film' and 'homegrown'; 'more Zionist than ever' became 'more Israeli than ever', which is what Geva says next.",
+    "'At the end of the previous decade' rendered 'at the end of the nineties' (Hebrew Wikipedia: 1998).",
+    "Two quotations on political involvement, separated in the Hebrew by the Ariel discussion, now stand in one paragraph as two separately marked quotes."
+  ],
+  "lostInTranslation": [
+    "'מחכים לחסידה' (waiting for the stork) as a section title, cut with its exchange."
+  ],
+  "sourceProblems": [
+    "A quotation is broken in two mid-sentence ('written / wonderfully'); joined.",
+    "Stray question marks around 'כלבת'.",
+    "The article says the film opens that day (December 7, 2010); English Wikipedia gives December 1. Text unchanged."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Rabies_(2010_film)",
+    "https://he.wikipedia.org/wiki/דני_גבע",
+    "https://en.wikipedia.org/wiki/Big_Bad_Wolves",
+    "https://en.wikipedia.org/wiki/Navot_Papushado"
+  ],
+  "siteEdits": [
+    "Cut: the discussion of the 2010 actors' protest over performing in Ariel, with two prompts, his remark on the conflict, and the film he made about it.",
+    "Cut: the name of the kibbutz, Kfar Aza, and the line about seeing Gaza from his house. Narration says 'a kibbutz in the northern Negev'.",
+    "Cut: the prompt and answer about having children.",
+    "Rewritten: women on staff swooning at his looks became 'several hearts skip a beat, and several deadlines with them'.",
+    "Cut: links to two opposing reviews of the film and two untranslatable series titles from his credits.",
+    "'Religious Zionist yeshiva' became 'yeshiva'."
+  ],
+  "editPasses": [
+    "Top editor: rebuilt the credits paragraph, wrote a bridge from the stage to politics after the cut, retitled the section on his marriage.",
+    "American reader: glossed moshav and Signon, loosened the filmmaking answers, replaced 'found the estate' with 'I can't say I've arrived', and compared every quote with the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "Kfar Aza was among the communities attacked on October 7, 2023. The name was left out of a light interview; Nim may prefer to keep it and say so in the note.",
+    "The Qassam rocket line and 'a reality of real horror here' were kept as his plain explanations.",
+    "Whether he and Hanit Chen are still married was not checked."
+  ]
+}

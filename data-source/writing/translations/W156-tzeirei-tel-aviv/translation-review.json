@@ -1,0 +1,71 @@
+{
+  "articleId": "W156",
+  "englishTitle": "Not Forever Young",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 32,
+  "translatedTextBlocks": 32,
+  "questionBlocks": 7,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the original order.",
+    "Hebrew has 6 bold prompts and 1 unbolded one; the English has 7 (one reworded, see siteEdits).",
+    "All 3 captions kept, in order."
+  ],
+  "voiceChecks": [
+    "The scene of two eras in one studio opens the piece.",
+    "'Who even watches Channel 1?' and 'Today that couldn't happen' are intact.",
+    "The answers about fame are straight; no jokes were added near them."
+  ],
+  "israeliTermsRendered": {
+    "צעירי תל אביב": "Tzeirei Tel Aviv, explained in the reader note",
+    "לא כולל שירות": "Service Not Included",
+    "כוכב נולד": "Kokhav Nolad [Israel's version of American Idol]",
+    "הערוץ הראשון": "Channel 1",
+    "קדם אירוויזיון": "a Eurovision preselection"
+  },
+  "siteEdits": [
+    "'Hysterical' and a camp slang term cut from the description of Kay Long; 'the high camp of 2009' remains.",
+    "Cut the marital status of the four, and the number of Gottlieb's children.",
+    "The question that described the cast of Split posing 'almost naked' is now 'Teen idols today pose for much wilder covers than you ever did.' Split's cast play teenagers and are the subject of another article on the site.",
+    "The singer Aharon describes as bitter is '[another singer]'.",
+    "Cut Aharon's town, the names of two shows Fein worked on and the band's web address.",
+    "Subtitle: 'the dramas behind the scenes and the chances of a reunion' cut, since the article never gets to either."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/צעירי_תל_אביב",
+    "https://he.wikipedia.org/wiki/לא_כולל_שירות",
+    "https://www.ynet.co.il/articles/0,7340,L-5913213,00.html",
+    "https://timeout.co.il/איחוד-צעירי-תא/",
+    "https://www.guinnessworldrecords.com/world-records/776438-tallest-drag-performer"
+  ],
+  "editPasses": [
+    "Top editor: new first line, the supporting cast moved into a parenthesis, the 'where are they now' paragraphs tightened, the subtitle cut to what the article delivers.",
+    "American reader: Kokhav Nolad explained in brackets, 'rat race', 'solid citizens' and 'close that gap' checked for tone, prompts shortened to things one would say aloud; then compared with the Hebrew speaker by speaker."
+  ],
+  "decisions": [
+    "Headline 'לא צעירים לנצח' puns on the troupe's name (Tzeirei, 'the young of'); 'Not Forever Young' keeps half of it.",
+    "'בורגנים במירוץ' rendered 'solid citizens in the rat race'.",
+    "One question printed without bold in the Hebrew is a bold prompt in the English."
+  ],
+  "lostInTranslation": [
+    "The troupe's name inside the headline."
+  ],
+  "sourceProblems": [
+    "The article says the series aired on Educational Television; Hebrew Wikipedia credits the Israel Broadcasting Authority (Channel 1). Kept as written: Geva's anecdote has a producer from Educational Television.",
+    "The Hebrew subtitle promises the chances of a reunion, which the text never discusses."
+  ],
+  "unverifiedFacts": [
+    "English spellings of Saar Fein, Liat Achironi and Ohad Hitman.",
+    "'Service Not Included' as an English title; IMDb uses only the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "Saar's surname appears in English as Fein, Fine and Pin. 'Fein' is a choice, not a confirmed spelling."
+  ]
+}

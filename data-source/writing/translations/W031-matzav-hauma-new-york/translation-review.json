@@ -1,0 +1,65 @@
+{
+  "articleId": "W031",
+  "englishTitle": "\"We Love Israel, and We Love Kvetching About It\"",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר, ניו יורק"
+  },
+  "portfolioGroup": "feature",
+  "sourceTextBlocks": 25,
+  "translatedTextBlocks": 22,
+  "questionBlocks": 1,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "The single prompt, the section heading and all five captions are kept."
+  ],
+  "voiceChecks": [
+    "The audience jokes stay (80 percent of the Hebrew, the Bat Yam of America, oil on water), and so does the business-class aside.",
+    "The ending stays on Schleien's line about laughing at the problems."
+  ],
+  "israeliTermsRendered": {
+    "מצב האומה": "State of the Nation (Matzav HaUma in the reader note)",
+    "נינט": "Ninet Tayeb, a pop star Israelis know by first name",
+    "בת ים": "the beach town just south of Tel Aviv",
+    "במבה וביסלי": "Bamba and Bissli, the snacks of the homeland",
+    "פרויקט תגלית": "Birthright, the free trip to Israel for young American Jews",
+    "ארץ נהדרת": "Eretz Nehederet, Israel's answer to Saturday Night Live",
+    "היורדים": "the Israelis who left one for the other"
+  },
+  "siteEdits": [
+    "Cut the references to Jonathan Pollard, in the subtitle and the text.",
+    "Cut the list of people joked about (politicians, a politician's wife, a singer, a missing airman, a leader who had just died); it now says 'Israel's politicians and celebrities'.",
+    "The jokes at Merav Michaeli's expense are reduced to 'got her share'; the joke about party leaders is cut.",
+    "Cut the line about crime and where the criminals live, the name Shuki Zikri and the mention of gay rights in the list of joke topics.",
+    "Cut the drug joke from Banai's monologue.",
+    "Cut Schleien's sentence about the Iranian nuclear threat; the sentences before and after it are intact.",
+    "Dropped the channel name from the air-date line."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Gav_Ha%27Uma",
+    "https://www.jta.org/2013/12/24/ny/israels-daily-show-brings-its-satire-to-n-y",
+    "https://www.jpost.com/arts-and-culture/entertainment/joan-rivers-to-make-israeli-tv-debut-on-matzav-hauma-338659",
+    "https://en.wikipedia.org/wiki/Guri_Alfi",
+    "https://en.wikipedia.org/wiki/Orna_Banai",
+    "https://en.wikipedia.org/wiki/Einav_Galili"
+  ],
+  "editPasses": [
+    "Top editor: headline in American Yiddish for a New York story; the Bat Yam joke moved to the end of its paragraph; Banai's monologue broken into steps that end on Ra'anana; the cut lists closed up.",
+    "American reader: glosses added in passing for Ninet, Bat Yam, Ra'anana, Birthright, Bamba and Eretz Nehederet, and two stiff lines by Schleien recast. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "'לקטר' rendered 'kvetching' in the headline and in Galili's quote.",
+    "English show title State of the Nation (Wikipedia, JPost); JTA uses State of the Union."
+  ],
+  "lostInTranslation": [],
+  "sourceProblems": [
+    "One caption carries two photographers (Niv Eshet Cohen and Gili Getz); the second, which the source record gives as the credit, is used."
+  ],
+  "unresolvedQuestions": [
+    "Schleien and Michaeli are named as a couple, as in the original, because he says it himself. It was public at the time."
+  ]
+}

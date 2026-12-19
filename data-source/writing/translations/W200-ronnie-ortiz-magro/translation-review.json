@@ -1,0 +1,55 @@
+{
+  "articleId": "W200",
+  "englishTitle": "Gym Class With a Jersey Shore Star",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 29,
+  "translatedTextBlocks": 22,
+  "questionBlocks": 6,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Every paragraph, answer and caption compared with the Hebrew after the second edit; all departures are listed in siteEdits.",
+    "Block counts include captions, headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Short landings, parenthetical asides and the closing line kept in place.",
+    "Interviewee wording translated or cut, never softened."
+  ],
+  "israeliTermsRendered": {},
+  "decisions": [
+    "'שעת כושר' (also a school gym period) rendered 'Gym Class'. 'ראיון עם שרירים' rendered 'An interview with some muscle'.",
+    "Quotations are translations of the published Hebrew, not a transcript of what was said in English."
+  ],
+  "lostInTranslation": [
+    "The ornate Hebrew 'סוגה עלית' (a superior genre) becomes plain 'highbrow'."
+  ],
+  "sourceProblems": [
+    "'At least seven million' viewers is his figure and was not confirmed."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Jersey_Shore_(TV_series)",
+    "https://en.wikipedia.org/wiki/List_of_Jersey_Shore_episodes",
+    "https://www.cbsnews.com/newyork/news/jersey-shore-premiere-highest-rated-for-mtv/"
+  ],
+  "siteEdits": [
+    "'The block of muscle and hair gel' became 'possibly its leading consumer of hair gel'.",
+    "The ethnic nicknames are described, not printed; sex, fights and drinking kept to one short sentence.",
+    "'Countless homophobic names' told briefly and factually; no insult is quoted. The challenge and his full answer are kept.",
+    "Cut the Israeli broadcast slot; kept, in parentheses, that Israel was one season behind.",
+    "Cut one sentence from the answer about the homophobic remarks (that the target was straight); the apology stays."
+  ],
+  "editPasses": [
+    "Top editor: 'on MTV's dime', 'Exhibit A', tighter description of the show, one clean sentence for the fights.",
+    "American reader: made his answers sound like him ('I was just being real', 'somebody you grew up watching', 'reports all over the place')."
+  ],
+  "unresolvedQuestions": [
+    "He explains the slur by saying its target was straight. It is his own published defense; cut the sentence if it feels wrong for the site.",
+    "His stories about DiCaprio and Aniston are his alone."
+  ]
+}

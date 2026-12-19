@@ -1,0 +1,58 @@
+{
+  "articleId": "W210",
+  "englishTitle": "Navel Gazing",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר, ניו יורק"
+  },
+  "portfolioGroup": "column",
+  "sourceTextBlocks": 10,
+  "translatedTextBlocks": 9,
+  "questionBlocks": 0,
+  "captions": 1,
+  "images": 0,
+  "completenessChecks": [
+    "Every paragraph, answer and caption compared with the Hebrew after the second edit; all departures are listed in siteEdits.",
+    "Block counts include captions, headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Short landings, parenthetical asides and the closing line kept in place.",
+    "One joke per beat; the target is the situation or Nim."
+  ],
+  "israeliTermsRendered": {
+    "הטיילת": "the Tel Aviv promenade"
+  },
+  "decisions": [
+    "'לזרום בעירום' (a rhyme: go with the flow, naked) replaced by 'Navel Gazing', which fits the running joke and keeps nudity out of the headline.",
+    "'פופיק' rendered 'navel'; the beans running joke kept, since the ending depends on it.",
+    "Quotations are translations of the published Hebrew, not a transcript of what was said in English."
+  ],
+  "lostInTranslation": [
+    "The rhyme of the Hebrew headline.",
+    "'פופיק', a funnier word than 'navel'."
+  ],
+  "sourceProblems": [
+    "Aaron's door-policy remark was made in advance but is reported mid-class in the Hebrew; the order is kept."
+  ],
+  "readerNoteSources": [],
+  "siteEdits": [
+    "Cut every genital, groping and body joke: the greeting at the door, the closing scene on the mat, the 'beautiful people' passage and the caption.",
+    "The scene on the mat now turns on Nim's own panic: 'I have never missed a pair of pants so much.' The Pulitzer line stays.",
+    "Instead of inspecting the other students, the narrator is 'busy working out where to look'.",
+    "'Indian wailing from the stereo' became 'yoga music'.",
+    "'Pickup scene' became 'singles scene'; 'check people out' became 'mingle'; the friend's body joke near the end became 'all set to sign up'.",
+    "The teacher is called Aaron, without his surname; 'saggy' cut. The friend keeps only her column nickname, Ms. Vintage.",
+    "Aaron's quote keeps the sentence on people who are comfortable with their bodies and drops the one on beautiful people.",
+    "Cut the promo for other Pnai Plus stories."
+  ],
+  "editPasses": [
+    "Top editor: rebuilt the mat scene, gave the folk-dancing comparison a clean setup, cut three filler phrases.",
+    "American reader: shortened the second paragraph's opening, 'without pants' for 'without trousers', sharpened the Pulitzer line."
+  ],
+  "unresolvedQuestions": [
+    "The original URL, Hebrew title and link to the Hebrew text stay on the page and lead to the uncut version.",
+    "The source photo shows the class; it should probably not be used."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "articleId": "W128",
+  "englishTitle": "Adi Neumann Is Back Full Time, for Now",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 18,
+  "translatedTextBlocks": 16,
+  "questionBlocks": 5,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the original order.",
+    "Hebrew has 6 bold prompts; the English has 5. The missing one is the cut last exchange.",
+    "All 3 captions kept, in order."
+  ],
+  "voiceChecks": [
+    "The Energizer Bunny opening, the Facebook birthday aside and 'yes, until now she didn't have one' are kept.",
+    "Her escape clause, 'a plane and home', keeps its place at the end of the answer."
+  ],
+  "israeliTermsRendered": {
+    "סחבקיזם": "the local habit of treating everyone like an old friend",
+    "האח הגדול VIP": "Big Brother VIP",
+    "מכון אבני": "the Avni Institute (industrial design)",
+    "בית החרושת הישראלי לבייבז": "one of Israel's better exports"
+  },
+  "siteEdits": [
+    "Headline 'Red and Hot' (her hair and looks) replaced with her own slogan from the interview, 'back full time, for now'.",
+    "The soccer-playing boyfriend is no longer named (subtitle and paragraph 2).",
+    "'A quality export of the Israeli babe factory' became 'serving, with distinction, as one of Israel's better exports'.",
+    "The name of Gili Saar's husband, a parenthetical in the Hebrew, is cut.",
+    "Cut from her answer about painting the bar: the remark about doing it in her underwear.",
+    "Cut the drinks before she leaps onto the bar; the crude Hebrew idiom for doing as she likes became 'does exactly as she pleases'.",
+    "Cut the clause in which she quotes a swear phrase in English ('I don't give a ...'); the rest of the sentence is intact.",
+    "Cut the whole last exchange ('Did something bad happen that made you stop?'): it describes a former boyfriend's nervous breakdown, the private illness of a private person. The piece now ends on 'the fruits of changing the way I think'.",
+    "Section heading 'Provocations, That's Me' became 'One Foot In, One Foot Out', from her own answer.",
+    "Cover caption 'Wild redhead' became a plain caption."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/עדי_נוימן",
+    "https://www.globes.co.il/news/עדי_נוימן.tag",
+    "https://www.makorrishon.co.il/nrg/online/7/ART2/278/125.html"
+  ],
+  "editPasses": [
+    "Top editor: new headline and section heading from her own words, the second paragraph's long list of changes kept as one build ending on the romance, the jet-set paragraph tightened, the ending rebuilt around the cut exchange.",
+    "American reader: 'wearing out the globe', 'Living it up' and 'let's live it' replace literal phrases; the local chumminess is described instead of transliterated; two overloaded sentences split; then compared again with the Hebrew for ages, years and names."
+  ],
+  "decisions": [
+    "'עמוק בקונכייה' rendered literally, 'deep in her shell'.",
+    "'יש לך קטע של שואו אוף / דאווין' rendered 'a bit of the show-off ... It can come across as an act' so that her reply about a 'fake place' follows.",
+    "The sentence 'There's always a feeling that you're not entirely there' is printed in the Hebrew as part of her answer, but it is the interviewer's; it was moved into the prompt."
+  ],
+  "lostInTranslation": [
+    "'פול טיים' and other English words inside her Hebrew become plain English."
+  ],
+  "sourceProblems": [
+    "One question sentence is printed inside the answer (see decisions).",
+    "A parenthesis opened before 'Big Brother VIP' is never closed in the Hebrew.",
+    "The second photo caption drops the first letter of 'Adi'."
+  ],
+  "unverifiedFacts": [
+    "Names in photo credits (Yael Mesh, Rafi Daloya, Dudi Vizgan, Tami Binyamin) and 'Gili Saar' are transliterations."
+  ],
+  "unresolvedQuestions": [
+    "She says she was in therapy at the time. It is her own published statement and is kept; Nim can cut the clause."
+  ]
+}

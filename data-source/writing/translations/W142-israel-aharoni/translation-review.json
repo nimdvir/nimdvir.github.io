@@ -1,0 +1,66 @@
+{
+  "articleId": "W142",
+  "englishTitle": "The Chef Who Won't Stay in the Kitchen",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 61,
+  "translatedTextBlocks": 41,
+  "questionBlocks": 10,
+  "captions": 2,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "10 of the 14 prompts are kept; four were cut with their answers. The other bold lines in the Hebrew are the five culture-list labels and the recipe title, set here as plain text and a heading.",
+    "Recipe checked item by item: 6 apples, 60 grams butter, 1 teaspoon cinnamon, 2 tablespoons sugar, 1/4 cup honey, 2 tablespoons lemon juice, 1 tablespoon grated lemon zest, about 10 minutes."
+  ],
+  "voiceChecks": [
+    "The studio scene, the iPod and the later callback to the peppers and the twilight are kept.",
+    "The food puns are kept where English has them: in the oven, dips his forks, noodles."
+  ],
+  "israeliTermsRendered": {
+    "השיר שלנו": "Our Song, glossed in the reader note as a musical telenovela",
+    "הלהקה הצבאית": "an army entertainment troupe",
+    "והצנע לכת": "'walk humbly' (Micah 6:8)",
+    "ילדודס": "kids"
+  },
+  "siteEdits": [
+    "Cut the prompt and answer about drugs.",
+    "Cut the prompt and answer about sex, and the quote from it in the subtitle; the subtitle now says he refuses to apologize for enjoying life, which he says in the interview.",
+    "Cut the list of illnesses and drugs that people guessed at when he lost weight; the rest of the quote is intact.",
+    "Cut the exchange about what hurt him, which turns on a gossip item involving his teenage daughter.",
+    "Cut the exchange about the number of his children, his wife's profession and the name of the DJ school.",
+    "The Hebrew headline plays on 'spreading out' and 'undressing'; replaced with a clean one."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Yisrael_Aharoni",
+    "https://www.tabletmag.com/jewish-life-and-religion/140528/israel-asian-restaurants",
+    "https://en.wikipedia.org/wiki/MasterChef_Israel",
+    "https://en.wikipedia.org/wiki/HaShir_Shelanu",
+    "https://en.wikipedia.org/wiki/Ninet_Tayeb"
+  ],
+  "editPasses": [
+    "Top editor: new headline and subtitle; opening rebuilt so the business card comes first; the bar scene and the career summary now follow each other without the cut questions showing; two long answers split; the culture list and the recipe given headings.",
+    "American reader: 'the new connection' became 'the new chapter', 'You can't believe' became 'You wouldn't believe', 'the most values' became 'the most principled', and the line about pleasure was made sayable. Then compared with the Hebrew again, including the recipe."
+  ],
+  "decisions": [
+    "Name spelled Israel Aharoni, as in JPost and Time Out; Wikipedia uses Yisrael.",
+    "'מצולמת רוחבית' (cross-boarded) rendered 'shot out of order'.",
+    "'ג'מוס' rendered literally, 'buffalo'."
+  ],
+  "lostInTranslation": [
+    "The headline pun."
+  ],
+  "sourceProblems": [
+    "Quotation marks around the Langoth albums are misplaced in the Hebrew; the sentence is his quote.",
+    "The Hebrew places the Forum club in Haifa; left as printed.",
+    "He was 56 on the publication date according to Wikipedia (born July 3, 1950); he says 55. Left as printed."
+  ],
+  "unresolvedQuestions": [
+    "Not confirmed online: Club 120, the bar Hamara at Raphael, Adi from Abraxas, and the English title The Food Route with Gavri Levy."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "articleId": "W192",
+  "englishTitle": "Tal Berkovich: \"I'm a Ballerina in My Head\"",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 39,
+  "translatedTextBlocks": 22,
+  "questionBlocks": 1,
+  "captions": 2,
+  "images": 0,
+  "completenessChecks": [
+    "Prompts: 11 in the Hebrew, 1 in English; the difference is explained in siteEdits.",
+    "Every remaining paragraph, answer and caption compared with the Hebrew after the second edit; departures are listed in siteEdits.",
+    "Block counts include captions and headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Her own voice carries the piece: work, early nights, ambition, 'quite a nerd'.",
+    "No joke of the narrator's remains at her expense.",
+    "Whole text read for unfortunate double meanings; see siteEdits."
+  ],
+  "israeliTermsRendered": {
+    "רוקדים עם כוכבים": "Israel's Dancing With the Stars",
+    "טבעון": "Tivon, a small town near Haifa",
+    "קורט אנגלס": "El Corte Inglés"
+  },
+  "decisions": [
+    "New headline from her own words. The Hebrew headline ('Send Me Quiet') was not translated because of its double meaning today.",
+    "The piece now opens with her work and ends on the ballerina line, which comes from the last answer in the Hebrew.",
+    "Most prompts were replaced by short narration, since their questions were cut; no question was invented.",
+    "'I want everything to be big, perfect' is said in the Hebrew after 'not only professionally, personally too'; here it stands for both.",
+    "The note says 'shortened and lightly edited' because the cuts are large."
+  ],
+  "lostInTranslation": [
+    "The original arc from a new romance to a wish for calm."
+  ],
+  "sourceProblems": [
+    "The article gives her age as 25 in February 2011; Hebrew Wikipedia has August 27, 1984, which would make her 26. The age is not mentioned in the English.",
+    "Stray question marks in her surname and in two quoted titles."
+  ],
+  "readerNoteSources": [
+    "https://www.jns.org/israel-news/actress-tal-berkovich-killed-in-road-accident-in-southern-israel",
+    "https://www.jpost.com/israel-news/culture/article-885065",
+    "https://he.wikipedia.org/wiki/טל_ברקוביץ'",
+    "https://www.antena3.ro/life/timp-liber/film/tal-berkovich-actrita-si-fosta-concurenta-chefi-la-cutite-a-murit-la-41-de-ani-intr-un-accident-care-a-avut-loc-in-israel-775393.html"
+  ],
+  "siteEdits": [
+    "Cut: the relationship with a singer and all rumors about it, and the caption naming him.",
+    "Cut: Playboy, the on-air quarrel about it, and all nudity, body, height and surgery remarks.",
+    "Cut: the claim that she sent photos of herself to newspapers, and her denial. Her lines on publicity were kept.",
+    "Cut: parents, brothers and raising children in Tivon.",
+    "Cut for double meaning: the wish for quiet, 'the past is dead', 'not the end of the world', 'I have time', 'time is not on your side', Benjamin Button, 'no one will forget her now', 'are you coming back soon? Not yet', 'in the future', and a campaign for a car insurer.",
+    "Cut: Roman Polanski from the directors she admired, and a lingerie chain from her clients.",
+    "Trimmed inside quotations without adding words: 'because that is the way', 'and going to sleep', 'always looking ahead'.",
+    "Out of respect, the page shows only the second half of the Hebrew headline (Interview with Tal Berkovich). The first half has a painful double meaning after her death. The full headline stays in the Hebrew original record."
+  ],
+  "editPasses": [
+    "Top editor: rebuilt the order (work, ballet, acting, audience, daily life), wrote the links between sections, chose the closing line.",
+    "American reader: smoothed the quotes, removed a narrator's joke that echoed 'nerd', checked every remaining line for a second meaning, and compared the quotes with the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "The second source photo shows her with a former partner and should not be used.",
+    "The Hebrew original, linked from the page, still contains everything that was cut.",
+    "The Foxes (השועלים), one of her acting credits, could not be verified online."
+  ]
+}

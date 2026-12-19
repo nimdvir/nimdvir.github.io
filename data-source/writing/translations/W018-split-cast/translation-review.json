@@ -1,0 +1,74 @@
+{
+  "articleId": "W018",
+  "englishTitle": "Cutting Their Teeth",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 55,
+  "translatedTextBlocks": 50,
+  "questionBlocks": 7,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the original order.",
+    "Hebrew has 5 bold prompts and 2 unbolded ones; the English has 7. No question was cut.",
+    "All 5 captions kept, in order."
+  ],
+  "voiceChecks": [
+    "Ashkenazi 'waking up' and 'I go out with you!' keep their timing.",
+    "The kosher opening, the chips HOT bet on the series and the 'when I was young' of a 20-year-old are left alone, without comment."
+  ],
+  "israeliTermsRendered": {
+    "חצויה": "Split",
+    "המורדים": "Rebelde Way (the Argentine teen series, shown in Israel as HaMordim)",
+    "yes": "yes [the satellite company, HOT's rival]",
+    "עובר גיור כשר": "going kosher",
+    "סיירת": "commando unit"
+  },
+  "siteEdits": [
+    "Cut 'hormone-flooded' from the description of the cast.",
+    "Cut the whole exchange about the magazine's earlier photo montage (Farkash, Shoef and Kornick): remarks about bodies and a swimsuit.",
+    "Cut from Kornick's hopes for the series: the clause about teenage sexuality. His other two examples stay.",
+    "Cut the two lines about whether Farkash looks better in real life; her account of seeing Twilight twice follows directly.",
+    "'Beautiful' cut from the description of the talent agency's formula; 'gifted young people' remains.",
+    "Cut two general sentences from Kornick's last answer ('In everything in life you have to put age aside. Age is not a factor'); he has already said the second one.",
+    "Subtitle: the closing tag 'Hot blood' is cut."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Split_(TV_series)",
+    "https://en.wikipedia.org/wiki/Amit_Farkash",
+    "https://fanlore.org/wiki/Hatsuya_(Split)",
+    "https://tvmaze.com/shows/13808/split"
+  ],
+  "editPasses": [
+    "Top editor: new headline, cast names and roles spread over two clean paragraphs, the cut exchange closed up so that the summer-camp line leads straight to 'So I gather you really are a gang'.",
+    "American reader: yes and HOT explained, 'chick flick', 'bummed out' and 'cashing in' for the Hebrew slang, the ambiguous 'hottest groups' changed to 'a group to watch'; then compared with the Hebrew speaker by speaker."
+  ],
+  "decisions": [
+    "Headline: the Hebrew 'Baring Teeth' became 'Cutting Their Teeth', a pun that also covers young actors.",
+    "'לוק' is the agency's name, Look.",
+    "Two consecutive speeches credited to Farkash were joined.",
+    "'מציצים אצל האויב' became 'Peeking at the Enemy'.",
+    "Two questions printed without bold in the Hebrew (Yon as a counterpart; Avi's age) are bold prompts in the English."
+  ],
+  "lostInTranslation": [
+    "'ערפד' jokes in the captions are thinner in English."
+  ],
+  "sourceProblems": [
+    "Farkash is credited with two speeches in a row; the second probably belongs to another actor. Nothing in the source says who.",
+    "Kornick's speech on subversion is printed after a photo without a speaker name; it continues his answer.",
+    "One question is broken across two paragraphs in the Hebrew."
+  ],
+  "unverifiedFacts": [
+    "That all five actors were in the Israeli High School Musical is the article's claim; Farkash is confirmed, Ashkenazi nearly so, the others not.",
+    "The English titles Exposed (חשופים) and The Island (האי).",
+    "Ohad Romano (photographer) is a transliteration."
+  ],
+  "unresolvedQuestions": [
+    "Farkash's 'A Million Stars' is called a hit, as in the Hebrew. It is a memorial song for her brother, killed in 2006. The reader note does not mention it; Nim may prefer to add a line."
+  ]
+}

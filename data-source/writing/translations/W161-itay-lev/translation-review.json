@@ -1,0 +1,71 @@
+{
+  "articleId": "W161",
+  "englishTitle": "From the Heart",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 25,
+  "translatedTextBlocks": 28,
+  "questionBlocks": 8,
+  "captions": 2,
+  "images": 0,
+  "voiceChecks": [
+    "The borrowed-apartment opening and 'I barely understand my own economics' still frame the piece.",
+    "'Where's Zion?' stays a live interruption, and 'Well, a minor detail' stays its punchline.",
+    "Nim as foil: 'there is a small actor hiding in me too.'"
+  ],
+  "israeliTermsRendered": {
+    "חסמב\"ה": "Hasamba, the classic Israeli book series",
+    "רוטשילד פינת מזא\"ה": "the corner of Rothschild Boulevard and Mazeh Street, in the heart of hip Tel Aviv",
+    "ברקפסט קלאב": "the Breakfast Club, the Tel Aviv nightspot",
+    "קומדי סטור": "The Comedy Store [the 1990s sketch show]",
+    "לפלף": "a wimp",
+    "ילד חוץ": "a boarder",
+    "מיכל אנסקי": "Michal Ansky [the food writer]"
+  },
+  "siteEdits": [
+    "Cut the paragraph on the gossip columns, with the names of two women he dated and his quotes about them; the next prompt no longer opens with 'In general'.",
+    "Cut the line about cocaine in the club's restrooms. 'It did some damage' and 'I made a film there' remain.",
+    "Cut 'as Hezbollah says' from his line about surprises (the interview ran during the 2006 Lebanon war). The rest of the sentence stands.",
+    "The gossip columnist Nim names in the bathroom joke is now 'a gossip columnist'.",
+    "'Retardation', the period term, is 'an intellectual disability'.",
+    "'Commits suicide over his work', a Hebrew idiom for giving it everything, is 'works himself into the ground' in the quote and in the caption."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/איתי_לב_(במאי)",
+    "https://he.wikipedia.org/wiki/גיבורים_קטנים",
+    "https://noa-international.com/films/little-heroes",
+    "https://www.imdb.com/name/nm0505102",
+    "https://www.jpost.com/arts-and-culture/entertainment/article-280661",
+    "https://en.wikipedia.org/wiki/Hasamba"
+  ],
+  "editPasses": [
+    "Top editor: lede tightened around the borrowed apartment, two long answers split, the gap left by the gossip paragraph closed so that the Tel Aviv love story leads into the actors.",
+    "American reader: 'a whirlwind of a year', 'good vibes', 'the grown-ups' pool'; the street corner, the club, Hasamba and The Comedy Store explained in a few words. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline: מהלב puns on the director's surname. 'From the Heart' with the meaning of Lev in the reader note.",
+    "Spelling Itai Lev follows IMDb, the Jerusalem Post and the film's distributor; the package folder keeps its slug.",
+    "English titles per IMDb: A Five Minute Walk, Sea Salt, Little Heroes. Cast spellings (Safonov, Demidov, Lisi, Dubinchik, Ivgy) follow the distributor and common usage."
+  ],
+  "lostInTranslation": [
+    "The surname pun needs the reader note."
+  ],
+  "sourceProblems": [
+    "The article dates A Five Minute Walk to 2003; IMDb lists 2001. Kept as printed.",
+    "The article gives the girl 'telepathic powers'; Hebrew Wikipedia describes extraordinary hearing. Kept as printed.",
+    "The article speaks of Sea Salt as made; it was released only in 2010 or 2011."
+  ],
+  "unresolvedQuestions": [
+    "He talks openly about debts and rent. It is his own story and the theme of the interview, so it is kept.",
+    "Unverified spellings: Tal Kahana, Omer Barnea, Galit Rosenstein, Yanai Yechiel, Dvash Productions."
+  ],
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the Hebrew order.",
+    "Hebrew has 8 bold prompts; the English has 8. No exchange was cut whole."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "articleId": "W059",
+  "englishTitle": "Run, Libi, Run",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 33,
+  "translatedTextBlocks": 28,
+  "questionBlocks": 6,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph. Six of the 8 interviewer prompts are present; the two missing ones are listed under siteEdits.",
+    "Everything not listed under siteEdits is present."
+  ],
+  "voiceChecks": [
+    "'Very Madonna of him' and the definition of emo kept as the two early jokes.",
+    "The red shoes story is whole and now carries the subtitle.",
+    "Ends on 'I always turn the song positive in the end.'"
+  ],
+  "israeliTermsRendered": {
+    "כוכב נולד 6": "the sixth season of Kokhav Nolad, Israel's version of American Idol",
+    "במיל'": "honorably discharged",
+    "כיסים": "Pockets (Kisim)",
+    "תני לי אוויר": "Give Me Air (Tni Li Avir)",
+    "פליט כוכב נולד": "a Kokhav Nolad survivor",
+    "שטויות במיץ עגבניות": "total baloney",
+    "מניאקים": "jerks",
+    "טדי הפקות": "Teddy Productions, the company behind Kokhav Nolad"
+  },
+  "siteEdits": [
+    "Cut the rumors about his father: the magazine investigation, the claims made in it, Biran's denials and the two prompts about control and his father's involvement. Subtitle rewritten accordingly.",
+    "Cut the parents' occupations, the father's name, and the uncle's name and family details.",
+    "Cut 'depression is giving up on yourself'.",
+    "Cut the comparison of prejudice against the show's alumni to racism and the Mimouna and Ashkenazi example.",
+    "Cut the second half of the line about the girls on his forum ('not the kind who scream').",
+    "The answer about his father now opens with a short line of narration instead of the cut prompt. The name of the new agency is not given."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Kokhav_Nolad_6",
+    "https://he.wikipedia.org/wiki/לי_בירן",
+    "https://en.wikipedia.org/wiki/The_Greenhouse_(TV_series)",
+    "https://www.timesofisrael.com/netflix-launches-greenhouse-academy-remake-of-sabra-tween-drama/",
+    "https://www.mako.co.il/music-news/local/Article-73489d2530c6221004.htm"
+  ],
+  "editPasses": [
+    "Top editor: subtitle rebuilt around the red shoes; the two opening questions set up as a pair; the gap left by the father controversy closed with one factual paragraph about the agency.",
+    "American reader: 'let it go to their heads', 'not into this whole fame thing' and 'relate to emo' replaced literal phrasings; Kokhav Nolad, Kfar Saba and Teddy Productions explained in passing. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline kept as a direct translation, which keeps the echo of Run Lola Run.",
+    "The reader note says 'final three' because sources disagree on whether Biran placed second or third.",
+    "Spellings: Mei Finegold and Liran Danino match W070."
+  ],
+  "lostInTranslation": [
+    "In Hebrew 'ran' also means 'sang', a second pun in the headline."
+  ],
+  "sourceProblems": [
+    "Published September 2, but 'the beginning of the month' refers to August, when the album came out; kept as printed."
+  ],
+  "unresolvedQuestions": [
+    "The answer on the contestants of the 2009 season is mildly cool toward two named singers ('nobody does it for me'); kept."
+  ]
+}

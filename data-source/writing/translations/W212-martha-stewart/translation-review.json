@@ -1,0 +1,55 @@
+{
+  "articleId": "W212",
+  "englishTitle": "A Chill in Martha Stewart's Kitchen",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "feature",
+  "sourceTextBlocks": 18,
+  "translatedTextBlocks": 10,
+  "questionBlocks": 0,
+  "captions": 0,
+  "images": 0,
+  "completenessChecks": [
+    "Every paragraph, answer and caption compared with the Hebrew after the second edit; all departures are listed in siteEdits.",
+    "Block counts include captions, headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Short landings, parenthetical asides and the closing line kept in place.",
+    "One joke per beat; the target is the situation or Nim."
+  ],
+  "israeliTermsRendered": {},
+  "decisions": [
+    "Headline changed from the plain 'In Martha Stewart's Kitchen' to carry the joke of the subtitle.",
+    "Hebrew body links to other Xnet pages not carried over.",
+    "Quotations are translations of the published Hebrew, not a transcript of what was said in English."
+  ],
+  "lostInTranslation": [
+    "The English words written in Hebrew letters ('like you mean it', 'hi', 'from Mizrael').",
+    "The masculine/feminine joke on 'those present'."
+  ],
+  "sourceProblems": [
+    "No image marker or caption in the Hebrew text; source-record.json lists one publisher cover without a caption."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/The_Martha_Stewart_Show",
+    "https://www.tvtaping.com/studios/chelsea-television-studios",
+    "https://patch.com/connecticut/canton-ct/ev--joey-kola"
+  ],
+  "siteEdits": [
+    "Cut the joke about the audience's weight; the line now lands on the pastels.",
+    "'High priestess of nothing' became 'high priestess of the little things', which picks up the piece's own 'trivial side of life'.",
+    "Cut the nickname 'Martush', the Facebook promo and the related-stories links at the end.",
+    "'Opened a front against us' became 'opened a cold front', in line with the subtitle."
+  ],
+  "editPasses": [
+    "Top editor: rebuilt the first sentence, untangled the double 'date', replaced the 'although... and although' chain, gave the cold front its own punch.",
+    "American reader: cut repeated 'there' and 'audience', shortened the taping rundown to keep its rhythm, smoothed the closing paragraph."
+  ],
+  "unresolvedQuestions": [
+    "The last line ('folding sheets alone in the dark') is a mild sting at Stewart; kept as instructed."
+  ]
+}

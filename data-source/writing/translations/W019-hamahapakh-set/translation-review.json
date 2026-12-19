@@ -1,0 +1,68 @@
+{
+  "articleId": "W019",
+  "englishTitle": "Ladies and Gentlemen, a Makeover: Dispatch From the Front",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "feature",
+  "sourceTextBlocks": 33,
+  "translatedTextBlocks": 33,
+  "questionBlocks": 2,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present and in order.",
+    "Hebrew has two interviewer prompts and four bold speaker labels; the English has the same. The four numbered lines are now section headings."
+  ],
+  "voiceChecks": [
+    "The four 'insights' with their parenthetical second titles are kept.",
+    "The flattery round, the toilet paper line, the water joke, the lighthouse and the chive are kept.",
+    "The ending stays on the cab and real life."
+  ],
+  "israeliTermsRendered": {
+    "המהפך": "Makeover (HaMahapakh in the reader note)",
+    "טיף וטף": "the Tip and Tap children's videos",
+    "פנאי פלוס": "the celebrity weekly Pnai Plus",
+    "כוכב נולד": "Kokhav Nolad, Israel's version of American Idol",
+    "נולד לרקוד": "Born to Dance",
+    "המראה": "The Mirror",
+    "רשג\"דית": "a scout leader",
+    "יעל בר-זוהר": "the actress and model who hosts the Fashion Awards"
+  },
+  "siteEdits": [
+    "'Two frumps from the sticks go into the washing machine' is now 'two ordinary women walk in, go through the spin cycle'. The joke is on television.",
+    "The plastic surgery line about 'completely changing people's mugs' is now 'plastic surgeons join the crew and the renovation goes structural'.",
+    "The dominatrix comparison for the stylist is now 'dressed to intimidate'.",
+    "The contestants' 'scruffy look' is now 'as unmade-over as possible', with one added aside in Nim's voice: a makeover show needs its 'before'.",
+    "A song line quoted in the Hebrew is described instead ('lines from Datz's own Eurovision song').",
+    "Dropped: the name of the stylist's husband, the comparison to another named stylist, the makeup artist's looks, the air times, the date of the Fashion Awards final and the promise of do-it-yourself tips, which the article never delivers.",
+    "The caption 'They made me over' is now 'Made over'."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Orna_Datz",
+    "https://en.wikipedia.org/wiki/Duo_Datz",
+    "https://en.wikipedia.org/wiki/Haim_Yavin",
+    "https://www.ynetnews.com/sport/article/hjcjoqaqex"
+  ],
+  "editPasses": [
+    "Top editor: headline rebuilt on the pun, the opening and the studio scene broken into readable sentences, Datz's kingdom given its own paragraph, the assembly line and the 'before' aside placed at the ends of their beats.",
+    "American reader: Pnai Plus, Kokhav Nolad, Maya Buskila and Yael Bar-Zohar explained in passing; 'in the can', 'cracked up' and 'it wasn't a total loss' for the Hebrew idioms. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "'פועלת שחורה' (a menial laborer) is rendered 'the hired help'.",
+    "'הדבר הכי נכון לפנים' stays close to his words: 'what's most right for the face'.",
+    "Spellings of Karin Magrizo, Liat Ashuri, Omer Asaf, Eitan Abut, Harel Rintzler, Mimad Studios and Esti Ohayon are transliterations."
+  ],
+  "lostInTranslation": [
+    "The headline plays on 'Ladies and gentlemen, a mahapakh!', the 1977 election-night line by the anchorman Haim Yavin. The reader note explains the word."
+  ],
+  "sourceProblems": [
+    "The subtitle and lede promise tips that do not appear in the online edition."
+  ],
+  "unresolvedQuestions": [
+    "The player Shira Haelion in the article may be the Shira Haelion who became national coach in 2025, but no source ties the coach to this show, so the reader note does not say it."
+  ]
+}

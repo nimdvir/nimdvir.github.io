@@ -1,0 +1,75 @@
+{
+  "articleId": "W191",
+  "englishTitle": "Top Shelf: An Interview With Dana Ron of Big Brother",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 36,
+  "translatedTextBlocks": 27,
+  "questionBlocks": 7,
+  "captions": 3,
+  "images": 0,
+  "voiceChecks": [
+    "The couscous debate keeps its deadpan ('a dramatic subject'), and her 'matters of principle' answers it.",
+    "Her best lines are intact: two ends of the galaxy, 'Luckily, I was no good at it', 'I'm not a tree'.",
+    "The ending stays on her generous line about her rival."
+  ],
+  "israeliTermsRendered": {
+    "האח הגדול": "Big Brother",
+    "פתיתים": "Israeli couscous",
+    "נוה אילן": "Neve Ilan, outside Jerusalem",
+    "רמת אביב": "Ramat Aviv, on the city's well-to-do north side",
+    "להגיע למיליון": "get the million",
+    "הפעקלך": "my little bundle"
+  },
+  "siteEdits": [
+    "Cut the whole passage about the sexual remark made by the show's editor, Yoram Zak: his apology, her defense of him, the criticism of her by women's groups, the rumors of a deal, the video, and her partner's account. Two prompts and the matching subtitle line go with it; the photo in that passage keeps a neutral caption. Reason: accusation against a named person, and the record changed later (see unresolvedQuestions).",
+    "Cut the sentence about trusting the vote numbers, which belongs to the same rumors.",
+    "Cut her string of insults at Frida Hecht, the remark attributed to Hecht about terrorists, Hecht's age and sexual orientation, 'there was no one to talk to', 'She wouldn't compromise on anything' and the insults Ron says she received. '[Eventually]' bridges the last cut.",
+    "Cut the names of her first husband and sons, his family and ethnic background, the divorce date, the sons' army and school status, and her parents' finances.",
+    "Cut the business partner she blamed for the collapse (unnamed, but identifiable).",
+    "Captions: the pull quotes about the pile-on and about Zak, the swimsuit and the clothing credits are now neutral captions. The shopping list and the link to a video from the photo shoot are dropped."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/דנה_רון_(מנחת_טלוויזיה)",
+    "https://he.wikipedia.org/wiki/האח_הגדול_עונה_3",
+    "https://www.makorrishon.co.il/nrg/online/1/ART2/211/652.html"
+  ],
+  "editPasses": [
+    "Top editor: new subtitle without the two feuds, the cut section closed so that the piece moves from eviction to life story to couscous, the farewell look at her rival removed from the second paragraph.",
+    "American reader: 'get the million', 'I've had my fill', 'bread and circuses'; ptitim rendered as Israeli couscous; Neve Ilan and Ramat Aviv placed on the map. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline: של הביוקר is slang for 'the expensive kind'. 'Top Shelf' keeps the compliment.",
+    "Big Brother contestant, publicist and event producer, as in the text; the note adds her later television work.",
+    "'We're raising the kids together' is kept without details."
+  ],
+  "lostInTranslation": [
+    "'פעקלך' (Yiddish for a small pack of belongings) is 'my little bundle'."
+  ],
+  "sourceProblems": [
+    "The Hebrew has broken characters (מע?מ) and a misplaced quotation mark.",
+    "Two photos sit in the cut passage or beside it; the captions stay in order."
+  ],
+  "unresolvedQuestions": [
+    "Yoram Zak was the show's editor and not a romantic partner; her partner is Yariv Nati.",
+    "Hecht is still named as her rival, in mild terms. Nim may prefer 'another housemate'.",
+    "Bankruptcy and debts are kept because she told the story herself, on the show and here, as the point of the interview."
+  ],
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the Hebrew order.",
+    "Hebrew has 9 bold prompts; the English has 7. The two exchanges about the editor's on-air remark are cut."
+  ],
+  "siteUpdate": {
+    "added": "2026-12-19",
+    "reason": "Requested by Nim: a short update on what happened after publication.",
+    "sources": [
+      "https://www.ynet.co.il/articles/mobile/0,7340,L-5371044,00.html",
+      "https://he.wikipedia.org/wiki/דנה_רון_(מנחת_טלוויזיה)"
+    ]
+  }
+}

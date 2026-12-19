@@ -1,0 +1,73 @@
+{
+  "articleId": "W168",
+  "englishTitle": "Funny Girl: An Interview With Dana Semo",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 35,
+  "translatedTextBlocks": 37,
+  "questionBlocks": 12,
+  "captions": 3,
+  "images": 0,
+  "voiceChecks": [
+    "The paparazzi scene opens the piece and her 'I'd rather he draw the fire' answers it.",
+    "Her deadpan lines are intact: 11 kids, dogs in bed at eight, stores that open in the middle of the day, 'I'm funnier, what can you do.'",
+    "The funeral story is told straight. The ending stays on the phone, the notes and the pens."
+  ],
+  "israeliTermsRendered": {
+    "פולישוק": "the political satire Polishuk",
+    "ארץ נהדרת": "the sketch show Eretz Nehederet",
+    "החברים של נאור": "the sitcom Naor's Friends",
+    "בית צבי": "the Beit Zvi drama school",
+    "מושב יובלים": "the village of Yuvalim",
+    "אולי הפעם": "Maybe This Time",
+    "הרצועה": "The Strip",
+    "נתיבה בן יהודה": "Netiva Ben-Yehuda, the writer and radio host"
+  },
+  "siteEdits": [
+    "Wedding: kept only the synagogue that became a restaurant with 100 guests, because the 'my life is a sitcom' line grows out of it. Cut 'horrendous', 'traumatic', the sunburn, the hair and the photos. The section heading 'The Wedding Was Horrendous' is now her sitcom line.",
+    "Cut the children's names and ages, the town they live in, the couple who introduced them (names) and why they decided to marry.",
+    "Cut the curses they taught their children, the play-fighting, the shouting, 'infantile', 'little fascist' and 'foul mouth'.",
+    "The photo caption about a horrendous wedding is now a plain caption.",
+    "Her television credits in the first paragraph are summarized as 'several television roles'.",
+    "Cut one garbled sentence ('As a child I did not want people to think I was good at it')."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/דנה_סמו",
+    "https://he.wikipedia.org/wiki/פולישוק_(סדרת_טלוויזיה)",
+    "https://en.wikipedia.org/wiki/Yuval_Semo",
+    "https://en.wikipedia.org/wiki/Sasson_Gabai",
+    "https://en.wikipedia.org/wiki/Netiva_Ben-Yehuda",
+    "https://jpost.com/national-news/writer-broadcaster-netiva-ben-yehuda-passes-away"
+  ],
+  "editPasses": [
+    "Top editor: fragment lede turned into a scene, long answers split where the subject turns, the wedding reduced to its one good joke, the subtitle's funeral line sharpened.",
+    "American reader: 'That's just not us', 'if I'm jealous and if it bothers me', 'He's a doer', 'hot-blooded people', 'a great way to honor someone'; the gloss on Ben-Yehuda moved into the prompt. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "'מצחיקולה' (a cute coinage on 'funny') is 'Funny Girl'.",
+    "Spelling Semo follows English Wikipedia and IMDb; Gabay is the actor's common international spelling (Wikipedia: Gabai or Gabay).",
+    "'ליגה ג'' and 'הליגה הראשונה' are 'third-division' and 'first division'."
+  ],
+  "lostInTranslation": [
+    "'בת כפר' carries more affection than 'village girl'.",
+    "The title Polishuk fuses 'politics' and 'shuk' (market)."
+  ],
+  "sourceProblems": [
+    "The article calls Yuvalim both a moshav and a community village; 'village' covers both.",
+    "Stray spaces and missing spaces in the capture."
+  ],
+  "unresolvedQuestions": [
+    "Titles Maybe This Time, The Strip and Naor's Friends are literal; no established English titles were confirmed.",
+    "Her remark that not all of her husband's work is 'on the same level' is kept; it is mild and followed by praise.",
+    "Photographer spellings Beigel, Gal Eli and Roi Berkovich are transliterations."
+  ],
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the Hebrew order.",
+    "Hebrew has 12 bold prompts; the English has 12. No exchange was cut whole."
+  ]
+}

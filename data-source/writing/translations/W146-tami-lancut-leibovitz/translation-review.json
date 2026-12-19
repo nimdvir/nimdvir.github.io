@@ -1,0 +1,68 @@
+{
+  "articleId": "W146",
+  "englishTitle": "Compulsory Manners: A Polite Interview With Tami Lancut Leibovitz",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 39,
+  "translatedTextBlocks": 24,
+  "questionBlocks": 6,
+  "captions": 1,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the original order.",
+    "Hebrew has 6 bold prompts and 8 bold rule labels; the English has the same 6 prompts and the 8 rules as a list.",
+    "All 1 captions kept, in order."
+  ],
+  "voiceChecks": [
+    "Opens on Nim's confession, '(I swear)' included.",
+    "The correction he gets for asking how she defines herself keeps its place and its deadpan.",
+    "The feminism question stays a challenge, and her answer is unedited."
+  ],
+  "israeliTermsRendered": {
+    "חוק נימוס חובה": "Compulsory Manners (the Hebrew puns on the Compulsory Education Law)",
+    "מועדון לאשה": "the club run by La'Isha [a women's magazine]",
+    "הקמפיין לפרחים מוגנים": "the campaign for protected flowers [the 1960s drive that taught Israelis to stop picking wildflowers]",
+    "עץ הזית": "Etz HaZayit [Olive Tree]"
+  },
+  "siteEdits": [
+    "Cut her divorce, the fact that she lives alone and her children's ages. The four children, the two grandchildren and 'my best friends' remain.",
+    "Cut two sentences from her answer on manners in Israel, where she blames the culture of Zionism for treating etiquette as something European.",
+    "Cut the year 1985 for her first book: it conflicts with her own statement that it came out when Hannah Bavly died, and Wikipedia gives 1995.",
+    "The publisher's name is cut; the price stays.",
+    "Section heading 'Wow, How Absurd' (a pun that doesn't come through) became a quotation from her."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Tami_Lancut_Leibovitz",
+    "https://csmonitor.com/1998/0105/010598.intl.intl.4.html",
+    "https://ebook-pro.com/en/book/international-business-language-15",
+    "https://theworld.org/stories/2016/01/18/psa-campaign-got-israelis-stop-picking-flowers-order-preserve-them"
+  ],
+  "editPasses": [
+    "Top editor: the opening and the list of her activities tightened, the second section opens on her best line, repeated 'business environment' thinned out, the rules turned into a clean list.",
+    "American reader: the 'what he does' paradox, the flower campaign and La'Isha explained in brackets; 'scoring with no goalie', 'back them into a corner' and 'self-respecting office' replace literal phrases; a price joke that was not in the Hebrew was taken out. Then compared with the Hebrew."
+  ],
+  "decisions": [
+    "'שואלים מה הוא עושה' is 'You ask what he does [in Hebrew, a wider question]', because in English 'what do you do?' is the very question she forbids.",
+    "The eight rules are a list, so that they are not mistaken for interviewer prompts.",
+    "'שולחן' in the handshake rule is a desk, not a table."
+  ],
+  "lostInTranslation": [
+    "The pun on Israel's Compulsory Education Law."
+  ],
+  "sourceProblems": [
+    "Wikipedia dates A Question of Manners to 1995 and Civility to 2005; the article says 1985 and 2006. 2006 is kept because the 'four years' question rests on it.",
+    "Her surname is misspelled once in the Hebrew."
+  ],
+  "unverifiedFacts": [
+    "The official English name of her center; the article's wording is translated."
+  ],
+  "unresolvedQuestions": [
+    "Her answer on feminism (women 'have become a little aggressive', men miss courting) is dated. It is her published opinion, Nim challenges it, and the last rules in the piece contradict it nicely. Nim can cut the exchange whole, but it should not be trimmed.",
+    "'Why the Chinese behave a certain way in a business setting' is her phrase; kept."
+  ]
+}

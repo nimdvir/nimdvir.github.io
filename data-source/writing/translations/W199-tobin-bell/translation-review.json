@@ -1,0 +1,55 @@
+{
+  "articleId": "W199",
+  "englishTitle": "Working Stiff: Tobin Bell on Life After Death in Saw",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 10,
+  "translatedTextBlocks": 11,
+  "questionBlocks": 6,
+  "captions": 2,
+  "images": 0,
+  "completenessChecks": [
+    "Bold blocks: Hebrew 6, English 6. No prompt cut.",
+    "Captions: Hebrew 2, English 2, in the original order.",
+    "Answers, headings and narration follow the Hebrew order; every cut is listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "Kept the dry '(and, it should be noted, an extremely bloody one)', the 'assorted treats', and the short, blunt challenges."
+  ],
+  "israeliTermsRendered": {
+    "המסור": "Saw; the character is Jigsaw"
+  },
+  "decisions": [
+    "Headline: 'מסור לעבודה' puns on masor (saw) and masur (devoted). 'Working Stiff' does the same double duty: a hard worker and a corpse.",
+    "'המסור 7 3D' is given its American title, Saw 3D."
+  ],
+  "lostInTranslation": [
+    "Bell's 'horror fans are very devoted' echoes the headline pun in Hebrew; the echo is lost."
+  ],
+  "siteEdits": [
+    "Cut from the 'not exactly human' answer: Bell's extended example of how he would play Benjamin Netanyahu. Beside a question about a murderer it reads as politically explosive today. The rest of the answer is complete and its point is unchanged.",
+    "'Exclusive interview' dropped from the subtitle and the second paragraph."
+  ],
+  "editPasses": [
+    "Pass 1 (top editor): found an English headline pun for the Hebrew one, broke the long answer about bad guys into two paragraphs, and cut the repeated 'tries to explain'.",
+    "Pass 2 (American reader): 'poor relation' for the Hebrew 'weak sister', 'comes at you in three dimensions', 'all kinds of characters, with a lot of sides to them'; then checked again against the Hebrew for film numbers, dates and quotes."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Tobin_Bell",
+    "https://en.wikipedia.org/wiki/Saw_3D",
+    "https://uk.news.yahoo.com/tobin-bells-iconic-horror-villain-173000029.html"
+  ],
+  "unverifiedFacts": [],
+  "sourceProblems": [
+    "The prompt about the character's death repeats the word 'dies' in the Hebrew.",
+    "'Those who don't see them' is misspelled twice in the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "Is the Netanyahu cut acceptable? The quote survives in the Hebrew original."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "articleId": "W201",
+  "englishTitle": "Justin Kirk: On the Set of Weeds, Nobody Inhales",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 21,
+  "translatedTextBlocks": 21,
+  "questionBlocks": 12,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Bold blocks: Hebrew 12, English 12. No prompt cut.",
+    "Captions: Hebrew 5, English 5, in the original order.",
+    "Answers, headings and narration follow the Hebrew order; every cut is listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "Kept the drunk-at-ten-in-the-morning opening and its immediate defusing, the deadpan 'trivial matters like smoking marijuana', and the closing lottery line."
+  ],
+  "israeliTermsRendered": {
+    "העשב של השכן": "Weeds",
+    "מיטל דוהן": "the Israeli actress Meital Dohan"
+  },
+  "decisions": [
+    "'לא לוקח לריאות' (does not inhale, does not take it to heart) became 'Nobody Inhales', taken from his answer about the set.",
+    "'יו דוד' is the English 'Yo, dude' in Hebrew letters.",
+    "'המחליף' is The Understudy, Theresa Rebeck's play at Roundabout, fall 2009."
+  ],
+  "lostInTranslation": [
+    "The second sense of the Hebrew headline, not taking things to heart."
+  ],
+  "siteEdits": [
+    "'The actor reports a very warm relationship' with Meital Dohan became 'he has only good things to report', so it cannot be read as a hint of an affair.",
+    "Subtitle: 'his attitude to drugs' became 'his view of marijuana', which is what he talks about; 'exclusive to ynet' dropped.",
+    "Israeli channel name and two YouTube links dropped.",
+    "Caption under the Dohan photo replaced with a plain name caption; the quotation in the Hebrew caption is a paraphrase he does not say in the body."
+  ],
+  "editPasses": [
+    "Pass 1 (top editor): new headline built on his own last word on the subject, the show explained in two clean sentences, 'Kirk isn't fazed' and 'he pleads' in place of slack attributions.",
+    "Pass 2 (American reader): opening exchange made to sound like two people on the phone ('Yo, dude'), 'layabout brother', 'where do you stand', 'he wants it noted'; then checked again against the Hebrew for the order of the seasons, his age and every quote."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Justin_Kirk",
+    "https://en.wikipedia.org/wiki/Meital_Dohan",
+    "https://archive.israel21c.org/?p=3150",
+    "https://www.tvinsider.com/people/justin-kirk",
+    "https://www.newyorktheatreguide.com/theatre-news/news/the-understudy-by-theresa-rebeck-and-starring-julie-white-at-laura-pels"
+  ],
+  "unverifiedFacts": [
+    "That Honey Rose does not harm the lungs: the joke already doubts it, and the claim is his production's, not the article's."
+  ],
+  "sourceProblems": [
+    "The quote 'I just love the show' appears only in the subtitle and a caption, not in the body."
+  ],
+  "unresolvedQuestions": [
+    "His comparison of marijuana to gay marriage (as something to be tolerant about) is kept as a quote. Comfortable with it?"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "articleId": "W138",
+  "englishTitle": "J'Accuse, With an Omelet",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 42,
+  "translatedTextBlocks": 41,
+  "questionBlocks": 7,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "Bold prompts: Hebrew 7, English 7. Hebrew bold lines: one is an answer set in bold by mistake, with its question unbolded; the count is the same and the roles are corrected.",
+    "Source photo placeholders: Hebrew 4, English 4, in original order.",
+    "Block counts differ because long answers are split into paragraphs."
+  ],
+  "voiceChecks": [
+    "The omelet opening and its callback by the drummer are kept; the new headline leans on it.",
+    "The band's exasperation stays funny: the pajamas, the guitar solo played on keyboards, Coldplay.",
+    "Sting then credit: 'predictable, banal' is attributed to others, followed by their own case."
+  ],
+  "israeliTermsRendered": {
+    "פרסי עמ\"י": "Israel's AMI music awards",
+    "היהודים": "HaYehudim [the veteran Israeli hard-rock band]",
+    "ערוץ הילדים": "the Children's Channel",
+    "חי בסרט": "living in their own movie"
+  },
+  "siteEdits": [
+    "Cut the subtitle's line about Mizrahi pop taking over; nothing in the interview itself is about it.",
+    "Cut two sentences about the finances of a named singer (Shlomo Artzi).",
+    "The entertainment program whose interviewer is accused of malice is not named; replaced with [a celebrity news show].",
+    "'חנון' about Rami Kleinstein softened in the prompt to 'a bit of a nerd'.",
+    "The headline 'They Accuse' became 'J'Accuse, With an Omelet', the same allusion with the breakfast.",
+    "A long question printed as plain text, followed by an answer in bold, was set the right way round."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Synergia",
+    "https://he.wikipedia.org/wiki/סינרגיה_(להקה)",
+    "https://www.washingtontimes.com/topics/synergia/"
+  ],
+  "editPasses": [
+    "Top editor: new headline; Mainstream paragraph reordered so 'hereinafter the nerd' sets up the placid lives; lineup and awards sentences tightened; long final answers split.",
+    "American reader: 'object of admiration' became 'someone we look up to', 'hungry for bread' starving, 'currents' circles, 'What do you say about the fact' How about the fact. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Band name Synergia and song titles given in Hebrew with a bracketed translation.",
+    "'Crap' is the band's own word and is kept twice, at its mildest accurate rendering.",
+    "Names: Roy Geffen, Ron Hoffman, Iron Shabtai as in Wikipedia; Tomer Meizner and Benoit Nahaissi transliterated (Wikipedia has Maizner, Benua Nachaisi)."
+  ],
+  "lostInTranslation": [
+    "'הם מאשימים' as a straight riff on Zola; the headline restores the French."
+  ],
+  "sourceProblems": [
+    "The drummer places Kanye West's stage interruption at the Grammys; it was the MTV Video Music Awards, September 2009. Corrected in brackets, quote unchanged.",
+    "The sentence about MTV is broken across two paragraphs in the Hebrew; joined."
+  ],
+  "unresolvedQuestions": [
+    "The band's remarks about critics in general ('frustrated musicians', 'bitter') are kept because no one is named.",
+    "Not confirmed online: the half-star reviews and the Children's Channel award."
+  ]
+}

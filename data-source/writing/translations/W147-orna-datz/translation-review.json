@@ -1,0 +1,67 @@
+{
+  "articleId": "W147",
+  "englishTitle": "All That's Missing Is the Movie",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 67,
+  "translatedTextBlocks": 60,
+  "questionBlocks": 21,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present and in order.",
+    "Hebrew has 22 bold lines. One is cut with its answer, and one ('Beyond that, Datz's demands are modest') is narration printed in bold and is now plain text. The unbolded question 'Where do you see yourself at 60?' is now a prompt. Total in English: 21."
+  ],
+  "voiceChecks": [
+    "The running joke 'just a singer' is kept in all its places, including the 'allow us to list' paragraph.",
+    "The Gidi Gov cameo keeps its dry ending.",
+    "The short needling prompts stay short."
+  ],
+  "israeliTermsRendered": {
+    "כוכב נולד": "Kokhav Nolad, Israel's version of American Idol",
+    "ערוץ 24": "Channel 24, Israel's music channel",
+    "יפה לך": "Looks Good on You",
+    "שישי חם": "Hot Friday",
+    "מותק של פסטיבל": "A Honey of a Festival, the Hanukkah stage show for children",
+    "חולון": "Holon [a modest city just south of Tel Aviv]",
+    "ימימה": "Yemima [a Jewish method of self-awareness]",
+    "עד החתונה": "the TV drama Until the Wedding",
+    "אורנה בלי דץ": "Orna Without Datz"
+  },
+  "siteEdits": [
+    "Cut the exchange about co-host Michal Amdursky and the falling swimsuit.",
+    "Cut the mention of menstruation and hormones inside the answer about the daily show.",
+    "Cut the location of her home; 'a garden apartment' stays.",
+    "'Your younger son's bar mitzvah' is now 'your son's'.",
+    "'Happy new year' dropped from the end of the subtitle. The subtitle said she 'is releasing' another solo album; in the interview she only says she would like to make one, so the English says 'planning'."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Orna_Datz",
+    "https://en.wikipedia.org/wiki/Duo_Datz",
+    "https://en.wikipedia.org/wiki/Israel_in_the_Eurovision_Song_Contest_1991",
+    "https://www.israelhayom.co.il/article/236979",
+    "https://en.wikipedia.org/wiki/Moshe_Datz"
+  ],
+  "editPasses": [
+    "Top editor: new headline that carries the one thing she has not done, the list of her jobs broken into short sentences that end on 'six days a week', the two-year gap paragraph rebuilt.",
+    "American reader: Channel 24, Kokhav Nolad, Holon and Yemima explained in passing; 'duo or trio' for the pair-or-threesome line; calques in her answers about fame and love loosened. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "'חולת נפש' is slang here and is rendered 'I'm nuts', in the heading and the quote.",
+    "The film 'Orna Without Datz' keeps the adjective 'sensational' from the Hebrew.",
+    "Her son Omer is named because he was already acting on television and the question is about his career."
+  ],
+  "lostInTranslation": [
+    "The Hebrew headline חיה את הסרט means 'living the movie' and is slang for living in a fantasy."
+  ],
+  "sourceProblems": [
+    "One question is printed without bold and one line of narration is printed in bold.",
+    "She mentions 120 shows made and 150 to fill; both numbers are kept."
+  ],
+  "unresolvedQuestions": []
+}

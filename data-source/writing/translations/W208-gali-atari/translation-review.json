@@ -1,0 +1,79 @@
+{
+  "articleId": "W208",
+  "englishTitle": "Gali Atari Makes Waves, Quietly",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 74,
+  "translatedTextBlocks": 68,
+  "questionBlocks": 24,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "The Hebrew has 28 prompts, 26 in bold and two in plain text (the family claims, the Rosh 1 remark). 24 are kept, all in bold; four were cut with their answers (see siteEdits).",
+    "The first photo caption is printed as a bold line in the Hebrew; it is treated as a caption here."
+  ],
+  "voiceChecks": [
+    "The deadpan opening (the shower) is kept, with the joke on the interviewer.",
+    "All passages about Shosh are told straight, with no jokes near them.",
+    "Her quips survive: the corkscrews, 'If you stop being with him, will you let me know?', 'In the meantime I'm still here'."
+  ],
+  "israeliTermsRendered": {
+    "כוכב נולד": "Kokhav Nolad, Israel's version of American Idol",
+    "ראש 1": "the teen magazine Rosh 1",
+    "7 ימים": "the magazine 7 Days",
+    "הכל דבש": "the sitcom Everything's Honey",
+    "משפחת עזאני": "the sitcom The Azani Family",
+    "הלהקה": "The Band (also known in English as The Troupe)",
+    "קלפטר": "the songwriter Yitzhak Klepter",
+    "טובה'לה": "the designer Tovale"
+  },
+  "siteEdits": [
+    "Opening joke: 'It's not that I got her too worked up, heaven forbid' became 'It was nothing I said.'",
+    "Subtitle: 'despair gets very comfortable', a joke next to her grief, became 'a comfortable life in a Tel Aviv tower'.",
+    "Cut the exchange about exactly how Shosh was found and the words 'in somewhat mysterious circumstances'.",
+    "Cut the exchange about Shosh's financial and health troubles.",
+    "Cut the exchange about claims that the family did not help Shosh.",
+    "Cut the exchange about her neighbor, a politician, with the mention of him in the description of the building; also the name of the building, since she objects in that exchange to people publishing where she lives.",
+    "Cut the legal fight with a former manager and the divorce, with the ex-husband's name. 'Atari's bank account has not always known quiet days, nor her personal life' became 'Atari's waters have not always been this still.'",
+    "The daughter is not named. In the Rosh 1 prompt, the daughter's vote for singer of the year became 'in this house, the singer of the year is Li Biran'.",
+    "The nickname 'Kuka' for Shosh was dropped from the last answer.",
+    "Her explanation of the changed song title turns on a Hebrew verb ending (tavo / tavo'i), so it is given by meaning: the song was addressed to a man and now speaks about a woman."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Gali_Atari",
+    "https://en.wikipedia.org/wiki/Hallelujah_(Milk_and_Honey_song)",
+    "https://he.wikipedia.org/wiki/שוש_עטרי",
+    "https://www.jpost.com/israel/former-broadcaster-and-actress-shosh-atari-dies-aged-58",
+    "https://www.timesofisrael.com/actress-and-singer-yona-atari-dies-at-85/",
+    "https://en.wikipedia.org/wiki/Yona_Atari"
+  ],
+  "editPasses": [
+    "Top editor: new headline with a play on Gali / wave; opening tightened so the shower comes first and the joke is five words; long answers about the album and about Shosh split where the thought turns; career summary opened with a line that answers the headline; two flat list sentences rebuilt.",
+    "American reader: 'the together' became 'the togetherness', 'How did you get to Fergie?' became 'What's the story with you and Fergie?', 'Until I was a singer' became 'Before I was a singer', 'busy with her' became 'making a fuss over her', and the Lod jacket line was recast. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline: the Hebrew is literally 'The Quiet Wave', a play on her name. The reader note gives the meaning of Gali.",
+    "Album titles in English: Between Fire and Water, One Step Before the River, The Day After, Ice Cream.",
+    "'היד עוד נטויה' rendered 'I'm not done yet, by the look of it'."
+  ],
+  "lostInTranslation": [
+    "The gendered verb in the song title Lama Lo Tavo'i.",
+    "The headline's exact pun; replaced with a related one."
+  ],
+  "sourceProblems": [
+    "The Hebrew sentence about the apartment breaks off after 'and lots of'; the English ends at the corkscrews.",
+    "The Hebrew gives her age as 55; she was born on December 29, 1953 and was 54 on the publication date. Left as printed.",
+    "The Hebrew says half a year since Shosh's death on April 1, 2008; it was a little over five months. Left as printed.",
+    "The Hebrew counts this as her 15th album; Wikipedia lists fewer solo albums. Left as printed."
+  ],
+  "unresolvedQuestions": [
+    "Not confirmed online: the Klepter episode of Kokhav Nolad, the spellings Sagiv Cohen, Yerzin and Rona Fefer.",
+    "'Despite what people say about her' (about Ninet) is Atari's own mild remark; it can be trimmed if Nim prefers."
+  ]
+}

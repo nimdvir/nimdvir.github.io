@@ -1,0 +1,60 @@
+{
+  "articleId": "W041",
+  "englishTitle": "Carmela Has Been Discharged",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "review",
+  "sourceTextBlocks": 22,
+  "translatedTextBlocks": 17,
+  "questionBlocks": 0,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Every paragraph, answer and caption compared with the Hebrew after the second edit; all departures are listed in siteEdits.",
+    "Block counts include captions, headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Short landings, parenthetical asides and the closing line kept in place.",
+    "One joke per beat; the target is the situation or Nim."
+  ],
+  "israeliTermsRendered": {
+    "הוט": "the cable company Hot"
+  },
+  "decisions": [
+    "'שוק הכרמלה' puns on Tel Aviv's Carmel Market; replaced by a hospital pun on the review's main point, that Falco has shaken off Carmela.",
+    "'מוסר כפול' rendered 'moral double bookkeeping'.",
+    "Hebrew body links (Ynet 2006 interview, YouTube, Showtime) not carried over.",
+    "Quotations are translations of the published Hebrew, not a transcript of what was said in English."
+  ],
+  "lostInTranslation": [
+    "The Carmel Market pun.",
+    "The subtitle's 'not happy for Edie', a callback to the headline of the 2006 interview (W211)."
+  ],
+  "sourceProblems": [
+    "The Hebrew gives Falco's age as 46; she was born July 5, 1963, so she was 45 that day. Left as printed.",
+    "The first source image is a GIF with no caption, probably a rating graphic."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Nurse_Jackie",
+    "https://broadwayworld.com/article/Edie-Falco-Wins-2010-Emmy-for-Best-Lead-Actress-in-a-Comedy-20100829",
+    "https://www.cbsnews.com/news/did-showtime-hope-nurses-would-hate-jackie/"
+  ],
+  "siteEdits": [
+    "Cut the parenthesis about a supporting character (a medical condition used as a joke, and harassment).",
+    "'A rapist's ear' became 'an attacker's severed ear'.",
+    "'Addict' wording toned down: 'nurses who do drugs' in the subtitle became 'nurses with a habit', 'the main character's junkie side' became 'its heroine's addiction'.",
+    "Captions: 'drugged and saving lives' became 'saves lives, breaks rules'; 'not the aunt with the puffy hair' became 'the big hair is gone'.",
+    "'Last week' became 'has just premiered' (the US premiere was June 8, the review June 21)."
+  ],
+  "editPasses": [
+    "Top editor: rebuilt the opening sentence, sharpened the House comparison, fixed 'double standards', compressed the reception paragraph.",
+    "American reader: contractions, shorter sentences, 'organ donor card' as in the pilot, cleaner on-the-one-hand paragraph."
+  ],
+  "unresolvedQuestions": [
+    "The page could link to the 2006 interview (W211), as the Hebrew did."
+  ]
+}

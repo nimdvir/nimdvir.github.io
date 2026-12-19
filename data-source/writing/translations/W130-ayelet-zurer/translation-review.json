@@ -1,0 +1,61 @@
+{
+  "articleId": "W130",
+  "englishTitle": "Ayelet Zurer Got Up and Went",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 47,
+  "translatedTextBlocks": 36,
+  "questionBlocks": 9,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Every paragraph, answer and caption compared with the Hebrew after the second edit; all departures are listed in siteEdits.",
+    "Block counts include captions, headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Short landings, parenthetical asides and the closing line kept in place.",
+    "Interviewee wording translated or cut, never softened."
+  ],
+  "israeliTermsRendered": {
+    "פנאי פלוס": "Pnai Plus, the Israeli entertainment weekly",
+    "שושו": "hush-hush"
+  },
+  "decisions": [
+    "'איילת מטיילת' (a rhyme on her name, Ayelet takes a trip) replaced by a headline built on her own line, 'Get up and go'.",
+    "Pnai Plus glossed as 'the Israeli entertainment weekly'.",
+    "'המצב' (the situation) rendered 'the situation there'.",
+    "Quotations are translations of the published Hebrew, not a transcript of what was said in English."
+  ],
+  "lostInTranslation": [
+    "The rhyme of the headline.",
+    "'שושו', Israeli slang for anything secretive."
+  ],
+  "sourceProblems": [
+    "One answer is broken in two mid-sentence in the Hebrew; joined."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Ayelet_Zurer",
+    "https://jfc.org.il/en/official/ayelet-zurer/",
+    "https://www.jewishvirtuallibrary.org/ayelet-zurer",
+    "https://en.wikipedia.org/wiki/Adam_Resurrected",
+    "https://www.timeout.com/israel/movies/what-do-these-actors-and-actresses-have-in-common-1"
+  ],
+  "siteEdits": [
+    "'Equipped with a metaphorical submachine gun' became 'braced for battle'.",
+    "Cut the prompt and answer about her husband's work, and the first names of her husband and son, in the text and in a caption; the son's age is now 'young'.",
+    "Cut the joke about an affair 'with a doggy scent' in the description of a Holocaust film.",
+    "'Sequel' became 'follow-up' for Angels & Demons."
+  ],
+  "editPasses": [
+    "Top editor: sharpened the Obama line, rebuilt the paragraph that moves from the film to her career, tightened the chase for the interview.",
+    "American reader: made long answers sound spoken ('roll the camera', 'starting from scratch', 'checking things out') and compared every quote with the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "The family photo shows a child; it should probably not be used."
+  ]
+}

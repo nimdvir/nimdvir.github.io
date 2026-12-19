@@ -1,0 +1,65 @@
+{
+  "articleId": "W206",
+  "englishTitle": "Punching the Clock With Jack Bauer",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 16,
+  "translatedTextBlocks": 16,
+  "questionBlocks": 5,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Bold blocks: Hebrew 6, English 5. The Hebrew has 5 interviewer prompts plus a bold air-time line, which was cut.",
+    "Captions: Hebrew 3, English 3, in the original order.",
+    "Answers, headings and narration follow the Hebrew order; every cut is listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "Kept the admitted stretch of the Big Brother comparison, the '(the show's president, that is)' aside, the deadpan bridge about surviving eight seasons, and the Starbucks caption."
+  ],
+  "israeliTermsRendered": {
+    "האח הגדול": "Big Brother",
+    "HOT": "HOT, the cable company that carries the show in Israel"
+  },
+  "decisions": [
+    "Headline: 'לדפוק שעון' (to punch a clock) kept as the same idiom, with Jack Bauer added.",
+    "'אני מריע לג'ק' rendered 'I'm rooting for Jack'.",
+    "The writer's note '(\"Dexter\", N.D.)' became '(he means Dexter)'.",
+    "Comic-Con attribution kept exactly where the Hebrew has it, on the 'rooting for Jack' quote."
+  ],
+  "lostInTranslation": [
+    "None of consequence."
+  ],
+  "siteEdits": [
+    "Narrator's line calling Prinze Jr. a 'professional hunk, mediocre actor' and 'above all the less talented half of Sarah Michelle Gellar' replaced with a joke about being married to Buffy: 'working alongside someone who saves the world for a living should feel familiar.' His two film credits are kept.",
+    "Subtitle: 'as an accessory at his side' became 'riding shotgun'.",
+    "Subtitle: 'exclusive interview' became 'an interview', because part of the material comes from the Comic-Con event.",
+    "Caption quoting 'Latino characters die fast' replaced with a plain name caption. Prinze's own full quote stays in the body, in context.",
+    "The Israeli broadcast schedule (HOT V.O.D. and HOT 3 times) trimmed to one short paragraph; the bold air-time line at the end dropped. The piece now ends on Prinze's quote.",
+    "Assassination threats 'against the president' became threats 'on the watch of' President Taylor, because in the season as broadcast the main target is the visiting President Hassan."
+  ],
+  "editPasses": [
+    "Pass 1 (top editor): tightened the opening and the format paragraph ('What holds the hours together is Agent Jack Bauer'), cut the TV listings, rebuilt the music/television comparison so it lands ('Television today is what music was...'), and ended on the last quote instead of an air time.",
+    "Pass 2 (American reader): 'counterterrorism unit' glossed, 'As a viewer, I'd never seen anything like 24' replaced a dangling phrase, 'teen idol' and 'old hand' replaced literal wording; then checked again against the Hebrew for names, numbers and quotes."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/24_season_8",
+    "https://en.wikipedia.org/wiki/Freddie_Prinze_Jr.",
+    "https://www.slashfilm.com/504710/comic-con-24-season-8-qa",
+    "https://www.cbr.com/cci-24/"
+  ],
+  "unverifiedFacts": [
+    "The exact wording of the Sutherland and Prinze quotes was not found in online Comic-Con coverage."
+  ],
+  "sourceProblems": [
+    "The Hebrew spells Sutherland two ways and leaves the quotation inside the 'another person' answer unclosed.",
+    "The Hebrew does not say which of the other quotes come from Comic-Con and which from a separate conversation."
+  ],
+  "unresolvedQuestions": [
+    "Prinze's own line 'it's a risk to be Latino and also be on 24. Latino characters die pretty fast there' is kept as his quote. He is of Puerto Rican descent. If it feels risky without that context, the exchange can be cut whole."
+  ]
+}

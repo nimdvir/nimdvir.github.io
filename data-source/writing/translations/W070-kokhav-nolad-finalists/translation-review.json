@@ -1,0 +1,70 @@
+{
+  "articleId": "W070",
+  "englishTitle": "Surprise Party",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 43,
+  "translatedTextBlocks": 43,
+  "questionBlocks": 6,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "Bold prompts: Hebrew 5, English 6. One more prompt is unbolded in the Hebrew and is bold here.",
+    "Source photo placeholders: Hebrew 4, English 4, in original order.",
+    "Block counts differ because long answers are split into paragraphs."
+  ],
+  "voiceChecks": [
+    "The coalition-government conceit, the jaw on the studio floor and Margol bound for space are kept.",
+    "The skeptical frame ('a hymn of praise in three excited voices') is kept without sneering at the contestants.",
+    "Ends on the last answer, as in the Hebrew."
+  ],
+  "israeliTermsRendered": {
+    "כוכב נולד": "Kokhav Nolad, 'A Star Is Born', Israel's version of American Idol",
+    "ערוץ 9": "Channel 9, Israel's Russian-language channel",
+    "מרגול": "Margalit Tzanani, known to everyone as Margol",
+    "שליכטה בלב": "'plaster on the heart' (her coinage)",
+    "פז\"מ": "mileage",
+    "היהודים": "HaYehudim, glossed in brackets with Idan Raichel and Aviv Geffen",
+    "פנאי פלוס": "the celebrity weekly Pnai Plus"
+  },
+  "siteEdits": [
+    "Rewrote the joke that filed the contestants under 'the immigrants' party' and 'the Negev, but the fancy part': the target is now reality television's one-finalist-per-constituency casting ('on television south is south').",
+    "'דנינו הבתולי' (the virginal Danino) rendered 'the newcomer'.",
+    "'Official New Year's Eve event of the president' shortened to 'an official New Year's Eve gala', to keep a Russian presidential event off the page.",
+    "Mei's coarse idiom translated 'not giving a damn', and her clause about what people at home would call kinky cut.",
+    "Narration: the crowd no longer 'touches' the finalists, one of whom was 17.",
+    "The unbolded question about female empowerment is set as a prompt, which it is."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Kokhav_Nolad_7",
+    "https://he.wikipedia.org/wiki/כוכב_נולד_7",
+    "https://en.wikipedia.org/wiki/Roni_Dalumi",
+    "https://en.wikipedia.org/wiki/Mei_Finegold",
+    "https://www.mako.co.il/music-Magazine/articles/Article-b02b986df168321004.htm"
+  ],
+  "editPasses": [
+    "Top editor: second paragraph rebuilt so the coalition joke builds to one target; the result announcement split into short beats; second heading became 'Not Exactly Beginners' so it does not repeat the text; a repeated 'three excited voices' removed.",
+    "American reader: 'stigma' became 'prejudice', 'a pinch in the heart' a pang, 'my line' my approach, 'specials' theme shows; Eilat identified as a resort city. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Spellings follow Wikipedia: Mei Finegold, Roni Dalumi, Vladi Blayberg, Gal Uchovsky, Boaz Mauda, Shiri Maimon, Ninet Tayeb.",
+    "'הדקה ה-90' (the 90th minute, from soccer) rendered 'the last seconds'.",
+    "'הזכיינית' (the franchise holder) rendered 'the network'."
+  ],
+  "lostInTranslation": [
+    "Army slang פז\"מ (seniority) has no light English equivalent."
+  ],
+  "sourceProblems": [
+    "One quote by Roni lacks its closing quotation mark.",
+    "'עם שתי זמרות, לראשונה מאז גמר העונה הראשונה' not checked; left as printed."
+  ],
+  "unresolvedQuestions": [
+    "Vladi Blayberg's 2007 Channel 9 win and the band Adom's Helicon contract rest on the article only."
+  ]
+}

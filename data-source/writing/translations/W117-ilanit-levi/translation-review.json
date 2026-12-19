@@ -1,0 +1,81 @@
+{
+  "articleId": "W117",
+  "englishTitle": "\"There's No Such Thing as Barbie and Ken\"",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 50,
+  "translatedTextBlocks": 39,
+  "questionBlocks": 12,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present. Order is unchanged except for the 'idolize her husband' line (see siteEdits).",
+    "Hebrew has 18 bold prompts; the English has 12. Six exchanges are cut (one line from them is kept in narration), all listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "The teasing exchange about 'construction work' and 'four times as much' is intact, with her comebacks.",
+    "'We haven't broken up yet' stays her first line on the rumor; the ending stays on 'the real peak is still ahead of me.'",
+    "The royal joke opens the piece and returns at the house call."
+  ],
+  "israeliTermsRendered": {
+    "רחובות": "Rehovot, a city south of Tel Aviv",
+    "גיא פינס": "Guy Pines (the king of Israeli entertainment news)",
+    "אזור התעשייה": "The Industrial Zone",
+    "זמר מזרחי": "Mizrahi music, the country's Middle Eastern-flavored pop",
+    "רוקדים עם כוכבים": "Israel's Dancing With the Stars",
+    "יום המשפחה": "Family Day [Israel's version of Mother's Day]",
+    "קנטינה, בראסרי": "two of Tel Aviv's better spots for being seen",
+    "הביצה": "swampy territory"
+  },
+  "siteEdits": [
+    "Subtitle rewritten around her: the contraception line and the king/queen quote about her husband are out.",
+    "Cut from the rumor list: drugs, financial trouble and the stabbing outside a nightclub. Only the separation rumor remains.",
+    "Cut whole exchanges: the Dancing With the Stars affair rumors; the bankruptcy question (his business); the stabbing question; her weight and births.",
+    "Cut the exchange about being married to 'someone like him' (his fans) and the 'are you addicted?' exchange. Her line that a woman does not need to idolize her husband is kept as a quotation in the house-call scene, with a neutral lead-in.",
+    "Cut from 'You got married insanely young': the contraception, the unplanned pregnancy and being pregnant at 21.",
+    "Cut the children's names, ages and star signs, whose preschool it was and who went instead of her; 'the kids' and 'the preschool' remain. Cut the stop at her mother-in-law's.",
+    "The newspaper she criticizes is '[a newspaper]'; the website link is dropped.",
+    "Cut the rumor that her husband had left for Eilat, the name of a friend whose breakup she read about, his cigarettes and the praise of him as an idol.",
+    "The list of designers she modeled for is shortened to 'a model who never stops working'. The title of an early show (an untranslatable pun) is '[an early show]'.",
+    "Photo captions that joked about who is and is not 'together' are now plain names."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/אילנית_לוי",
+    "https://www.wikiwand.com/en/articles/Miss_Israel",
+    "https://m.jpost.com/arts-and-culture/entertainment/in-the-eye-of-the-beholder",
+    "https://en.wikipedia.org/wiki/Rokdim_Im_Kokhavim"
+  ],
+  "editPasses": [
+    "Top editor: new subtitle that centers on Levi, the long list of her jobs turned into one clean sentence, the cut gossip closed up so that the piece runs from the rumor to her work to the house call to her future.",
+    "American reader: kingdom, Pines, Mizrahi music and Family Day explained in passing; 'mountain out of a molehill' for the Hebrew mouse and elephant; stiff clauses in her answers loosened. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline kept as her quotation.",
+    "'זה קצת מופרע בעיניי' rendered 'I think that's a little nuts.'",
+    "Spellings: Miri Bohadana and Rodrigo Gonzalez per Wikipedia; Ronen Pedida, Lavi Zitner, Alon Levy, Anat Mosberg and Smadar Shiloni are transliterations."
+  ],
+  "lostInTranslation": [
+    "אזור התעשייה puns on 'industrial zone' and 'the (entertainment) industry'; only the first sense survives."
+  ],
+  "sourceProblems": [
+    "The second photo has no caption in the source record; the line under it in the Hebrew is a pull quote from a cut exchange, so the English has a neutral caption.",
+    "The source record lists one uncaptioned video."
+  ],
+  "unresolvedQuestions": [
+    "The last source photo shows Levi with Eyal Golan. Better not to place it on the page."
+  ],
+  "siteUpdate": {
+    "added": "2026-12-19",
+    "reason": "Requested by Nim: a short update on what happened after publication.",
+    "sources": [
+      "https://www.mako.co.il/entertainment-celebs/local-2026/Article-5593573090961a1026.htm",
+      "https://www.jpost.com/israel-news/article-815264",
+      "https://he.wikipedia.org/wiki/אילנית_לוי"
+    ]
+  }
+}

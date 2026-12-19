@@ -1,0 +1,72 @@
+{
+  "articleId": "W189",
+  "englishTitle": "Right of Way: The Women of Ramzor",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 43,
+  "translatedTextBlocks": 45,
+  "questionBlocks": 8,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Compared paragraph by paragraph with the Hebrew; everything not listed under siteEdits is present and in order.",
+    "Bold prompts: Hebrew 8, English 8. All prompts kept.",
+    "Source photo placeholders: Hebrew 3, English 3, in original order.",
+    "Block counts differ because long answers are split into paragraphs."
+  ],
+  "voiceChecks": [
+    "The list that ends with the writer as the butt of the laughter is kept.",
+    "Their back-and-forth ('32 is the ideal age.' 'Hey.') keeps its timing.",
+    "Ends on Har Lev's line about writing a movie."
+  ],
+  "israeliTermsRendered": {
+    "רמזור": "Ramzor ('Traffic Light')",
+    "סרוגים": "Srugim [a drama about religious singles in Jerusalem]",
+    "השיר שלנו": "Our Song",
+    "משחק החיים": "The Game of Life",
+    "להתברגן": "to go bourgeois",
+    "פסטיגל": "the Festigal [the annual children's song-and-dance show]",
+    "פלפלים צהובים": "Yellow Peppers (the series the BBC remade as The A Word; not glossed on the page)"
+  },
+  "siteEdits": [
+    "Cut the husbands' names and jobs and the daughter's name; the final answer reads '[My daughter.]'.",
+    "Cut the line about the looks of Sharoni's daughter.",
+    "Cut the aside about the screenwriter's love life.",
+    "Replaced the name of a colleague who brought a child to rehearsal with [a colleague].",
+    "Cut the air time and channel slot.",
+    "'אנאלית' rendered 'uptight' and 'לצאת מפגרות' rendered 'looking stupid': the idiomatic sense, without the slur."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Ramzor",
+    "https://forward.com/schmooze/133353/israeli-hit-sitcom-ramzor-wins-international-emmy/",
+    "https://en.globes.co.il/en/article-1000644265",
+    "https://he.wikipedia.org/wiki/יעל_שרוני",
+    "https://he.wikipedia.org/wiki/ליאת_הר_לב"
+  ],
+  "editPasses": [
+    "Top editor: new headline that plays on traffic, as the Hebrew does; plot summary separated from the two women's own lives; the paragraph on the creators now picks up 'the two men' from earlier; a heading buried in a paragraph restored.",
+    "American reader: 'stressed bride place' became 'stressed-out-bride territory', 'heavier price' steeper, 'doesn't suit you' isn't becoming. The bourgeois running theme kept as one phrase. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "'פאוור קאפל' is plain English now: power couple.",
+    "The prompt 'כמוכן?' read as 'like you two?'.",
+    "'אונור' rendered Honour and 'המסיבה של אביגיל' Abigail's Party, the English titles.",
+    "Nim is referred to by name in the subtitle, without a pronoun."
+  ],
+  "lostInTranslation": [
+    "'שידורים בצבע' (broadcasts in color), a pun on television and traffic lights."
+  ],
+  "sourceProblems": [
+    "The section title 'משחק החיים' is fused into a paragraph in the Hebrew.",
+    "Sharoni is given as 36; Hebrew Wikipedia gives August 10, 1975, which makes her 35. Left as printed."
+  ],
+  "unresolvedQuestions": [
+    "The exchange about when Har Lev wants children is her own published answer and sets up the plot of the season; cut 'You're next?' and its answer if Nim prefers.",
+    "Not confirmed online: that 'אונור' is Joanna Murray-Smith's Honour, and the Library Theater production."
+  ]
+}

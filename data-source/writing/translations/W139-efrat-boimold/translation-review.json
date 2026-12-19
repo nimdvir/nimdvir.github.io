@@ -1,0 +1,70 @@
+{
+  "articleId": "W139",
+  "englishTitle": "The National Sweetheart",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 64,
+  "translatedTextBlocks": 59,
+  "questionBlocks": 23,
+  "captions": 6,
+  "images": 0,
+  "completenessChecks": [
+    "Prompts: 24 in the Hebrew, 23 in English; the difference is explained in siteEdits.",
+    "Every remaining paragraph, answer and caption compared with the Hebrew after the second edit; departures are listed in siteEdits.",
+    "Block counts include captions and headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "The 'sweetheart' opening answers the headline.",
+    "'Later on I annoy her (slightly)' and the dry 'closed the gossip file' kept."
+  ],
+  "israeliTermsRendered": {
+    "המאמי הלאומית": "The National Sweetheart",
+    "מותק": "sweetheart",
+    "פנאי פלוס": "Pnai Plus, the magazine I'm here for",
+    "יהודי זקן בלונדינית": "Old Blonde Jew (Le Vieux Juif Blonde by Amanda Sthers)",
+    "רביעיית רן": "The Ran Quadruplets",
+    "צ'ילבה": "the bane of Gila Almagor's existence"
+  },
+  "decisions": [
+    "'פרשה' rendered 'saga' or 'episode', never 'affair', which in English would allege infidelity.",
+    "The reader note states only who was with whom, and makes no claim about overlap.",
+    "Gila Almagor glossed inside the prompt as the grande dame of Israeli acting."
+  ],
+  "lostInTranslation": [
+    "'שוק' in the fashion column plays on 'chic or shock'.",
+    "'המאמי הלאומית' was also a public nickname for Ninet Tayeb."
+  ],
+  "sourceProblems": [
+    "The caption of one photo is an internal note ('For Pnai Plus use only!!!'); replaced with a neutral one.",
+    "The Almagor caption is garbled ('Adi organ donation'); reduced to her name and the credit.",
+    "One answer is split into two paragraphs mid-thought; joined.",
+    "The first caption belongs to a video, not a photo, and is marked so."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/אפרת_בוימולד",
+    "https://en.wikipedia.org/wiki/HaShir_Shelanu",
+    "https://en.wikipedia.org/wiki/Ninet_Tayeb",
+    "https://en.wikipedia.org/wiki/Yehuda_Levi",
+    "https://www.tabletmag.com/sections/news/articles/the-break-up-that-rocked-israel (seen in search results only; the page refused automated reading)"
+  ],
+  "siteEdits": [
+    "Cut: 'the main injured party' and the holiday pun 'feast of the sacrifice' in the subtitle.",
+    "Cut: the prompt and answer about having dated Zion Baruch and Ran Danker.",
+    "Rewritten: 'queen of the shock column' with 'stamps of bad taste' became 'a regular in our fashion shock column, which keeps questioning your taste'.",
+    "Rewritten: the 'wangled' phone deal became 'the special terms on her plan'.",
+    "The breakup itself is told straight, as Nim approved."
+  ],
+  "editPasses": [
+    "Top editor: made 'sweetheart' carry both headline and lede, straightened the credits paragraph, trimmed the subtitle.",
+    "American reader: replaced 'affair' throughout, fixed idioms ('easy come, easy go', 'what's the big deal?'), and compared every quote with the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "Several prompts press her about Ninet after she asks to stop. That is the piece, and her answers win; nothing was softened.",
+    "Spelling: Wikipedia has Efrat Baumwald, IMDb and the Rabies page have Efrat Boimold; the latter was used."
+  ]
+}

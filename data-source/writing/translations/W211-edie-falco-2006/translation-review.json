@@ -1,0 +1,56 @@
+{
+  "articleId": "W211",
+  "englishTitle": "Edie Falco Is Leaving the Family",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר, ניו יורק"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 27,
+  "translatedTextBlocks": 24,
+  "questionBlocks": 10,
+  "captions": 0,
+  "images": 0,
+  "completenessChecks": [
+    "Every paragraph, answer and caption compared with the Hebrew after the second edit; all departures are listed in siteEdits.",
+    "Block counts include captions, headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Short landings, parenthetical asides and the closing line kept in place.",
+    "Interviewee wording translated or cut, never softened."
+  ],
+  "israeliTermsRendered": {},
+  "decisions": [
+    "'שמח לאידי' puns on Edie's name and the Hebrew for schadenfreude; replaced by a Mafia-movie pun that matches the subtitle.",
+    "One long answer split into two paragraphs. Lede sentence split in two.",
+    "Quotations are translations of the published Hebrew, not a transcript of what was said in English."
+  ],
+  "lostInTranslation": [
+    "The Edie/schadenfreude pun."
+  ],
+  "sourceProblems": [
+    "The Hebrew calls the role in Bullets over Broadway her first leading role.",
+    "The Hebrew credits her as the first actress to win every major award."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Made_in_America_(The_Sopranos)",
+    "https://www.history.com/this-day-in-history/june-19/james-gandolfini-tvs-tony-soprano-dies-at-51",
+    "https://en.wikipedia.org/wiki/Edie_Falco",
+    "https://www.purchase.edu/live/profiles/1781-edie-falco"
+  ],
+  "siteEdits": [
+    "Cut the last line of one answer, a comparison of acting to a mental illness; the answer ends on 'It's like a second life.'",
+    "'The first actress to win every major television award' reduced to 'has brought her every major television award': published sources list other actresses with the same sweep.",
+    "'First leading role' in Bullets over Broadway reduced to 'a part in', since it was a small role.",
+    "Cut the Israeli broadcast slot at the end."
+  ],
+  "editPasses": [
+    "Top editor: plain 'says' in the lede, rebuilt the biography paragraph around the role that made her career, fixed wooden phrases ('in that second', 'available').",
+    "American reader: made the prompt about success and several answers sound spoken ('showing up for a shoot', 'never, e-v-e-r'), checked each quote against the Hebrew."
+  ],
+  "unresolvedQuestions": [
+    "The play with Paul Newman that Falco mentions was not identified."
+  ]
+}

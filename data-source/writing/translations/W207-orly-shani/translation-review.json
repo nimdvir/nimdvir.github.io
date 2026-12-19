@@ -1,0 +1,62 @@
+{
+  "articleId": "W207",
+  "englishTitle": "Orly Shani, the Bartender Dressing America",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 23,
+  "translatedTextBlocks": 21,
+  "questionBlocks": 6,
+  "captions": 0,
+  "images": 0,
+  "completenessChecks": [
+    "Bold blocks: Hebrew 7, English 6. One prompt (the fight with Oscar) cut with its answer.",
+    "Captions: Hebrew 0, English 0, in the original order.",
+    "Answers, headings and narration follow the Hebrew order; every cut is listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "Kept the ironing joke in the lede, 'about a minute ago', the '(yes, really)' after Orly Couture, 'Not bad' before the bartender line, and the ending on the beer."
+  ],
+  "israeliTermsRendered": {
+    "פרויקט מסלול": "Project Runway",
+    "יום העצמאות": "Israel's Independence Day"
+  },
+  "decisions": [
+    "'לא קוטור' rendered 'anything but couture'.",
+    "'סיפור האהבה עם המנטורית' (the love story with her mentor) rendered 'the mutual admiration society she has going with her mentor', so nobody misreads it.",
+    "'החינוך שלי הוא אמריקאי' rendered 'I was raised American'."
+  ],
+  "lostInTranslation": [
+    "None of consequence."
+  ],
+  "siteEdits": [
+    "Nicole Richie 'the emaciated' and John Varvatos 'the scruffy': body and looks comments cut.",
+    "Elle Macpherson as 'a faded Australian imitation of Heidi Klum' became 'doing Heidi Klum's job in an Australian accent'.",
+    "Cut whole, prompt and answer: the question about her fight with fellow contestant Oscar, whom she calls cruel and mean. It insults a named person, and trimming it would change what she said.",
+    "Links to other Xnet fashion pages dropped."
+  ],
+  "editPasses": [
+    "Pass 1 (top editor): new headline from her own self-description (the old one only translated, and called a Californian 'the Israeli'), sewing images kept to one run in the lede, 'picked clean' for the racks, and the Simpson passage tightened to 'The feeling is mutual.'",
+    "Pass 2 (American reader): Independence Day identified as Israel's, 'by the truckload', 'the better bet', 'I was raised American' replaced literal wording; then checked again against the Hebrew for prices, ages, names and quotes."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Fashion_Star",
+    "https://en.wikipedia.org/wiki/Fashion_Star_(season_1)",
+    "https://chscourier.com/campus/2012/04/04/meet-designer-and-fashion-star-contestant-orly-shani/",
+    "https://thiskansascitymama.blogspot.com/2017/01/fashion-diy-orly-shani.html"
+  ],
+  "unverifiedFacts": [
+    "Wikipedia's season table confirms an $80,000 sale to Saks but does not name the skirt; its totals by that point differ from the article's 'close to $300,000', so the printed figure is left as reported."
+  ],
+  "sourceProblems": [
+    "The Hebrew subtitle has a number mismatch ('אחת המתמודדת').",
+    "Macy's is transliterated two ways."
+  ],
+  "unresolvedQuestions": [
+    "She mentions her parents' backgrounds and moving to New York for the man she married, with no names. Kept, since she told it herself."
+  ]
+}

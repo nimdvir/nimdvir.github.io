@@ -1,0 +1,83 @@
+{
+  "articleId": "W204",
+  "englishTitle": "The Parable of Michelle",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 34,
+  "translatedTextBlocks": 30,
+  "questionBlocks": 8,
+  "captions": 5,
+  "images": 0,
+  "voiceChecks": [
+    "The Gali Atari and Izhar Ashdot stories are intact and stay the comic center.",
+    "'In a soap opera made for cellphones' keeps the delayed turn after 'a romance with a singer'.",
+    "'Anything can happen', 'trash, trash, trash' and 'blonde, blonde, blonde' keep her rhythm.",
+    "The ending stays on her own half-joke about enlisting."
+  ],
+  "israeliTermsRendered": {
+    "הדוגמניות": "The Models, Israel's answer to America's Next Top Model",
+    "אזור התעשייה": "The Industrial Zone, a celebrity show on Israeli cable",
+    "בובות - חדר הלבשה": "the companion show to the soap opera Dolls",
+    "וואלה!": "the web portal Walla",
+    "הרצליה פיתוח": "a wealthy beach suburb just north of Tel Aviv",
+    "כוכב נולד": "Kokhav Nolad, Israel's American Idol (gloss in brackets)",
+    "ילדת קצפת": "a whipped-cream kid (literal)",
+    "חמציצים": "sour grass",
+    "אילנה דיין": "[the investigative journalist]",
+    "מאיה בוסקילה": "[the singer who finally enlisted at 30]",
+    "סנדלי שורש": "hiking sandals"
+  },
+  "siteEdits": [
+    "Subtitle: 'Jewish American Princess' is now 'an American princess'; the 'advanced jaundice' joke (yellow as blond and as gossip) is dropped.",
+    "Lede: the comparison with the hairdresser and TV host Miki Buganim ('petite version') is now 'enough noise for an entire float', which points at the Pride Parade two lines earlier.",
+    "The dig at the winner of her season who vanished from view is now about reality contestants in general; in Lourie's answer the two names are '[two other contestants]'.",
+    "Cut her childhood weight and 'ugliest' line, and the narrator's line about her body afterward.",
+    "Cut her brother's religious life and number of children (private people).",
+    "Cut the whole exchange about models who vomit, hashish, grass and cocaine, plus the paragraph leading into it.",
+    "Cut the director's crude nickname for her.",
+    "Celebrities who gave her a hard time: cut the stories about Dudu Topaz (died 2009) and Dan Mano; the actress who walked out is '[One actress]', and the guess that she was afraid of not knowing the answer is cut.",
+    "Her Walla partner is '[Another contestant from The Models]' and '[my partner]'.",
+    "Pride Parade: cut 'jumps on guys'; 'the marriageable men in us' is 'the eligible bachelors among us'.",
+    "Last exchange: the prompt 'You're the most Jewish American Princess' is now 'An American princess', picking up her own word 'princess'. Cut two sentences on her residency and citizenship status, and the 'because of that' that pointed to them.",
+    "The production company of the cellphone soap and the singer's genre (Mizrahi) are dropped.",
+    "Two photo captions were quotes or names only; they are short neutral captions."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/הדוגמניות",
+    "https://www.ynet.co.il/articles/0,7340,L-3565765,00.html",
+    "https://en.wikipedia.org/wiki/Gali_Atari",
+    "https://he.wikipedia.org/wiki/מאיה_בוסקילה"
+  ],
+  "editPasses": [
+    "Top editor: lede joke rebuilt around the parade float, her résumé turned into one sentence with a clean punchline, cut passages closed up, the celebrity stories kept together.",
+    "American reader: 'totally draining me', 'part of the bit', 'slotted as the funny one'; Lourie's surname restored in the parade scene; names glossed in brackets. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline: החיים כמישל puns on החיים כמשל, 'Life as a Parable' (a Hebrew literary title). 'The Parable of Michelle' keeps the pun's sense.",
+    "'לא רק בלונדינית' is the Hebrew title of Legally Blonde; 'קלולס' is Clueless.",
+    "Prompt 'צפונית אסלית' (a genuine north Tel Aviv type) is 'a bit of a rich kid yourself'.",
+    "'בית מסורתי' is 'a traditional Jewish home'; the word Jewish supplies the Israeli sense of 'traditional'."
+  ],
+  "lostInTranslation": [
+    "The parable pun is fainter in English.",
+    "Her English-sprinkled Hebrew (פלטס, טוטאלי סינגל, סינקים) simply becomes English, and with it Nim's gloss on 'flats'."
+  ],
+  "sourceProblems": [
+    "Opening quotation mark missing in the Hebrew; supplied.",
+    "The first caption has no provenance comment in the Hebrew file; added in the English."
+  ],
+  "unresolvedQuestions": [
+    "She is a private citizen today as far as could be found. The line about not serving in the army is her own and carries her regret, but Nim may prefer to cut it.",
+    "Do not place the source photo of Yael Bar Zohar: beside the '[One actress]' answer it would identify her. The Dan Mano photo no longer matches any text.",
+    "Unverified spellings: Lourie (Lori is possible), Ido Lavie, Lior Nordman, Meir Partush."
+  ],
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the Hebrew order.",
+    "Hebrew has 9 bold prompts; the English has 8. The exchange about models, eating disorders and drugs is cut."
+  ]
+}

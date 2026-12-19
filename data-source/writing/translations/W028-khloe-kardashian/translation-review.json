@@ -1,0 +1,61 @@
+{
+  "articleId": "W028",
+  "englishTitle": "Khloé, You're Famous Too",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 35,
+  "translatedTextBlocks": 28,
+  "questionBlocks": 5,
+  "captions": 4,
+  "images": 0,
+  "completenessChecks": [
+    "Every paragraph, answer and caption compared with the Hebrew after the second edit; all departures are listed in siteEdits.",
+    "Block counts include captions, headings and, for the Hebrew, the printed title and byline lines."
+  ],
+  "voiceChecks": [
+    "Short landings, parenthetical asides and the closing line kept in place.",
+    "Interviewee wording translated or cut, never softened."
+  ],
+  "israeliTermsRendered": {
+    "קים את מפורסמת": "Keeping Up with the Kardashians, which airs in Israel under the title Kim, You're Famous"
+  },
+  "decisions": [
+    "Headline puns on the Israeli title of Keeping Up with the Kardashians, 'Kim, You're Famous'; the body now says so in one clause, and the headline works.",
+    "'מיאמי, מאמי' rendered 'Miami, Baby'. 'צהוב עולה' (yellow rising, as in yellow press) rendered 'Extra, Extra'.",
+    "No reader note: the Kardashians need none.",
+    "Quotations are translations of the published Hebrew, not a transcript of what was said in English."
+  ],
+  "lostInTranslation": [
+    "The Miami/mami rhyme and the yellow-press pun."
+  ],
+  "sourceProblems": [
+    "The Hebrew says viewers did not see the 2007 arrest and, in the next sentence, that it appeared on Kim's show; only the second statement is kept.",
+    "The Hebrew spells the surname two ways."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Kourtney_and_Kim_Take_Miami",
+    "https://en.wikipedia.org/wiki/Dash_(boutique)"
+  ],
+  "siteEdits": [
+    "Lede joke about the family's bodies replaced: they 'bring out the cameras'. 'A whole career out of televised self-humiliation' became 'built a whole career on the idea that there are no embarrassing moments, only episodes'.",
+    "Cut Kris's marriage and the mention of Caitlyn Jenner altogether; 'social pushiness' became 'made a career of knowing everyone'.",
+    "Cut the private tape and the body joke from Kim's introduction.",
+    "Cut the prompt about the tape and the start of the answer (she declined to discuss it). The rest of the answer, about the tabloids and her family, is kept word for word and introduced by a short narrative line.",
+    "'All kinds of blonde inflations' and 'dumb for hire' became 'full goofball'.",
+    "2007 arrest kept and told straight, with her own don't-drink-and-drive message; cut the quip about hanging it over the bed and her half sentence about treatment.",
+    "Caption of Kim's photo: the second sentence, about the tape, removed.",
+    "Cut the Israeli air time and channel, and the gloss on who Ryan Seacrest is."
+  ],
+  "editPasses": [
+    "Top editor: joined the lede into one build and landing, tightened the phone-call setup, recast the goofball paragraph, trimmed slack connectives.",
+    "American reader: loosened calqued quotes ('telling me what to do', 'in the hair and makeup chair', 'Plus I have a radio show'), removed repeated words."
+  ],
+  "unresolvedQuestions": [
+    "The inventory lists this piece as a review; it is an interview (Type in articles.csv may need a change so the page kind is right)."
+  ]
+}

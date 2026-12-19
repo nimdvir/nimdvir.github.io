@@ -1,0 +1,61 @@
+{
+  "articleId": "W205",
+  "englishTitle": "Dancing Queen: An Interview With Robyn",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 12,
+  "translatedTextBlocks": 11,
+  "questionBlocks": 6,
+  "captions": 2,
+  "images": 0,
+  "completenessChecks": [
+    "Bold blocks: Hebrew 6, English 6. No prompt cut.",
+    "Captions: Hebrew 2, English 2, in the original order.",
+    "Answers, headings and narration follow the Hebrew order; every cut is listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "Kept the parenthetical favorite song, the skeptical question about buying three albums, the blunt invitation to Israel and the ending on her laugh."
+  ],
+  "israeliTermsRendered": {
+    "מוניקה זטרלנד": "Monica Zetterlund",
+    "מעריב": "Ma'ariv"
+  },
+  "decisions": [
+    "ABBA headline pun kept.",
+    "'רוקדת לבד' rendered 'Dancing on Her Own', after the song.",
+    "Album titles in their official form: Body Talk Pt. 1 and Pt. 2."
+  ],
+  "lostInTranslation": [
+    "None of consequence."
+  ],
+  "siteEdits": [
+    "'Pop candy' (סוכריית פופ), used twice about a woman of 30, became 'pop star'.",
+    "'Giggles in a heavy Swedish accent' became 'says, laughing'; the accent is gone.",
+    "'She isn't really evolving' became a friendlier joke: she hasn't done much reinventing, she found her corner of the dance floor and stayed there.",
+    "'Exclusive' and the name of the magazine supplement dropped; the link to the paper's album review dropped."
+  ],
+  "editPasses": [
+    "Pass 1 (top editor): rebuilt the first paragraph around one image (the corner of the dance floor) instead of a list, turned the trilogy question into its own beat, and gave the section head the song's title with a twist.",
+    "Pass 2 (American reader): loosened the quotes into spoken English ('don't hold me to it', 'keep the singles coming', 'going back on the road'); then checked again against the Hebrew for titles, dates and the 1964 recording."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Robyn",
+    "https://en.wikipedia.org/wiki/Jag_vet_en_dejlig_rosa",
+    "https://ra.co/reviews/7592"
+  ],
+  "unverifiedFacts": [
+    "That she began working at 12 (Wikipedia dates her first record contract to age 14)."
+  ],
+  "sourceProblems": [
+    "The Hebrew gives her name as Robyn Miriam Carlsson; her given name is Robin Miriam Carlsson, used here.",
+    "She was born June 12, 1979, so she had just turned 31 when the piece ran; the printed age, 30, is unchanged."
+  ],
+  "unresolvedQuestions": [
+    "Keep the printed age of 30, or drop it?"
+  ]
+}

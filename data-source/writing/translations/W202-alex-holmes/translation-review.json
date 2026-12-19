@@ -1,0 +1,57 @@
+{
+  "articleId": "W202",
+  "englishTitle": "Inside the House of Saddam",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "international-interview",
+  "sourceTextBlocks": 11,
+  "translatedTextBlocks": 12,
+  "questionBlocks": 6,
+  "captions": 2,
+  "images": 0,
+  "completenessChecks": [
+    "Bold blocks: Hebrew 6, English 6. No prompt cut.",
+    "Captions: Hebrew 2, English 2, in the original order.",
+    "Answers, headings and narration follow the Hebrew order; every cut is listed under siteEdits."
+  ],
+  "voiceChecks": [
+    "Kept the two-question opening, the challenge phrased as a statement, the dry 'There's a lot of marble', and the ending on his responsibility to understand."
+  ],
+  "israeliTermsRendered": {
+    "יגאל נאור": "the Israeli actor Igal Naor"
+  },
+  "decisions": [
+    "'סדאם אמיתי' (The Real Saddam) became 'Inside the House of Saddam', which avoids promising a definitive portrait.",
+    "'חסר רחמים' rendered 'Without Mercy' as a heading.",
+    "The prompt 'אתה קצת מעריך אותו?' rendered 'Did you come away with any respect for him?', a neutral reading of the verb."
+  ],
+  "lostInTranslation": [
+    "None of consequence."
+  ],
+  "siteEdits": [
+    "Israeli channel mention (HOT V.O.D.) and 'exclusive' dropped.",
+    "No jokes added or removed; the piece is played straight, as in the Hebrew."
+  ],
+  "editPasses": [
+    "Pass 1 (top editor): sharper opening question ('how do you persuade the BBC and HBO to pay for it?'), the portrait of Saddam's isolation given its own paragraph so the branch-cutting image lands last.",
+    "Pass 2 (American reader): 'fifty-fifty', 'passed messages along', 'Did you come away with any respect for him?' replaced stiffer wording; then checked again against the Hebrew for the order of events and every quote."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/House_of_Saddam",
+    "https://www.npr.org/2008/12/01/97650299/getting-into-saddam-husseins-head",
+    "https://filmsandfestivals.britishcouncil.org/projects/maiden",
+    "https://www.mountainfilm.org/people/alex-holmes"
+  ],
+  "unverifiedFacts": [
+    "How the production began (the Fallujah script, the BBC's advice) rests on Holmes's own account."
+  ],
+  "sourceProblems": [
+    "The Hebrew calls Holmes simply the producer, writer and director; he shared writing with Stephen Butchard and directing with Jim O'Hanlon. The reader note says so.",
+    "The sentence about an Iraqi team is ambiguous between past and future; read as future."
+  ],
+  "unresolvedQuestions": []
+}

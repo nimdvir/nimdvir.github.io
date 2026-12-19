@@ -1,0 +1,74 @@
+{
+  "articleId": "W155",
+  "englishTitle": "Don't Call Her a Glamour Girl",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 48,
+  "translatedTextBlocks": 35,
+  "questionBlocks": 10,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present and in order.",
+    "Hebrew has 14 bold prompts; the English has 10. Four exchanges are cut, plus a fifth whose question the source printed as plain text and a heading."
+  ],
+  "voiceChecks": [
+    "The moving-between-two-and-four opening, the No. 5 bus and the construction worker line are kept.",
+    "The challenge prompts (conquering Hollywood, Kardashian, 'your own fault') stay blunt."
+  ],
+  "israeliTermsRendered": {
+    "נשות הטייסים": "the telenovela The Pilot Wives",
+    "אקזיט": "the youth show Exit",
+    "טבריה": "Tiberias, on the Sea of Galilee",
+    "קו 5": "the No. 5 bus",
+    "פרגיות": "grilled chicken",
+    "חוצפה": "chutzpah"
+  },
+  "siteEdits": [
+    "Subtitle rewritten: her parents' worry that she is unmarried, 'auditioning husbands' and fantasies about children are out.",
+    "Cut everything about a past relationship with a foreign actor and the cheating rumors (the question and the two answers).",
+    "Cut the exchange about her breasts, the heading made from it and that part of the last question.",
+    "Cut the questions about wanting children and about keeping a relationship going while traveling. Two lighter questions about the ideal man stay.",
+    "Cut the comment on her looks in person, her parents' jobs, her sister's name, marriage and pregnancy, and the medical reason for her army discharge.",
+    "Cut the pun on her surname and a combat brigade from the 'conquering' answer.",
+    "Cut her admiring examples of Dustin Hoffman and James Franco; both men later faced public allegations.",
+    "The word 'bitch' for her telenovela character is paraphrased in narration as 'the resident villainess'. Her quotes before and after it are verbatim.",
+    "The caption that quoted her on relationships is now her name; the missing first letter in the first caption is restored."
+  ],
+  "readerNoteSources": [
+    "https://en.wikipedia.org/wiki/Sarai_Givaty",
+    "https://en.wikipedia.org/wiki/Enemies_Foreign",
+    "https://www.tvmaze.com/episodes/2453/ncis-8x08-enemies-foreign/cast",
+    "https://www.maxim.com/women/expendables-3-actress-sarai-givaty/"
+  ],
+  "editPasses": [
+    "Top editor: new subtitle and three headings (two of them her own lines), the private material closed up so that the piece is about work, home and image, the paragraph on the telenovela rebuilt.",
+    "American reader: Tiberias explained, 'logged the flight hours' and 'putting away shawarma' for the Hebrew idioms, stiff lines in the image answer loosened. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "'תפקיד נורא מרכזי' is her own description and stays 'a really central role'; the reader note gives the fact (two episodes).",
+    "The film and series titles follow Wikipedia and TheTVDB: The Pilot Wives, Daniela."
+  ],
+  "lostInTranslation": [
+    "לכבוש / Givati: the conquering joke on her surname is cut."
+  ],
+  "sourceProblems": [
+    "One question is printed half as plain text and half as a section heading; it belongs to a cut exchange.",
+    "Givaty's age (28), the TV Guide list and the number of exhibitions are as printed."
+  ],
+  "unresolvedQuestions": [],
+  "siteUpdate": {
+    "added": "2026-12-19",
+    "reason": "Requested by Nim: a short update on what happened after publication.",
+    "sources": [
+      "https://www.ynetnews.com/article/r1zlxmdnfg",
+      "https://www.timesofisrael.com/liveblog_entry/israeli-actress-sues-uns-albanese-for-comparing-her-to-nazis/",
+      "https://en.wikipedia.org/wiki/Sarai_Givaty"
+    ]
+  }
+}

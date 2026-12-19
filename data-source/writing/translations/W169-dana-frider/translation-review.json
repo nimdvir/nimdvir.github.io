@@ -1,0 +1,81 @@
+{
+  "articleId": "W169",
+  "englishTitle": "At Ease",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 55,
+  "translatedTextBlocks": 53,
+  "questionBlocks": 20,
+  "captions": 7,
+  "images": 0,
+  "voiceChecks": [
+    "The duel keeps its short prompts: 'Violent?', 'So show some.', 'Outstanding talent?'",
+    "'What, you think we don't compare notes?' stays Nim's aside to Frider.",
+    "The ending answers the opening: 'never been in love' at the top, 'I'm in love' at the close."
+  ],
+  "israeliTermsRendered": {
+    "פנאי פלוס": "Pnai Plus, the entertainment weekly",
+    "נולד לרקוד": "the talent show Born to Dance",
+    "פסטיגל": "the Festigal, the giant holiday song show for children",
+    "הפיג'מות": "The Pajamas, the Children's Channel's hit sitcom",
+    "מוי כיף": "Muy Kef (roughly, 'mucho fun')",
+    "האלופה": "the series The Champion",
+    "מיכל ינאי": "Michal Yannai, the queen of Israeli children's television in the 1990s",
+    "חנוך לוין": "Serious theater, Hanoch Levin plays",
+    "ועדי עובדיה": "its union halls"
+  },
+  "siteEdits": [
+    "Cut the exchange about her voice not being 'sex appeal' and about cultivating a sexy image. Her answer is about growing up slowly, but it makes no sense without the question.",
+    "Her expletive is '[bleeping]', and Nim's comeback follows it: '\"[Bleeping]\" suits you.'",
+    "The prompts about her nasal voice ('from the nose', 'Can't you talk normally?') are now 'a way of talking that's all yours' and 'And there's no off switch?'. Her answers are unchanged.",
+    "The caption 'Mothers, stop touching her' is 'Mothers, please let go of her'.",
+    "The 'for use by Pnai Plus only!' note in a caption is dropped.",
+    "The colleague who interviewed her earlier is not named. The first paragraph is split in two."
+  ],
+  "readerNoteSources": [
+    "https://he.wikipedia.org/wiki/דנה_פרידר",
+    "https://he.wikipedia.org/wiki/נולד_לרקוד",
+    "https://he.wikipedia.org/wiki/הפיג'מות",
+    "https://he.wikipedia.org/wiki/רונה-לי_שמעון",
+    "https://www.heyalma.com/18-things-to-know-about-rona-lee-shimon-aka-nurit-from-fauda/",
+    "https://en.wikipedia.org/wiki/Michal_Yannai"
+  ],
+  "editPasses": [
+    "Top editor: new headline, the overloaded first paragraph split so that the 'kingdom of Dana' line lands alone, the promo list turned into a short setup for 'a kind of budding Michal Yannai'.",
+    "American reader: 'I rely on hard work', 'not in the same slot', 'the youngest one there, so to speak'; Shimon, Yannai, Levin and the Festigal explained in passing. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline: משוחררת is both 'discharged' and 'loose, relaxed'. 'At Ease' does both jobs.",
+    "Spelling Frider follows IMDb (the Jerusalem Post has Frieder). Kobi Farag follows the English release of his documentary Photo Farag.",
+    "הרטיטי את ליבי: 'Thrill My Heart', the title used by the Forward and Drama Israel. The Jerusalem Post used 'Make My Heart Flutter'."
+  ],
+  "lostInTranslation": [
+    "'דיבור־דנה' becomes 'Dana-speak'.",
+    "'טאלנט' was English-in-Hebrew jargon for a TV personality."
+  ],
+  "sourceProblems": [
+    "Stray curly quotation marks in two lines.",
+    "The Hebrew gives no noun for Kef beyond 'brand'; a later line identifies the commercial as one for shampoo."
+  ],
+  "unresolvedQuestions": [
+    "The army line is light and proud of her service; nothing political."
+  ],
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the Hebrew order.",
+    "Hebrew has 21 bold prompts; the English has 20. The exchange about sex appeal is cut."
+  ],
+  "siteUpdate": {
+    "added": "2026-12-19",
+    "reason": "Requested by Nim: a short update on what happened after publication.",
+    "sources": [
+      "https://www.mako.co.il/entertainment-celebs/local/Article-96516bf9810ab21006.htm",
+      "https://www.mako.co.il/entertainment-celebs/local-2026/Article-647bb58194afc91027.htm",
+      "https://he.wikipedia.org/wiki/דנה_פרידר"
+    ]
+  }
+}

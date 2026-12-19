@@ -1,0 +1,71 @@
+{
+  "articleId": "W177",
+  "englishTitle": "All In: An Interview With Liat Glick",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 51,
+  "translatedTextBlocks": 50,
+  "questionBlocks": 21,
+  "captions": 5,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph; everything not listed under siteEdits is present, in the original order.",
+    "Hebrew has 21 bold prompts and 1 unbolded one; the English has 21. The only cut prompt is 'You look 19'.",
+    "All 5 captions kept, in order."
+  ],
+  "voiceChecks": [
+    "The full disclosure about the interview that never ran opens the piece and is Nim's joke on both of them.",
+    "Depression, divorce and the dead are told straight.",
+    "Ends on her line about adoption, as in the Hebrew."
+  ],
+  "israeliTermsRendered": {
+    "מנשר": "the Minshar school (film)",
+    "ניסן נתיב": "[the acting teacher] Nissan Nativ, plus the reader note",
+    "דובי לא-לא": "I go straight to 'no, no, no'",
+    "חזרה בתשובה עם עצמי": "a kind of finding religion with myself"
+  },
+  "siteEdits": [
+    "Cut the interviewer's remark 'You look 19' and her polite reply ('True, age doesn't really matter'); her two answers on either side are joined.",
+    "The Portman question speaks of 'the stories about him and Natalie Portman' rather than 'his affair with'. Her answer is complete.",
+    "Section heading 'Men Are Hard for Me' became 'It's Not Them, It's Me', from her own answer.",
+    "'A dominant couple in Israeli show business' folded into 'a kind of power couple of Israeli entertainment'."
+  ],
+  "readerNoteSources": [
+    "https://jfc.org.il/en/official/liat-glick/",
+    "https://he.wikipedia.org/wiki/ליאת_גליק",
+    "https://berlinale.de/en/2012/programme/20121626.html",
+    "https://jfc.org.il/en/official/liron-levo/",
+    "https://en.wikipedia.org/wiki/Nissan_Nativ",
+    "https://www.ynet.co.il/laisha/article/rknpcw300o",
+    "https://kneller.co.il/elad-zakai/?lang=en",
+    "https://www.jpost.com/arts-and-culture/entertainment/article-280661"
+  ],
+  "editPasses": [
+    "Top editor: the list of her roles moved into one parenthesis, the narration about the breakup and about her ambition tightened, new headline and headings from her own words.",
+    "American reader: lines that read like literal Hebrew loosened in her longer answers (proportion, the bug, dancing between directing and acting), Nissan Nativ introduced; then compared with the Hebrew answer by answer for ages and years."
+  ],
+  "decisions": [
+    "Headline 'עד הקצה' (To the Edge) became 'All In', after her 'everything I go into, I go into all the way'.",
+    "'אני בדו קוטביות' rendered 'I'm pulled toward two poles', so that it isn't read as a diagnosis.",
+    "A question printed inside the narration ('from the outside it looked as if you went ...') is a bold prompt in the English.",
+    "Film titles: Ben Comes Home (Zakai's own biography), Sea Salt (The Jerusalem Post), Under Western Eyes and Giraffes (Jerusalem Film Center)."
+  ],
+  "lostInTranslation": [
+    "דובי לא-לא, a household phrase for someone who says no to everything."
+  ],
+  "sourceProblems": [
+    "The article calls Bright Night her first film; it was a graduation short of about 20 minutes, as she says herself."
+  ],
+  "unverifiedFacts": [
+    "Shredi Jabarin in Noah's Ark could not be confirmed outside the article.",
+    "Photographers' names are transliterations."
+  ],
+  "unresolvedQuestions": [
+    "The Portman exchange: Levo himself discussed the closeness in a later La'Isha interview, so it is public, but Portman is the only world-famous name here and her photo should not be placed on the page."
+  ]
+}

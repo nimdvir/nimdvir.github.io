@@ -1,0 +1,67 @@
+{
+  "articleId": "W178",
+  "englishTitle": "Eyes on the Stadium",
+  "status": "draft awaiting Nim review",
+  "translatedOn": "2026-12-19",
+  "authorship": {
+    "author": "Nimrod Dvir",
+    "bylineAsPrinted": "נמרוד דביר"
+  },
+  "portfolioGroup": "israeli-interview",
+  "sourceTextBlocks": 32,
+  "translatedTextBlocks": 36,
+  "questionBlocks": 13,
+  "captions": 3,
+  "images": 0,
+  "completenessChecks": [
+    "Compared with the Hebrew paragraph by paragraph. All 13 interviewer prompts are present in the original order.",
+    "The Hebrew has a 14th bold line, a caption for a photo that is not in the source record; it became a section heading."
+  ],
+  "voiceChecks": [
+    "The opening reversal (no flashbulbs, then yes, for the rent) is kept.",
+    "The 'Magnum' answer, the 'few dates before the band and I got married' line and the 170-person audience stay as short landings.",
+    "Nim's lettuce comparison is kept as a salad and lettuce line.",
+    "The ending stays on Eini's 'I don't want to apologize anymore.'"
+  ],
+  "israeliTermsRendered": {
+    "דוגמן על במיל'": "model emeritus",
+    "שינקין": "Sheinkin Street in Tel Aviv",
+    "רוטשילד": "Rothschild Boulevard",
+    "אהוד בנאי ופורטיסחרוף": "the Israeli rock veterans Ehud Banai, Rami Fortis and Berry Sakharof",
+    "חוצפה": "chutzpah"
+  },
+  "siteEdits": [
+    "Cut the baby's name (narration and the closing question, now 'Want to come to India with me?'). Her age, six months, stays because the scene depends on it.",
+    "Cut the partner's profession and the length of the relationship, and the nationality of the former wife.",
+    "The India answer is split by a line of narration where the baby is addressed, as in the Hebrew.",
+    "The stray Titanium caption was replaced by the heading 'Everyone Has Their Own Talent', a quotation from Eini's last answer.",
+    "Long answers were split into two paragraphs in four places."
+  ],
+  "readerNoteSources": [
+    "https://luma.com/sgw1e7if",
+    "https://archive.israel21c.org/from-the-catwalk-to-mtv/",
+    "https://www.sonicbids.com/band/amiraminc/ (read through search results only; the page itself returned 404)"
+  ],
+  "editPasses": [
+    "Top editor: new headline that keeps the eye pun and points to the stadium dream; subtitle cut into three sentences; biography paragraph tightened; long answers broken where the subject turns.",
+    "American reader: 'Because, enough', 'you name it', 'all the perks' and 'there's a contrast too' replaced literal phrasings; the producer's credits explained for readers who do not know Israeli rock. Then compared with the Hebrew again."
+  ],
+  "decisions": [
+    "Headline 'עיינים גדולות' (big eyes, also big ambitions) became 'Eyes on the Stadium'.",
+    "'נכנס לפלייליסט' rendered 'got onto the radio playlist'; 'radio' is implied, not printed.",
+    "Band names follow the Ynet text; a 2009 Israel21c article spells Emily Bennet with one t, Sonicbids and other results use Bennett.",
+    "The author's aside on the producer, signed N.D. in the Hebrew, stands as a parenthesis after the quotation."
+  ],
+  "lostInTranslation": [
+    "The pun on Eini's name and the Hebrew for eyes; the reader note explains it.",
+    "'במיל'' (in the reserves) is an army joke; 'emeritus' does the same work."
+  ],
+  "sourceProblems": [
+    "The Hebrew calls her his partner in narration and 'my wife' in his quotation; both kept.",
+    "The headline is printed with a spelling slip (עיינים)."
+  ],
+  "unresolvedQuestions": [
+    "The quotation mentions meeting Eric Clapton and discussing his song 'Cocaine' (Clapton's hit, written by J.J. Cale). Kept as a song title.",
+    "Kfir Harbi, Gil Smetana, Alon Tavori: transliterations, not all confirmed in English sources."
+  ]
+}
