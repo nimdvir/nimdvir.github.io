@@ -61,9 +61,11 @@ The original `reports/writing/inventory-audit.md` documents the initial import. 
 
 ## Writing style guide and voice profile
 
-`voice/writing-style/writing-style-guide-claude-26-11-24.md` is the guide to read before translating or drafting on Nim's behalf (since November 24, 2026). It merges the profile below with the independent writing-style reports. Let the individual article override it where they differ.
+Both live in Nim's private Google Drive folder `Website-and-Social/voice-and-style/` (local: `G:\My Drive\0-Projects\04_Writing-and-Templates\Website-and-Social\voice-and-style\`), not in this repository, since December 18, 2026.
 
-`voice/voice-profile.md` is the earlier analysis behind it. It describes Nim's writing voice from the verified Hebrew corpus: tone, vocabulary, sentence rhythm, humor, structure, interviewing habits, and how to carry each into English or into new writing. `voice-profile-evidence.json` records every source, claim, Hebrew example, and measurement behind it. The profile is an analysis record, not a second inventory; article selection still happens only in `articles.csv`.
+`writing-style/writing-style-guide-claude-26-11-24.md` is the guide to read before translating or drafting on Nim's behalf (since November 24, 2026). It merges the profile below with the independent writing-style reports. Let the individual article override it where they differ.
+
+`voice-profile.md` is the earlier analysis behind it. It describes Nim's writing voice from the verified Hebrew corpus: tone, vocabulary, sentence rhythm, humor, structure, interviewing habits, and how to carry each into English or into new writing. `voice-profile-evidence.json` records every source, claim, Hebrew example, and measurement behind it. The profile is an analysis record, not a second inventory; article selection still happens only in `articles.csv`.
 
 ## Article packages and templates
 

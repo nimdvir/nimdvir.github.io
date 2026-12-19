@@ -33,7 +33,7 @@ This file tracks the first-wave migration scope from legacy scrape material and 
 - `public/images`
 - `C:\Users\nd115232\Pictures\nimdvir.github.io-personalsite-images`
 - `C:\Users\nd115232\Pictures\Blog24\media`
-- `G:\My Drive\0-Projects\!-important\nimdvir.com\portfolio\research`
+- `G:\My Drive\0-Projects\04_Writing-and-Templates\Website-and-Social\portfolio\research`
 
 ## Public-safe Documents To Confirm
 

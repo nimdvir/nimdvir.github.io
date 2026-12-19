@@ -30,7 +30,7 @@ The article page builder reads these URLs from `data-source/writing/article-imag
   research and teaching images.
 - Upload with `asset_folder=PersonalSite/Portfolio` and a public ID without that prefix; the account adds it.
 - Tags: `website`, `portfolio`, the section and the slug.
-- Originals: `G:\My Drive\0-Projects\!-important\nimdvir.com\portfolio\old-google-site\`. Old Google Sites images only download after the page
+- Originals: `G:\My Drive\0-Projects\04_Writing-and-Templates\Website-and-Social\portfolio\old-google-site\`. Old Google Sites images only download after the page
   has been loaded in the same cookie session (plain requests get 403).
 - Each image, used or not, has a row in `migration/image-inventory.csv`.
 
