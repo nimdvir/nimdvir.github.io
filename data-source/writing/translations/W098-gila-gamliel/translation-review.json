@@ -47,5 +47,8 @@
   "unresolvedQuestions": [
     "Confirm the Latin spelling of 'אוה מדז'יבוז'' (rendered Eva Medzhibozh) and of the fashion label 'אודרה בלרוס' (rendered Audra Belarus).",
     "Confirm whether 'Shkhunat HaIvrim' should be translated literally ('the Neighborhood of the Blind')."
+  ],
+  "defectsFixed": [
+    "Nim, December 18, 2026: the gloss 'two of the Likud's most combative Knesset members' removed from Nim's question, and the glosses on Bennett, Sarid and Darwish removed from the minister's answer about schools. The Hebrew gives surnames only there, so an English reader meets them unexplained."
   ]
 }

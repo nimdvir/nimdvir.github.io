@@ -1,8 +1,8 @@
 ---
 articleId: W186
 title: 'Ryan Gosling: "The Motorcycle Bandit Is My Idol"'
-subtitle: 'The Place Beyond the Pines is a film about American masculinity, but Ryan Gosling found the inspiration for his motorcycle-riding robber in Roni Leibovitz, Israel''s legendary motorcycle bank robber. "I love him because we think alike," he says, and declares: "No more undressing on film"'
-summary: 'The Place Beyond the Pines is a film about American masculinity, but Ryan Gosling found the inspiration for his motorcycle-riding robber in Roni Leibovitz, Israel''s legendary motorcycle bank robber. "I love him because we think alike," he says, and declares: "No more undressing on film"'
+subtitle: 'The Place Beyond the Pines is a film about American masculinity, but Ryan Gosling found the inspiration for his motorcycle-riding robber in Roni Leibovitz, Israel''s motorcycle bank robber. "I love him because we think alike," he says, and declares: "No more undressing on film"'
+summary: 'The Place Beyond the Pines is a film about American masculinity, but Ryan Gosling found the inspiration for his motorcycle-riding robber in Roni Leibovitz, Israel''s motorcycle bank robber. "I love him because we think alike," he says, and declares: "No more undressing on film"'
 kind: interview
 group: international-interview
 author: Nimrod Dvir
@@ -31,9 +31,9 @@ imageCredit: Photographer not identified (from the author's archive)
 draft: false
 ---
 
-The surprise came right at the top. Ryan Gosling had barely sat down to talk about his new film, The Place Beyond the Pines, in which he plays a professional motorcycle rider who turns to crime to support his son, when he asked, before anything else, how Israel's motorcycle bandit was doing. "He was good, wasn't he?" he says with a grin. "He's my idol. I've read a lot about him."
+The surprise came right at the start of Ryan Gosling's interview for his new film, The Place Beyond the Pines. The star, who plays a professional motorcycle rider who turns to crime to support his son, asked before anything else how Israel's motorcycle bandit was doing. "He was good, wasn't he?" he says with a grin. "He's my idol. I've read a lot about him."
 
-<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408714/PersonalSite/Interviews/W186-ryan-gosling/original-photo-1.jpg" alt="Ryan Gosling counts the money in The Place Beyond the Pines. A role model on two wheels" loading="lazy" width="408" height="271" /><figcaption>Ryan Gosling counts the money in The Place Beyond the Pines. A role model on two wheels <span class="photo-credit">Photo as published on Ynet</span></figcaption></figure>
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408714/PersonalSite/Interviews/W186-ryan-gosling/original-photo-1.jpg" alt="Ryan Gosling counts the money in The Place Beyond the Pines. The motorcycle bandit as role model" loading="lazy" width="408" height="271" /><figcaption>Ryan Gosling counts the money in The Place Beyond the Pines. The motorcycle bandit as role model <span class="photo-credit">Photo as published on Ynet</span></figcaption></figure>
 
 And he has done his reading. Gosling turned out to know the Roni Leibovitz story in impressive detail, and sang his praises to the whole room. "I love the guy because we think alike," he says. "Before I'd ever heard of him, I had worked out an excellent theory of bank robbery: you pull up on a motorcycle, you rob the place with your helmet on so nobody can identify you, then you ride off and hide inside a truck, so the cops keep looking for a man on a motorcycle. I carried that idea around for years."
 

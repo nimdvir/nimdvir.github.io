@@ -33,7 +33,7 @@ A lot has changed in Gila Gamliel in the 14 years since she was first elected to
 
 "Some people are all about the headline. I've been there too. It's very easy: you have a microphone, you come out with a bombastic statement and you get all the headlines. So today I don't lead the evening news, but my work matters, and that's what I get up for in the morning."
 
-**Oren Hazan and David Bitan, for example, two of the Likud's most combative Knesset members. Are they getting it wrong?**
+**Oren Hazan and David Bitan, for example. Are they getting it wrong?**
 
 "I've learned you can achieve more by gentler means."
 
@@ -107,7 +107,7 @@ Today Gamliel, 43, lives in the Mishtela neighborhood on the edge of Tel Aviv ("
 
 **How would you deal with religionization, the creep of religious content into secular schools?**
 
-"People recoil from religious coercion, but I think children should be given the right to make up their own minds. I went to a secular school myself, and I never got the chance to be exposed to Judaism. I missed out on the beauty of the 'seventy faces of the Torah,' the idea that it can be read seventy ways. Today the system is so far from what it should be. Naftali Bennett, the religious-right education minister, comes along and puts up a picture of someone praying; Yossi Sarid, the left-wing minister who once held the job, comes along and puts up the Palestinian poet Mahmoud Darwish. It doesn't work. We need to see the human mosaic and let children choose their own path inside the system."
+"People recoil from religious coercion, but I think children should be given the right to make up their own minds. I went to a secular school myself, and I never got the chance to be exposed to Judaism. I missed out on the beauty of the 'seventy faces of the Torah,' the idea that it can be read seventy ways. Today the system is so far from what it should be. Bennett comes along and puts up a picture of someone praying; Sarid comes along and puts up Darwish. It doesn't work. We need to see the human mosaic and let children choose their own path inside the system."
 
 ## A Dystopian Reality
 
