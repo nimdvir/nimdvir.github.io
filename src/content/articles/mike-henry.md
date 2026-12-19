@@ -6,6 +6,7 @@ summary: The actor Mike Henry, who happens to be white, is the man behind Clevel
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Mike Henry
 subjects:
 - Mike Henry
@@ -30,9 +31,9 @@ imageCredit: Publicity photo
 draft: false
 ---
 
-"It's very cool to be interviewed for an Israeli paper," says Mike Henry, 47, the actor and voice artist behind Cleveland Brown, star of the hit animated series The Cleveland Show (Saturdays at 6:50 p.m. on Israel's Yes Comedy channel). "The Cleveland Show is written mostly by Jews, so this is very exciting."
+"It's very cool to be interviewed for an Israeli paper," says Mike Henry, 47, the actor and voice artist behind Cleveland Brown, star of the hit animated series The Cleveland Show (Saturdays at 6:50 p.m. on Israel's Yes Comedy channel).
 
-<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795478132/PersonalSite/Interviews/W185-mike-henry/original-photo-1.jpg" alt="Mike Henry speaking at a Comic-Con panel, thumb raised" loading="lazy" width="300" height="225" /><figcaption>I&#x27;m not a racist person. Mike Henry <span class="photo-credit">Publicity photo</span></figcaption></figure>
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795478132/PersonalSite/Interviews/W185-mike-henry/original-photo-1.jpg" alt="Mike Henry speaking at a Comic-Con panel, thumb raised" loading="lazy" width="300" height="225" /><figcaption>Mike Henry at Comic-Con <span class="photo-credit">Publicity photo</span></figcaption></figure>
 
 The show, now in its third season in the United States (and its second in Israel), is a spin-off of the hit Family Guy. It follows Cleveland Brown, an African American starting a new life with his son and a new partner. "When the decision came down to make a Family Guy spin-off, I told myself it was about time. I was thrilled," Henry says. "Early on it was clear to me that Cleveland had a lot more to offer than what you saw on Family Guy. To my mind he was the perfect pick for a spin-off. We didn't want to make another Family Guy. We wanted something that would feel different."
 
@@ -42,7 +43,7 @@ The show, now in its third season in the United States (and its second in Israel
 
 **How does a white man end up behind a Black character and a Black show?**
 
-"I created the character while we were working on Family Guy, so naturally I voice him too. I do a lot of characters: Black, white, women, perverts, everything. I'm not a racist person, so I don't worry about someone criticizing me. It goes the other way too. We have an actor in the cast, Kevin Michael Richardson, who is Black, and he plays Cleveland's son and voices white characters as well. We don't worry about it. As long as whoever's doing the voice is funny, I don't care whether he's Black or white. I think animation is freer that way."
+"I created the character while we were working on Family Guy, so naturally I voice him too. We have an actor in the cast, Kevin Michael Richardson, who is Black, and he plays Cleveland's son and voices white characters as well. We don't worry about it. As long as whoever's doing the voice is funny, I don't care whether he's Black or white. I think animation is freer that way."
 
 **One of the high points was Kanye West's guest spot on the show.**
 
@@ -58,4 +59,4 @@ The show, now in its third season in the United States (and its second in Israel
 
 **Are you planning to stay in animation?**
 
-"I love animation because you can go anywhere with it. You can get away with a lot because it's animation. On Family Guy, for instance, I voice a pedophile. In animation you can present serious things as farce, and nobody takes us too seriously. But down the road I want to act in other things too. You could say I 'fell' into animation. I was making 'regular' films until I met Seth and joined up. In the future I definitely want to act in real films."
+"I love animation because you can go anywhere with it. You can get away with a lot because it's animation. But down the road I want to act in other things too. You could say I 'fell' into animation. I was making 'regular' films until I met Seth and joined up. In the future I definitely want to act in real films."

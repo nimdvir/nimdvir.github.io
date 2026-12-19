@@ -1,8 +1,8 @@
 ---
 articleId: "W079"
 title: "Nothing Beats Coming Back"
-subtitle: "Nimrod Dvir lands back in Zionism with positive energy. So what if he doesn't have a penny to his name"
-summary: "Nimrod Dvir lands back in Zionism with positive energy. So what if he doesn't have a penny to his name"
+subtitle: "Nimrod Dvir lands back in Israel with positive energy. So what if he doesn't have a penny to his name"
+summary: "Nimrod Dvir lands back in Israel with positive energy. So what if he doesn't have a penny to his name"
 author: "Nimrod Dvir"
 subjects: ["Returning from New York to Israel", "Pnai Plus editorial"]
 date: "May 24, 2006"
@@ -19,17 +19,18 @@ sourceExtraction: "../../originals/W079-returning-to-israel/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-12-18"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Nimrod Dvir lands back in Zionism with positive energy. So what if he doesn't have a penny to his name*
+*Nimrod Dvir lands back in Israel with positive energy. So what if he doesn't have a penny to his name*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on May 24, 2006. [Read the original in Hebrew](https://www.ynet.co.il/articles/0,7340,L-3254692,00.html).*
 
-It's a madhouse here. After a grueling week of work (Nirit cracked the whip over all of us), take a look at the plump little issue we turned out. Even in a week without a single holiday, the staff flexed its muscles and squeezed the crème de la crème out of itself. There are interesting interviews ([Amir Fay Guttman](https://www.ynet.co.il/articles/0,7340,L-3254583,00.html) is gorgeous and knows it! [Hugh Jackman](https://www.ynet.co.il/articles/0,7340,L-3254615,00.html) wants to be Clint Eastwood!), there are wild dispatches (Tzach Oryan partied at Eurovision, Amir Kaminer pulled a Bar-Zohar at the Cannes festival), there are punishing travel diaries ([Iris Abramovich](https://www.ynet.co.il/articles/0,7340,L-3254644,00.html) joined the chubsters of The Biggest Loser and came back sweating) and there are colorful features too (Hadas Bashan, a girl of quality, watches British television. Don't miss it). Plus, the music and film sections, a lovely pair as it is, are getting a gust of energy and fresh strength (new film and music editor, after all. He has to justify the salary). I wouldn't call it a facelift, but maybe a shot of Botox to the T-zone.
+It's a madhouse here. After a grueling week of work (Nirit cracked the whip over all of us), take a look at the plump little issue we turned out. Even in a week without a single holiday, the staff flexed its muscles and squeezed the crème de la crème out of itself. There are interesting interviews ([Amir Fay Guttman](https://www.ynet.co.il/articles/0,7340,L-3254583,00.html) is gorgeous and knows it! [Hugh Jackman](https://www.ynet.co.il/articles/0,7340,L-3254615,00.html) wants to be Clint Eastwood!), there are wild dispatches (Tzach Oryan partied at Eurovision, Amir Kaminer carried on like the actress Yael Bar-Zohar at the Cannes festival), there are punishing travel diaries ([Iris Abramovich](https://www.ynet.co.il/articles/0,7340,L-3254644,00.html) joined the contestants of The Biggest Loser and came back sweating) and there are colorful features too (Hadas Bashan watches British television. Don't miss it). Plus, the music and film sections, a lovely pair as it is, are getting a gust of energy and fresh strength (new film and music editor, after all. He has to justify the salary). I wouldn't call it a facelift, but maybe a shot of Botox to the T-zone.
 
 And to think that only two weeks ago I was still in New York, doing my morning runs between Urban Outfitters and Macy's. One phone call from the editor, another from the university, and that was that: back to Israel. By last week I was already standing in line at Burger Ranch, where a seven-year-old cut right around me. Note to self: the kids in Israel are tough.
 
-Detours aside, so far nothing beats coming back. So what if I have no apartment, no transportation, no money in the bank and, generally speaking, no sense of stability. And so what if I make beginner's mistakes, like going to the beach the day after I land and burning to a crisp like an American bimbo going for the look of the supermodel Tami Ben Ami. So what. The main thing is that the energy is positive, the mood is Zionist and the office here at the celebrity weekly Pnai Plus is as welcoming as ever (and when it isn't, you can always go hide with the girls at the magazines Rosh 1 and GO).
+Detours aside, so far nothing beats coming back. So what if I have no apartment, no transportation, no money in the bank and, generally speaking, no sense of stability. And so what if I make beginner's mistakes, like going to the beach the day after I land and burning to a crisp. So what. The main thing is that the energy is positive and the office here at the celebrity weekly Pnai Plus is as welcoming as ever (and when it isn't, you can always go hide with the staff at the magazines Rosh 1 and GO).
 
 In any case, I hope the packed issues and the general air of madness will improve the weekend for all of us, and the landing for me. If not, I'm running back to New York with Dorit Shoval.
 

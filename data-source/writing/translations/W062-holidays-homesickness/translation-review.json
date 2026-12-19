@@ -40,10 +40,7 @@
     "'זוג גייז בני 60' rendered 'both 60', as printed, not 'in their sixties'."
   ],
   "sourceProblems": [],
-  "unresolvedQuestions": [
-    "What does 'אצל בוש בטברנה' allude to (a song, a TV sketch)? It is translated literally.",
-    "What was the 'עמוד הבית' slot on Ynet? If it was a named column, a two-word gloss would help."
-  ],
+  "unresolvedQuestions": [],
   "israeliTermsRendered": {
     "זהבה בן": "Zehava Ben, the Mizrahi ballad singer",
     "פנינה רוזנבלום": "the cosmetics queen Pnina Rosenblum",
@@ -65,5 +62,10 @@
     "'a bit like Sucrazit' (unexplained brand name)",
     "'Tel Aviv-ness too, courtesy of...'",
     "'As in every holiday season, this year too we arrive once more at the conclusion'"
-  ]
+  ],
+  "nimAnswers20261218": [
+    "'עמוד הבית' is Ynet's homepage, the main page of the site.",
+    "Nim does not remember what 'אצל בוש בטברנה' refers to; it stays literal."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

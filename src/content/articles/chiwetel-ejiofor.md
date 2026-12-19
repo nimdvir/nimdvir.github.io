@@ -1,11 +1,12 @@
 ---
 articleId: W011
-title: 'Chiwetel Ejiofor: "Everyone Is a Slave to the System"'
+title: Chiwetel Ejiofor on 12 Years a Slave
 subtitle: In 12 Years a Slave, Chiwetel Ejiofor plays a free Black man kidnapped and enslaved by plantation owners. In the Louisiana heat, the British actor says, it was hard to look ahead to the Oscar he may well win. "I was thinking about how to survive the day, not about the after-party"
 summary: In 12 Years a Slave, Chiwetel Ejiofor plays a free Black man kidnapped and enslaved by plantation owners. In the Louisiana heat, the British actor says, it was hard to look ahead to the Oscar he may well win. "I was thinking about how to survive the day, not about the after-party"
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Chiwetel Ejiofor
 subjects:
 - Chiwetel Ejiofor
@@ -55,7 +56,7 @@ Ejiofor, who has been nominated for plenty of awards before, including three Gol
 
 "Mostly this history made me sad. The book and the film say a lot about the nature of the relationships between these people. Everyone there suffers, or suffered, white and Black alike. Everyone is trapped in the system and trying to get ahead within it on the terms that exist. Behind every one of them is a human being. These are human stories, and nobody gets a pass. I think that's what we were trying to do."
 
-**Racial tension is still in the headlines in the United States, including racially motivated crimes and hate between whites and Blacks. How do you think this film will affect that, if at all?**
+**Racial tension is still in the headlines in the United States, including racially motivated crimes. How do you think this film will affect that, if at all?**
 
 "I think the film will show people how easy it is to become a mental prisoner of society's bad rules. People in that period went mad, they went down a hole. The film shows, to my mind, that everyone was a slave to some system. What was done there was wrong and inhuman. I hope people will see the film and understand how easy it is to get dragged into terrible crimes like these, and how much you have to stay on guard to make sure it never happens again."
 

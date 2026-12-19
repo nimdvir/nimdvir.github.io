@@ -1,11 +1,12 @@
 ---
 articleId: W021
 title: 'Eva Mendes: "I Don''t Care How I Look in the Film"'
-subtitle: To prepare for The Place Beyond the Pines, Eva Mendes waited tables at a diner, and in the film she looks a lot less glamorous than usual. Did the role get her thinking about motherhood? "I don't know any more about that than I do about robbing banks," she says in an interview
-summary: To prepare for The Place Beyond the Pines, Eva Mendes waited tables at a diner, and in the film she looks a lot less glamorous than usual. Did the role get her thinking about motherhood? "I don't know any more about that than I do about robbing banks," she says in an interview
+subtitle: To prepare for The Place Beyond the Pines, Eva Mendes waited tables at a diner, and in the film she looks a lot less glamorous than usual. An interview
+summary: To prepare for The Place Beyond the Pines, Eva Mendes waited tables at a diner, and in the film she looks a lot less glamorous than usual. An interview
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Eva Mendes
 subjects:
 - Eva Mendes
@@ -29,7 +30,7 @@ imageCredit: Photographer not identified (from the author's archive)
 draft: false
 ---
 
-Eva Mendes is considered one of the most beautiful women in Hollywood. Alongside the film roles that earned her mega-babe status, she models and moonlights in Revlon campaigns. In Derek Cianfrance's The Place Beyond the Pines, though, she goes out of her way to look a good deal worse than the glamorous character we've come to expect from Training Day, Ghost Rider, Hitch, Bad Lieutenant: Port of Call New Orleans and Last Night.
+Eva Mendes is considered one of the most beautiful women in Hollywood. Alongside her film roles, she models and moonlights in Revlon campaigns. In Derek Cianfrance's The Place Beyond the Pines, though, she looks a good deal less glamorous than the character we've come to expect from Training Day, Ghost Rider, Hitch, Bad Lieutenant: Port of Call New Orleans and Last Night.
 
 In The Place Beyond the Pines, Mendes, 39, plays a married, fairly hard-up woman from a town in New York State, raising a baby son who is the product of a casual encounter with Ryan Gosling, a stunt rider who turns to crime. Bradley Cooper, who plays a cop, and Gosling, who in real life holds the post of her boyfriend, keep their good looks in the film, shirt on or off. Mendes, unlike the men, had to work at looking a little ragged. It wasn't so simple.
 
@@ -54,7 +55,3 @@ In the film, Mendes's character faces a dilemma: her son's biological father, wh
 <figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408713/PersonalSite/Interviews/W021-eva-mendes/original-photo-3.jpg" alt="Ryan Gosling and Eva Mendes. Just like life" loading="lazy" width="408" height="271" /><figcaption>Ryan Gosling and Eva Mendes. Just like life <span class="photo-credit">Photo as published on Ynet</span></figcaption></figure>
 
 "It's strange. I'm not a mother in real life, but when I read the script, the logical move seemed to be the safe, stable guy," she admits. "But then I started talking to mothers, and I found that a lot of women have a basic drive, a very strong primal instinct, to go toward the biological father after all. A lot of women told me it's a woman's nature to do whatever it takes to keep the biological father in the picture. We're almost animals in that sense. I learned a lot from that. You can see in the film that my character is really tortured by the choice."
-
-**Did it at least give you a feel for what raising a child with Ryan Gosling would be like?**
-
-"No. It's all imagination. I don't know any more now about what starting a family would be like than I know about how to rob a bank. It's all acting, and I don't carry what happens on set into my personal life."

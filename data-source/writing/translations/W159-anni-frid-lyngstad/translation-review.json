@@ -43,9 +43,7 @@
     "Punctuation and word order around the album and song titles are scrambled in the Hebrew; normalized in English.",
     "'Lebensborn Krigsbarnforbundet' joins the name of the Nazi program to what looks like the name of the later war children's association; kept as printed."
   ],
-  "unresolvedQuestions": [
-    "Does Nim want to correct 'Lebensborn Krigsbarnforbundet' on the website, or leave it as printed?"
-  ],
+  "unresolvedQuestions": [],
   "israeliTermsRendered": {},
   "lostInTranslation": [
     "The closing subtitle line 'אבא של זאת מאבבא' (abba means dad) has no English equivalent; rendered 'the father of that one from ABBA'.",
@@ -60,5 +58,9 @@
     "'The two brought two offspring into the world'",
     "'Father alive' / 'A dead daughter'",
     "'life pretty much smiled on her'"
-  ]
+  ],
+  "nimAnswers20261218": [
+    "The program's name is shortened to 'Lebensborn'; the Hebrew article merged it with the later war children's association."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

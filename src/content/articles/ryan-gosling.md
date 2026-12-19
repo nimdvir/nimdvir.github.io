@@ -6,6 +6,7 @@ summary: 'The Place Beyond the Pines is a film about American masculinity, but R
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Ryan Gosling
 subjects:
 - Ryan Gosling
@@ -85,7 +86,7 @@ When Gosling says forever, he isn't exaggerating. He was born in Canada and move
 
 ## Thinking Outside the Six-Pack
 
-He may want to grow up and be taken seriously as an actor, but right now Gosling is Hollywood's hot kid, mostly on account of his abs, which he does his best to disown. "They're not real. It's Photoshop. Kidding. A little Photoshop and a lot of gym," he jokes, and announces that he has no intention of taking his shirt off in his next films, to the disappointment of a great many female fans and of the journalists at People magazine and elsewhere who vote him onto the sexiest-men-alive list every year.
+He may want to grow up and be taken seriously as an actor, but right now Gosling is known mostly for his abs, which he does his best to disown. "They're not real. It's Photoshop. Kidding. A little Photoshop and a lot of gym," he jokes, and announces that he has no intention of taking his shirt off in his next films, to the disappointment of a great many female fans and of the journalists at People magazine and elsewhere who vote him onto the sexiest-men-alive list every year.
 
 "I've been in a lot of films where I kept my shirt on, but everyone latched onto a handful of scenes and it snowballed. Suddenly I felt I was boxing myself in, so I'm not doing it again. No more undressing on film. I work very hard at staying varied and I'm very wary of being typecast. I can see a problem starting, so I'm deliberately taking different roles, roles that rest on the character, and I'm keeping my shirt on."
 
@@ -93,6 +94,6 @@ He may want to grow up and be taken seriously as an actor, but right now Gosling
 
 Gosling much prefers the other compliment Hollywood keeps paying him, the regular comparisons to giants like Brad Pitt and George Clooney. Clooney even worked with him on The Ides of March, as co-star and as director.
 
-Now Gosling wants to cross to the other side of the camera too, and is in fact directing a film about New York's sex clubs. "George makes everything look easy, and it isn't," he says. "I've never directed, and it's a long, complicated process that's still ahead of me."
+Now Gosling wants to cross to the other side of the camera too. "George makes everything look easy, and it isn't," he says. "I've never directed, and it's a long, complicated process that's still ahead of me."
 
-So although he plans to explore the big city's sex scene as a director, he insists on staying dressed from here on. Except that, like the strippers in his next film, it turns out he too will take it off for the right price. "Let's leave it open," he says, walking back the sweeping declaration. "The question is how much they're willing to pay. For the right sum there's a chance you'll not only see me shirtless, I'll do it singing and dancing."
+So he insists on staying dressed from here on. Or maybe not. "Let's leave it open," he says, walking back the sweeping declaration. "The question is how much they're willing to pay. For the right sum there's a chance you'll not only see me shirtless, I'll do it singing and dancing."

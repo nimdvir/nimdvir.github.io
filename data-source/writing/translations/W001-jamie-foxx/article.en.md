@@ -2,7 +2,7 @@
 articleId: "W001"
 title: "Jamie Foxx Is in the House"
 subtitle: ""
-summary: "Fresh off his Oscar for Ray, Jamie Foxx talks in a Miami hotel suite about fame, sex, pilots, Stealth and where he keeps the statuette."
+summary: "Fresh off his Oscar for Ray, Jamie Foxx talks in a Miami hotel suite about fame, pilots, Stealth and where he keeps the statuette."
 author: "Nimrod Dvir"
 interviewee: "Jamie Foxx"
 subjects: ["Jamie Foxx"]
@@ -20,11 +20,12 @@ sourceExtraction: "../../originals/W001-jamie-foxx/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-10-31"
 translationReviewedBy: null
+editedForSite: true
 ---
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on August 17, 2005. [Read the original in Hebrew](https://www.ynet.co.il/articles/0,7340,L-3128928,00.html).*
 
-Jamie Foxx is on top of the world. And why wouldn't he be? Since picking up the coveted statuette at the last Oscars for his lead in Ray, Foxx has settled into the fast lane toward Hollywood's club of perks and inside deals. Sitting, happy as a clam, in a suite at the ultra-luxurious Mandarin Oriental in Miami, where he is staying for the shoot of the big-screen Miami Vice, Foxx is enjoying his new image as the fresh prince of Bel-Air. One minute he's showing off a giant diamond watch that looks as if it was built on the ruins of a mine in Ivory Coast ("I got it for free, to wear to some ceremony"). A little later he pulls personal photos out of his pocket, shirtless ones. "Look at the muscles," he says, thrilled. "It's all real, really." And finally, to shore up his standing as a superstar, he makes sure to garnish every other answer with some lethal name-dropping ("So I'm in the car with Kanye, Kanye West"). Any other star in this condition would have had a slap coming, the kind that knocks the swagger loose. With Jamie Foxx, of all people, you find yourself wanting to be generous. Good guy, you know.
+Jamie Foxx is on top of the world. And why wouldn't he be? Since picking up the coveted statuette at the last Oscars for his lead in Ray, Foxx has settled into the fast lane toward Hollywood's club of perks and inside deals. Sitting, happy as a clam, in a suite at the ultra-luxurious Mandarin Oriental in Miami, where he is staying for the shoot of the big-screen Miami Vice, Foxx is enjoying his new image as the fresh prince of Bel-Air. One minute he's showing off a giant diamond watch ("I got it for free, to wear to some ceremony"). A little later he pulls personal photos out of his pocket, shirtless ones. "Look at the muscles," he says, thrilled. "It's all real, really." And finally, to shore up his standing as a superstar, he makes sure to garnish every other answer with some lethal name-dropping ("So I'm in the car with Kanye, Kanye West"). With Jamie Foxx, of all people, you find yourself wanting to be generous. Good guy, you know.
 
 **Jamie, life is good, huh?**
 
@@ -32,11 +33,7 @@ Jamie Foxx is on top of the world. And why wouldn't he be? Since picking up the 
 
 "And there's one more thing, and it's a little ridiculous, but now, when I finally have money, I don't have to pay for anything. A few weeks ago, say, they gave me three Cadillacs. Three cars, you get that? So I passed one on to my sister. She cried, she was so moved."
 
-**In earlier interviews you talked about how hard it was to find love. No need to worry about you on that front anymore either?**
-
-"Let's say that since the Oscar I've been having a lot more sex. And it comes with some crazy moments. Like, there was this woman I was sleeping with, and right in the middle of everything, between rounds, she suddenly moans, 'Oh Jamie, oh Jamie, oh... Academy Award winner Jamie Foxx!!!' The girls in this town, I'd better not get started."
-
-The reason Foxx is airing himself out in public and leaking classified secrets from the bedroom is the round of interviews for his new film, Stealth, which opens in Israel this week, less than two weeks after its American premiere, where it was crowned one of the conspicuous flops of the summer. Audiences, it seems, have had their fill of action. As befits a summer movie, this is a well-oiled production stuffed with explosions and stunts. Foxx plays an elite fighter pilot, one of a trio of stars that also includes the slab of muscle Josh Lucas (Sweet Home Alabama) and the saccharine bombshell Jessica Biel (7th Heaven). The film opens as the trio takes delivery of a stealth jet with souped-up artificial intelligence, which they put to work on secret missions for the US Air Force. When lightning hits the jet's systems it develops a will of its own, and the pilots are dragged into chases around the world trying to head off some lethal embarrassments. Foxx reports that he enjoyed playing a guy with an edge to him: "I play the pilot Henry Purcell, a guy who's a little cocky, a little superior, a little bit of a smart-ass. I based him on real life: I got to meet a few pilots before the shoot, and every one of them had that swagger in his eyes."
+The reason we are talking is the round of interviews for his new film, Stealth, which opens in Israel this week, less than two weeks after its American premiere, where it was crowned one of the conspicuous flops of the summer. Audiences, it seems, have had their fill of action. As befits a summer movie, this is a well-oiled production stuffed with explosions and stunts. Foxx plays an elite fighter pilot, one of a trio of stars that also includes Josh Lucas (Sweet Home Alabama) and Jessica Biel (7th Heaven). The film opens as the trio takes delivery of a stealth jet with souped-up artificial intelligence, which they put to work on secret missions for the US Air Force. When lightning hits the jet's systems it develops a will of its own, and the pilots are dragged into chases around the world trying to head off some lethal embarrassments. Foxx reports that he enjoyed playing a guy with an edge to him: "I play the pilot Henry Purcell, a guy who's a little cocky, a little superior, a little bit of a smart-ass. I based him on real life: I got to meet a few pilots before the shoot, and every one of them had that swagger in his eyes."
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Jamie Foxx, Stealth*

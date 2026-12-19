@@ -1,6 +1,6 @@
 {
   "articleId": "W011",
-  "englishTitle": "Chiwetel Ejiofor: \"Everyone Is a Slave to the System\"",
+  "englishTitle": "Chiwetel Ejiofor on 12 Years a Slave",
   "status": "revised for voice 2026-10-31, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "revisedOn": "2026-10-31",
@@ -71,5 +71,6 @@
   ],
   "unresolvedQuestions": [
     "Whether to keep 'Celsius' after '40 degrees' on the website page or trust the reader."
-  ]
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

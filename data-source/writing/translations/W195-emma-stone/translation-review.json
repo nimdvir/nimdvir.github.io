@@ -46,7 +46,6 @@
     "Career claims and rankings kept as printed, not fact-checked."
   ],
   "unresolvedQuestions": [
-    "Does Nim remember what the garbled sentence about the manager was meant to say?",
     "Is '(הרשו לנו להוסיף - ממש)' sarcastic, as translated?"
   ],
   "israeliTermsRendered": {},
@@ -64,5 +63,9 @@
     "'That year her mother left her, and Stone moved to live on her own'",
     "'she says in the context of Lindsay'",
     "'both wanting and not wanting'"
-  ]
+  ],
+  "nimAnswers20261218": [
+    "Nim approved cutting the garbled second half of the sentence about her manager ('וגם מאוד מאוד רחוק ממני')."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

@@ -6,6 +6,7 @@ summary: Patti Stanger hit on a genius start-up when she opened a matchmaking ag
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Patti Stanger
 subjects:
 - Patti Stanger
@@ -30,9 +31,9 @@ imageCredit: 'Photo: PR'
 draft: false
 ---
 
-One of the things I admire most in this world is people who can take something completely silly and turn it into an empire. Patti Stanger is one of them. She has built a career that turns over millions on an idea so idiotic it's genius: she's a matchmaker for millionaires. And so Stanger spends her days splashing around in the top one percent of Los Angeles, finding pretty girls or chiseled guys for the millionaires, male and female, who hire her.
+One of the things I admire most in this world is people who can take something completely silly and turn it into an empire. Patti Stanger is one of them. She has built a career that turns over millions on an idea so idiotic it's genius: she's a matchmaker for millionaires. And so Stanger spends her days splashing around in the top one percent of Los Angeles, finding matches for the millionaires, male and female, who hire her.
 
-Besides her thriving agency, the Millionaire's Club, Stanger is about to launch a website with JDate, is working on books, and stars in a reality show of her own, The Millionaire Matchmaker (shown in Israel on yes), which is the reason we're talking. A quick phone call with Stanger makes it clear that behind the upscale front is, in fact, a wheeling-dealing New Jersey balabusta, a Jewish housewife who runs the show. She talks in a thick Jersey accent, plugs her business in every other sentence, and even tries to cook up deals between questions (like offering me a free membership if I bring her Jewish millionaires). What can I say. A girl after my own heart.
+Besides her thriving agency, the Millionaire's Club, Stanger is about to launch a website with JDate, is working on books, and stars in a reality show of her own, The Millionaire Matchmaker (shown in Israel on yes), which is the reason we're talking. A quick phone call with Stanger makes it clear that behind the upscale front is a New Jersey woman who runs the show. She talks in a thick Jersey accent and plugs her business in every other sentence.
 
 **So how did you end up matchmaking millionaires?**
 
@@ -40,7 +41,7 @@ Besides her thriving agency, the Millionaire's Club, Stanger is about to launch 
 
 ## Women Pay More
 
-And the business paid off. Patti's agency, the Millionaire's Club, based in Los Angeles, California, charges $25,000 for a man and $50,000 for a woman (why? because men are the rarer, more sought-after commodity in the cruel dating market. Tough). Stanger won't disclose numbers, but it's a highly profitable operation. She got so famous in America that last year the Bravo network came calling with an offer of her own reality show, in which she'd do her matchmaking in prime time. She said yes, and the rest is history.
+And the business paid off. Patti's agency, the Millionaire's Club, based in Los Angeles, California, charges $25,000 for a man and $50,000 for a woman. Stanger won't disclose numbers, but it's a highly profitable operation. She got so famous in America that last year the Bravo network came calling with an offer of her own reality show, in which she'd do her matchmaking in prime time. She said yes, and the rest is history.
 
 **So what is it you actually do?**
 

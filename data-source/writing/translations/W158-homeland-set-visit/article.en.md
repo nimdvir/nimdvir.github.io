@@ -1,8 +1,8 @@
 ---
 articleId: "W158"
 title: "Homeland Returns: On the Set of Season Two"
-subtitle: "Found on the set of the excellent Homeland 2: Hollywood stars like Claire Danes living together in dorms, psychiatric pills, horror stories from the shoot in Israel, and 150 people who spend three days on a single scene and say it's the bravest show in America"
-summary: "Found on the set of the excellent Homeland 2: Hollywood stars like Claire Danes living together in dorms, psychiatric pills, horror stories from the shoot in Israel, and 150 people who spend three days on a single scene and say it's the bravest show in America"
+subtitle: "Found on the set of the excellent Homeland 2: Hollywood stars like Claire Danes living together in dorms, horror stories from the shoot in Israel, and 150 people who spend three days on a single scene and say it's the bravest show in America"
+summary: "Found on the set of the excellent Homeland 2: Hollywood stars like Claire Danes living together in dorms, horror stories from the shoot in Israel, and 150 people who spend three days on a single scene and say it's the bravest show in America"
 author: "Nimrod Dvir"
 subjects: ["Homeland season 2 set visit", "Claire Danes", "Damian Lewis", "Mandy Patinkin", "Alex Gansa", "Morena Baccarin", "Rupert Friend"]
 date: "Oct 4, 2012"
@@ -19,15 +19,16 @@ sourceExtraction: "../../originals/W158-homeland-set-visit/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-12-18"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Found on the set of the excellent Homeland 2: Hollywood stars like Claire Danes living together in dorms, psychiatric pills, horror stories from the shoot in Israel, and 150 people who spend three days on a single scene and say it's the bravest show in America*
+*Found on the set of the excellent Homeland 2: Hollywood stars like Claire Danes living together in dorms, horror stories from the shoot in Israel, and 150 people who spend three days on a single scene and say it's the bravest show in America*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Pnai Plus / Xnet on October 4, 2012. [Read the original in Hebrew](https://xnet.ynet.co.il/xo/articles/0,7340,L-3097583,00.html).*
 
 The second season of Homeland, Showtime's prestige hit, is being shot in studios in the suburbs of remote Charlotte. It's a matter of costs and assorted significant tax breaks, which have also brought productions like The Hunger Games, Captain America and Dawson's Creek to shoot in the area.
 
-The mood is relaxed, like a sleepy factory. The crew guards the plot of the new season (which premieres this week on the satellite broadcaster yes and will air five days after the United States) like the Coca-Cola formula. From a storyboard left behind in a conference room I had sneaked into (and got screamed at for, as if I were Jonathan Pollard), I managed to figure out that in the next scene Dana, the daughter of Sergeant Brody (Damian Lewis, the star of Band of Brothers), is involved in a car chase that ends with the car flipping over.
+The mood is relaxed, like a sleepy factory. The crew guards the plot of the new season (which premieres this week on the satellite broadcaster yes and will air five days after the United States) like the Coca-Cola formula. From a storyboard left behind in a conference room, I managed to figure out that in the next scene Dana, the daughter of Sergeant Brody (Damian Lewis, the star of Band of Brothers), is involved in a car chase that ends with the car flipping over.
 
 What little the crew agreed to say about the season is that the most fun part [of shooting it was in Israel](https://xnet.ynet.co.il/articles/0,7340,L-3095001,00.html), for the second year in a row. Last season the local landscapes dressed up as Iraq. This time the country is playing Lebanon.
 
@@ -41,10 +42,6 @@ While Danes and Patinkin were collecting experiences, the show's producers, Howa
 
 "Last year, when we were shooting in a Palestinian village northeast of Jerusalem, our Palestinian contact didn't pay the merchants on the street properly," Gansa recalls. "So we made them angry, and they started attacking our vehicles. We had no police with us, and at certain moments it was very scary. This year we shot a scene of a Hezbollah demonstration, with Israeli extras burning Israeli and American flags. An Israeli guy saw it and just ran into the scene and started hitting people."
 
-**It was also reported that Gilad Shalit, the freed Israeli soldier, came to visit the set.**
-
-"Yes, that was in Jaffa, and for the whole visit he didn't look us in the eye, not Claire, not anyone around. He was very strange. He said hello, but he wasn't connected at all to what was going on around him. I figured that was probably how he survived captivity."
-
 The Homeland studios cover about two and a half acres. A kind of small village. In this village everyone, from the lowliest production hand to the stars of the show, bends over backward to make Homeland what it is: an excellent piece of television.
 
 In the three days I was there, a crew of about 150 worked diligently from 8 a.m. to 10 p.m. on shooting the fifth episode of the second season. The product of those days is one scene only (!), in which Agent Mathison interrogates the Marine and captive (ret.) Nicholas Brody in a musty room, while Saul, Mathison's boss, paces around them.
@@ -57,11 +54,11 @@ The attention to detail in the design is on a level I had never come across. The
 
 "A lot of the items never show up on screen, but the point of them is to make us feel that the situation is as real as possible," says Danes. "In Mathison's house, for example, there's evidence everywhere that keeps reminding me who she is, what kind of life she has. We went a long way to get inside our characters. It's important to me to take the character seriously and play her as accurately as I can. I feel a responsibility, because the more I learn about her illness, the more respect I have for the people who deal with it. The illness isn't represented much in pop culture, and I'm grateful that I get to do this."
 
-Homeland follows the CIA agent Carrie Mathison, who suspects (rightly) that the Marine sergeant Brody, freed from captivity in Iraq after languishing there for years, has switched sides and is in fact a terrorist, working for his Muslim captors to hit American targets.
+Homeland follows the CIA agent Carrie Mathison, who suspects (rightly) that the Marine sergeant Brody, freed from captivity in Iraq after languishing there for years, has switched sides and is in fact a terrorist, working for his captors to hit American targets.
 
 Last season ended with Brody, who had been revealed to viewers as the protégé of the terrorist Abu Nazir, getting a warm welcome in government circles that want to harness his "returned captive" halo and run him for Congress, and failing to carry out the attack he had planned. But he isn't exposed, either.
 
-Mathison, who was right all along but couldn't expose the truth, has a severe meltdown and is hospitalized for electroshock treatment for her bipolar disorder.
+Mathison, who was right all along but couldn't expose the truth, has a severe meltdown and is hospitalized for electroconvulsive therapy for her bipolar disorder.
 
 The second season opens six months later. Mathison is recovering at her sister's house, with no plans to return to the CIA, while Brody has had time to become a congressman with strong ties to the centers of power. Naturally, before long Mathison finds her way back into the Brody obsession, and the action starts up again.
 
@@ -75,7 +72,7 @@ In any case, the American team isn't all that interested in the Israeli original
 
 "The only thing the two shows have in common is the idea of a prisoner of war coming home," says Gansa. "In the second season we're going in a completely different direction."
 
-The 14-hour shooting days left me with quite a few moments of aimless wandering. As for the front they put up for me, the actors never stop stressing that they are a tight, close-knit unit even after the makeup comes off. "We're a family by now," says Morena Baccarin, the stunning actress who plays Jessica, Brody's wife. "It's even stronger because none of us is from North Carolina. During the shoot we all live in the same building, which we call 'the dorms.' It really bonds you.
+The 14-hour shooting days left me with quite a few moments of aimless wandering. As for the front they put up for me, the actors never stop stressing that they are a tight, close-knit unit even after the makeup comes off. "We're a family by now," says Morena Baccarin, the actress who plays Jessica, Brody's wife. "It's even stronger because none of us is from North Carolina. During the shoot we all live in the same building, which we call 'the dorms.' It really bonds you.
 
 "Besides, Claire and I were in junior high together. We have a shared history, similar friends. It's fun to have that in common. We're always cooking together. Yesterday, for example, Claire texted me that she'd made dinner, and I popped over barefoot with some wine."
 
@@ -103,7 +100,7 @@ Lewis: "I wouldn't have done the show if it just drew simple parallels between A
 
 Patinkin: "Presenting an American hero who records a suicide speech and accuses the vice president of war crimes is amazing. We show both sides of the argument without picking one. I'd like the audience to be haunted by the question of what can be done to resolve the conflict. We ask hard questions: Who's responsible for the state of the world? Who are the bad guys and who are the good guys?"
 
-It isn't only the state of the world that affects the production but also more personal matters, such as the fact [that Danes, 33, is having a baby](https://xnet.ynet.co.il/articles/0,7340,L-3096428,00.html) with her husband, the actor Hugh Dancy. It was decided that the pregnancy would not be written into the plot and would be disguised in various ways. There is no belly to see yet (and Danes prefers to keep talk of the subject to a minimum), but the fetus finds its way into the water-cooler conversations.
+It isn't only the state of the world that affects the production but also more personal matters, such as the fact [that Danes, 33, is having a baby](https://xnet.ynet.co.il/articles/0,7340,L-3096428,00.html) with her husband, the actor Hugh Dancy. It was decided that the pregnancy would not be written into the plot and would be disguised in various ways. Danes prefers to keep talk of the subject to a minimum, but it finds its way into the water-cooler conversations.
 
 "I can't wait for this baby to be born!" Patinkin gushes. "I feel like Claire's dad. I adore her, she's an artist. It's moving to see the life of someone you love unfold."
 

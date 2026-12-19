@@ -1,11 +1,12 @@
 ---
 articleId: W107
-title: 'Doggy Style: Winterize Your Dog'
+title: Winterize Your Dog
 subtitle: Nimrod Dvir was feeling like Paris Hilton, so he took his dog, no lap Chihuahua, to a dogs-only couture boutique
 summary: Nimrod Dvir was feeling like Paris Hilton, so he took his dog, no lap Chihuahua, to a dogs-only couture boutique
 kind: column
 group: column
 author: Nimrod Dvir
+editedForSite: true
 subjects:
 - Dogs in New York
 - Preparing pets for winter
@@ -28,7 +29,7 @@ imageCredit: AI-generated illustration, made for this site
 draft: false
 ---
 
-New York is bipolar about dogs and their owners. On the one hand, it's paradise for anything on four legs, with some of the most elaborate dog parks I've seen, including fenced-in areas where the dogs can play together on slides, bridges and adorable little treehouses.
+New York can't make up its mind about dogs and their owners. On the one hand, it's paradise for anything on four legs, with some of the most elaborate dog parks I've seen, including fenced-in areas where the dogs can play together on slides, bridges and adorable little treehouses.
 
 On the other hand, dogs are banned almost everywhere, which means that if I feel like sitting in a café with a dog, taking him shopping or riding the subway, I'd better get myself a special bag, à la Paris Hilton, or just forget about it.
 
@@ -40,9 +41,9 @@ For a while I figured that Dima, my own personal pooch, could get by without a f
 
 On our wanderings we came across Reme's Oggi Pets, a Gossip Girl sort of place (meaning chic) on the Upper East Side, offering spa services for dogs and a couture department.
 
-Honestly, I was sure that the mixed-breed rat I'd hauled all the way from Tel Aviv to Manhattan would not be welcome in a place that glittery, but his charm and sex appeal won over the saleswomen, who looked like the Israeli socialite [Nicole Raidman](https://xnet.ynet.co.il/articles/0,7340,L-3091418,00.html) with a whiff of dog treats about them.
+Honestly, I was sure that the mixed-breed rat I'd hauled all the way from Tel Aviv to Manhattan would not be welcome in a place that glittery, but his charm won over the saleswomen.
 
-And that's how we found ourselves, the rat and I, spending a morning of couture in the hands of the two Raidmans. "He's so well behaved," they sighed as they dressed him in a Juicy Couture leather coat ($150).
+And that's how we found ourselves, the rat and I, spending a morning of couture in the hands of the two saleswomen. "He's so well behaved," they sighed as they dressed him in a Juicy Couture leather coat ($150).
 
 After trying on a military-inspired hooded coat ($115), a Christmas-pattern sweater ($90) and a special rainproof set with hat and four shoes ($190), we said we'd think about it and stepped out into the cold street.
 

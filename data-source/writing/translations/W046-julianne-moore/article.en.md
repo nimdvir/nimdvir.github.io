@@ -1,8 +1,8 @@
 ---
 articleId: "W046"
 title: "\"Who's Interested in Me?\""
-subtitle: "Oh, honey, don't be so modest. Of course you're interesting. To us. Julianne Moore, the hottest redhead in Hollywood, stars in a new film (Freedomland) and talks about life after 40 in an industry that worships youth. \"Most of the attention these days goes to young people, the Jessica Simpsons of the world,\" she says. \"At my age I'm probably way outside the age range anyone talks about\""
-summary: "Oh, honey, don't be so modest. Of course you're interesting. To us. Julianne Moore, the hottest redhead in Hollywood, stars in a new film (Freedomland) and talks about life after 40 in an industry that worships youth. \"Most of the attention these days goes to young people, the Jessica Simpsons of the world,\" she says. \"At my age I'm probably way outside the age range anyone talks about\""
+subtitle: "Julianne Moore stars in a new film (Freedomland) and talks about life after 40 in an industry that worships youth. \"Most of the attention these days goes to young people, the Jessica Simpsons of the world,\" she says. \"At my age I'm probably way outside the age range anyone talks about\""
+summary: "Julianne Moore stars in a new film (Freedomland) and talks about life after 40 in an industry that worships youth. \"Most of the attention these days goes to young people, the Jessica Simpsons of the world,\" she says. \"At my age I'm probably way outside the age range anyone talks about\""
 author: "Nimrod Dvir"
 interviewee: "Julianne Moore"
 subjects: ["Julianne Moore", "Freedomland"]
@@ -20,9 +20,10 @@ sourceExtraction: "../../originals/W046-julianne-moore/article.he.md"
 translatedOn: "2026-10-24"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Oh, honey, don't be so modest. Of course you're interesting. To us. Julianne Moore, the hottest redhead in Hollywood, stars in a new film (Freedomland) and talks about life after 40 in an industry that worships youth. "Most of the attention these days goes to young people, the Jessica Simpsons of the world," she says. "At my age I'm probably way outside the age range anyone talks about"*
+*Julianne Moore stars in a new film (Freedomland) and talks about life after 40 in an industry that worships youth. "Most of the attention these days goes to young people, the Jessica Simpsons of the world," she says. "At my age I'm probably way outside the age range anyone talks about"*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on February 22, 2006. [Read the original in Hebrew](https://www.ynet.co.il/articles/0,7340,L-3219720,00.html).*
 
@@ -59,7 +60,7 @@ Moore, who lives in New York's West Village with her partner, the director and s
 
 "Stop it. Let's talk about the film."
 
-By all means, let's. Freedomland, which opens in Israel this week, is a psychological thriller that leans on a surprise twist (unless you're a Law & Order graduate, in which case the solution starts making noises during the opening credits). Moore plays Brenda Martin, a single mother of slender means whose car is stolen with her small son asleep in the back seat. Sinking into every parent's nightmare, Brenda gets help in the search from a seasoned cop (Samuel L. Jackson) and a volunteer mother (Edie Falco), and accidentally sets off a race riot between the neighborhood's Blacks and whites. Moore, as noted, spends the film in various states of madness, brought on partly by the fact that nobody believes her.
+By all means, let's. Freedomland, which opens in Israel this week, is a psychological thriller that leans on a surprise twist (unless you're a Law & Order graduate, in which case the solution starts making noises during the opening credits). Moore plays Brenda Martin, a single mother of slender means whose car is stolen with her small son asleep in the back seat. Sinking into every parent's nightmare, Brenda gets help in the search from a seasoned cop (Samuel L. Jackson) and a volunteer mother (Edie Falco), and accidentally sets off a race riot between the neighborhood's Black and white residents. Moore, as noted, spends the film in various states of distress, brought on partly by the fact that nobody believes her.
 
 **Sounds a bit like your last film, The Forgotten, no?**
 
@@ -71,7 +72,7 @@ Unlike the book, which lays out the characters' motives in fine detail, the film
 
 "It's a film about people crushed by poverty, which leaves them angry and neglected. Take my character and everything she goes through when her son disappears. Would it have happened if she had money? I'm not sure she'd behave the way she does, including with the big secret that comes out at the end, if the circumstances were different. And of course there's the whole Black-and-white struggle. Would the police behave the way they do if the kidnapped child weren't white and the kidnapper weren't Black?"
 
-**As we said, in the film you're thoroughly tearful and mostly freckled. As a professional stunner, wasn't it hard spending a whole film without makeup?**
+**Was it hard spending a whole film without makeup?**
 
 Moore lights up. "I loved it! It was easy. It's nice to make a film without mascara. Sometimes I think there's too much superficial nonsense in movies. I can't stand it, the hair and the makeup and all that stuff. You can't see anybody's face under all the lip gloss! To me, makeup isn't attractive. Honestly, I'm at my best natural."
 
@@ -79,7 +80,7 @@ Moore lights up. "I loved it! It was easy. It's nice to make a film without masc
 
 "I'm not against grooming, of course, but the madness around looks does bother me. What you see in all those tabloids, actors chasing form instead of substance. That's how it is, you can't deny there's public interest in people who look good. I heard someone say recently that celebrity mania is spreading around the world like bacteria. It probably comes from people wanting something to be interested in. It's like watching one big soap opera. It's all about the instant stimulus, not the content."
 
-Is Moore done with the depressions once and for all, or are more installments in the Weeping Mother series headed our way? The next stage, it seems, is romance. Her next film, Trust the Man, is a romantic comedy written and directed by her husband. Moore says mixing business and pleasure is unavoidable. "That's how it is when you live with a writer, your whole life is material for a script. It's a comedy about relationships, two couples going through a crisis at the same time. I understand my husband. He was just looking for inspiration and found it in the closest place there was. Me too, when I go on Letterman or talk to the press, I find myself mostly talking about the family. Look, I'm doing it right now."
+Is Moore done with the heavy dramas, or are more headed our way? The next stage, it seems, is romance. Her next film, Trust the Man, is a romantic comedy written and directed by her husband. Moore says mixing business and pleasure is unavoidable. "That's how it is when you live with a writer, your whole life is material for a script. It's a comedy about relationships, two couples going through a crisis at the same time. I understand my husband. He was just looking for inspiration and found it in the closest place there was. Me too, when I go on Letterman or talk to the press, I find myself mostly talking about the family. Look, I'm doing it right now."
 
 <!-- Source image is a remote publisher link in the Hebrew original (sidebar image, kept after the body); see source-record.json for provenance and licensing. -->
 ![Julianne Moore in Freedomland. Mostly talking about the family](https://images1.ynet.co.il/PicServer2/20122005/729376/lies2_a.jpg)

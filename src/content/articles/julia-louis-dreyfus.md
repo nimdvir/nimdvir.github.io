@@ -6,6 +6,7 @@ summary: Two years have passed since Julia Louis-Dreyfus was diagnosed with brea
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Julia Louis-Dreyfus
 subjects:
 - Julia Louis-Dreyfus
@@ -159,7 +160,7 @@ Well-founded gossip has stuck Louis-Dreyfus with the image of an heiress, a scio
 
 The art collection alone at her father's country house in upstate New York was valued after his death at $50 million. The collection, together with other assets, went to an educational foundation in his name that helps underprivileged children. Louis-Dreyfus is one of the foundation's directors. According to reports, her personal fortune currently stands at around $200 million.
 
-Last summer her sister Emma died at 44. The cause of death was given as a stroke, and reports soon began surfacing that quantities of cocaine and alcohol had been found in her blood. The gossip papers rushed to declare an overdose. The fact that Louis-Dreyfus did not respond publicly and refused interviews on the subject only fanned the flames, and the tabloid front pages claimed the sisters had fallen out and were not speaking.
+Last summer her sister Emma died at 44. Louis-Dreyfus did not respond publicly at first and refused interviews on the subject.
 
 In a recent interview with The New Yorker, Louis-Dreyfus agreed to break her silence: "I kept quiet out of respect for my sister. It was a very, very hard time for all of us, shocking even. I didn't feel it was right to talk about it with the media," she explained.
 

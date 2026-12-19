@@ -1,8 +1,8 @@
 ---
 articleId: "W159"
 title: "Mamma Mia! The Story of ABBA's Frida Lyngstad"
-subtitle: "Frida Lyngstad, the brunette from ABBA, turns 65 this week with a dark secret in her past: she was born to a Nazi father and a Norwegian mother as part of an initiative of Heinrich Himmler's. Only after the band won Eurovision did she find out that her father was alive, and since they met she has not been able to recover. The astonishing story of the father of that one from ABBA"
-summary: "Frida Lyngstad, the brunette from ABBA, turns 65 this week with a dark secret in her past: she was born to a Nazi father and a Norwegian mother as part of an initiative of Heinrich Himmler's. Only after the band won Eurovision did she find out that her father was alive, and since they met she has not been able to recover. The astonishing story of the father of that one from ABBA"
+subtitle: "Frida Lyngstad, the brunette from ABBA, turns 65 this week. She was born to a Norwegian mother and a German soldier stationed in Norway during the war. Only after the band won Eurovision did she find out that her father was alive"
+summary: "Frida Lyngstad, the brunette from ABBA, turns 65 this week. She was born to a Norwegian mother and a German soldier stationed in Norway during the war. Only after the band won Eurovision did she find out that her father was alive"
 author: "Nimrod Dvir"
 subjects: ["Anni-Frid Lyngstad", "ABBA", "Lebensborn"]
 date: "Nov 14, 2010"
@@ -19,26 +19,27 @@ sourceExtraction: "../../originals/W159-anni-frid-lyngstad/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-12-18"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Frida Lyngstad, the brunette from ABBA, turns 65 this week with a dark secret in her past: she was born to a Nazi father and a Norwegian mother as part of an initiative of Heinrich Himmler's. Only after the band won Eurovision did she find out that her father was alive, and since they met she has not been able to recover. The astonishing story of the father of that one from ABBA*
+*Frida Lyngstad, the brunette from ABBA, turns 65 this week. She was born to a Norwegian mother and a German soldier stationed in Norway during the war. Only after the band won Eurovision did she find out that her father was alive*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in nrg on November 14, 2010. [Read the original in Hebrew](https://www.makorrishon.co.il/nrg/online/47/ART2/177/077.html).*
 
 On Monday, November 15, Anni-Frid "Frida" Lyngstad, one quarter of the wildly successful ABBA, will celebrate 65 years of existence on the planet. They have been 65 stormy years, and they include (take a breath, it's a long one): membership in the most successful pop group in the world (second only to the Beatles); a solo career that rests mostly on the success of that same group; marriage to bandmate Benny Andersson, complete with a magnificent castle, real royal-couple status and, three years in, a very public divorce; two more husbands, the last of them the German prince Heinrich Ruzzo, who made her a princess; widowhood, when he died of cancer; the death of her daughter (from her first husband) in a car accident; moves from country to country, including London and Switzerland, where she lives today; and a late career as an activist raising awareness of global warming and the environment, which is what occupies her now.
 
-No question, an impressive output for a woman of 65. But over the stormy life of Anni-Frid (Frida, from here on) hangs one especially large secret: she was born, one might cynically say "created," as the result of a horrific Nazi project to improve the race.
+No question, an impressive output for a woman of 65. But over the stormy life of Anni-Frid (Frida, from here on) hangs one especially large secret: she was born as the result of a horrific Nazi project to breed a so-called master race.
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Spared the persecution. Frida (Daniel Ahs Karlsson)*
 
-The project, called the Fount of Life (Lebensborn Krigsbarnforbundet), was an initiative of Heinrich Himmler, the head of the SS, who aspired to create a master race. Her father, Alfred Haase, was a Nazi soldier stationed in Norway and paired with her mother, Synni, a Norwegian with Aryan features, meaning golden hair and blue eyes.
+The project, called the Fount of Life (Lebensborn), was an initiative of Heinrich Himmler, the head of the SS, who aspired to create a master race. Her father, Alfred Haase, was a Nazi soldier stationed in Norway, and her mother, Synni, was Norwegian.
 
-Some 12,000 other Norwegian children were reportedly born as part of the project. The intention may have been to improve and refine the race, but there was nothing improved or refined about the fate of most of these children, who were born in the last stretch of the war (and were known in Norway as Tyskerbarnas, "the German children").
+Some 12,000 other Norwegian children were reportedly born as part of the project. Most of these children, who were born in the last stretch of the war (and were known in Norway as Tyskerbarnas, "the German children"), met a harsh fate.
 
 Because of the dubious circumstances of their birth, the children and their mothers were treated in postwar Norway as traitors, foreigners and outcasts. Norwegian society saw them as damaged goods and stopped at nothing to cast them out. "The German children," Frida among them, were sent to special children's homes, far from the society that rejected them.
 
-They suffered humiliation, torture and persecution of various kinds. Some were put in psychiatric institutions, where the government carried out all manner of strange experiments on them. Several hundred of these children, now 60 and older, sued the Norwegian authorities for running experiments on them within an institutional framework. The army and the universities did not see them as equal citizens, and so had no qualms about abusing their power and using the children as guinea pigs for drugs and other substances. Norway's Supreme Court rejected the suit because of the statute of limitations.
+They suffered humiliation, torture and persecution of various kinds. Some were put in psychiatric institutions, where, they say, experiments were carried out on them. Several hundred of these children, now 60 and older, sued the Norwegian authorities for running experiments on them within an institutional framework. Norway's Supreme Court rejected the suit because of the statute of limitations.
 
 The Fount of Life organization, which represents the German children and is named after that accursed project, has not given up. It is still trying to sue Norway in the international court for its war crimes, and it runs an active website where it sets out its accusations. Many of the German children who stayed in their homeland, the organization says, were sent to psychiatric institutions and children's homes and released only in the 1960s, outcasts without the ability to cope with society. In Norway the children were identified with Nazi Germany, and so they were treated as third-class citizens: they were persecuted, they were subjected to various experiments (the central claim is that the Norwegian government tested LSD on them) and they were denied basic rights.
 
@@ -53,7 +54,7 @@ Along with several thousand other German children, she was sent out of Norway ri
 
 Aside from the sad circumstances of her birth, life was fairly kind to her, at least at the start. From an early age Frida knew she was going to be a singer, and she used to sing at school events. At 13 she joined a professional ensemble for the first time, the Evald Eks Orchestra, and performed with it every weekend for a dancing crowd. Later she won a Swedish talent contest called New Faces, which put her on television, in one of the highest-rated broadcasts in the country's history.
 
-At 17 she married Ragnar Fredriksson, a salesman/musician. They had two children: Hans Ragnar (now 47) and Ann Lise-Lotte, who was killed in a car accident in the United States in 1998 (and left Frida one grandson, Jonathan). Frida and Ragnar divorced in 1970, and in the last year of their marriage she had already met the musician Benny Andersson, backstage at a song contest.
+At 17 she married Ragnar Fredriksson, a salesman/musician. They had two children: Hans Ragnar (now 47) and Ann Lise-Lotte, who was killed in a car accident in the United States in 1998. Frida and Ragnar divorced in 1970, and in the last year of their marriage she had already met the musician Benny Andersson, backstage at a song contest.
 
 The two lived together but didn't marry until 1978, at the height of the success of ABBA, the band that changed the pop world, which they founded with another couple, Agnetha and Björn. It was Andersson who pushed Frida to look into her past and her roots.
 
@@ -62,9 +63,9 @@ Although she knew the circumstances of her birth, Frida was convinced all those 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Never managed to recover. With ABBA (AP)*
 
-## A Dead Daughter
+## After ABBA
 
-Throughout her life, and especially since meeting her father, Frida suffered from depression and dark moods. She split up with Andersson in 1981, and by 1982 she had already landed in London to try her luck. In 1986 she moved to Switzerland, and she has stayed there ever since. In 1992 Frida married for the third time, to the prince and architect Heinrich Ruzzo, and automatically became a princess herself. The royal life did not last long: in 1999, just a year after her daughter was killed, Heinrich died too, of cancer.
+She split up with Andersson in 1981, and by 1982 she had already landed in London to try her luck. In 1986 she moved to Switzerland, and she has stayed there ever since. In 1992 Frida married for the third time, to the prince and architect Heinrich Ruzzo, and automatically became a princess herself. The royal life did not last long: in 1999, just a year after her daughter was killed, Heinrich died too, of cancer.
 
 Frida stayed in Switzerland, and to this day she works to raise awareness of global warming and the environment. As a singer, she never really broke through on her own. She released five solo albums, the last of them, Djupa andetag ("Deep Breaths"), in 1996. She performed at various events until the middle of the 2000s, and in 2004 she released her last song, "The Sun Will Shine Again," recorded for an album by the British musician Jon Lord.
 

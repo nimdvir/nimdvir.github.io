@@ -73,7 +73,6 @@ const personName = d.interviewee || d.subjects[0] || "";
 // Avoid repeating names and headlines, especially for joint interviews.
 const shortTitles: Record<string, string> = {
   "aaron-eckhart-yvonne-strahovski": "Aaron Eckhart and Yvonne Strahovski on I, Frankenstein",
-  "fantastic-four": "Fantastic Four cast interview in 2005 | One Big Super Family",
   "gila-gamliel": "Gila Gamliel on The Handmaid’s Tale and Israel | Nim Dvir",
   "matthew-broderick": "Matthew Broderick on Tower Heist and New York | Nim Dvir",
   "mel-b": "Mel B interview in 2011 | Life after the Spice Girls",
@@ -155,7 +154,7 @@ const upNext =
               <span> · Interview with {d.interviewee}</span>
             )}
             <span> · {minutes} min read</span>
-            <span> · Translated from the Hebrew</span>
+            <span> · {d.editedForSite ? "Translated and edited from the Hebrew" : "Translated from the Hebrew"}</span>
           </p>
         </TitleCard>
         <TagChips tags={d.tags} />
@@ -211,7 +210,7 @@ const upNext =
               <h3>Cite the original</h3>
               <p class="citation-text">{d.citation}</p>
               <p class="small">
-                English translation published on this site. Quote the translation
+                English translation published on this site{d.editedForSite && ", shortened and edited in 2026"}. Quote the translation
                 with its URL and the date you read it.
               </p>
             </div>

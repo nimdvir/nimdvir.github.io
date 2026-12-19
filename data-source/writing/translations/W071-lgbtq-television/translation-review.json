@@ -36,9 +36,7 @@
   "sourceProblems": [
     "The last two captions carry their photo credits without parentheses or punctuation in the source; reproduced as printed."
   ],
-  "unresolvedQuestions": [
-    "'וואי בעשר' is rendered 'Wow at Ten'; the show's name could not be confirmed and may be a play on 'why' or 'Y'."
-  ],
+  "unresolvedQuestions": [],
   "portfolioGroup": "column",
   "headings": 2,
   "israeliTermsRendered": {
@@ -46,7 +44,7 @@
     "כוכב נולד": "Kokhav Nolad, Israel's answer to American Idol, then Kokhav Nolad",
     "האגודה": "the national LGBT association",
     "רצים לדירה": "the apartment-race reality show Ratzim LaDira",
-    "וואי בעשר": "Wow at Ten",
+    "וואי בעשר": "Y at 10",
     "הכי גאים שיש": "Queer as Folk",
     "הדודים מראשון לציון": "the uncles out in suburban Rishon LeZion",
     "מרגול": "the singer Margol"
@@ -65,5 +63,9 @@
     "Caption 'Camping it up in the frame'"
   ],
   "revisedOn": "2026-12-18",
-  "revisedBy": "Claude Opus 5.5, from the Hebrew"
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
+  "nimAnswers20261218": [
+    "'וואי בעשר' was the TV show Y at 10."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

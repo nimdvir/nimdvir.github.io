@@ -1,11 +1,12 @@
 ---
 articleId: W164
 title: 'Michael Lewis: "I''d Have Been One of the First Out Anyway"'
-subtitle: Michael Lewis got tired of being called a draft dodger, so he packed up his six-pack and left Israel. He got out of Survivor VIP even faster (blame the heart condition), hoping to make it in New York. And if he doesn't survive there either, he can always say yes to the job offers from the porn scene
-summary: Michael Lewis got tired of being called a draft dodger, so he packed up his six-pack and left Israel. He got out of Survivor VIP even faster (blame the heart condition), hoping to make it in New York. And if he doesn't survive there either, he can always say yes to the job offers from the porn scene
+subtitle: Michael Lewis got tired of being called a draft dodger, so he left Israel. He got out of Survivor VIP even faster, and now hopes to make it in New York
+summary: Michael Lewis got tired of being called a draft dodger, so he left Israel. He got out of Survivor VIP even faster, and now hopes to make it in New York
 kind: interview
 group: israeli-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Michael Lewis
 subjects:
 - Michael Lewis
@@ -30,15 +31,11 @@ imageCredit: Photographer not identified (from the author's archive)
 draft: false
 ---
 
-Getting ready to meet Michael Lewis made me feel like Demi Moore trying to seduce a young lover. After a round of cold feet on his side and massive, obsessive persuasion on mine, I managed to drag Lewis to my apartment at 11 p.m., both of us already a few exotic drinks in.
+Lewis may be on Survivor VIP, the Israeli celebrity edition of Survivor, but here in New York the VIP life hasn't quite started: he lives in Harlem, in an apartment with three roommates. He shows up to our meeting after a workday of personal training sessions and a bartending shift.
 
-While I was lighting scented candles and preparing for the art of seduction, Michael walked into the living room in a faded hoodie and running shorts over tights, which is apparently something athletes do. Not that it needs saying, but the man is ridiculously good-looking. And the surprise, as far as I was concerned: he's also intelligent and really quite charming.
+"I've been in the States on and off for five years," he says. "I moved here officially three and a half months ago."
 
-Lewis may be on Survivor VIP, the Israeli celebrity edition of Survivor, but here in New York the VIP life hasn't quite started: he lives in the wrong part of Harlem, in an apartment with three roommates ("there isn't one white person on the street"). He shows up to our meeting sweaty after a workday of personal training sessions and a bartending shift.
-
-"I've been in the States on and off for five years," he says. "I moved here officially three and a half months ago, when I got my work visa. Luckily I've got a big résumé, so it wasn't much of a problem getting it."
-
-Lewis is only 24, but it feels like he has always been around. He broke through at 15 as a model giving provocative interviews, and from there climbed the Israeli entertainment industry on the strength of his looks and a set of abs that long ago became an Israeli heritage site.
+Lewis is only 24, but it feels like he has always been around. He broke through at 15 as a model, and from there climbed the Israeli entertainment industry.
 
 Lewis fronted the campaign for the fashion chain Fox, acted in the Israeli series The Champion, Danny Hollywood and The Pilots' Wives, did children's shows and the Festigal, Israel's annual kids' holiday spectacular, and even won the Israeli Dancing with the Stars. Despite all that, he moved to New York with a suitcase full of anger at what was done to him in Israel.
 
@@ -46,7 +43,7 @@ Lewis fronted the campaign for the fashion chain Fox, acted in the Israeli serie
 
 "My reason is real, not fake like some other people's, no names. So why pin it on me? I think it's because I look good and was making a lot of money at the time. The pile-on started after Dancing with the Stars, along the lines of 'how can you do the show and not the army?' After I won, everywhere I went people shouted 'draft dodger,' 'go do the army,' stuff like that."
 
-**They have a point. On one hand you're unfit for the army, and on the other you're prancing around on Dancing with the Stars, about to be on Survivor, and you shot Wipeout too.**
+**On one hand you're unfit for the army, and on the other you're on Dancing with the Stars, about to be on Survivor, and you shot Wipeout too.**
 
 "I don't give a fuck. I know there'll be reactions, good and bad, and there's nothing to be done about it. Some of it comes from the media, which shows me in whatever light it likes.
 
@@ -54,7 +51,7 @@ Lewis fronted the campaign for the fashion chain Fox, acted in the Israeli serie
 
 "I'm an athlete at heart, and every sport I've ever done was at my own risk. The army didn't want to take responsibility for my condition, so I moved on. Channel 10 agreed to take responsibility, so I went. What, I'm not going to do something because it bugs people?
 
-"It bugs people that I'm tall and have a six-pack. If I were short and fat, nobody would care about me. Nothing to be done. People in our country don't like successful people. The minute someone makes it, they step on you, they pull you down. It's a problem in our culture. I felt it every day in Israel. Did you know somebody sprayed giant graffiti across from my house, 'Michael Lewis's mother, get cancer and burn'? They sprayed graffiti right on the house too: 'Michael Lewis, you son of a bitch.'"
+"It bugs people that I'm tall and have a six-pack. Nothing to be done. People in our country don't like successful people. The minute someone makes it, they step on you, they pull you down. It's a problem in our culture. I felt it every day in Israel. Did you know somebody sprayed giant graffiti across from my house?"
 
 **Survivor might make it worse.**
 
@@ -64,19 +61,9 @@ You could tell from the promos for the VIP season of Survivor that something was
 
 "I overdid it," Michael says. "I had no food, I had no water. At some point the body just reboots."
 
-**Funny that yours rebooted and Buki Naeh's didn't.**
-
-"I was in the craziest state of my life. By day one I understood this wasn't going to be easy. Everything in the game is very real, and pretty quickly you see that my medical problem is real. I think that regardless, I'd have been one of the first out, because I was a huge threat to everyone else. On Survivor the underdogs always win. I was no underdog."
-
-Lewis is fairly worn out through the interview, the result of a packed shift at Antib, the bar where he works. The rest of the time he runs between modeling and acting auditions, courtesy of the agencies that signed him in the city, Innovative Artists and Request Models.
+Lewis is fairly worn out through the interview. He runs between modeling and acting auditions, courtesy of the agencies that signed him in the city, Innovative Artists and Request Models.
 
 "I have to work," he says. "I'm hyperactive, I have to keep myself busy. So I train people at the gym and do two bar shifts a week. It keeps me focused. In this city you get lost very fast, especially when you don't have a plan. So I sleep five hours a night and work all day. It's not for the money, it's for my sanity."
-
-Lewis has a girlfriend, Jess, a stunning 24-year-old model (I've seen pictures). "She should be a doctor, but she wants to be a model," he says. "She's a knockout. Every time I see her I stop breathing." They met at the modeling agency and have been together a year and a half. She's a Christian of Mexican descent who lives in a Catholic neighborhood on Long Island. "I have no problem with it," he says. "My last girlfriend was Muslim. So what?"
-
-**With your looks, doesn't anyone try to pull you into porn?**
-
-"I've had so many offers, you have no idea. I've been to so many auditions where suddenly, whatever I'd come in for, they asked if I'd be willing to do porn. But I always say no. I watch a ton of porn. I'm a big fan of porn and I have no problem with it, but I'd never do it. Not for me."
 
 **For all you've achieved, you give the impression you left Israel at a low point, not a high one.**
 

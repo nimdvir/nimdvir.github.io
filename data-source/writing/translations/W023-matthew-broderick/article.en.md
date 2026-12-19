@@ -20,6 +20,7 @@ sourceExtraction: "../../originals/W023-matthew-broderick/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-10-31"
 translationReviewedBy: null
+editedForSite: true
 ---
 
 *With nothing more than a supporting role in Tower Heist and Sarah Jessica Parker at his side, Matthew Broderick is happy with his lot. He talks to Ynet about the fun of working with Ben Stiller and Eddie Murphy, and offers our correspondent a side job as doorman at his modest home in the heart of New York*
@@ -30,7 +31,7 @@ A lot of moviegoers have trouble with Matthew Broderick's current phase. Plenty 
 
 The 49-year-old works nonstop on stage and screen, true; in recent years he has turned up in The Producers, in the plays How to Succeed in Business Without Really Trying and The Odd Couple, in the film Easy A and elsewhere. But the veteran actor seems happier keeping his career on a low simmer.
 
-Instead of becoming a movie superstar, Broderick handed the spotlight to his wife, the enormously successful Sarah Jessica Parker (Sex and the City), with whom he lives, along with their three children, in Greenwich Village. These days he can be seen in the action film Tower Heist (in Israel it goes by "A Billion Reasons for a Heist," which is not quite the same thing).
+Instead of becoming a movie superstar, Broderick handed the spotlight to his wife, the enormously successful Sarah Jessica Parker (Sex and the City), with whom he has three children. These days he can be seen in the action film Tower Heist (in Israel it goes by "A Billion Reasons for a Heist," which is not quite the same thing).
 
 ## Not Trying to Impress Anyone
 
@@ -43,10 +44,10 @@ Broderick plays Chase Fitzhugh, a bit of a loser who is evicted from the tower a
 
 Like his character, Broderick doesn't seem in any rush to be the hero. At the press conference for the film's release, held at Columbus Circle, where the film was also shot (and though nobody says so, the building in it is modeled on the Trump tower that stands on the circle), Broderick hands the stage to the big stars, Stiller and Murphy.
 
-He doesn't try very hard to look like a hero either. He arrives sheepish and smiling, dressed fairly plainly, with a round (and fairly large) belly and hair in the "woke up, ran a hand through it, here I am" style. Not exactly what you'd expect from a former teen idol and the husband of one of the most stylish women in the world.
+He doesn't try very hard to look like a hero either. He arrives sheepish and smiling, dressed fairly plainly.
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
-*Matthew Broderick and Sarah Jessica Parker. Not how he looks on an ordinary day (Photo: gettyimages)*
+*Matthew Broderick and Sarah Jessica Parker (Photo: gettyimages)*
 
 "I'm not trying to impress anyone," he admits. "This is Ben and Eddie's show, completely. And I don't mind playing a 'loser.' I don't have some hero image I'm trying to keep up. Besides, my character isn't only a loser. You can see that as the story goes on he gets his mojo back. By the end he really shows some backbone, I think. Don't you?"
 
@@ -84,15 +85,11 @@ The film leans heavily on the financial crisis the United States is still climbi
 
 "That too, sure."
 
-**Like in the film, you're a family man living in New York, but not in a luxury tower with a guard at the door. You're in a private house that anyone can walk up to from the street. Isn't that a little beneath you?**
+**Like in the film, you're a family man living in New York, but not in a luxury tower with a guard at the door. Isn't that a little beneath you?**
 
 Broderick laughs. "I really don't have a doorman. I live pretty simply.
 
 "I never really thought about it, but I think I'd like having a doorman, with the uniform and the gloves, to open the door for people and keep other people from knocking on it. It doesn't happen much, but it has happened a few times. What about you? Do you like your job? Want to be my doorman?"
-
-**If the job covers the whole family, your wife included, there's a chance.**
-
-"Great. Talk to me after the interview. Maybe we can work something out."
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Matthew Broderick. The kid grew up and grew a round belly (Photo: gettyimages)*

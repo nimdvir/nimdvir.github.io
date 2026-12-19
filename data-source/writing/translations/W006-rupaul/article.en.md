@@ -20,6 +20,7 @@ sourceExtraction: "../../originals/W006-rupaul/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on July 3, 2009. [Read the original in Hebrew](https://www.ynet.co.il/articles/0,7340,L-3737578,00.html).*
@@ -90,15 +91,15 @@ The show, which airs in the United States on [the gay network Logo](https://www.
 
 "Here's one on the house. There's a drag queen's way of putting on false lashes. They're hard to put on in one piece. People put them on and end up looking cross-eyed. That's why a lot of women avoid them. What you do is cut the lashes into four pieces, put glue on them, and then lay them on your real lashes with tweezers. That's how you get lashes that look real."
 
-**Lovely. Tell me, are you single?**
+**Are you in a relationship?**
 
-"Are you proposing? Kidding. I'm a big believer in love. Everyone I've ever had a relationship with, I'm still in a relationship with. But no, right now there's nobody. Everybody's in a relationship with me," he laughs.
+"I'm a big believer in love. Everyone I've ever had a relationship with, I'm still in a relationship with. But no, right now there's nobody. Everybody's in a relationship with me," he laughs.
 
 **By the way, you were in Israel in 2003. Do you think [the drag queens here](https://www.ynet.co.il/articles/0,7340,L-3729320,00.html) stand a chance of winning your show?**
 
 "Totally. It's a funny story. I came to Tel Aviv for the Pride events, and I was originally supposed to stay one weekend. Naturally the airline lost my luggage, and that turned out well, because in the end I stayed ten days.
 
-"I took trips to Jerusalem and the Dead Sea. I wasn't prepared for such a spiritual, moving experience. The funniest thing that happened to me there was some girl recognizing me on the street, inviting me up to her apartment, and I went. There were loads of people sitting there smoking marijuana. It was a hysterical evening. Honestly, I didn't meet many queens over there. I met [Dana International](https://www.ynet.co.il/articles/0,7340,L-3698084,00.html), but she's not a queen, she's transsexual. I'm sure you have worthy candidates. All you need to be a queen is imagination, a love of beauty and a knowledge of pop culture. I'm sure there are Israeli kids with those qualities."
+"I took trips to Jerusalem and the Dead Sea. I wasn't prepared for such a spiritual, moving experience. The funniest thing that happened to me there was some girl recognizing me on the street, inviting me up to her apartment, and I went. There were loads of people sitting there smoking marijuana. It was a hysterical evening. Honestly, I didn't meet many queens over there. I'm sure you have worthy candidates. All you need to be a queen is imagination, a love of beauty and a knowledge of pop culture. I'm sure there are Israeli kids with those qualities."
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *RuPaul. A man's man of a host*

@@ -1,11 +1,12 @@
 ---
 articleId: W126
-title: 'TO B: An Interview with Mel B'
-subtitle: 'Life has not smiled on Mel B since the Spice Girls broke up: her albums flopped, she was nicknamed "Desperate," and her relationship with Eddie Murphy (huh?), the father of one of her daughters, ended with a bang. Now she''s back in a new reality series on Israel''s Good Life channel (The Real Life of Mel B), and in an interview with the entertainment magazine Rating she reveals: "The media doesn''t know this, but my daughter and Eddie have started seeing each other behind closed doors"'
-summary: 'Life has not smiled on Mel B since the Spice Girls broke up: her albums flopped, she was nicknamed "Desperate," and her relationship with Eddie Murphy (huh?), the father of one of her daughters, ended with a bang. Now she''s back in a new reality series on Israel''s Good Life channel (The Real Life of Mel B), and in an interview with the entertainment magazine Rating she reveals: "The media doesn''t know this, but my daughter and Eddie have started seeing each other behind closed doors"'
+title: 'To B or Not to B: An Interview with Mel B'
+subtitle: 'Life has not smiled on Mel B since the Spice Girls broke up: her albums flopped, she was nicknamed "Desperate," and her relationship with Eddie Murphy, the father of one of her daughters, ended with a bang. Now she''s back in a new reality series on Israel''s Good Life channel (The Real Life of Mel B), and talks about it with the entertainment magazine Rating'
+summary: 'Life has not smiled on Mel B since the Spice Girls broke up: her albums flopped, she was nicknamed "Desperate," and her relationship with Eddie Murphy, the father of one of her daughters, ended with a bang. Now she''s back in a new reality series on Israel''s Good Life channel (The Real Life of Mel B), and talks about it with the entertainment magazine Rating'
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Melanie Brown (Mel B)
 subjects:
 - Mel B
@@ -31,13 +32,13 @@ imageCredit: Publicity photo
 draft: false
 ---
 
-1996. The Spice Girls burst out with the hit "Wannabe" and take the pop world (and the world in general) by storm. Strange, but at the time it looked as if Melanie Brown, of all people, better known as Mel "Scary Spice" B, would be the one to survive and become a big star once the group had run its course. The big hair, the toned body and the fact that she could sing (an achievement, next to the other girls) probably had something to do with it, but reality, as we know, worked out a little differently.
+1996. The Spice Girls burst out with the hit "Wannabe" and take the pop world (and the world in general) by storm. Strange, but at the time it looked as if Melanie Brown, of all people, better known as Mel "Scary Spice" B, would be the one to survive and become a big star once the group had run its course. The fact that she could sing probably had something to do with it, but reality, as we know, worked out a little differently.
 
-While Victoria, "Posh Spice," who sang roughly two lines in the group's entire existence, walked off with the handsome husband (David Beckham) and the serious fame, "Scary" made do with the leftovers and never really took off. For the past decade she has mostly been floundering on the celebrity D-list. In 2000, after the group broke up, she released her first solo album, Hot, which got cold reviews and flopped. Even when she defected to the United States and put out her second album, L.A. State of Mind, it didn't exactly fly off the shelves.
+While Victoria, "Posh Spice," who sang roughly two lines in the group's entire existence, walked off with the handsome husband (David Beckham) and the serious fame, Brown made do with the leftovers and never really took off. For the past decade she has mostly been floundering on the celebrity D-list. In 2000, after the group broke up, she released her first solo album, Hot, which got cold reviews and flopped. Even when she defected to the United States and put out her second album, L.A. State of Mind, it didn't exactly fly off the shelves.
 
-All that time the British press snickered at her every chance it got, and stuck her with the nickname "Desperate Spice." Mel tried to rehabilitate herself on the Broadway stage in the musical Rent, appeared on the American Dancing with the Stars (and came in second) and gigged herself half to death, but mostly people remembered her for gossip items and assorted romances. The high point was an affair with the actor Eddie Murphy, which did wreck her life but also put her back on the map (we'll get to him, don't worry).
+All that time the British press snickered at her every chance it got, and stuck her with the nickname "Desperate Spice." Mel tried to rehabilitate herself on the Broadway stage in the musical Rent, appeared on the American Dancing with the Stars (and came in second) and gigged herself half to death, but mostly people remembered her for gossip items and assorted romances. The high point was a relationship with the actor Eddie Murphy, which put her back on the map.
 
-Now, as befits a true D-lister, Mel B has a reality show of her own too. Fashionably late, after the United States, it reaches us here under the title The Real Life of Mel B (Mel B: It's a Scary World in the original, Wednesdays at 10:30 p.m. from February 16 on the Good Life channel). It's genre television, strictly by the book: the cameras follow Scary's life in Los Angeles with her husband, the film producer Stephen Belafonte, and her children, Phoenix (from an earlier relationship with the Dutch dancer Jimmy Gulzar) and Angel, Eddie Murphy's daughter.
+Now Mel B has a reality show of her own too. Fashionably late, after the United States, it reaches us here under the title The Real Life of Mel B (Mel B: It's a Scary World in the original, Wednesdays at 10:30 p.m. from February 16 on the Good Life channel). It's genre television, strictly by the book: the cameras follow Brown's life in Los Angeles with her husband, the film producer Stephen Belafonte, and her children, Phoenix (from an earlier relationship with the Dutch dancer Jimmy Gulzar) and Angel, Eddie Murphy's daughter.
 
 "People make things up about us all the time anyway, so why not reveal something that's real?" she explains in a special interview with Rating. "Thanks to the show, people can decide whether they love me or hate me based on what they see. Everything you see there is absolutely true, a lot more than the stories they read in the paper. What have I got to lose? Let people judge by what they see."
 
@@ -53,7 +54,7 @@ Now, as befits a true D-lister, Mel B has a reality show of her own too. Fashion
 
 ## Beverly Hills Lover
 
-To Scary's credit, let it be said that she isn't afraid to sacrifice her nearest and dearest for publicity. On the show she exposes her family at its most extreme moments of embarrassment and squabbling, and documents the kids' swimming lessons, couples therapy with the husband and even chaperoning her daughter on a date. Not exactly a healthy environment for tender souls. "Stephen and I decided to do the show after an awful lot of doubts and discussions," she says. "We did a two-week test to make sure the kids were comfortable with the situation and weren't doing weird things in front of the camera. It turned out they actually love it. They felt very comfortable, more comfortable than we did."
+The show documents the kids' swimming lessons, couples therapy with the husband and even chaperoning her daughter on a date. "Stephen and I decided to do the show after an awful lot of doubts and discussions," she says. "We did a two-week test to make sure the kids were comfortable with the situation and weren't doing weird things in front of the camera. It turned out they actually love it. They felt very comfortable, more comfortable than we did."
 
 **So basically you got a family home video, professionally packaged.**
 
@@ -63,9 +64,9 @@ To Scary's credit, let it be said that she isn't afraid to sacrifice her nearest
 
 "Being a mother is my top priority. It's the most important job I have. I love being busy and doing lots of things. That's why there's always a lot of action in my life."
 
-Speaking of action, Brown has become known in recent years as a queen of the tabloids, thanks to her affair with the actor Eddie Murphy. She started dating him in 2006, amid a media racket that included plenty of public declarations of love, matching tattoos, wet kisses on the red carpet and finally, of course, a dramatic breakup, plus mud flying in every direction. He denied in the press that he was Angel's father, until a paternity test proved that he absolutely was. She, for her part, said: "The less said about the d*ck from Beverly Hills, the better."
+Speaking of action, Brown has become known in recent years as a queen of the tabloids, thanks to her affair with the actor Eddie Murphy. She started dating him in 2006, amid a media racket that included plenty of public declarations of love, matching tattoos, wet kisses on the red carpet and finally, of course, a dramatic breakup, plus mud flying in every direction. He denied in the press that he was Angel's father, until a paternity test proved that he absolutely was.
 
-Scary claims that she and Murphy are on good terms now. "The media doesn't know this, but Eddie and Angel have started seeing each other behind closed doors," she says. "It's nice that they're able to be in touch and get to know each other. I've already said everything there was to say about Eddie. You'll have to watch the show to find out what's going on with us."
+Brown claims that she and Murphy are on good terms now. "I've already said everything there was to say about Eddie," she says. "You'll have to watch the show to find out what's going on with us."
 
 **Another guest on your show is Kim Kardashian. How do you two get along?**
 

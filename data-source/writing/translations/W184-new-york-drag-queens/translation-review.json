@@ -44,9 +44,7 @@
     "One inline advertisement was removed during capture and the split text rejoined; no wording changed.",
     "Nim reports a sale to the Here! channel; the coverage found from September 2010 describes a Gay.com series. Left as printed."
   ],
-  "unresolvedQuestions": [
-    "Is 'Cockfight' the right headline for the website, or does Nim prefer 'Catfight' or 'Hen Fight'?"
-  ],
+  "unresolvedQuestions": [],
   "portfolioGroup": "feature",
   "israeliTermsRendered": {
     "פנינה רוזנבלום": "the Israeli cosmetics queen Pnina Rosenblum",
@@ -69,5 +67,9 @@
     "'with a second season in the works' (more certain than the Hebrew)"
   ],
   "revisedOn": "2026-12-18",
-  "revisedBy": "Claude Opus 5.5, from the Hebrew"
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
+  "nimAnswers20261218": [
+    "Headline 'Cockfight' approved."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

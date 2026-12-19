@@ -1,8 +1,8 @@
 ---
 articleId: "W007"
 title: "Smash Stars: If the Show Gets Canceled, We'll Stay on Broadway"
-subtitle: "Megan Hilty and Katharine McPhee, the stars of the musical drama Smash, fight over the role of Marilyn Monroe on the show and are good friends in real life. \"Theater is a scandalous world where everyone is on top of everyone else all the time. All that closeness is where the action comes from,\" they say of the feud rumors"
-summary: "Megan Hilty and Katharine McPhee, the stars of the musical drama Smash, fight over the role of Marilyn Monroe on the show and are good friends in real life. \"Theater is a scandalous world where everyone is on top of everyone else all the time. All that closeness is where the action comes from,\" they say of the feud rumors"
+subtitle: "Megan Hilty and Katharine McPhee, the stars of the musical drama Smash, fight over the role of Marilyn Monroe on the show and are good friends in real life. They talk about the feud rumors and life backstage"
+summary: "Megan Hilty and Katharine McPhee, the stars of the musical drama Smash, fight over the role of Marilyn Monroe on the show and are good friends in real life. They talk about the feud rumors and life backstage"
 author: "Nimrod Dvir"
 interviewee: "Megan Hilty and Katharine McPhee"
 subjects: ["Megan Hilty", "Katharine McPhee", "Smash"]
@@ -20,9 +20,10 @@ sourceExtraction: "../../originals/W007-smash-interview/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-10-31"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Megan Hilty and Katharine McPhee, the stars of the musical drama Smash, fight over the role of Marilyn Monroe on the show and are good friends in real life. "Theater is a scandalous world where everyone is on top of everyone else all the time. All that closeness is where the action comes from," they say of the feud rumors*
+*Megan Hilty and Katharine McPhee, the stars of the musical drama Smash, fight over the role of Marilyn Monroe on the show and are good friends in real life. They talk about the feud rumors and life backstage*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on May 1, 2013. [Read the original in Hebrew](https://www.ynet.co.il/article/4362943).*
 
@@ -39,7 +40,7 @@ The best show in town is in the hands of Anjelica Huston (as the producer who ho
 
 **McPhee:** "Look, I'm known as a backstabbing bitch," she laughs. "But the truth is, in the world I come from there's no rivalry like that. I'm from Los Angeles, where you go to auditions and don't know a soul. Broadway feels more like a community, everyone knows everyone, it's a relatively small group. In Hollywood the competition is more boring because nobody knows anybody personally, at least until you get to the level of the big names."
 
-If you still have no idea what they're talking about, here's the short version. Hilty plays Ivy Lynn, a wily Broadway veteran and a natural blonde who is convinced Marilyn Monroe is some kind of spiritual mother to her. In the other corner is Karen Cartwright (Katharine McPhee), a good girl from Iowa, a rookie in the theater world and, heaven help us, a brunette, with no use for cleavage or sex appeal, but when she opens her mouth to sing, angels swoon and drop out of the sky.
+If you still have no idea what they're talking about, here's the short version. Hilty plays Ivy Lynn, a wily Broadway veteran and a natural blonde who is convinced Marilyn Monroe is some kind of spiritual mother to her. In the other corner is Karen Cartwright (Katharine McPhee), a good girl from Iowa, a rookie in the theater world and, heaven help us, a brunette, but when she opens her mouth to sing, angels swoon and drop out of the sky.
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *The cast*
@@ -59,13 +60,13 @@ McPhee is being modest, but it's hard to forget that so far her career has been 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Megan Hilty. I come from the stage*
 
-The fast pace is no accident. It's the direct result of an effort to inject some youth into the show's second season. To pull in an audience and lower the plot's average age, this season brought in a batch of young, hormonal cast members who are putting on another new musical, Hit List, built on the rock model of the feisty Rent or Spring Awakening, and even saddled Karen with a steamy romance with Jimmy (Jeremy Jordan), a hunky, tormented songwriter. And since there's nobody left in town who doesn't watch Girls, Smash too moved large chunks of the plot to young Brooklyn at the expense of more grown-up Manhattan.
+The fast pace is no accident. It's the direct result of an effort to inject some youth into the show's second season. To pull in an audience and lower the plot's average age, this season brought in a batch of young cast members who are putting on another new musical, Hit List, built on the rock model of the feisty Rent or Spring Awakening, and even saddled Karen with a steamy romance with Jimmy (Jeremy Jordan), a hunky, tormented songwriter. And since there's nobody left in town who doesn't watch Girls, Smash too moved large chunks of the plot to young Brooklyn at the expense of more grown-up Manhattan.
 
 **Katharine, your character is in Brooklyn a lot now, thanks to her romance with penniless Jimmy, who lives there.**
 
 "That really is a problem, because I can't stand him," she laughs. "The truth is there was no electricity between us at the start, and that is a problem, because I'm a big believer that you can't fake chemistry. Luckily, our chemistry built up over the season, and it looks real, because on the show too the relationship starts off limping and then builds."
 
-The show's future is up in the air right now, especially given the not exactly flattering reviews it's taking from every direction. As far as McPhee and Hilty are concerned, they've already won. After all, Steven Spielberg is their mentor. "Steven is such a nice guy," they purr. "Every time he comes to the set there's this positive buzz of excitement. He's very involved. It's a great honor to work with him."
+The show's future is up in the air right now, especially given the not exactly flattering reviews it's taking from every direction. As far as McPhee and Hilty are concerned, they've already won. After all, Steven Spielberg is their mentor. "Steven is such a nice guy," they say. "Every time he comes to the set there's this positive buzz of excitement. He's very involved. It's a great honor to work with him."
 
 **Honor's nice, but another season isn't a given. What will you do if the show goes off the air?**
 

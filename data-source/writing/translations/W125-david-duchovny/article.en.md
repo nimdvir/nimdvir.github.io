@@ -1,8 +1,8 @@
 ---
 articleId: "W125"
 title: "Sex Files: An Interview with David Duchovny"
-subtitle: "In the hit series Californication (its third season starts this week on Israel's HOT 3), David Duchovny plays a washed-up writer addicted to sex. In his private life, Duchovny split from his wife two years ago after a wave of rumors about his affairs, and checked himself into a sex-addiction clinic. An autobiographical series? \"We really do look alike,\" he tells Maariv, \"but his makeup is better, that's all.\" Plus: what's in store for X-Files fans?"
-summary: "In the hit series Californication (its third season starts this week on Israel's HOT 3), David Duchovny plays a washed-up writer addicted to sex. In his private life, Duchovny split from his wife two years ago after a wave of rumors about his affairs, and checked himself into a sex-addiction clinic. An autobiographical series? \"We really do look alike,\" he tells Maariv, \"but his makeup is better, that's all.\" Plus: what's in store for X-Files fans?"
+subtitle: "In the hit series Californication (its third season starts this week on Israel's HOT 3), David Duchovny plays a washed-up writer addicted to sex. Any resemblance? \"We really do look alike,\" he tells Maariv, \"but his makeup is better, that's all.\" Plus: what's in store for X-Files fans?"
+summary: "In the hit series Californication (its third season starts this week on Israel's HOT 3), David Duchovny plays a washed-up writer addicted to sex. Any resemblance? \"We really do look alike,\" he tells Maariv, \"but his makeup is better, that's all.\" Plus: what's in store for X-Files fans?"
 author: "Nimrod Dvir"
 interviewee: "David Duchovny"
 subjects: ["David Duchovny", "Californication", "The X-Files"]
@@ -20,9 +20,10 @@ sourceExtraction: "../../originals/W125-david-duchovny/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*In the hit series Californication (its third season starts this week on Israel's HOT 3), David Duchovny plays a washed-up writer addicted to sex. In his private life, Duchovny split from his wife two years ago after a wave of rumors about his affairs, and checked himself into a sex-addiction clinic. An autobiographical series? "We really do look alike," he tells Maariv, "but his makeup is better, that's all." Plus: what's in store for X-Files fans?*
+*In the hit series Californication (its third season starts this week on Israel's HOT 3), David Duchovny plays a washed-up writer addicted to sex. Any resemblance? "We really do look alike," he tells Maariv, "but his makeup is better, that's all." Plus: what's in store for X-Files fans?*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in nrg Maariv on June 18, 2010. [Read the original in Hebrew](https://www.makorrishon.co.il/nrg/online/47/ART2/121/102.html).*
 
@@ -36,9 +37,7 @@ In real life Duchovny, 50 already, is far more Moody than Mulder. Like Moody, a 
 
 He graduated from Princeton in English literature and went on to the prestigious Yale, where he completed a master's in the same field. He even started a doctorate on "magic and technology in contemporary poetry and prose," but never finished it. Duchovny has always written and tinkered with poetry, and on finishing his bachelor's he won a prize from the Academy of American Poets. But his good looks led him to modeling, and from there to acting.
 
-Since the start of his career Duchovny has zigzagged between two fields: science fiction and sex. He first made a name for himself in the lead of the softcore series Red Shoe Diaries. Then came Mulder on The X-Files, and with him enormous worldwide fame. Now he's back in sex, as mentioned, with the lead in Californication.
-
-In life, too, he wanders in and out of the world of appetites. Although he's married to the actress Téa Leoni, with whom he has two children, the tabloids have reported that Duchovny is no small fan of sex, and that in 2008 he checked himself into a sex-addiction facility.
+Since the start of his career Duchovny has zigzagged between two fields: science fiction and sex. He first made a name for himself in the lead of the softcore series Red Shoe Diaries. Then came Mulder on The X-Files, and with him enormous worldwide fame. Now he has the lead in Californication.
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Life is a poem. David Duchovny (Photo: publicity)*
@@ -52,17 +51,15 @@ On Californication, too, Moody is a thoroughly sexual creature, and the series h
 "On top of that, I think one reason we've always managed to slip in wild stuff gracefully is that everyone knows it's a comedy. The actors play the scenes as realistically as they can, but nobody doubts there's a comic side to it. I think Tom Kapinos, the show's creator, has found the right balance, and we, the actors, try to translate it into performance. It's hard, and sometimes you miss, but that's part of the fun too."
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
-*Took him back. With his wife, Téa Leoni (Photo: EPA)*
+*With Téa Leoni (Photo: EPA)*
 
 **Were there things in the script you refused to do?**
 
 "Oh, yes. Yes. You know, there were times I told the producers that it's one thing to write something and another thing entirely to put your face on it. I think Tom gets me, and sometimes we have a creative discussion about it. We respect each other."
 
-There's no shortage of irony in Duchovny's life. On the one hand, he stars in one of the most sexual series on television today. On the other, he was publicly crucified when the reports about his fondness for sex in his private life began. On the third hand, he has declared in interviews that he "is not a sex addict" and claimed to be a model family man. The truth, as the eternal X-Files motto has it, is . . . somewhere.
+Duchovny feels no need to be an ambassador for free love. "Making America sexually liberated is not on my agenda," he says. "Sure, I'm on a show with a lot of sex in it, but our agenda is to tell stories comically and get some emotion in there too. We're a strange hybrid, a sentimental comedy. We have no intention of changing the American outlook on sex. It's there, but to entertain and amuse, not to educate and reform."
 
-Duchovny doesn't like talking about it, and feels no need to be an ambassador for free love. "Making America sexually liberated is not on my agenda," he says. "Sure, I'm on a show with a lot of sex in it, but our agenda is to tell stories comically and get some emotion in there too. We're a strange hybrid, a sentimental comedy. We have no intention of changing the American outlook on sex. It's there, but to entertain and amuse, not to educate and reform."
-
-Still, it's hard to ignore the resemblance between Duchovny and Moody, whether in the love of writing or in the fondness for alcohol and women. Asked about it, Duchovny dodges. "We look alike," he says, "but his makeup is better. That's it."
+Still, it's hard to ignore the resemblance between Duchovny and Moody, starting with the love of writing. Asked about it, Duchovny dodges. "We look alike," he says, "but his makeup is better. That's it."
 
 **The character's quite a loser, isn't he?**
 

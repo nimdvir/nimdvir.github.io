@@ -1,8 +1,8 @@
 ---
 articleId: "W165"
 title: "Michael Fassbender: 'I Hope Humanity Has Changed'"
-subtitle: "Michael Fassbender's third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a plantation owner who, in keeping with the times, brutalizes his slaves. In an interview he says he hopes all that is behind us, and that his villain is too: \"It would have been pretty perverse of me to use this as therapy\""
-summary: "Michael Fassbender's third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a plantation owner who, in keeping with the times, brutalizes his slaves. In an interview he says he hopes all that is behind us, and that his villain is too: \"It would have been pretty perverse of me to use this as therapy\""
+subtitle: "Michael Fassbender's third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a brutal plantation owner. In an interview he says he hopes all that is behind us, and that his villain is too: \"It would have been pretty perverse of me to use this as therapy\""
+summary: "Michael Fassbender's third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a brutal plantation owner. In an interview he says he hopes all that is behind us, and that his villain is too: \"It would have been pretty perverse of me to use this as therapy\""
 author: "Nimrod Dvir"
 interviewee: "Michael Fassbender"
 subjects: ["Michael Fassbender", "12 Years a Slave", "Steve McQueen"]
@@ -20,9 +20,10 @@ sourceExtraction: "../../originals/W165-michael-fassbender/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Michael Fassbender's third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a plantation owner who, in keeping with the times, brutalizes his slaves. In an interview he says he hopes all that is behind us, and that his villain is too: "It would have been pretty perverse of me to use this as therapy"*
+*Michael Fassbender's third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a brutal plantation owner. In an interview he says he hopes all that is behind us, and that his villain is too: "It would have been pretty perverse of me to use this as therapy"*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on January 20, 2014. [Read the original in Hebrew](https://www.ynet.co.il/articles/0,7340,L-4478514,00.html).*
 
@@ -42,14 +43,14 @@ Fassbender, 36, German-born and raised in Ireland, is known to audiences as the 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Steve McQueen and Michael Fassbender. Quite the pair (Photo: Gettyimages)*
 
-Speaking of dropping your guard: after dropping the weight for Hunger and going full frontal in Shame, came 12 Years a Slave. Fassbender seems to take it a step further here, as a violent villain, violent toward women above all, who abuses his workers on the sweltering farmland of Louisiana. The role, incidentally, has earned him an [Oscar nomination for Best Supporting Actor](https://www.ynet.co.il/articles/0,7340,L-4477534,00.html).
+After Hunger and Shame, Fassbender seems to take it a step further here, as a violent villain, violent toward women above all, who abuses the people he enslaves on the sweltering farmland of Louisiana. The role, incidentally, has earned him an [Oscar nomination for Best Supporting Actor](https://www.ynet.co.il/articles/0,7340,L-4477534,00.html).
 
 "It's an intense role, but I made a point of keeping my distance from it," he says. "It would have been pretty perverse of me to use this character as some kind of therapy. It's an important story, so I went into it with a lot of respect and a lot of responsibility. I wanted to take on the responsibility of becoming Master Epps because I think he's so central to Solomon's journey. More than anything I wanted to honor Solomon and all the slaves. You could practically feel their spirits dancing around the plantations."
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Michael Fassbender as Edwin Epps in 12 Years a Slave*
 
-**You handle the whip like an expert.**
+**Did you have to learn to use the whip?**
 
 "I had to train for it. We're talking about a whip nearly two meters long. There's a technique to it, because it can come back at you. I practiced the crack a lot. The same way Chiwetel practiced the violin, I practiced the whip."
 
@@ -69,7 +70,7 @@ Speaking of dropping your guard: after dropping the weight for Hunger and going 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Michael Fassbender. Life in the fast lane (Photo: MCT)*
 
-When he isn't beating slaves in Louisiana, Fassbender divides his time between London and Los Angeles, travels whenever he can, and goes in for extreme sports, racing above all. "I love riding motorcycles, I'm learning to surf, I love traveling, new cultures, new people," he says. "Usually the minute I wrap a shoot I'm gone, already on my way to some adventure. I've always been athletic and physical, very active. I love karting and racing, I love watching motorsport. Karting is as close as I'll ever get to Formula 1, though my dream is to write, direct and star in a film about car racing."
+When he isn't on set, Fassbender divides his time between London and Los Angeles, travels whenever he can, and goes in for extreme sports, racing above all. "I love riding motorcycles, I'm learning to surf, I love traveling, new cultures, new people," he says. "Usually the minute I wrap a shoot I'm gone, already on my way to some adventure. I've always been athletic and physical, very active. I love karting and racing, I love watching motorsport. Karting is as close as I'll ever get to Formula 1, though my dream is to write, direct and star in a film about car racing."
 
 **What about a personal life? Marriage, say, or a family?**
 

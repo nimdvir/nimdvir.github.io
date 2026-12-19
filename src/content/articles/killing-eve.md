@@ -6,6 +6,7 @@ summary: What made television critics declare Killing Eve a perfect series? How 
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Sandra Oh and Jodie Comer
 subjects:
 - Sandra Oh
@@ -68,9 +69,9 @@ Oh: "For some viewers it's a spy thriller, others see it as a parable of modern 
 
 * * *
 
-Scolding journalists and grading the quality of their questions are hobbies of Oh's, and they help her cultivate an intellectual, bordering on intimidating, air. She likes to open her answers with "That's a really good question" or "I don't like that question at all," she reprimands journalists who interrupt one another, and she isn't afraid to say that "I've noticed the men here aren't letting their female colleagues speak, and maybe that means there are too many men in the room."
+Oh does not hesitate to challenge journalists and their questions. She likes to open her answers with "That's a really good question" or "I don't like that question at all," she reprimands journalists who interrupt one another, and she isn't afraid to say that "I've noticed the men here aren't letting their female colleagues speak, and maybe that means there are too many men in the room."
 
-Perhaps the strict vibe is simply the way Oh, 47 (and looking a good deal younger, if I may), savors the superstar status the show has brought her over the past year. She was born in Canada to Korean immigrants who were not especially pleased that their daughter was drawn to acting. What particularly annoyed them was her decision to give up a university scholarship in journalism for drama school in Montreal.
+Perhaps the strict vibe is simply the way Oh, 47, savors the superstar status the show has brought her over the past year. She was born in Canada to Korean immigrants who were not especially pleased that their daughter was drawn to acting. What particularly annoyed them was her decision to give up a university scholarship in journalism for drama school in Montreal.
 
 <figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795377136/PersonalSite/Interviews/W089-killing-eve/original-photo-2.jpg" alt="Sandra Oh in the second season of Killing Eve. &quot;You could say that sexuality and exploring its limits are motifs of ours on the show&quot;" loading="lazy" width="4500" height="3000" /><figcaption>Sandra Oh in the second season of Killing Eve. &quot;You could say that sexuality and exploring its limits are motifs of ours on the show&quot; <span class="photo-credit">Photo: Aimee Spinks / BBC America</span></figcaption></figure>
 
@@ -122,7 +123,7 @@ She laughs. "I was told to make sure Villanelle was two things: a strange woman,
 
 "I don't think she's especially sexual, or at least not in the way we've been used to seeing from women like her on screen. She's just herself. We never discussed on the show what she is or what her orientation is. She lives her life, and that's fine. It makes me very happy that the audience sees something sexual in her, that they accept her."
 
-<figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795377137/PersonalSite/Interviews/W089-killing-eve/original-photo-3.jpg" alt="Jodie Comer as Villanelle. &quot;I could completely identify with the label psychopath&quot;" loading="lazy" width="2400" height="1600" /><figcaption>Jodie Comer as Villanelle. &quot;I could completely identify with the label psychopath&quot; <span class="photo-credit">Photo: Aimee Spinks / BBC America</span></figcaption></figure>
+<figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795377137/PersonalSite/Interviews/W089-killing-eve/original-photo-3.jpg" alt="Jodie Comer as Villanelle" loading="lazy" width="2400" height="1600" /><figcaption>Jodie Comer as Villanelle <span class="photo-credit">Photo: Aimee Spinks / BBC America</span></figcaption></figure>
 
 Sandra Oh backs her up. "When a person feels comfortable in their own skin, it attracts others. Jodie's sexuality doesn't come from magazines or from a bunch of men telling her what she has to do to be sexy. Her sex appeal comes from her ease. I think a lot of women can identify with her sexual fluidity.
 
@@ -154,7 +155,7 @@ Most of the physically hard scenes fall to Comer. "I finish most shooting days w
 
 **Is it hard to work with so much fake blood?**
 
-"It's actually very tasty, you know? I found out they make it from sugar, so what you see spurting all over me is a kind of pure liquid sugar. I don't eat it, don't write that! But if it gets in my mouth, and that happens quite a lot, I'm not complaining."
+"It's actually very tasty, you know? I found out they make it from sugar, so what you see spurting all over me is a kind of pure liquid sugar. I don't eat it. But if it gets in my mouth, and that happens quite a lot, I'm not complaining."
 
 **What was your favorite murder last season?**
 

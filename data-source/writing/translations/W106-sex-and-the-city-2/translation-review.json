@@ -53,8 +53,6 @@
     "The '45 states' figure is the source's (2010) and is left as printed."
   ],
   "unresolvedQuestions": [
-    "Whether Nim can identify which sections he wrote, which would allow the piece to be used as a voice sample for those parts.",
-    "'ערבי מחמד אוחצ'י' ('a campy pet Arab') will land harder in English in 2026 than it did in Hebrew in 2010. Keep, soften, or note?",
     "The Samantha/Miranda mix-up: leave as printed, or add a correction note?"
   ],
   "portfolioGroup": "review",
@@ -78,5 +76,10 @@
     "Stray '' '' quotation marks around titles"
   ],
   "revisedOn": "2026-12-18",
-  "revisedBy": "Claude Opus 5.5, from the Hebrew"
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
+  "nimAnswers20261218": [
+    "'ערבי מחמד אוחצ'י' is softened to 'a campy Arab sidekick'.",
+    "Nim says the whole text is Nim's writing; the printed joint byline stays because that is how nrg published it."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

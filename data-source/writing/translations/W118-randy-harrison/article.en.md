@@ -1,8 +1,8 @@
 ---
 articleId: "W118"
 title: "\"Nobody Has a Chance with Me\": An Interview with Randy Harrison"
-subtitle: "Hot on the heels of Justin Bieber, another Justin is landing in Israel, and getting a different community worked up. Randy Harrison, the star of Queer as Folk, arrives this week to talk about patience, tolerance and accepting people who are different. \"Mostly I speak out against violence and bullying,\" he tells Rating, Maariv's TV supplement. Menachem Ben, the anti-gay columnist, is invited too"
-summary: "Hot on the heels of Justin Bieber, another Justin is landing in Israel, and getting a different community worked up. Randy Harrison, the star of Queer as Folk, arrives this week to talk about patience, tolerance and accepting people who are different. \"Mostly I speak out against violence and bullying,\" he tells Rating, Maariv's TV supplement. Menachem Ben, the anti-gay columnist, is invited too"
+subtitle: "Hot on the heels of Justin Bieber, another Justin is landing in Israel, and getting a different community worked up. Randy Harrison, the star of Queer as Folk, arrives this week to talk about patience, tolerance and accepting people who are different. \"Mostly I speak out against violence and bullying,\" he tells Rating, Maariv's TV supplement."
+summary: "Hot on the heels of Justin Bieber, another Justin is landing in Israel, and getting a different community worked up. Randy Harrison, the star of Queer as Folk, arrives this week to talk about patience, tolerance and accepting people who are different. \"Mostly I speak out against violence and bullying,\" he tells Rating, Maariv's TV supplement."
 author: "Nimrod Dvir"
 interviewee: "Randy Harrison"
 subjects: ["Randy Harrison", "Queer as Folk"]
@@ -20,13 +20,14 @@ sourceExtraction: "../../originals/W118-randy-harrison/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-10-31"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Hot on the heels of Justin Bieber, another Justin is landing in Israel, and getting a different community worked up. Randy Harrison, the star of Queer as Folk, arrives this week to talk about patience, tolerance and accepting people who are different. "Mostly I speak out against violence and bullying," he tells Rating, Maariv's TV supplement. Menachem Ben, the anti-gay columnist, is invited too*
+*Hot on the heels of Justin Bieber, another Justin is landing in Israel, and getting a different community worked up. Randy Harrison, the star of Queer as Folk, arrives this week to talk about patience, tolerance and accepting people who are different. "Mostly I speak out against violence and bullying," he tells Rating, Maariv's TV supplement.*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in nrg Maariv on May 15, 2011. [Read the original in Hebrew](https://www.makorrishon.co.il/nrg/online/47/ART2/240/297.html).*
 
-Growing up is no picnic, especially when the whole world and its gay brother remember you as a smooth young spring chicken. That, more or less, is the life story so far of Randy Harrison, who played Justin, the gay kid on the hit American series Queer as Folk.
+Growing up is no picnic, especially when the whole world remembers you as a teenager. That, more or less, is the life story so far of Randy Harrison, who played Justin, the gay kid on the hit American series Queer as Folk.
 
 From 2000 to 2005 Randy was synonymous with Justin, who started the groundbreaking series as a gay high schooler still working things out and finished it as a proud gay man about to marry the gorgeous Brian Kinney. In real life Randy is already 34, which doesn't stop people from pointing it out to him all the time and asking how Justin is doing.
 
@@ -53,7 +54,7 @@ During the visit Harrison will take part in conferences promoting the gay commun
 
 ## Out Since 15
 
-Queer as Folk, as mentioned, was a real revolution in how gay men and lesbians were shown on American television. Where gay characters had made do with a hint of a sex life, Queer as Folk bombarded the screen with explicit sex, steamy kisses, wild parties and everything else that goes with the gay lifestyle. Justin, meaning Harrison, became an overnight star in gay circles and well beyond. "It was insane," he says of the period. "We were hugely popular on a global scale. I have to admit that at the time I had a very hard time with it."
+Queer as Folk, as mentioned, was a real revolution in how gay men and lesbians were shown on American television. Where gay characters had made do with a hint of a sex life, Queer as Folk bombarded the screen with explicit sex, steamy kisses and wild parties. Justin, meaning Harrison, became an overnight star in gay circles and well beyond. "It was insane," he says of the period. "We were hugely popular on a global scale. I have to admit that at the time I had a very hard time with it."
 
 **Why?**
 
@@ -86,7 +87,7 @@ Since the series went off the air in 2005, Harrison has mostly done theater. He 
 
 "In the end, for me the show didn't change anything. The good and the bad of it left me on neutral ground. When it ended, I didn't feel it was something I could build on. If anything, I felt I was starting over. That was frustrating, but also exciting. I knew what I wanted to be, and that was refreshing."
 
-**You do know the gay community in Israel is very excited about your visit? It'll be like throwing a steak into a lion cage.**
+**You do know the gay community in Israel is very excited about your visit?**
 
 Harrison laughs. "That's exciting, it makes me really happy. I'd rather people were excited than not. But I won't give it a second thought. I'm not planning anything on this trip. You can write that nobody has a chance with me."
 

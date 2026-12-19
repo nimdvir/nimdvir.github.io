@@ -356,6 +356,8 @@ def main() -> int:
             data["thirdPartyCoverage"] = True
         if coauthored:
             data["coauthored"] = True
+        if fm.get("editedForSite"):
+            data["editedForSite"] = True
         if fm.get("interviewee"):
             data["interviewee"] = str(fm["interviewee"]).strip()
         subjects = [str(s).strip() for s in (fm.get("subjects") or []) if str(s).strip()]

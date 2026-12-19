@@ -39,8 +39,7 @@
     "'מקבלת אורחים מתמיד' seems to be missing a word (perhaps 'יותר מתמיד'); rendered 'as welcoming as ever'."
   ],
   "unresolvedQuestions": [
-    "Confirm that 'למרות המקפים' was meant as 'המעקפים' (detours).",
-    "What does 'עשה בר-זוהר' refer to? A two-word gloss would help an English reader."
+    "Confirm that 'למרות המקפים' was meant as 'המעקפים' (detours)."
   ],
   "portfolioGroup": "column",
   "headings": 0,
@@ -67,5 +66,9 @@
     "Unexplained Pnai Plus, Rosh 1 and GO"
   ],
   "revisedOn": "2026-12-18",
-  "revisedBy": "Claude Opus 5.5, from the Hebrew"
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
+  "nimAnswers20261218": [
+    "'עשה בר-זוהר' means he acted like the actress Yael Bar-Zohar."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

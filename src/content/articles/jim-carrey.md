@@ -5,6 +5,7 @@ summary: Jim Carrey, at New York's Waldorf Astoria with Téa Leoni, talks about 
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Jim Carrey
 subjects:
 - Jim Carrey
@@ -34,7 +35,7 @@ They used to tell us crime doesn't pay. Then again, they also used to tell us Ji
 
 <figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795377127/PersonalSite/Interviews/W002-jim-carrey/original-photo-1.jpg" alt="Jim Carrey, Téa Leoni" loading="lazy" width="960" height="640" /><figcaption>Jim Carrey, Téa Leoni <span class="photo-credit">Photo: Columbia Pictures publicity still</span></figcaption></figure>
 
-From a distance Dick and Jane looks like one more family comedy, the kind where Jim Carrey mostly pulls faces. The story: Dick (Carrey) and Jane (Téa Leoni) are a suburban couple who suffer a sudden financial crash. Desperate, the two take to robbing stores and set off on a Robin Hood crusade to win back their self-respect. Sounds light. Up close, it turns out to be nothing less than an advertisement for anarchy: the film gleefully shouts the benefits of a life of crime while slipping in poison darts at Botox, migrant workers, George Bush and other musty corners of today's America.
+From a distance Dick and Jane looks like one more family comedy, the kind where Jim Carrey mostly pulls faces. The story: Dick (Carrey) and Jane (Téa Leoni) are a suburban couple who suffer a sudden financial crash. Desperate, the two take to robbing stores and set off on a Robin Hood crusade to win back their self-respect. Sounds light. Up close, it turns out to be nothing less than an advertisement for anarchy: the film gleefully shouts the benefits of a life of crime while slipping in poison darts at Botox, George Bush and other musty corners of today's America.
 
 Like the film, Carrey, 43, is a surprise up close. Sitting beside Leoni at New York's Waldorf Astoria, the comic genius leaves the familiar rubber face in the drawer and goes instead for social messaging. "The film deals with a very serious subject in a funny way," he opens. "Think about the story: two people slide to the poverty line and get dragged into crime. That could have been a tearjerker in a heartbeat."
 
@@ -74,13 +75,13 @@ A lot of water has gone over Niagara since the janitor days. Carrey, who burst o
 
 "The truth is the first time I met Téa was seven hours before we started shooting. For me, coming to a shoot without rehearsals is like showing up for the first day of school without pants. Luckily we had a spark from the first moment. Originally the romance between the characters wasn't supposed to be emphasized at all. Dick and Jane's love came straight out of us. Téa goes along with my nonsense. My jokes just bounce off her and back again. She's a comically flexible girl, very collaborative."
 
-**In the film, part of what drives the characters is who has the nicer car, the more prestigious job and so on. Do you feel the pressure of "whose is bigger" too?**
+**In the film, part of what drives the characters is who has the nicer car, the more prestigious job and so on. Do you feel that pressure too?**
 
 "What can you do, the neighbor's grass always looks greener. We have a bit in the film where my character steals grass, literally, from the neighbors. The funny thing is that this week I saw a news story about a pair of dentists who stole their neighbors' lawn. Apparently it's less far-fetched than we thought."
 
 **A whole interview has gone by without a word about your private life. Inviting the press into your home isn't your cup of tea?**
 
-"I'm very lucky I never became one of those tabloid things. Yes, there are photographers following me, but luckily I've never been dragged into that gossip mud. Not that there's anything wrong with exposure, I love exposing myself (laughs), but my personal life is private. There isn't much pressure on me to share. There's so much media today that people are simply desperate for attention and will do anything. With me, in any case, love is not for sale. Besides, I don't go out at all."
+"I'm very lucky I never became one of those tabloid things. Yes, there are photographers following me, but luckily I've never been dragged into that gossip mud. There isn't much pressure on me to share. There's so much media today that people are simply desperate for attention and will do anything. With me, in any case, love is not for sale. Besides, I don't go out at all."
 
 **Why not, actually?**
 

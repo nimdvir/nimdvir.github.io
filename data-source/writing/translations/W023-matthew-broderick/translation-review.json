@@ -46,5 +46,6 @@
     "Confirm whether the Easy A credit should carry a translator's note or be left as a source error."
   ],
   "translationPath": "data-source/writing/translations/W023-matthew-broderick/article.en.md",
-  "hebrewSource": "data-source/writing/originals/W023-matthew-broderick/article.he.md"
+  "hebrewSource": "data-source/writing/originals/W023-matthew-broderick/article.he.md",
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

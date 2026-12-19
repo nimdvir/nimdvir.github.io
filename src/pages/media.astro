@@ -60,7 +60,6 @@ const clips = [
     name: "The Dictator press conference",
     description: "I went to a press conference in New York to ask Sacha Baron Cohen a question. He turned up in character as the Dictator.",
     date: "2012-05-08",
-    coverage: "/articles/dictator-coverage/",
   },
 ].map((clip) => {
   const still = homeGallery.find((item) => item.youtubeId === clip.id)!;
@@ -156,7 +155,7 @@ const headshot = "/images/headshot2025.jpg";
             </a>
           </div>
           <h3>{clip.name}</h3>
-          <p>{clip.description} {clip.coverage && <a href={clip.coverage}>Read Ynet’s coverage.</a>}</p>
+          <p>{clip.description}</p>
           <p class="small">
             <time datetime={clip.date}>{new Date(clip.date).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}</time>
             {" · "}<a href={clip.url} target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>

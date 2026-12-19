@@ -6,6 +6,7 @@ summary: Director Spike Lee has stopped paying much attention to what the Academ
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Spike Lee and Elizabeth Olsen
 subjects:
 - Spike Lee
@@ -31,9 +32,9 @@ imageCredit: 'Photo: MCT'
 draft: false
 ---
 
-Spike Lee, 56, stopped being the kicking, biting filmmaker who fed the world angry "joints" a long time ago. The African American director identified with political and social message films like Do the Right Thing and Malcolm X has mellowed in recent years. The people who work with him say so too: they report a warm, easygoing mood on his sets, almost like a favorite uncle's.
+Spike Lee, 56, left behind his reputation as a combative filmmaker a long time ago. The African American director identified with political and social message films like Do the Right Thing and Malcolm X has mellowed in recent years. The people who work with him say so too: they report a warm, easygoing mood on his sets, almost like a favorite uncle's.
 
-Still, Lee can bring the groove he is known for, as in his new action film, [Oldboy](https://www.ynet.co.il/articles/0,7340,L-4461919,00.html), a fresh take on Park Chan-wook's classic 2003 Korean thriller, with Josh Brolin (No Country for Old Men) and Elizabeth Olsen (Martha Marcy May Marlene) in the leads. The plot follows a hard-drinking advertising executive (Brolin) who, one drunken night, is kidnapped and locked for twenty years in a room cut off from the world. When he gets out, he sets off to find out why he was locked up and, no less important, why he was suddenly let go.
+Still, Lee can bring the edge he is known for, as in his new action film, [Oldboy](https://www.ynet.co.il/articles/0,7340,L-4461919,00.html), a fresh take on Park Chan-wook's classic 2003 Korean thriller, with Josh Brolin (No Country for Old Men) and Elizabeth Olsen (Martha Marcy May Marlene) in the leads. The plot follows a hard-drinking advertising executive (Brolin) who, one drunken night, is kidnapped and locked for twenty years in a room cut off from the world. When he gets out, he sets off to find out why he was locked up and, no less important, why he was suddenly let go.
 
 "I don't call it a remake. I call it a reinterpretation," Lee explains. "The Korean film was an adaptation itself. It's based on a Japanese manga. So the 'original' wasn't original either. Before I took the project on I got the blessing of Park Chan-wook, the director of the Korean version, who told me, 'Make your own film.' I respected the original, but as far as I'm concerned the source is the Japanese manga. I feel like we made a new film here."
 
@@ -57,7 +58,7 @@ For all the gloom, Olsen reports that behind the scenes it was actually nice. "S
 
 **You have a particularly daring sex scene in there. Did that go just as easily?**
 
-"That one especially. I get the feeling Spike doesn't much like sex scenes. That's why we did only one take of it, and everything was out in the open because we'd talked about it so much beforehand. He did everything he could to make me comfortable. Before I knew what was happening, it was over." Lee adds: "If people aren't relaxed, you don't get what you want."
+"That one especially. I get the feeling Spike doesn't much like sex scenes. That's why we did only one take of it, and everything was out in the open because we'd talked about it so much beforehand. He did everything he could to make me comfortable. Before I knew what was happening, it was over."
 
 **Interesting that just now, when there are quite a few films with Black actors in lead roles (12 Years a Slave, The Butler), your film for once isn't about the subject.**
 

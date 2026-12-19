@@ -1,8 +1,8 @@
 ---
 articleId: "W098"
 title: "Gila Gamliel Fears the Day \"The Handmaid's Tale\" Becomes Reality in Israel"
-subtitle: "Gila Gamliel, Israel's minister for social equality, no longer protests outside the prime minister's residence, is disappointed in the opposition under Avi Gabbay, would rather you talked about what she does than about the dresses she wears, and hopes Israel's women will be strong, unlike Israeli democracy. An interview"
-summary: "Gila Gamliel, Israel's minister for social equality, no longer protests outside the prime minister's residence, is disappointed in the opposition under Avi Gabbay, would rather you talked about what she does than about the dresses she wears, and hopes Israel's women will be strong, unlike Israeli democracy. An interview"
+subtitle: "Gila Gamliel, Israel's minister for social equality, no longer protests outside the prime minister's residence, is disappointed in the opposition under Avi Gabbay, would rather you talked about what she does than about the dresses she wears, and hopes Israel's women will be strong. An interview"
+summary: "Gila Gamliel, Israel's minister for social equality, no longer protests outside the prime minister's residence, is disappointed in the opposition under Avi Gabbay, would rather you talked about what she does than about the dresses she wears, and hopes Israel's women will be strong. An interview"
 author: "Nimrod Dvir"
 interviewee: "Gila Gamliel"
 subjects: ["Gila Gamliel"]
@@ -20,16 +20,17 @@ sourceExtraction: "../../originals/W098-gila-gamliel/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Gila Gamliel, Israel's minister for social equality, no longer protests outside the prime minister's residence, is disappointed in the opposition under Avi Gabbay, would rather you talked about what she does than about the dresses she wears, and hopes Israel's women will be strong, unlike Israeli democracy. An interview*
+*Gila Gamliel, Israel's minister for social equality, no longer protests outside the prime minister's residence, is disappointed in the opposition under Avi Gabbay, would rather you talked about what she does than about the dresses she wears, and hopes Israel's women will be strong. An interview*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in At on November 7, 2017. [Read the original in Hebrew](https://www.atmag.co.il/%D7%92%D7%99%D7%9C%D7%94-%D7%92%D7%9E%D7%9C%D7%99%D7%90%D7%9C-%D7%A8%D7%99%D7%90%D7%99%D7%95%D7%9F/).*
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Gila Gamliel | Dress: Marc Cain | Photo: Ilya Melnikov (Ilya Melnikov)*
 
-A lot has changed in Gila Gamliel in the 14 years since she was first elected to the Knesset, Israel's parliament. In her early years she made her name as a brawler and a provocateur. She arrives at her current post, minister for social equality, and at this interview, in a far more conciliatory frame of mind. "My first term was a catastrophe, in my view," she admits. "It was belligerent, populist. I'm glad I was out of the Knesset for a while and got some perspective. Once I was out I understood that this was not the way. I worked with a personal coach, and when I came back I decided to focus more on getting things done and on the mission." The mission, as Gamliel sees it, includes her call, together with Eva Medzhibozh, director general of the Authority for the Advancement of the Status of Women, for Alex Gilady to be fired from Keshet, one of the two companies that run Israel's Channel 2, after his name was linked in recent days to suspected sexual harassment and assault. Today (Wednesday), under public pressure and calls of this kind, Gilady suspended himself until further notice.
+A lot has changed in Gila Gamliel in the 14 years since she was first elected to the Knesset, Israel's parliament. In her early years she made her name as a brawler and a provocateur. She arrives at her current post, minister for social equality, and at this interview, in a far more conciliatory frame of mind. "My first term was a catastrophe, in my view," she admits. "It was belligerent, populist. I'm glad I was out of the Knesset for a while and got some perspective. Once I was out I understood that this was not the way. I worked with a personal coach, and when I came back I decided to focus more on getting things done and on the mission."
 
 "Some people are all about the headline. I've been there too. It's very easy: you have a microphone, you come out with a bombastic statement and you get all the headlines. So today I don't lead the evening news, but my work matters, and that's what I get up for in the morning."
 
@@ -81,7 +82,7 @@ In these sensitive days Gamliel is careful not to trash a colleague, as she did 
 
 Equality, and a leg up for the weak, has been close to Gamliel's heart since childhood. She grew up in a small shack in the Gedera neighborhood known as the Blind Quarter, the youngest of six. Her parents, Yosef and Aliza, immigrated from Libya and Yemen. She set out to go far: bachelor's and master's degrees in law, bachelor's and master's degrees in philosophy, and the chair of the National Union of Students, until she decided to run for the Knesset on the list of the Likud, Benjamin Netanyahu's party.
 
-Today Gamliel, 43, lives in the Mishtela neighborhood on the edge of Tel Aviv ("I can't live downtown, I'm a little claustrophobic") with her family: her partner, Hovav Dimri, a lawyer in private practice a decade her junior, and their daughters, Tahel, 8, and Yael, 6.
+Today Gamliel, 43, lives on the edge of Tel Aviv with her family: her partner, Hovav Dimri, a lawyer in private practice, and their two daughters.
 
 **It sounds like you and your husband are both very busy. How do you split things at home?**
 
@@ -95,7 +96,7 @@ Today Gamliel, 43, lives in the Mishtela neighborhood on the edge of Tel Aviv ("
 *"To me the ideal is equal parenting" | Striped dress: Missoni for Factory 54, black jacket: Sonia Rykiel for Tactic | Photo: Ilya Melnikov*
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
-*Gamliel with her daughters*
+*Photo not used on this website*
 
 **Merav Michaeli, a Knesset member for the opposition Labor Party, made headlines recently with a controversial statement against the family unit.**
 

@@ -1,11 +1,12 @@
 ---
 articleId: W010
 title: Master Class
-subtitle: Bill Masters, a writer on Seinfeld, Murphy Brown and other American series, shares studio secrets in a special interview with Ynet, talks about the genre's decline in the face of reality TV and wonders how it is that the Jewish state doesn't have more sitcoms
-summary: Bill Masters, a writer on Seinfeld, Murphy Brown and other American series, shares studio secrets in a special interview with Ynet, talks about the genre's decline in the face of reality TV and wonders how it is that the Jewish state doesn't have more sitcoms
+subtitle: Bill Masters, a writer on Seinfeld, Murphy Brown and other American series, shares studio secrets in a special interview with Ynet, talks about the genre's decline in the face of reality TV and wonders why Israel doesn't have more sitcoms
+summary: Bill Masters, a writer on Seinfeld, Murphy Brown and other American series, shares studio secrets in a special interview with Ynet, talks about the genre's decline in the face of reality TV and wonders why Israel doesn't have more sitcoms
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Bill Masters
 subjects:
 - Bill Masters
@@ -65,7 +66,7 @@ The writing, Masters says, goes on even during the shoot. "During filming the wr
 
 ## The Shelf Life of a Laugh
 
-Over the years, as everyone knows, the American sitcom became one of the biggest successes in television entertainment anywhere in the world. Masters can't put his finger on exactly why. "I think American humor works well. You don't have many sitcoms in Israel, and that's pretty strange. In America comedy was always a very Jewish thing, American humor is built squarely on Jewishness, so you have no excuse not to be funny. You're a whole country full of Jews. Get to it."
+Over the years, as everyone knows, the American sitcom became one of the biggest successes in television entertainment anywhere in the world. Masters can't put his finger on exactly why. "I think American humor works well. You don't have many sitcoms in Israel, and that's pretty strange. In America comedy was always a very Jewish thing, American humor is built squarely on Jewishness, so you have no excuse not to be funny."
 
 **What do you make of the claim that the sitcom is dead?**
 

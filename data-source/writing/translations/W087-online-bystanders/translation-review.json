@@ -6,7 +6,7 @@
     "author": "Nimrod Dvir",
     "bylineAsPrinted": "נמרוד דביר"
   },
-  "englishTitle": "Dead on Air",
+  "englishTitle": "When a Suicide Is Streamed Live",
   "sourceTextBlocks": 6,
   "translatedTextBlocks": 6,
   "questionBlocks": 0,
@@ -38,9 +38,7 @@
     "The subtitle says thousands of users stayed indifferent; the body says the stream ran before dozens ('עשרות'). Both kept as printed.",
     "'על השער שלנו' (our cover) suggests the column also ran in a print magazine; the Ynet page does not name it."
   ],
-  "unresolvedQuestions": [
-    "Subtitle 'thousands' and body 'dozens' disagree in the Hebrew. Does Nim want a note on the page?"
-  ],
+  "unresolvedQuestions": [],
   "portfolioGroup": "column",
   "israeliTermsRendered": {
     "עינב בובליל": "'Big Brother's Einav Boublil' (established spelling, checked against English Wikipedia's page on season 1 of the Israeli Big Brother)"
@@ -59,5 +57,9 @@
     "'Einav Bubil', a misspelling of Boublil"
   ],
   "revisedOn": "2026-12-18",
-  "revisedBy": "Claude Opus 5.5, from the Hebrew"
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
+  "nimAnswers20261218": [
+    "The thousands/dozens mismatch stays as published."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

@@ -1,8 +1,8 @@
 ---
 articleId: "W172"
 title: "Steve Buscemi, Star of Boardwalk Empire, Isn't Afraid to Die"
-subtitle: "Nothing prepared our reporter for the moment he sat down next to Steve Buscemi and realized that his face is Angelina Jolie's, only in reverse. Three seasons into Boardwalk Empire, Buscemi still thinks Nucky Thompson is a fun guy, and he couldn't care less that the show's creators might kill him off"
-summary: "Nothing prepared our reporter for the moment he sat down next to Steve Buscemi and realized that his face is Angelina Jolie's, only in reverse. Three seasons into Boardwalk Empire, Buscemi still thinks Nucky Thompson is a fun guy, and he couldn't care less that the show's creators might kill him off"
+subtitle: "Three seasons into Boardwalk Empire, Steve Buscemi still thinks Nucky Thompson is a fun guy, and he couldn't care less that the show's creators might kill him off"
+summary: "Three seasons into Boardwalk Empire, Steve Buscemi still thinks Nucky Thompson is a fun guy, and he couldn't care less that the show's creators might kill him off"
 author: "Nimrod Dvir"
 interviewee: "Steve Buscemi"
 subjects: ["Steve Buscemi", "Boardwalk Empire"]
@@ -20,18 +20,17 @@ sourceExtraction: "../../originals/W172-steve-buscemi/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-10-31"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Nothing prepared our reporter for the moment he sat down next to Steve Buscemi and realized that his face is Angelina Jolie's, only in reverse. Three seasons into Boardwalk Empire, Buscemi still thinks Nucky Thompson is a fun guy, and he couldn't care less that the show's creators might kill him off*
+*Three seasons into Boardwalk Empire, Steve Buscemi still thinks Nucky Thompson is a fun guy, and he couldn't care less that the show's creators might kill him off*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Xnet on October 16, 2012. [Read the original in Hebrew](https://xnet.ynet.co.il/xo/articles/0,7340,L-3097837,00.html).*
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *For Pnai Plus use. Steve Buscemi, Boardwalk Empire ("I've gotten used to seeing my face everywhere. I don't notice it anymore." Buscemi)*
 
-You know hypnotic beauty? The kind that settles on a person and turns heads in every room he walks into? Well, Steve Buscemi has hypnotic ugliness. I apologize in advance to anyone I'm about to offend, but just as every article about [Angelina Jolie](https://xnet.ynet.co.il/articles/0,7340,L-3095423,00.html) opens with a description of stunning beauty, I have no choice but to deal with how ugly Buscemi is.
-
-Beauty is a matter of taste, of course, but objectively speaking, Buscemi, 54, has the face of an ostrich, and when he talks it contorts like a gecko after a light microwaving. He probably wouldn't even be offended to read this. After all, the singular looks, plus a talent for stealing the show, have set him up with an excellent career and made him a byword for quality.
+Steve Buscemi, 54, has a talent for stealing the show, one that has set him up with an excellent career and made him a byword for quality.
 
 He stood out in memorable supporting roles in Reservoir Dogs and Armageddon, and became a Coen brothers favorite in The Big Lebowski, Fargo and others.
 
@@ -43,7 +42,7 @@ To mark the third season's premiere in the United States (and in Israel on the y
 
 Not that you can blame him: the journalist before me asked him, in all seriousness, which meal of the day is his favorite (his character holds forth on the subject at the start of the third season), while a French journalist scolded him for "only" acting in the series and not directing any episodes, which makes him "not quality."
 
-Then again, the condescension is a little irritating. After all, he is not Madonna yet. In fact, the character he plays would surely do a better job than he does of buttering up journalists, and would show me more of a good time. When I tell him this, he chuckles.
+Then again, the condescension is a little irritating. After all, he is not Madonna yet. In fact, the character he plays would surely do a better job than he does of buttering up journalists. When I tell him this, he chuckles.
 
 "I'm glad you like him," he says. "I think a lot of those guys, mobsters like him, were likable. I don't know that I'd want to go out for a night with Al Capone, but I've read he was fun to be around. I guess that's part of who they are: charming sometimes, and sometimes not. I don't think a gangster even tries to file himself under 'good' or 'bad.' He's just who he is."
 
@@ -82,9 +81,9 @@ The Boardwalk Empire role, as noted, has helped fill Buscemi's shelf with awards
 
 "On the other hand, it's a period of incredible change. On the show I'm fascinated by the changes between 1920 and 1923. Even the clothes changed. I love looking at the wardrobe, and I've started noticing details. Once I stopped a take because in the middle of a scene I suddenly noticed that the extra standing next to me had a tattoo showing on her back. Maybe it wouldn't have shown up on camera, but tattoos weren't accepted back then, so it felt completely out of place to me."
 
-If Buscemi used to be known as "that guy from," thanks to an endless string of supporting roles, Boardwalk Empire has changed that. Ahead of the third season, HBO decided to promote the show by plastering Buscemi's face across the entire city, from giant billboards in the streets to the decoration of subway stations and pay phones. And as we've established, it is not the prettiest mug in town.
+If Buscemi used to be known as "that guy from," thanks to an endless string of supporting roles, Boardwalk Empire has changed that. Ahead of the third season, HBO decided to promote the show by plastering Buscemi's face across the entire city, from giant billboards in the streets to the decoration of subway stations and pay phones.
 
-"I've gotten used to seeing my face everywhere," says Buscemi, who lives in Brooklyn with his wife, the artist Jo Andres. "I don't notice it anymore. It has brought me more positive reactions, though. A lot more people call me Nucky on the street. Kids are crazy about me too."
+"I've gotten used to seeing my face everywhere," says Buscemi. "I don't notice it anymore. It has brought me more positive reactions, though. A lot more people call me Nucky on the street. Kids are crazy about me too."
 
 **Kids know you by your voice too. Another animated film you voiced, Hotel Transylvania, just came out.**
 

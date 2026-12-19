@@ -70,5 +70,6 @@
     "Whether the tag set should include 'New York' (the interview was conducted there, per the byline) and whether 'Gender' belongs; left as found."
   ],
   "translationPath": "data-source/writing/translations/W021-eva-mendes/article.en.md",
-  "hebrewSource": "data-source/writing/originals/W021-eva-mendes/article.he.md"
+  "hebrewSource": "data-source/writing/originals/W021-eva-mendes/article.he.md",
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

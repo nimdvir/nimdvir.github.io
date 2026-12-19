@@ -113,6 +113,7 @@ const articles = defineCollection({
       authors: z.array(z.string()).default([]),
       thirdPartyCoverage: z.boolean().default(false),
       coauthored: z.boolean().default(false),
+      editedForSite: z.boolean().default(false),
       interviewee: z.string().optional(),
       subjects: z.array(z.string()).default([]),
       date: z.string(),

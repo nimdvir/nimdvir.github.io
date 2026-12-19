@@ -1,6 +1,6 @@
 {
   "articleId": "W126",
-  "englishTitle": "TO B: An Interview with Mel B",
+  "englishTitle": "To B or Not to B: An Interview with Mel B",
   "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "revisedOn": "2026-12-18",
@@ -44,9 +44,7 @@
     "'חיי המשפחה הנורמליים שניהלנו' is in the past tense in the Hebrew; kept.",
     "Quotation marks around the English show title are doubled in the source; normalized."
   ],
-  "unresolvedQuestions": [
-    "Title: keep 'TO B' or complete the pun as 'To B or Not to B'?"
-  ],
+  "unresolvedQuestions": [],
   "israeliTermsRendered": {
     "ערוץ החיים הטובים": "Israel's Good Life channel in the subtitle, then the Good Life channel",
     "רייטינג": "the entertainment magazine Rating in the subtitle, then Rating",
@@ -66,5 +64,9 @@
     "'What's your main and favorite occupation?'",
     "'What's the relationship between you?'",
     "'She's a very sweet and genuine person, with a very sharp business mind'"
-  ]
+  ],
+  "nimAnswers20261218": [
+    "Title completed as 'To B or Not to B'."
+  ],
+  "siteEdits20261218": "Edited for the website at Nim's request (remove explosive or risky content): passages that were crude, demeaning, unsourced or about private people were cut or toned down. The English page is therefore not a full translation; the Hebrew original is unchanged."
 }

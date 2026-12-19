@@ -6,6 +6,7 @@ summary: Ben Shani, one of Israel's top documentary journalists, is a fan of the
 kind: feature
 group: feature
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Ben Shani
 subjects:
 - Ben Shani
@@ -51,7 +52,7 @@ He has known Dayan for about a decade. "She came in to anchor Yoman as a stand-i
 
 "I always knew she was a phenomenon, but up close it's far more impressive. Usually, when I need someone to think a thing through with, she's the one I go to. I call her before every interview for advice and ideas on how to do it. She's an artist at it. The most impressive thing is to stand off to the side and watch her work. It's not a given that anyone would let you do that, and she was happy to let me watch her interview. Ilana Dayan is Uvda. There's no Uvda without Ilana. She's involved in everything. Ilana defines the job herself: she anchors, she's hands-on, and she sees every story. She follows every piece while it's being made. She prepares her own stories herself, down to the research, bringing in the subjects, talking to sources. She's there at the shoots, too. However hard you work, she works harder, and still manages the balance with family life better than you do. She's at her family's events and in their lives and still does the job as well as it can be done. She is very much a journalist."
 
-Shani is a family man himself. He lives in Herzliya with three kids: Uri, 10, Yonatan, 8, and Shiri, 2. "My wife says I always have to be shooting a story or I go crazy," he laughs. "I always need to know what I'm working on. It's no accident that I started shooting in June, the minute we went off the air."
+Shani is a family man himself. He has three kids. "My wife says I always have to be shooting a story or I go crazy," he laughs. "I always need to know what I'm working on. It's no accident that I started shooting in June, the minute we went off the air."
 
 **Did you always want to be a journalist?**
 

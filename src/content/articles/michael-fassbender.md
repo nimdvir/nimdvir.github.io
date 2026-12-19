@@ -1,11 +1,12 @@
 ---
 articleId: W165
 title: 'Michael Fassbender: ''I Hope Humanity Has Changed'''
-subtitle: 'Michael Fassbender''s third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a plantation owner who, in keeping with the times, brutalizes his slaves. In an interview he says he hopes all that is behind us, and that his villain is too: "It would have been pretty perverse of me to use this as therapy"'
-summary: 'Michael Fassbender''s third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a plantation owner who, in keeping with the times, brutalizes his slaves. In an interview he says he hopes all that is behind us, and that his villain is too: "It would have been pretty perverse of me to use this as therapy"'
+subtitle: 'Michael Fassbender''s third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a brutal plantation owner. In an interview he says he hopes all that is behind us, and that his villain is too: "It would have been pretty perverse of me to use this as therapy"'
+summary: 'Michael Fassbender''s third film with director Steve McQueen may yet win him an Oscar. In 12 Years a Slave he plays a brutal plantation owner. In an interview he says he hopes all that is behind us, and that his villain is too: "It would have been pretty perverse of me to use this as therapy"'
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Michael Fassbender
 subjects:
 - Michael Fassbender
@@ -43,13 +44,13 @@ Fassbender, 36, German-born and raised in Ireland, is known to audiences as the 
 
 <figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408713/PersonalSite/Interviews/W165-michael-fassbender/original-photo-1.jpg" alt="Steve McQueen and Michael Fassbender. Quite the pair" loading="lazy" width="640" height="360" /><figcaption>Steve McQueen and Michael Fassbender. Quite the pair <span class="photo-credit">Photo: Getty Images</span></figcaption></figure>
 
-Speaking of dropping your guard: after dropping the weight for Hunger and going full frontal in Shame, came 12 Years a Slave. Fassbender seems to take it a step further here, as a violent villain, violent toward women above all, who abuses his workers on the sweltering farmland of Louisiana. The role, incidentally, has earned him an [Oscar nomination for Best Supporting Actor](https://www.ynet.co.il/articles/0,7340,L-4477534,00.html).
+After Hunger and Shame, Fassbender seems to take it a step further here, as a violent villain, violent toward women above all, who abuses the people he enslaves on the sweltering farmland of Louisiana. The role, incidentally, has earned him an [Oscar nomination for Best Supporting Actor](https://www.ynet.co.il/articles/0,7340,L-4477534,00.html).
 
 "It's an intense role, but I made a point of keeping my distance from it," he says. "It would have been pretty perverse of me to use this character as some kind of therapy. It's an important story, so I went into it with a lot of respect and a lot of responsibility. I wanted to take on the responsibility of becoming Master Epps because I think he's so central to Solomon's journey. More than anything I wanted to honor Solomon and all the slaves. You could practically feel their spirits dancing around the plantations."
 
 <figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408713/PersonalSite/Interviews/W165-michael-fassbender/original-photo-2.jpg" alt="Michael Fassbender as Edwin Epps in 12 Years a Slave" loading="lazy" width="640" height="360" /><figcaption>Michael Fassbender as Edwin Epps in 12 Years a Slave <span class="photo-credit">Photo as published on Ynet</span></figcaption></figure>
 
-**You handle the whip like an expert.**
+**Did you have to learn to use the whip?**
 
 "I had to train for it. We're talking about a whip nearly two meters long. There's a technique to it, because it can come back at you. I practiced the crack a lot. The same way Chiwetel practiced the violin, I practiced the whip."
 
@@ -67,7 +68,7 @@ Speaking of dropping your guard: after dropping the weight for Hunger and going 
 
 <figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1760314693/PersonalSite/Interviews/W165-michael-fassbender/original-photo-5.jpg" alt="Michael Fassbender. Life in the fast lane" loading="lazy" width="490" height="490" /><figcaption>Michael Fassbender. Life in the fast lane <span class="photo-credit">Photo: MCT, as published on Ynet</span></figcaption></figure>
 
-When he isn't beating slaves in Louisiana, Fassbender divides his time between London and Los Angeles, travels whenever he can, and goes in for extreme sports, racing above all. "I love riding motorcycles, I'm learning to surf, I love traveling, new cultures, new people," he says. "Usually the minute I wrap a shoot I'm gone, already on my way to some adventure. I've always been athletic and physical, very active. I love karting and racing, I love watching motorsport. Karting is as close as I'll ever get to Formula 1, though my dream is to write, direct and star in a film about car racing."
+When he isn't on set, Fassbender divides his time between London and Los Angeles, travels whenever he can, and goes in for extreme sports, racing above all. "I love riding motorcycles, I'm learning to surf, I love traveling, new cultures, new people," he says. "Usually the minute I wrap a shoot I'm gone, already on my way to some adventure. I've always been athletic and physical, very active. I love karting and racing, I love watching motorsport. Karting is as close as I'll ever get to Formula 1, though my dream is to write, direct and star in a film about car racing."
 
 **What about a personal life? Marriage, say, or a family?**
 

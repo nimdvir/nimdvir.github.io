@@ -365,34 +365,6 @@
     "height": 854,
     "origin": "Cloudinary PersonalSite/Interviews (Nim's archive), placed 2026-11-22"
   },
-  "W058": {
-    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1760820184/PersonalSite/Interviews/W058-michael-lucas-israel-set/lead-photo.jpg",
-    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1760820184/PersonalSite/Interviews/W058-michael-lucas-israel-set/lead-photo.jpg",
-    "alt": "Michael Lucas",
-    "caption": "",
-    "credit": "Photographer not identified (from the author's archive)",
-    "width": 446,
-    "height": 600,
-    "origin": "Cloudinary PersonalSite/Interviews (Nim's archive), placed 2026-11-22",
-    "photos": {
-      "byCaption": [
-        {
-          "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1760819750/PersonalSite/Interviews/W058-michael-lucas-israel-set/original-photo-2-by-nim-dvir.jpg",
-          "width": 408,
-          "height": 258,
-          "credit": "Photo: Nimrod Dvir",
-          "match": "On set. In the lead role"
-        },
-        {
-          "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1760819751/PersonalSite/Interviews/W058-michael-lucas-israel-set/original-photo-3-by-nim-dvir.jpg",
-          "width": 408,
-          "height": 306,
-          "credit": "Photo: Nimrod Dvir",
-          "match": "Hard work, but satisfying"
-        }
-      ]
-    }
-  },
   "W118": {
     "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1770357351/PersonalSite/Interviews/W118-randy-harrison/lead-photo.jpg",
     "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1770357351/PersonalSite/Interviews/W118-randy-harrison/lead-photo.jpg",
@@ -427,7 +399,7 @@
         "width": 300,
         "height": 225,
         "alt": "David Duchovny and Téa Leoni under an umbrella at an outdoor event",
-        "caption": "Took him back. With his wife, Téa Leoni",
+        "caption": "With Téa Leoni",
         "credit": "Photo: EPA",
         "checklistRow": "138"
       },
@@ -576,28 +548,6 @@
       }
     }
   },
-  "W083": {
-    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1770357476/PersonalSite/Interviews/W083-dictator-coverage/original-photo-1-nim-dvir-sacha-baron-cohen.jpg",
-    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1770357476/PersonalSite/Interviews/W083-dictator-coverage/original-photo-1-nim-dvir-sacha-baron-cohen.jpg",
-    "alt": "Sacha Baron Cohen, in character as the Dictator, and Nimrod Dvir at the press conference",
-    "caption": "Inspecting the merchandise? Nimrod Dvir and Sacha Baron Cohen in New York",
-    "credit": "Photo: MCT, as published on Ynet",
-    "width": 408,
-    "height": 287,
-    "origin": "Original article photo, recovered 2026-11-22 (original-images-checklist)",
-    "note": "The photo that ran with the original article, checklist row 088.",
-    "photos": {
-      "byCaption": [
-        {
-          "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1770357478/PersonalSite/Interviews/W083-dictator-coverage/original-photo-2.jpg",
-          "width": 408,
-          "height": 272,
-          "credit": "Photo: MCT, as published on Ynet",
-          "match": "Don't mess with tyrants"
-        }
-      ]
-    }
-  },
   "W052": {
     "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795379164/PersonalSite/Interviews/W052-jennifer-lopez/lead-photo.jpg",
     "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1795379164/PersonalSite/Interviews/W052-jennifer-lopez/lead-photo.jpg",
@@ -663,35 +613,6 @@
         "caption": "Chiwetel Ejiofor. Not getting fitted for a suit",
         "credit": "Photo: MCT",
         "checklistRow": "024"
-      }
-    }
-  },
-  "W016": {
-    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408702/PersonalSite/Interviews/W016-yuval-ganor-response/lead-original-photo.jpg",
-    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1795408702/PersonalSite/Interviews/W016-yuval-ganor-response/lead-original-photo.jpg",
-    "alt": "A packed street at the 2009 Pride Parade",
-    "caption": "Pride Parade 2009. A bit of everything",
-    "credit": "Photo: George Ginsberg",
-    "width": 408,
-    "height": 273,
-    "origin": "Original article photo, recovered 2026-11-22 (original-images-checklist)",
-    "note": "The photo that ran with the original article, checklist row 026.",
-    "photos": {
-      "1": {
-        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408702/PersonalSite/Interviews/W016-yuval-ganor-response/original-photo-2.jpg",
-        "width": 408,
-        "height": 258,
-        "caption": "Leon and Boublil on Big Brother. \"Talked about his orientation for a minute and a half\"",
-        "credit": "Photo: Channel 2",
-        "checklistRow": "027"
-      },
-      "2": {
-        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408702/PersonalSite/Interviews/W016-yuval-ganor-response/original-photo-3.jpg",
-        "width": 408,
-        "height": 416,
-        "caption": "Fay Guttman and his boyfriend, Yanai. Take him home to the parents",
-        "credit": "Photo: Anat Mosberg",
-        "checklistRow": "028"
       }
     }
   },
@@ -910,14 +831,6 @@
         "credit": "Photo: Ilya Melnikov",
         "checklistRow": "106"
       },
-      "4": {
-        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408708/PersonalSite/Interviews/W098-gila-gamliel/original-photo-5.jpg",
-        "width": 500,
-        "height": 332,
-        "caption": "Gamliel with her daughters",
-        "credit": "Photo as published in At",
-        "checklistRow": "107"
-      },
       "5": {
         "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408708/PersonalSite/Interviews/W098-gila-gamliel/original-photo-6.jpg",
         "width": 500,
@@ -940,7 +853,7 @@
     "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408709/PersonalSite/Interviews/W108-ester-rada/lead-original-photo.jpg",
     "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1795408709/PersonalSite/Interviews/W108-ester-rada/lead-original-photo.jpg",
     "alt": "Ester Rada in a pastel dress, palms pressed together",
-    "caption": "Doesn't want her skin to be an issue. Rada",
+    "caption": "Ester Rada",
     "credit": "Photo: Guy Gilad",
     "width": 408,
     "height": 323,
@@ -969,7 +882,7 @@
     "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408709/PersonalSite/Interviews/W122-aaron-eckhart-yvonne-strahovski/lead-original-photo.jpg",
     "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1795408709/PersonalSite/Interviews/W122-aaron-eckhart-yvonne-strahovski/lead-original-photo.jpg",
     "alt": "Aaron Eckhart and Yvonne Strahovski in a scene from I, Frankenstein",
-    "caption": "Aaron Eckhart and Yvonne Strahovski in I, Frankenstein. Sexual tension?",
+    "caption": "Aaron Eckhart and Yvonne Strahovski in I, Frankenstein",
     "credit": "Photo as published on Ynet",
     "width": 640,
     "height": 360,
@@ -1086,14 +999,6 @@
     "origin": "Original article photo, recovered 2026-11-22 (original-images-checklist)",
     "note": "The photo that ran with the original article, checklist row 231. Replaced the Commons portrait of Seth Rogen on 2026-11-23 at Nim's request.",
     "photos": {
-      "1": {
-        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408711/PersonalSite/Interviews/W176-seth-rogen-zac-efron/original-photo-2.jpg",
-        "width": 650,
-        "height": 627,
-        "caption": "Sure, honey, it's genetics! Efron gets some personal attention from Rita Ora",
-        "credit": "Photo: AFP",
-        "checklistRow": "232"
-      },
       "2": {
         "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408711/PersonalSite/Interviews/W176-seth-rogen-zac-efron/original-photo-3.jpg",
         "width": 650,
@@ -1106,7 +1011,7 @@
         "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1795408712/PersonalSite/Interviews/W176-seth-rogen-zac-efron/original-photo-4.jpg",
         "width": 650,
         "height": 433,
-        "caption": "One more and that's it. Efron in Neighbors",
+        "caption": "Efron in Neighbors",
         "credit": "Publicity photo",
         "checklistRow": "234"
       }
@@ -1278,7 +1183,7 @@
         "width": 300,
         "height": 225,
         "alt": "Mike Henry speaking at a Comic-Con panel, thumb raised",
-        "caption": "I'm not a racist person. Mike Henry",
+        "caption": "Mike Henry at Comic-Con",
         "credit": "Publicity photo",
         "checklistRow": "255"
       }
@@ -1324,15 +1229,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Central_Tel_Aviv_beaches_and_Jaffa_on_the_background_(9869221525).jpg"
   },
-  "W080": {
-    "image": "/images/articles/W080-fantastic-four.jpg",
-    "alt": "Jessica Alba on the red carpet at the London premiere of Fantastic Four: Rise of the Silver Surfer",
-    "caption": "Jessica Alba at the London premiere of Fantastic Four: Rise of the Silver Surfer, 2007.",
-    "credit": "Photo: Miguel from London, United Kingdom, CC BY-SA 2.0, via Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Jessica_Alba_at_Fantastic_Four-_Rise_London_Premiere_3.jpg"
-  },
   "W087": {
     "image": "/images/articles/W087-online-bystanders.jpg",
     "alt": "A laptop screen glowing in a dark room, showing an email inbox",
@@ -1356,15 +1252,6 @@
     "alt": "An empty meditation hall with rows of cushions and tall windows onto snowy pine trees",
     "caption": "AI-generated illustration.",
     "credit": "AI-generated illustration, made for this site"
-  },
-  "W095": {
-    "image": "/images/articles/W095-dan-margalit-annapurna.jpg",
-    "alt": "Snow-covered mountains along the Annapurna Circuit, Nepal",
-    "caption": "Snow-covered mountains on the Annapurna Circuit, Nepal, December 2014.",
-    "credit": "Photo: Anna Stavenskaya, CC BY-SA 4.0, via Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Annapurna_Circuit_Snow_Mountains.jpg"
   },
   "W107": {
     "image": "/images/articles/W107-dogs-new-york-winter.jpg",
@@ -1407,14 +1294,5 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing#Material_in_the_public_domain",
     "source": "https://commons.wikimedia.org/wiki/File:A_NEWSPAPER_STAND_ON_BEN_YEHUDA_STREET_IN_TEL_AVIV._%D7%93%D7%95%D7%9B%D7%9F_%D7%A2%D7%AA%D7%95%D7%A0%D7%99%D7%9D_%D7%91%D7%A8%D7%97%D7%95%D7%91_%D7%91%D7%9F_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%91%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91.D24-022.jpg"
-  },
-  "W198": {
-    "image": "/images/articles/W198-media-industry-coverage.jpg",
-    "alt": "A news stand in Tel Aviv stocked with newspapers and magazines, 1989",
-    "caption": "News stand in Tel Aviv, June 1989.",
-    "credit": "Photo: Downtowngal, CC BY-SA 4.0, via Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:News_stand%2C_Tel_Aviv%2C_June_1989.jpg"
   }
 }

@@ -20,15 +20,16 @@ sourceExtraction: "../../originals/W174-spike-lee/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
 *Director Spike Lee has stopped paying much attention to what the Academy likes, or to journalists announcing the rebirth of African American cinema. "After every success come nine years of drought," he says ahead of Oldboy, his adaptation of the 2003 Korean thriller. "I feel like we made a new film"*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on December 10, 2013. [Read the original in Hebrew](https://www.ynet.co.il/articles/0,7340,L-4463232,00.html).*
 
-Spike Lee, 56, stopped being the kicking, biting filmmaker who fed the world angry "joints" a long time ago. The African American director identified with political and social message films like Do the Right Thing and Malcolm X has mellowed in recent years. The people who work with him say so too: they report a warm, easygoing mood on his sets, almost like a favorite uncle's.
+Spike Lee, 56, left behind his reputation as a combative filmmaker a long time ago. The African American director identified with political and social message films like Do the Right Thing and Malcolm X has mellowed in recent years. The people who work with him say so too: they report a warm, easygoing mood on his sets, almost like a favorite uncle's.
 
-Still, Lee can bring the groove he is known for, as in his new action film, [Oldboy](https://www.ynet.co.il/articles/0,7340,L-4461919,00.html), a fresh take on Park Chan-wook's classic 2003 Korean thriller, with Josh Brolin (No Country for Old Men) and Elizabeth Olsen (Martha Marcy May Marlene) in the leads. The plot follows a hard-drinking advertising executive (Brolin) who, one drunken night, is kidnapped and locked for twenty years in a room cut off from the world. When he gets out, he sets off to find out why he was locked up and, no less important, why he was suddenly let go.
+Still, Lee can bring the edge he is known for, as in his new action film, [Oldboy](https://www.ynet.co.il/articles/0,7340,L-4461919,00.html), a fresh take on Park Chan-wook's classic 2003 Korean thriller, with Josh Brolin (No Country for Old Men) and Elizabeth Olsen (Martha Marcy May Marlene) in the leads. The plot follows a hard-drinking advertising executive (Brolin) who, one drunken night, is kidnapped and locked for twenty years in a room cut off from the world. When he gets out, he sets off to find out why he was locked up and, no less important, why he was suddenly let go.
 
 <!-- Source video not embedded; see source-record.json for provenance. -->
 *The trailer for Oldboy*
@@ -57,7 +58,7 @@ For all the gloom, Olsen reports that behind the scenes it was actually nice. "S
 
 **You have a particularly daring sex scene in there. Did that go just as easily?**
 
-"That one especially. I get the feeling Spike doesn't much like sex scenes. That's why we did only one take of it, and everything was out in the open because we'd talked about it so much beforehand. He did everything he could to make me comfortable. Before I knew what was happening, it was over." Lee adds: "If people aren't relaxed, you don't get what you want."
+"That one especially. I get the feeling Spike doesn't much like sex scenes. That's why we did only one take of it, and everything was out in the open because we'd talked about it so much beforehand. He did everything he could to make me comfortable. Before I knew what was happening, it was over." 
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Elizabeth Olsen. Laughs on set (Photo: Getty Image Bank)*

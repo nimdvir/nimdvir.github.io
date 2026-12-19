@@ -1,8 +1,8 @@
 ---
 articleId: "W184"
 title: "Cockfight: Behind the Scenes of \"Queens of Drag: NYC\""
-subtitle: "Bringing together the ten most successful and temperamental drag queens in America is no small matter. Never mind getting them to behave nicely, like big girls, while they're being filmed for a new reality series. Our correspondent gawked at them behind the scenes of \"Queens of Drag\" and came back with some colorful conclusions"
-summary: "Bringing together the ten most successful and temperamental drag queens in America is no small matter. Never mind getting them to behave nicely, like big girls, while they're being filmed for a new reality series. Our correspondent gawked at them behind the scenes of \"Queens of Drag\" and came back with some colorful conclusions"
+subtitle: "Bringing together ten of the most successful drag queens in America is no small matter. Our correspondent went behind the scenes of \"Queens of Drag\" and came back with some colorful conclusions"
+summary: "Bringing together ten of the most successful drag queens in America is no small matter. Our correspondent went behind the scenes of \"Queens of Drag\" and came back with some colorful conclusions"
 author: "Nimrod Dvir"
 subjects: ["Queens of Drag: NYC", "Lady Bunny", "Hedda Lettuce", "Acid Betty", "John Rutherford", "Jack Mackenroth"]
 date: "Jun 28, 2010"
@@ -19,9 +19,10 @@ sourceExtraction: "../../originals/W184-new-york-drag-queens/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-12-18"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*Bringing together the ten most successful and temperamental drag queens in America is no small matter. Never mind getting them to behave nicely, like big girls, while they're being filmed for a new reality series. Our correspondent gawked at them behind the scenes of "Queens of Drag" and came back with some colorful conclusions*
+*Bringing together ten of the most successful drag queens in America is no small matter. Our correspondent went behind the scenes of "Queens of Drag" and came back with some colorful conclusions*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in nrg Maariv on June 28, 2010. [Read the original in Hebrew](https://www.makorrishon.co.il/nrg/online/47/ART2/125/775.html).*
 
@@ -31,14 +32,14 @@ Now this never-ending crop is joined by Queens of Drag: NYC, a new reality serie
 
 While it was being filmed the show had no network to call home, and it was produced in order to be sold to one. Only last month was the die cast: the episodes were reported sold to Here!, an American gay cable channel, which will also try to distribute them around the world while they air. On top of that, shortened versions of the episodes and behind-the-scenes clips will run on the leading gay website Gay.com. A coup, of sorts.
 
-Queens of Drag belongs to the genre of the hit brand The Real Housewives, a sort of reality version of the hit series Desperate Housewives. The concept rests on a gang of housewives, if you can call them that, who live in houses that are too big and meddle in one another's lives. Here the veteran format gets a gay twist: the stars of Queens of Drag really are drag queens who live in New York, meddle, stir the pot and so on, just like the Housewives, only underneath the makeup, the sequins and the heels there are men.
+Queens of Drag belongs to the genre of the hit brand The Real Housewives, a sort of reality version of the hit series Desperate Housewives. The concept rests on a gang of housewives, if you can call them that, who live in houses that are too big and meddle in one another's lives. Here the veteran format gets a gay twist: the stars of Queens of Drag really are drag queens who live in New York, meddle, stir the pot and so on, just like the Housewives.
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Queens of Drag: NYC (Photo: PR)*
 
-Four people are responsible for the show: John Rutherford (owner of Colt Studio, which produces gay porn films, among other things), Larry Kennar (a producer and director who previously produced the hit lesbian drama The L Word), Jack Mackenroth (also known to the public from the fourth season of Project Runway) and Lady Bunny (one of the best-known drag queens in America).
+Four people are responsible for the show: John Rutherford (owner of Colt Studio), Larry Kennar (a producer and director who previously produced the hit lesbian drama The L Word), Jack Mackenroth (also known to the public from the fourth season of Project Runway) and Lady Bunny (one of the best-known drag queens in America).
 
-Lady Bunny (Jon Ingle, originally) has been at it in the United States for several decades and, among other things, organizes Wigstock, New York's annual drag festival. She rounded up her girlfriends and put together a dream team: the classy Hedda Lettuce, who tries to wear only green and has six times been named "Drag of the Year" by HX, the American gay magazine; Sherry Vine, the queen of downtown Manhattan, who also turns up in quite a few films; Bianca Del Rio, a cabaret artist with the sharpest tongue in the West; Peppermint, a Black sex bomb; Mimi Imfurst, a well-known trash artist; Acid Betty, a glam-rock drag queen with insane makeup; and other names, some more familiar than others.
+Lady Bunny (Jon Ingle, originally) has been at it in the United States for several decades and, among other things, organizes Wigstock, New York's annual drag festival. She rounded up her girlfriends and put together a dream team: the classy Hedda Lettuce, who tries to wear only green and has six times been named "Drag of the Year" by HX, the American gay magazine; Sherry Vine, the queen of downtown Manhattan, who also turns up in quite a few films; Bianca Del Rio, a cabaret artist with the sharpest tongue in the West; Peppermint; Mimi Imfurst; Acid Betty, a glam-rock drag queen with insane makeup; and other names, some more familiar than others.
 
 In any case, by New York standards this is a very prestigious bunch. Lady Bunny we've covered. Hedda Lettuce hosts giant events all over America and has even appeared on various TV shows (contestants on Project Runway, for example, once had to design a dress for her). Sherry Vine and Peppermint are considered icons of the community in America, and their YouTube videos, in which they parody Lady Gaga songs, have racked up millions of views. Acid Betty is considered a makeup guru. "These are very big stars in the world they work in," laughs Rutherford, the producer.
 
@@ -51,7 +52,7 @@ In any case, by New York standards this is a very prestigious bunch. Lady Bunny 
 
 ## Their Majesties
 
-Noon, midweek, the restaurant Aspen in Manhattan's Chelsea neighborhood. The scene being shot here today features all of the queens in a sort of talent night at the restaurant. Each one takes the stage in turn and does a short number for the guests' pleasure. Along the way, as befits reality TV, they also fight with each other, shove each other off the stage and all that jolly business. I was invited as a guest, and spent most of the day sipping martinis and gawking at the stage. Look for my stunned expressions when the episode airs.
+Noon, midweek, the restaurant Aspen in Manhattan's Chelsea neighborhood. The scene being shot here today features all of the queens in a sort of talent night at the restaurant. Each one takes the stage in turn and does a short number for the guests' pleasure. Along the way, as befits reality TV, they also fight with each other, shove each other off the stage and all that jolly business. I was invited as a guest, and spent most of the day watching the stage.
 
 Ten minutes into the filming, it's already possible to point to two problems with the "reality" of this reality show: 1. The scene was shot in the middle of the day (although on screen it will presumably pass for evening), in a restaurant closed especially for the occasion, and the audience was made up entirely of friends of the production.
 
@@ -88,7 +89,7 @@ While Kennar directs the cameras (this particular scene used three), Hedda Lettu
 
 **Do you think the show will do well?**
 
-"Obviously. No reason it shouldn't. We're much more interesting than the women on The Real Housewives or the girls on The Hills. Look around you. This is a hit waiting to happen. But I don't think about it. I've always said, 'Don't think about it, do it,' so I didn't think too much about this one either. They called, I came. Wait, don't write that down, okay? I don't want people thinking I have free time."
+"Obviously. No reason it shouldn't. We're much more interesting than the women on The Real Housewives or the girls on The Hills. Look around you. This is a hit waiting to happen. But I don't think about it. I've always said, 'Don't think about it, do it,' so I didn't think too much about this one either. They called, I came."
 
 Next to Hedda Lettuce's diva routine, Lady Bunny, the drag queen of New York, is much softer. "Sweetie, why aren't you on camera?" she asks when she catches me off to the side with a cup of coffee.
 
@@ -105,9 +106,9 @@ Next to Hedda Lettuce's diva routine, Lady Bunny, the drag queen of New York, is
 
 ## Looking for Love
 
-The next day we meet at the luxurious Ace Hotel, in the heart of New York. The Ace, for those who don't know, is a trendy, ultra-designed hotel. The rooms come with an electric guitar, just for show. What's being shot here now are the testimonials, the queens' personal confessions, with a little gimmick: the queens talk about life while they do their makeup, each in her own room, turning from a man into a woman. I'm sitting in one of the rooms with Acid Betty, a certifiable drag queen who wears enough makeup to make even the Israeli cosmetics queen Pnina Rosenblum look pale.
+The next day we meet at the luxurious Ace Hotel, in the heart of New York. The Ace, for those who don't know, is a trendy, ultra-designed hotel. The rooms come with an electric guitar, just for show. What's being shot here now are the testimonials, the queens' personal confessions, with a little gimmick: the queens talk about life while they do their makeup, each in her own room, getting into character. I'm sitting in one of the rooms with Acid Betty, who wears a great deal of makeup.
 
-The two of us eavesdropped on Dallas DuBois, another drag queen, who was sitting in the bathroom smearing makeup on her face for the camera. Honestly? It was moving. DuBois told the crew about her longing for love, about what being in a relationship means to her ("knowing there's someone who cares about me, no matter what") and about how she got into the field (she was a music student looking for a way to perform). Then she talked about her last boyfriend, whom she loved very much, until he found out she was taking her first steps in drag and dumped her.
+The two of us listened to Dallas DuBois, another drag queen, putting on makeup for the camera. Honestly? It was moving. DuBois told the crew about her longing for love, about what being in a relationship means to her ("knowing there's someone who cares about me, no matter what") and about how she got into the field (she was a music student looking for a way to perform). Then she talked about her last boyfriend, whom she loved very much, until he found out she was taking her first steps in drag and dumped her.
 
 Acid Betty is a music student too. "I started five years ago, when I'd just gotten to the city," she says with a serious face. "I was a student and I'm still a student. And here, anyway, it's a nice living. We're like a family. All the queens know each other, we perform together, we see each other after work too, we go out, we have fun. You know, in a city like this it's very important to have support."
 
@@ -115,7 +116,7 @@ Acid Betty is a music student too. "I started five years ago, when I'd just gott
 
 "I won't speak for the others, but there's a longing for a relationship, just like for anyone else. Quite a few people are put off by the way we look, or by our particular sense of humor, so it isn't easy to find someone."
 
-Relationships aren't the only thing weighing on the girls. Hedda Lettuce, who was a bubbling spring of madness at the shoot, arrives at the hotel for a fateful scene in which she prepares for a meeting with her father. "It's going to be intense," she smiles. "The whole drag thing is really not easy for him. It's the first time we're opening up in front of the camera."
+Relationships aren't the only thing weighing on the girls. Hedda Lettuce, who was full of energy at the shoot, arrives at the hotel for a fateful scene in which she prepares for a meeting with her father. "It's going to be intense," she smiles. "The whole drag thing is really not easy for him. It's the first time we're opening up in front of the camera."
 
 **So why are you doing it?**
 

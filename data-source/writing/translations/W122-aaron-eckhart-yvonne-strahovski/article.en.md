@@ -31,7 +31,7 @@ The monster Mary Shelley dreamed up in Frankenstein, her classic novel from the 
 "In earlier films the creature was very big and lumbering, heavy and slow," Eckhart admits in an interview with Ynet. "Because this is an action film, he has to be fast and agile and lethal. He has to think fast, he has to learn fast and adapt, and the film is a lot more dynamic that way. He also takes his shirt off."
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
-*Aaron Eckhart and Yvonne Strahovski in I, Frankenstein. Sexual tension?*
+*Aaron Eckhart and Yvonne Strahovski in I, Frankenstein*
 
 And once the shirt comes off, there naturally has to be someone to be tempted by it. In I, Frankenstein that is the scientist Terra Wade, who tries to help the monster help all of humanity in the last stand between the queen of the gargoyles (Miranda Otto) and the leader of the hostile demons (Bill Nighy). The delicate Wade is played by the Australian actress Yvonne Strahovski, familiar from the series Dexter and Chuck and from the action film Killer Elite. "There may well be some sexual tension between the two characters," she says. "Once she realizes he's like a human being, there's a curiosity there."
 

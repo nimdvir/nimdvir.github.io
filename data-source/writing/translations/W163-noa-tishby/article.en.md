@@ -20,20 +20,21 @@ sourceExtraction: "../../originals/W163-noa-tishby/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
 *Noa Tishby has landed a part in an ABC drama, is pushing American versions of the Israeli series A Touch Away and Screens, chats with Bill Clinton and still finds time to pop home for a modeling job. The highest-ranking Israeli in Hollywood offers a guide to business and pleasure in the city of illusions*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in Ynet on August 12, 2009. [Read the original in Hebrew](https://www.ynet.co.il/articles/0,7340,L-3760291,00.html).*
 
-"I'm such a balabusta," Noa Tishby laughs, as our conversation drifts from the Hollywood studio lots to foolproof shakshuka recipes. "But you know what, I'm a balabusta in stilettos." Old-fashioned as it sounds, balabusta, the Yiddish for the woman of the house, the big mama who runs the show, is a word that fits Tishby nicely.
+"I'm such a balabusta," Noa Tishby laughs, as our conversation drifts from the Hollywood studio lots to foolproof shakshuka recipes. "But you know what, I'm a balabusta in stilettos." Old-fashioned as it sounds, balabusta, the Yiddish for the woman of the house who runs the show, is a word that fits Tishby nicely.
 
 At 34, the actress-model-producer-dealmaker has a hand in nearly everything. She (take a breath) produces In Treatment, the American version of the Israeli series BeTipul, which has just wrapped its second season; is developing four more projects, two of them for HBO (American adaptations of the Israeli dramas A Touch Away and Screens); acts in prime-time series (parts in Big Love, NCIS and the pilot of the ABC legal drama The Deep End, all of which we'll get to) and in films (Ghosts of Girlfriends Past, starring Matthew McConaughey); keeps a marriage going with Andrew Günsberg, better known as Andrew G, host of Australian Idol; and in general is swimming hard in the Los Angeles industry, where she moved about a decade ago.
 
 <!-- Source video not embedded; see source-record.json for provenance. -->
 *Camera: Orly Dayan; editing: Nadav Ben Simon*
 
-Last week she also popped up in Israel, this time to shoot the winter catalogue for the fashion label ml. As usual, she crammed the visit with countless meetings, interviews, shoots and talks, at a pace that would give an ordinary person a mild epileptic fit. In the time we spent together Tishby turned out to be a dynamo, an energetic businesswoman with a gift for instant intimacy.
+Last week she also popped up in Israel, this time to shoot the winter catalogue for the fashion label ml. As usual, she crammed the visit with countless meetings, interviews, shoots and talks, at a pace that would exhaust an ordinary person. In the time we spent together Tishby turned out to be a dynamo, an energetic businesswoman with a gift for instant intimacy.
 
 "Honestly, I only came to shoot for ml, but while I'm here I'm doing interviews and taking meetings," she says of her ten-day visit. "I came with my husband, Andrew. It's funny, while I'm running around he's sleeping. You know how you get to a vacation and just crash? That's what happened to him here. It's sweet. He's asleep right now and it's already noon."
 

@@ -1,10 +1,11 @@
 ---
 articleId: W004
 title: Gaga Show
-summary: Ahead of her Tel Aviv concert, Lady Gaga calls from Tokyo and talks to a former NYU classmate about fame, the party years, the club kids she left behind, the rumors and the money.
+summary: Ahead of her Tel Aviv concert, Lady Gaga calls from Tokyo and talks to a former NYU classmate about fame, the party years, the club kids she left behind and the money.
 kind: interview
 group: international-interview
 author: Nimrod Dvir
+editedForSite: true
 interviewee: Lady Gaga
 subjects:
 - Lady Gaga
@@ -36,17 +37,17 @@ The world, for its part, has embraced her. Her first three singles went to numbe
 
 She is now in the middle of a world tour, The Fame Ball Tour, which is taking her to nearly every country on the globe. She'll get to us too, at the height of it all, as part of Pelephone's Non Stop Musix festival: August 19 at the Tel Aviv Exhibition Grounds, on a bill with Kaiser Chiefs and Simple Plan.
 
-Right now she's in Tokyo, driving the Japanese wild with hairdos and a parade of surreal wigs (her hair was purple for a minute, and at one point she appeared with what looked like a dead animal on her head) and with interviews more extreme still (in which she confessed to a fondness for monsters and to a mystical ability to foresee what happens in the pop world).
+Right now she's in Tokyo, driving fans wild with hairdos and a parade of surreal wigs (her hair was purple for a minute, and at one point she appeared with what looked like a dead animal on her head) and with interviews more extreme still (in which she confessed to a fondness for monsters and to a mystical ability to foresee what happens in the pop world).
 
 ## Five Years Back, at NYU
 
 In honor of her Israel visit we were granted a phone call with the Lady, direct from Tokyo. I arrive at the interview a little starstruck. Apart from the fact that I adore her ("Poker Face" is, as far as I'm concerned, the song of the year), we also have a line in common on the résumé: I knew Gaga, or Stefani, back when we were both students at New York University, five years ago.
 
-She studied music and I studied other things, but I knew who she was because of Gaga, who was already in business back then. In those days she was a kind of party promoter and downtown personality, running nights at the clubs that mattered and performing around lower Manhattan. Those were the years she invented the alter ego called Gaga, colorful, glittering, sexually blurry, and strutted it around the city. Then she took off. Today the very clubs she used to promote are playing her songs.
+She studied music and I studied other things, but I knew who she was because of Gaga, who was already in business back then. In those days she was a kind of party promoter and downtown personality, running nights at the clubs that mattered and performing around lower Manhattan. Those were the years she invented the alter ego called Gaga, colorful and glittering, and strutted it around the city. Then she took off. Today the very clubs she used to promote are playing her songs.
 
-Once an excited Japanese operator has connected us, I remind her of our shared era. "Wow," she laughs. "That was four years ago, something like that. I've changed radically since then. I left school and so much has happened. I was 19, making music, studying music, wearing underwear. A different time."
+Once the operator has connected us, I remind her of our shared era. "Wow," she laughs. "That was four years ago, something like that. I've changed radically since then. I left school and so much has happened. I was 19, making music, studying music, wearing underwear. A different time."
 
-**If I remember right, you were deep in the party scene then. You also did your share of drugs, and you've even talked about it in interviews.**
+**If I remember right, you were deep in the party scene then. You've talked in interviews about the drugs back then.**
 
 "Yes. There were a lot of drugs back then. I'd go around to parties doing all kinds of things I choose not to do today. That was a dark time. Now I'm in the light."
 
@@ -58,7 +59,7 @@ The idea of Lady Gaga was already cooking. At 19 she signed with Def Jam Records
 
 ## "Even My Family Started Calling Me Gaga"
 
-Around then she teamed up with a local drag queen named Lady Starlight, and the two became close friends. Starlight helped Gaga sharpen her style and brought her into the gay community. Their joint show became the talk of the town, and Gaga, personality blazing, began to make a name for herself. At 20 she dropped out and signed with Interscope Records, initially as a songwriter.
+Around then she teamed up with a local performer named Lady Starlight, and the two became close friends. Starlight helped Gaga sharpen her style and brought her into the gay community. Their joint show became the talk of the town, and Gaga, personality blazing, began to make a name for herself. At 20 she dropped out and signed with Interscope Records, initially as a songwriter.
 
 After becoming the protégée of the singer Akon, she went to work on her debut album, The Fame, released in 2008. It was a runaway success and spun off a string of hits that climbed high on the charts: "Poker Face," "Paparazzi," "Just Dance" and more. Gaga was nominated for a Grammy, joined the Pussycat Dolls on tour, and bit by bit became a worldwide phenomenon.
 
@@ -86,7 +87,7 @@ Gaga considers herself an artist down to the last fiber. Even the sentences she 
 
 ## "It Was a Great Honor to Perform with the Pet Shop Boys"
 
-Speaking of good people: a great deal has been written about how Lady Gaga is, in fact, badly out of tune, and how the secret of her success lies in super-slick production. Meaning the producers are the ones who put the sting in songs like "Poker Face," while live, Gaga turns out to be a C-minus singer. One look at this year's Brit Awards, where she sang a tribute to the Pet Shop Boys and was as off-key as a run-over cat, was enough. When I ask her about it, she says: "I was very emotional at that moment. It was a great honor for me to perform with the Pet Shop Boys."
+Speaking of good people: a great deal has been written about how Lady Gaga is, in fact, badly out of tune, and how the secret of her success lies in super-slick production. Meaning the producers are the ones who put the sting in songs like "Poker Face," while live, Gaga turns out to be a C-minus singer. One look at this year's Brit Awards, where she sang a tribute to the Pet Shop Boys and was badly off-key, was enough. When I ask her about it, she says: "I was very emotional at that moment. It was a great honor for me to perform with the Pet Shop Boys."
 
 <figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795377129/PersonalSite/Interviews/W004-lady-gaga/original-photo-3.jpg" alt="&quot;I always knew I was going to be a star&quot;" loading="lazy" width="408" height="307" /><figcaption>&quot;I always knew I was going to be a star&quot; <span class="photo-credit">Photo: Getty Images Imagebank</span></figcaption></figure>
 
@@ -108,7 +109,7 @@ The songs Gaga wrote, at least the ones on the album, are mostly about fame: the
 
 The full term is "club kids," New York slang for the party-and-glitter crowd who rode along on Gaga's meteoric rise. But even if she supposedly does what she does for them, not all of them are feeling generous. On my last visit to New York, for instance, I ended up at a party with those very kids, the gang that ran with her through her NYU days and her years of parties and club gigs around the city.
 
-At some point "Poker Face," the song that shot her into orbit, came on. "You know the difference between us and her?" asked Steven, a failed actor who used to hang out with her, gesturing at his friends. "She's up there," and he pointed at the monstrous speakers her voice was pouring out of, "and the rest of us stayed down here." That bitterness, apparently, is the mood among Gaga's friends from the New York scene, who feel a little left behind.
+At some point "Poker Face," the song that shot her into orbit, came on. "You know the difference between us and her?" asked one of them, who used to hang out with her, gesturing at his friends. "She's up there," and he pointed at the monstrous speakers her voice was pouring out of, "and the rest of us stayed down here." That bitterness, apparently, is the mood among Gaga's friends from the New York scene, who feel a little left behind.
 
 **Do you feel your friends from the party days are behind you? You basically lived out their dream.**
 
@@ -120,13 +121,9 @@ At some point "Poker Face," the song that shot her into orbit, came on. "You kno
 
 ## "It Took My Father a Long Time to Accept What I Do"
 
-Gaga may not surround herself with celebrities, but she generates plenty of press on her own. The hot topic in the entertainment media right now, for instance, is the rumor mill around her sexual identity, the latest scoop being that Gaga is actually a man.
+Gaga may not surround herself with celebrities, but she generates plenty of press on her own.
 
-As evidence, a YouTube clip has been making the rounds showing a moment from a concert in which she lifts her skirt and appears to reveal a bulge in her underwear. The website Bossip.com promptly published an "interview" with her, fabricated in all likelihood, in which she admits to being a hermaphrodite, that is, to having both female and male genitalia, and says she loves her penis.
-
-Her manager rushed out a vigorous denial, and the lawsuit is presumably on its way. Asked about it, Gaga would rather not. "I don't talk about myself or my private life," she says. "All those rumors are ridiculous to me, and I prefer not to address them at all."
-
-**You've always been very provocative. I remember when you were starting out, you'd go out to parties nearly naked. You once said in an interview that your parents refused to speak to you in that period.**
+**You've always been very provocative. You once said in an interview that your parents refused to speak to you in that period.**
 
 "Yes, it was new and strange for them. They didn't understand that it was art. It took my father a long time to accept what I do. He gets it now. Today he sees me as an artist. He understands that what I do is create, not just provoke."
 

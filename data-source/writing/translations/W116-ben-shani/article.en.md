@@ -20,6 +20,7 @@ sourceExtraction: "../../originals/W116-ben-shani/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-10-31"
 translationReviewedBy: null
+editedForSite: true
 ---
 
 *Ben Shani, one of Israel's top documentary journalists, is a fan of the boss. "There's no Uvda without Ilana Dayan," he says of the investigative show and its anchor in an interview with Rating, nrg's TV magazine. "However hard you work, she works harder." In general, he likes shows that don't insult the viewer. Surprisingly, that includes Big Brother*
@@ -52,7 +53,7 @@ He has known Dayan for about a decade. "She came in to anchor Yoman as a stand-i
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Ilana Dayan (Yaron Loizon)*
 
-Shani is a family man himself. He lives in Herzliya with three kids: Uri, 10, Yonatan, 8, and Shiri, 2. "My wife says I always have to be shooting a story or I go crazy," he laughs. "I always need to know what I'm working on. It's no accident that I started shooting in June, the minute we went off the air."
+Shani is a family man himself. He has three kids. "My wife says I always have to be shooting a story or I go crazy," he laughs. "I always need to know what I'm working on. It's no accident that I started shooting in June, the minute we went off the air."
 
 **Did you always want to be a journalist?**
 

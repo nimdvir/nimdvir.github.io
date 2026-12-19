@@ -6,6 +6,7 @@ summary: We have no problem with the gays taking over our prime time, but waving
 kind: column
 group: column
 author: Nimrod Dvir
+editedForSite: true
 subjects:
 - LGBTQ visibility on Israeli television
 - Reality television
@@ -30,11 +31,11 @@ imageCredit: 'Photo: Eliran Avital'
 draft: false
 ---
 
-Drop someone from the nineties into Israel 2009 and he won't believe the pink running riot on his screen. Arik and Ofir are flying the flag of pride on the beaches of Israel's [Survivor: Pearl Islands](https://www.ynet.co.il/articles/0,7340,L-3720321,00.html), Gal Uchovsky and Dana International are yapping away on [Kokhav Nolad](https://www.ynet.co.il/articles/0,7340,L-3698084,00.html), Israel's answer to American Idol, Aviad Kisos is camping it up on Basic Instinct and Wow at Ten, Amir Fay Guttman and Corinne Allal are planting smackers on their partners on Big Brother, and Leon Schneiderovsky is doing the suburban-queen genre proud on the most-watched show in the country.
+Drop someone from the nineties into Israel 2009 and he won't believe the pink running riot on his screen. Arik and Ofir are flying the flag of pride on the beaches of Israel's [Survivor: Pearl Islands](https://www.ynet.co.il/articles/0,7340,L-3720321,00.html), Gal Uchovsky and Dana International are on [Kokhav Nolad](https://www.ynet.co.il/articles/0,7340,L-3698084,00.html), Israel's answer to American Idol, Aviad Kisos is on Basic Instinct and Y at 10, Amir Fay Guttman and Corinne Allal are planting smackers on their partners on Big Brother, and Leon Schneiderovsky is on the most-watched show in the country.
 
 Honestly, no complaints about quantity. Ever since Iggy and Tomer's steamy kiss on [Florentine](http://www.youtube.com/watch?v=DaurjL6GAlo), of blessed memory, television seems to have been turning, bit by bit, into a branch office of the national LGBT association.
 
-We've had Rami and Ronen on the apartment-race reality show Ratzim LaDira, Yonatan Koniak and his assorted characters, the trashy Pick Up, Assi Azar flirting with guys on Good Evening with Guy Pines, and Shorty talking about her love of vaginas on My Blog, not to mention that fine import from abroad, Queer as Folk, which at the start of the decade taught an entire generation what anal sex is.
+We've had Rami and Ronen on the apartment-race reality show Ratzim LaDira, Yonatan Koniak and his assorted characters, the trashy Pick Up, and Assi Azar flirting with guys on Good Evening with Guy Pines, not to mention that fine import from abroad, Queer as Folk.
 
 In short, the community has managed to squeeze its way into television the way it did into clothing stores and El Al planes, and in respectable numbers. And still, even after a decade-plus of heavy representation on television, there are cases where homosexuality is a synonym for odd and different.
 
@@ -44,11 +45,11 @@ Our presence on the screen is our calling card, the way people see the community
 
 <figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408703/PersonalSite/Interviews/W071-lgbtq-television/original-photo-2.jpg" alt="Asaf and Gal. The main thing is that The Block has gays" loading="lazy" width="408" height="258" /><figcaption>Asaf and Gal. The main thing is that The Block has gays <span class="photo-credit">Photo: Eldad Rafaeli</span></figcaption></figure>
 
-Take The Block, a supposedly enlightened reality show, where Asaf and Gal, a rather lovely couple, are billed as "the gays" and not, heaven forbid, by what they do for a living. Notice, too, the community's own weakness for flaunting itself, and so setting itself apart: Leon, adorable as he is, rode the homosexual card like a cowgirl in withdrawal and turned "gay" into a gimmick stuck to his name. Amir Fay Guttman, too, gave interviews about the kiss with his boyfriend once he left the house, and turned the thing into an event on the scale of a papal visit.
+Take The Block, a supposedly enlightened reality show, where Asaf and Gal, a rather lovely couple, are billed as "the gays" and not, heaven forbid, by what they do for a living. Leon, adorable as he is, turned "gay" into a gimmick stuck to his name.
 
-Now, if acceptance is what we're into, why drag yourself out of the crowd by force? Being gay is exactly like belonging to any other minority. You can wear it on your lapel, or you can just be yourself.
+Being gay is exactly like belonging to any other minority. You can wear it on your lapel, or you can just be yourself.
 
-## Proud, Not Loud
+## First of All, a Doctor and a Lawyer
 
 As far as I'm concerned, it's the ones who don't try so hard who are making the real change on television. Arik and Ofir, who are first of all a doctor and a lawyer, brought the matter of sexual orientation into Survivor with a pleasant lightness.
 

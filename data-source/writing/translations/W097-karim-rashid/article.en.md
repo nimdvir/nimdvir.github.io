@@ -1,8 +1,8 @@
 ---
 articleId: "W097"
 title: "Karim Rashid's Utopia"
-subtitle: "To him Trump is the face of evil, but he'd happily redesign the White House. With the opening of the Poli House, the Tel Aviv hotel he designed, we met Karim Rashid to talk about design's rosy future"
-summary: "To him Trump is the face of evil, but he'd happily redesign the White House. With the opening of the Poli House, the Tel Aviv hotel he designed, we met Karim Rashid to talk about design's rosy future"
+subtitle: "To him Trump stands for everything that's wrong with the world today, but he'd happily redesign the White House. With the opening of the Poli House, the Tel Aviv hotel he designed, we met Karim Rashid to talk about design's rosy future"
+summary: "To him Trump stands for everything that's wrong with the world today, but he'd happily redesign the White House. With the opening of the Poli House, the Tel Aviv hotel he designed, we met Karim Rashid to talk about design's rosy future"
 author: "Nimrod Dvir"
 interviewee: "Karim Rashid"
 subjects: ["Karim Rashid", "The Poli House hotel, Tel Aviv"]
@@ -20,9 +20,10 @@ sourceExtraction: "../../originals/W097-karim-rashid/article.he.md"
 translatedOn: "2026-10-30"
 revisedOn: "2026-11-01"
 translationReviewedBy: null
+editedForSite: true
 ---
 
-*To him Trump is the face of evil, but he'd happily redesign the White House. With the opening of the Poli House, the Tel Aviv hotel he designed, we met Karim Rashid to talk about design's rosy future*
+*To him Trump stands for everything that's wrong with the world today, but he'd happily redesign the White House. With the opening of the Poli House, the Tel Aviv hotel he designed, we met Karim Rashid to talk about design's rosy future*
 
 *English translation of the Hebrew original by Nimrod Dvir, published in At on April 20, 2017. [Read the original in Hebrew](https://www.atmag.co.il/%D7%A8%D7%99%D7%90%D7%99%D7%95%D7%9F-%D7%A2%D7%9D-%D7%A7%D7%90%D7%A8%D7%99%D7%9D-%D7%A8%D7%90%D7%A9%D7%99%D7%93/).*
 
@@ -51,7 +52,7 @@ On paper, Karim Rashid is a leading industrial designer, somewhere up there with
 
 ## Rashid-land
 
-The experience of meeting Rashid is one he appears to have produced with care. The interview takes place in his big studio in Hell's Kitchen, Manhattan, attached to the impressive private house where he lives with his wife and three-and-a-half-year-old daughter. Two things stand out immediately. One, the man is evidently rich (a private house plus a huge studio in the heart of Manhattan runs to some tens of millions of dollars). Two, this is a kingdom, and the kingdom is Rashid-land. Everything here was designed by Rashid, and I mean everything, from the pink sofas at the entrance (his favorite color and his trademark) through the futuristic bathrooms to the water bottles and the tape dispensers on the desks. All of it in pink and white, poppy, glossy and at times very nearly trashy. In the open space on the ground floor young designers sit at workstations wrapped in neon light, laboring over the various projects Rashid has going around the world. Around them stand glass cabinets holding a selection of his best-known work, which gives the place the feel of a small museum: space-age bottles for Pepsi, a wastebasket that sold in the millions, cosmetics and perfumes for Kenzo and Estée Lauder, even manhole covers and sneakers. His own desk is one floor up, overlooking all of it. He shows up an hour late for the interview, even though he lives next door, and still, when he finally arrives it's clear this is a seasoned star who knows how to win a room without trying, on charm and a killer look. He's dressed all in white, from the shoes of his own design to the lacquered fingernails, covered in elegant tattoos and keeping a figure that makes him look at least a decade younger than his 56 years. He also turns out to be a riveting talker who fires off existential insights at a dizzying clip. His plain clothes, for example, become a social statement that ties back to the Poli House: "I call the period we're in the casual age," he says. "Look at how you and I are dressed. People today are throwing off the heavy formality. The suit and tie don't mean anything anymore. It's a kind of uniform, and there's no place for it these days."
+The experience of meeting Rashid is one he appears to have produced with care. The interview takes place in his big studio in Hell's Kitchen, Manhattan, attached to the impressive private house where he lives with his wife and three-and-a-half-year-old daughter. One thing stands out immediately: this is a kingdom, and the kingdom is Rashid-land. Everything here was designed by Rashid, and I mean everything, from the pink sofas at the entrance (his favorite color and his trademark) through the futuristic bathrooms to the water bottles and the tape dispensers on the desks. All of it in pink and white, poppy, glossy and at times very nearly trashy. In the open space on the ground floor young designers sit at workstations wrapped in neon light, laboring over the various projects Rashid has going around the world. Around them stand glass cabinets holding a selection of his best-known work, which gives the place the feel of a small museum: space-age bottles for Pepsi, a wastebasket that sold in the millions, cosmetics and perfumes for Kenzo and Estée Lauder, even manhole covers and sneakers. His own desk is one floor up, overlooking all of it. He shows up an hour late for the interview, even though he lives next door, and still, when he finally arrives it's clear this is a seasoned star who knows how to win a room without trying, on charm and a killer look. He's dressed all in white, from the shoes of his own design to the lacquered fingernails, covered in elegant tattoos and keeping a figure that makes him look at least a decade younger than his 56 years. He also turns out to be a riveting talker who fires off existential insights at a dizzying clip. His plain clothes, for example, become a social statement that ties back to the Poli House: "I call the period we're in the casual age," he says. "Look at how you and I are dressed. People today are throwing off the heavy formality. The suit and tie don't mean anything anymore. It's a kind of uniform, and there's no place for it these days."
 
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *Rashid's studio in Manhattan | Photo: Stanislas Liban*
@@ -117,7 +118,7 @@ He has plenty to get off his chest here too: "What's happening in the design wor
 
 ## "A Girls' Color"
 
-Despite the name, Rashid, who was born in Egypt, is emphatic that he feels no connection to the Middle East. "I have no personal connection to the culture or the region. I have no connection to Arab culture. I feel nothing toward it. I left Egypt at two and spent most of my life in Canada and the United States. Since we left Egypt, neither I nor my family has had any tie to the place. My father never went back. We never spoke Arabic at home. People always ask me if I'm Muslim, and I tell them I don't believe in religion. As far as I'm concerned I'm Canadian. That's the country I grew up in, where I went to university and studied design. That's where I absorbed the values that guide my life."
+Rashid, who was born in Egypt, is emphatic that he feels no connection to the Middle East. "I have no personal connection to the culture or the region. I have no connection to Arab culture. I feel nothing toward it. I left Egypt at two and spent most of my life in Canada and the United States. Since we left Egypt, neither I nor my family has had any tie to the place. My father never went back. We never spoke Arabic at home. People always ask me if I'm Muslim, and I tell them I don't believe in religion. As far as I'm concerned I'm Canadian. That's the country I grew up in, where I went to university and studied design. That's where I absorbed the values that guide my life."
 
 **Values you're passing on to your daughter now?**
 
