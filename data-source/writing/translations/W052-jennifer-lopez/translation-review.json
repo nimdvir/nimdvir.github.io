@@ -32,8 +32,8 @@
     "Quotations given spoken English ('lost her mind', 'didn't rattle me', 'nobody gets to call me at two in the morning anymore') without adding content or fixing logic."
   ],
   "israeliTermsRendered": {
-    "שרית חדד / עיריית חדרה": "the pop star Sarit Hadad and 'the city council back home in Hadera'; the gloss is needed because the joke depends on Hadera being her hometown",
-    "תסרוקת אורה נמיר": "'a helmet of hair borrowed from the Israeli politician Ora Namir'; the reference kept, the shape of the hairdo supplied in three words",
+    "שרית חדד / עיריית חדרה": "'the pop star Sarit Hadad' and 'Hadera City Hall'; Nim, December 18, 2026: no 'back home', which the Hebrew does not say",
+    "תסרוקת אורה נמיר": "'the hairdo of the Israeli politician Ora Namir'; Nim, December 18, 2026: no helmet image, which the Hebrew does not have",
     "שנות הקסם": "'her wonder years' (the Hebrew title of The Wonder Years), keeping the TV allusion without a capitalized title that would read as a credit",
     "המאמי הלאומית": "'the nation's sweetheart'",
     "הלופז": "'La Lopez'",
@@ -104,7 +104,11 @@
     "The sixth prompt is broken across two bold paragraphs in the Hebrew (publisher line break); joined in the English."
   ],
   "unresolvedQuestions": [
-    "Whether 'ATEP' should stay as printed in the English or be corrected to PETA (with a note), since an English reader will recognize PETA and stumble on ATEP.",
-    "Whether the Sarit Hadad gloss ('the pop star ... the city council back home in Hadera') is the length Nim wants, or whether the line should run unglossed."
+    "Whether 'ATEP' should stay as printed in the English or be corrected to PETA (with a note), since an English reader will recognize PETA and stumble on ATEP."
+  ],
+  "matchedToHebrew20261218": [
+    "'the city council back home in Hadera' is now 'Hadera City Hall'",
+    "'a helmet of hair borrowed from the Israeli politician Ora Namir' is now 'the hairdo of the Israeli politician Ora Namir'",
+    "'funding medical care for children' is now 'supporting medical care for children'"
   ]
 }

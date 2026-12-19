@@ -41,7 +41,7 @@ Honestly, I was sure that the mixed-breed rat I'd hauled all the way from Tel Av
 
 And that's how we found ourselves, the rat and I, spending a morning of couture in the hands of the two Raidmans. "He's so well behaved," they sighed as they dressed him in a Juicy Couture leather coat ($150).
 
-After trying on a military-inspired hooded coat ($115), a Christmas-pattern sweater ($90) and a special rainproof set with hat and four boots ($190), we said we'd think about it and stepped out into the cold street.
+After trying on a military-inspired hooded coat ($115), a Christmas-pattern sweater ($90) and a special rainproof set with hat and four shoes ($190), we said we'd think about it and stepped out into the cold street.
 
 From there we walked a few blocks to T.J. Maxx, a chain that advertises itself to recession fashionistas, which is exactly us.
 

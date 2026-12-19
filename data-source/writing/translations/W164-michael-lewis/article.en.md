@@ -29,7 +29,7 @@ translationReviewedBy: null
 <!-- Source image not embedded; see source-record.json for provenance and licensing. -->
 *For Pnai Plus magazine use. Michael Lewis ("People in our country don't like successful people." Michael Lewis)*
 
-Setting up a meeting with Michael Lewis made me feel like Demi Moore trying to seduce a young lover. After a round of cold feet on his side and massive, obsessive persuasion on mine, I managed to drag Lewis to my apartment at 11 p.m., both of us already a few exotic drinks in.
+Getting ready to meet Michael Lewis made me feel like Demi Moore trying to seduce a young lover. After a round of cold feet on his side and massive, obsessive persuasion on mine, I managed to drag Lewis to my apartment at 11 p.m., both of us already a few exotic drinks in.
 
 While I was lighting scented candles and preparing for the art of seduction, Michael walked into the living room in a faded hoodie and running shorts over tights, which is apparently something athletes do. Not that it needs saying, but the man is ridiculously good-looking. And the surprise, as far as I was concerned: he's also intelligent and really quite charming.
 
@@ -63,7 +63,7 @@ You could tell from the promos for the VIP season of Survivor that something was
 
 "I overdid it," Michael says. "I had no food, I had no water. At some point the body just reboots."
 
-**Funny that yours rebooted and veteran broadcaster Buki Naeh's didn't.**
+**Funny that yours rebooted and Buki Naeh's didn't.**
 
 "I was in the craziest state of my life. By day one I understood this wasn't going to be easy. Everything in the game is very real, and pretty quickly you see that my medical problem is real. I think that regardless, I'd have been one of the first out, because I was a huge threat to everyone else. On Survivor the underdogs always win. I was no underdog."
 

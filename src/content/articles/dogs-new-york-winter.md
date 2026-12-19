@@ -17,14 +17,14 @@ source: Xnet
 sourceUrl: https://xnet.ynet.co.il/xo/articles/0,,L-3092537,00.html
 hebrewSource: https://github.com/nimdvir/nimdvir.github.io/blob/main/data-source/writing/originals/W107-dogs-new-york-winter/article.he.md
 citation: 'Dvir, N. (2012, January 15). Doggy style: Hakhen kalbekha la-choref [Doggy style: Get your dog ready for winter]. Xnet. https://xnet.ynet.co.il/xo/articles/0,,L-3092537,00.html'
-image: "/images/articles/W107-dogs-new-york-winter.jpg"
-imageAlt: "A small dog in a knitted winter coat on a snowy New York sidewalk lined with brownstones"
-imageCaption: "AI-generated illustration."
-imageCredit: "AI-generated illustration, made for this site"
 tags:
 - Personal Essay
 - New York
 - Fashion
+image: /images/articles/W107-dogs-new-york-winter.jpg
+imageAlt: A small dog in a knitted winter coat on a snowy New York sidewalk lined with brownstones
+imageCaption: AI-generated illustration.
+imageCredit: AI-generated illustration, made for this site
 draft: false
 ---
 
@@ -44,7 +44,7 @@ Honestly, I was sure that the mixed-breed rat I'd hauled all the way from Tel Av
 
 And that's how we found ourselves, the rat and I, spending a morning of couture in the hands of the two Raidmans. "He's so well behaved," they sighed as they dressed him in a Juicy Couture leather coat ($150).
 
-After trying on a military-inspired hooded coat ($115), a Christmas-pattern sweater ($90) and a special rainproof set with hat and four boots ($190), we said we'd think about it and stepped out into the cold street.
+After trying on a military-inspired hooded coat ($115), a Christmas-pattern sweater ($90) and a special rainproof set with hat and four shoes ($190), we said we'd think about it and stepped out into the cold street.
 
 From there we walked a few blocks to T.J. Maxx, a chain that advertises itself to recession fashionistas, which is exactly us.
 

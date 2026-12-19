@@ -38,7 +38,7 @@
     "רוקדים עם כוכבים": "the Israeli Dancing with the Stars",
     "ווייפאאוט": "Wipeout",
     "ערוץ 10": "Channel 10",
-    "בוקי נאה": "veteran broadcaster Buki Naeh (three-word gloss so the age joke in the prompt lands)",
+    "בוקי נאה": "Buki Naeh, bare as in the Hebrew (Nim, December 18, 2026)",
     "פנאי פלוס": "Pnai Plus (publisher caption wording kept as the credit)",
     "קוביות": "six-pack / abs",
     "בגולה": "in exile",
@@ -80,7 +80,10 @@
     "Lewis's age and his girlfriend's both appear as 24; kept as printed."
   ],
   "unresolvedQuestions": [
-    "Buki Naeh is glossed in the prompt as 'veteran broadcaster'; does Nim prefer the name bare, as in the Hebrew?",
     "The Israeli series titles The Champion, Danny Hollywood and The Pilots' Wives are literal renderings; confirm or supply distributor titles if any exist."
+  ],
+  "matchedToHebrew20261218": [
+    "'Setting up a meeting with Michael Lewis' is now 'Getting ready to meet Michael Lewis'",
+    "the gloss 'veteran broadcaster' removed from Nim's question about Buki Naeh"
   ]
 }
