@@ -21,7 +21,8 @@ citation: Dvir, N. (2010, November 14). Mamma mia! Sipura shel Frida Lyngstad me
 tags:
 - Feature
 - Music
-image: /images/articles/W159-anni-frid-lyngstad.jpg
+image: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,h_1200,c_limit/v1797693887/PersonalSite/Interviews/W159-anni-frid-lyngstad/lead-photo.jpg
+thumb: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797693887/PersonalSite/Interviews/W159-anni-frid-lyngstad/lead-photo.jpg
 imageAlt: Anni-Frid Lyngstad smiling at an event
 imageCaption: 'Anni-Frid Lyngstad at the opening of ABBA: The Museum, Stockholm, May 2013.'
 imageCredit: 'Photo: Frankie Fouganthin, CC BY-SA 4.0, via Wikimedia Commons'
@@ -34,6 +35,8 @@ draft: false
 On Monday, November 15, Anni-Frid "Frida" Lyngstad, one quarter of the wildly successful ABBA, will celebrate 65 years of existence on the planet. They have been 65 stormy years, and they include (take a breath, it's a long one): membership in the most successful pop group in the world (second only to the Beatles); a solo career that rests mostly on the success of that same group; marriage to bandmate Benny Andersson, complete with a magnificent castle, real royal-couple status and, three years in, a very public divorce; two more husbands, the last of them the German prince Heinrich Ruzzo, who made her a princess; widowhood, when he died of cancer; the death of her daughter (from her first husband) in a car accident; moves from country to country, including London and Switzerland, where she lives today; and a late career as an activist raising awareness of global warming and the environment, which is what occupies her now.
 
 No question, an impressive output for a woman of 65. But over the stormy life of Anni-Frid (Frida, from here on) hangs one especially large secret: she was born of a wartime relationship between a Norwegian teenager and a German soldier, and her family paid for it.
+
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797693896/PersonalSite/Interviews/W159-anni-frid-lyngstad/frida-2008.jpg" alt="Frida Lyngstad on a balcony in a patterned blouse" loading="lazy" width="370" height="527" /><figcaption>Spared the persecution. Frida in Stockholm, July 2008. <span class="photo-credit">Photo: Daniel Åhs Karlsson, CC BY 3.0, via Wikimedia Commons</span></figcaption></figure>
 
 Her father, Alfred Haase, was a German sergeant stationed in Norway, and her mother, Synni, was Norwegian. In those years the Nazis were encouraging their soldiers to have children with Norwegian women, as part of a project called the Fount of Life (Lebensborn), an initiative of Heinrich Himmler, the head of the SS, who aspired to create a master race. Frida's name is often linked to the project, though she was born six months after the occupation ended.
 
@@ -49,6 +52,8 @@ Even when they were let out of the children's homes or the psychiatric instituti
 
 When she was about 18 months old, her grandmother took her to Sweden. Her mother joined them but died of an illness before Frida turned two, and her grandmother raised her. Her German father had gone back to his homeland long before that, and did not raise her.
 
+<figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797693889/PersonalSite/Interviews/W159-anni-frid-lyngstad/abba-1974.jpg" alt="Benny, Frida, Agnetha and Björn of ABBA standing side by side" loading="lazy" width="4687" height="4716" /><figcaption>Those were the days. Benny, Frida, Agnetha and Björn in April 1974, the month ABBA won Eurovision. <span class="photo-credit">Photo: AVRO, CC BY 3.0, via Wikimedia Commons</span></figcaption></figure>
+
 ## A Living Father
 
 Aside from the sad circumstances of her birth, life was fairly kind to her, at least at the start. From an early age Frida knew she was going to be a singer, and she used to sing at school events. At 13 she joined a professional ensemble for the first time, the Evald Eks Orchestra, and performed with it every weekend for a dancing crowd. Later she won a Swedish talent contest called New Faces, which put her on television, in one of the highest-rated broadcasts in the country's history.
@@ -58,6 +63,8 @@ At 18 she married Ragnar Fredriksson, a salesman/musician. They had two children
 The two lived together but didn't marry until 1978, at the height of the success of ABBA, the band that changed the pop world, which they founded with another couple, Agnetha and Björn. It was Andersson who pushed Frida to look into her past and her roots.
 
 Although she knew the circumstances of her birth, Frida was convinced all those years that her father was no longer alive. Only in 1977, after an article appeared in the German pop magazine Bravo, did she learn that he was alive and well and working in Germany as a pastry chef. Under pressure from Andersson, Frida met her father, a meeting she later recounted in several interviews. The German father, surprised to find that he had a millionaire pop star for a daughter, was brought to Sweden and met Frida at her luxurious home. "It's difficult... it would have been different if I'd been a teenager or a child," she said afterwards, as quoted in the British Observer. "I can't really connect to him and love him the way I would have if he'd been around when I grew up."
+
+<figure class="article-photo"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797693890/PersonalSite/Interviews/W159-anni-frid-lyngstad/frida-and-benny-1976.jpg" alt="Benny Andersson and Frida Lyngstad smiling behind a bouquet of flowers" loading="lazy" width="1576" height="1468" /><figcaption>Benny and Frida at Schiphol airport, Amsterdam, November 1976. <span class="photo-credit">Photo: Bert Verhoeff / Anefo, CC BY-SA 3.0 NL, via Wikimedia Commons</span></figcaption></figure>
 
 ## After ABBA
 

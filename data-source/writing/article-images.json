@@ -1269,13 +1269,45 @@
     "source": "https://commons.wikimedia.org/wiki/File:Haruki_Murakami_at_the_Jerusalem_Prize.JPG"
   },
   "W159": {
-    "image": "/images/articles/W159-anni-frid-lyngstad.jpg",
+    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797693887/PersonalSite/Interviews/W159-anni-frid-lyngstad/lead-photo.jpg",
+    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797693887/PersonalSite/Interviews/W159-anni-frid-lyngstad/lead-photo.jpg",
     "alt": "Anni-Frid Lyngstad smiling at an event",
     "caption": "Anni-Frid Lyngstad at the opening of ABBA: The Museum, Stockholm, May 2013.",
     "credit": "Photo: Frankie Fouganthin, CC BY-SA 4.0, via Wikimedia Commons",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Anni-Frid_Lyngstad,_May_2013.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Anni-Frid_Lyngstad,_May_2013.jpg",
+    "width": 1008,
+    "height": 1280,
+    "photos": {
+      "0": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797693896/PersonalSite/Interviews/W159-anni-frid-lyngstad/frida-2008.jpg",
+        "width": 370,
+        "height": 527,
+        "alt": "Frida Lyngstad on a balcony in a patterned blouse",
+        "caption": "Spared the persecution. Frida in Stockholm, July 2008.",
+        "credit": "Photo: Daniel Åhs Karlsson, CC BY 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Anni-Frid_Lyngstad_(cropped).jpg"
+      },
+      "1": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797693889/PersonalSite/Interviews/W159-anni-frid-lyngstad/abba-1974.jpg",
+        "width": 4687,
+        "height": 4716,
+        "alt": "Benny, Frida, Agnetha and Björn of ABBA standing side by side",
+        "caption": "Those were the days. Benny, Frida, Agnetha and Björn in April 1974, the month ABBA won Eurovision.",
+        "credit": "Photo: AVRO, CC BY 3.0, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:ABBA1974TopPop.jpg"
+      },
+      "2": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797693890/PersonalSite/Interviews/W159-anni-frid-lyngstad/frida-and-benny-1976.jpg",
+        "width": 1576,
+        "height": 1468,
+        "alt": "Benny Andersson and Frida Lyngstad smiling behind a bouquet of flowers",
+        "caption": "Benny and Frida at Schiphol airport, Amsterdam, November 1976.",
+        "credit": "Photo: Bert Verhoeff / Anefo, CC BY-SA 3.0 NL, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Frida_Lyngstad_and_Benny_Andersson_1976b.jpg"
+      }
+    }
   },
   "W162": {
     "image": "/images/articles/W162-raja-ram.jpg",
