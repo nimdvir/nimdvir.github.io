@@ -1,8 +1,8 @@
 ---
 articleId: W071
-title: A Little Self-Pride
-subtitle: We have no problem with the gays taking over our prime time, but waving the "gay" label around on television can easily turn into a cheap gimmick. Nimrod Dvir thinks it's time to stop making a thing of it
-summary: We have no problem with the gays taking over our prime time, but waving the "gay" label around on television can easily turn into a cheap gimmick. Nimrod Dvir thinks it's time to stop making a thing of it
+title: Have a Little Pride
+subtitle: We have no problem with the gays taking over our prime time, but waving the "gay" label around on television can easily turn into a cheap gimmick. Nimrod Dvir thinks it's time to stop making a fuss about it
+summary: We have no problem with the gays taking over our prime time, but waving the "gay" label around on television can easily turn into a cheap gimmick. Nimrod Dvir thinks it's time to stop making a fuss about it
 kind: column
 group: column
 author: Nimrod Dvir
@@ -25,37 +25,37 @@ tags:
 image: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,h_1200,c_limit/v1795408703/PersonalSite/Interviews/W071-lgbtq-television/lead-original-photo.jpg
 thumb: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1795408703/PersonalSite/Interviews/W071-lgbtq-television/lead-original-photo.jpg
 imageAlt: Two men at a party, one with his arm around the other
-imageCaption: Fay-Guttman and the boyfriend. A kiss in prime time? What's the big deal?
+imageCaption: Fay Guttman and the boyfriend. A kiss in prime time? What's the big deal?
 imageCredit: 'Photo: Eliran Avital'
 draft: false
 ---
 
-Drop someone from the nineties into Israel 2009 and he won't believe the pink running riot on the screen. Arik and Ofir are showing their pride on the beaches of [Survivor: Pearl Islands](https://www.ynet.co.il/articles/0,7340,L-3720321,00.html), Gal Uchovsky and Dana International are chattering away on [A Star Is Born](https://www.ynet.co.il/articles/0,7340,L-3698084,00.html), Aviad Kisos is camping it up on Basic Instinct and Wai at Ten, Amir Fay Guttman and Corinne Allal are planting smooches on their partners on Big Brother, and Leon Schneiderovsky is giving fine representation to the suburban-queen genre on the most-watched show in the country.
+Drop someone from the nineties into Israel 2009 and he won't believe the pink running riot on his screen. Arik and Ofir are flying the flag of pride on the beaches of Israel's [Survivor: Pearl Islands](https://www.ynet.co.il/articles/0,7340,L-3720321,00.html), Gal Uchovsky and Dana International are yapping away on [Kokhav Nolad](https://www.ynet.co.il/articles/0,7340,L-3698084,00.html), Israel's answer to American Idol, Aviad Kisos is camping it up on Basic Instinct and Wow at Ten, Amir Fay Guttman and Corinne Allal are planting smackers on their partners on Big Brother, and Leon Schneiderovsky is doing the suburban-queen genre proud on the most-watched show in the country.
 
-Honestly, no complaints about quantity. Since Iggy and Tomer's steamy kiss on the late, lamented [Florentine](http://www.youtube.com/watch?v=DaurjL6GAlo), it seems as if television is gradually turning into a branch of the Aguda, the national LGBT association.
+Honestly, no complaints about quantity. Ever since Iggy and Tomer's steamy kiss on [Florentine](http://www.youtube.com/watch?v=DaurjL6GAlo), of blessed memory, television seems to have been turning, bit by bit, into a branch office of the national LGBT association.
 
-We've had Rami and Ronen on Ratzim LaDira, Yonatan Koniak with his assortment of characters, the trashy Pick Up, Assi Azar flirting with guys on Good Evening with Guy Pines, Shorty talking about her love of vaginas on My Blog, not to mention the fine import from abroad, Queer as Folk, which at the start of the decade taught an entire generation what anal sex is.
+We've had Rami and Ronen on the apartment-race reality show Ratzim LaDira, Yonatan Koniak and his assorted characters, the trashy Pick Up, Assi Azar flirting with guys on Good Evening with Guy Pines, and Shorty talking about her love of vaginas on My Blog, not to mention that fine import from abroad, Queer as Folk, which at the start of the decade taught an entire generation what anal sex is.
 
-In short, as with clothing stores and El Al planes, the community has managed to squeeze its way into television with a respectable presence. And still, even after a decade-plus loaded with television representation, there are cases where homosexuality is a trait synonymous with deviance and difference.
+In short, the community has managed to squeeze its way into television the way it did into clothing stores and El Al planes, and in respectable numbers. And still, even after a decade-plus of heavy representation on television, there are cases where homosexuality is a synonym for odd and different.
 
-## What's the Issue?
+## What's the Fuss?
 
-Presence on the screen is our calling card, the way people see the community. It seems that this year too, after we've been through quite a few gays in prime time, the label "gay" is still a gimmick, something you bring on to show the uncles from Rishon LeZion the different and the deviant.
+Our presence on the screen is our calling card, the way people see the community. It seems that this year too, after quite a few gays in prime time, the label "gay" is still a gimmick, something you bring on to show the uncles out in suburban Rishon LeZion what odd and different looks like.
 
-<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408703/PersonalSite/Interviews/W071-lgbtq-television/original-photo-2.jpg" alt="Asaf and Gal. The main thing is that there are gays on The Block" loading="lazy" width="408" height="258" /><figcaption>Asaf and Gal. The main thing is that there are gays on The Block <span class="photo-credit">Photo: Eldad Rafaeli</span></figcaption></figure>
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408703/PersonalSite/Interviews/W071-lgbtq-television/original-photo-2.jpg" alt="Asaf and Gal. The main thing is that The Block has gays" loading="lazy" width="408" height="258" /><figcaption>Asaf and Gal. The main thing is that The Block has gays <span class="photo-credit">Photo: Eldad Rafaeli</span></figcaption></figure>
 
-Take The Block, a supposedly enlightened reality show, in which the rather lovely couple Asaf and Gal are presented in the role of "gays," and heaven forbid not by their professions. Note too the community's own tendency to sin by self-flaunting and thereby cause its own segregation: Leon, cute as he is, rode the homosexual card like a cowgirl in withdrawal, and turned "gay" into a gimmick stuck to his name. Amir Fay Guttman, too, after leaving the house, gave interviews about the kiss with his boyfriend and made the matter into an event on the scale of a papal visit.
+Take The Block, a supposedly enlightened reality show, where Asaf and Gal, a rather lovely couple, are billed as "the gays" and not, heaven forbid, by what they do for a living. Notice, too, the community's own weakness for flaunting itself, and so setting itself apart: Leon, adorable as he is, rode the homosexual card like a cowgirl in withdrawal and turned "gay" into a gimmick stuck to his name. Amir Fay Guttman, too, gave interviews about the kiss with his boyfriend once he left the house, and turned the thing into an event on the scale of a papal visit.
 
-Now, if we're into acceptance, why force yourself out of the mainstream? Being gay is exactly like being a member of any other minority group. You can wear it on your lapel, or you can simply be yourself.
+Now, if acceptance is what we're into, why drag yourself out of the crowd by force? Being gay is exactly like belonging to any other minority. You can wear it on your lapel, or you can just be yourself.
 
-## Yes to Pride, No to Flaunting
+## Proud, Not Loud
 
-As far as I'm concerned, it's precisely the ones who don't try hard who are making the real change on television. Arik and Ofir, who are first of all a doctor and a lawyer, brought the matter of sexual orientation into Survivor with a pleasant lightness.
+As far as I'm concerned, it's the ones who don't try so hard who are making the real change on television. Arik and Ofir, who are first of all a doctor and a lawyer, brought the matter of sexual orientation into Survivor with a pleasant lightness.
 
-<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408705/PersonalSite/Interviews/W071-lgbtq-television/original-photo-3.jpg" alt="Arik and Ofir. Some people don&#x27;t make a thing of it" loading="lazy" width="408" height="258" /><figcaption>Arik and Ofir. Some people don&#x27;t make a thing of it <span class="photo-credit">Photo: Anat Mosberg</span></figcaption></figure>
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1795408705/PersonalSite/Interviews/W071-lgbtq-television/original-photo-3.jpg" alt="Arik and Ofir. Some people don&#x27;t make a fuss about it" loading="lazy" width="408" height="258" /><figcaption>Arik and Ofir. Some people don&#x27;t make a fuss about it <span class="photo-credit">Photo: Anat Mosberg</span></figcaption></figure>
 
-Assi Azar, who no longer talks about his boyfriend all the time, has become a household name, and Gal Uchovsky's cool approach on A Star Is Born gives representation to more mature and measured voices. All of the above have proved that you can be gay and still an equal among equals.
+Assi Azar, who no longer talks about the boyfriend all the time, has become a household name, and Gal Uchovsky's cool manner on Kokhav Nolad gives a place to more mature, more measured voices. All of the above have proved that you can be gay and still be an equal among equals.
 
-I'm not saying anyone should hide their orientation or be ashamed of it. Quite the opposite. Everyone should follow their heart, and the television screen should be open to everyone, with all their orientations, cultures, mannerisms and agendas. The problem starts when we turn ourselves into a curiosity.
+I'm not saying anyone should hide their orientation or be ashamed of it. Quite the opposite. Everyone should follow their heart, and the television screen should be open to everyone, whatever their orientation, culture, mannerisms or agenda. The problem starts when we turn ourselves into a curiosity.
 
-If gays can take the million, host the most-watched show in the country or judge alongside Margol, there is no reason "gay" should be the main title that leads them on their way.
+If gays can win the million, host the most-watched show in the country or judge alongside the singer Margol, there is no reason for "gay" to be the title that leads the way for them.

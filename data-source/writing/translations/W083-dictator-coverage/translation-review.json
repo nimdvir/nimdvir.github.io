@@ -1,42 +1,65 @@
 {
   "articleId": "W083",
-  "status": "draft awaiting Nim review",
+  "englishTitle": "\"The Dictator\" Puts a Gun to an Israeli Reporter's Groin",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
   "authorship": {
     "author": "Amir Bogen",
     "bylineAsPrinted": "אמיר בוגן",
     "note": "third-party coverage about Nimrod Dvir; not a sample of his writing. Nim appears as a quoted source and as the subject of the incident."
   },
+  "portfolioGroup": "about-me",
   "sourceTextBlocks": 9,
   "translatedTextBlocks": 9,
   "questionBlocks": 1,
+  "headings": 0,
   "captions": 3,
-  "images": 3,
-  "englishTitle": "\"The Dictator\" Pressed a Gun to an Israeli Reporter's Groin",
+  "images": 0,
   "completenessChecks": [
-    "All nine body text blocks translated in order, including the source's split of one sentence ('In return / for the grand performance') across two paragraphs, which is preserved as in the Hebrew capture.",
+    "All nine body blocks (eight paragraphs and one prompt) present in order. Nine in both languages.",
     "The single interviewer prompt is bold and separate.",
     "All three hyperlinks kept on the same words (Matt Lauer clip, student festival item, Seacrest item).",
-    "Three captions translated with credits; sidebar image linearized after the body as in the Hebrew."
+    "Three captions translated with credits; the sidebar caption follows the body as in the Hebrew."
   ],
   "voiceChecks": [
-    "Bogen's news-report register is kept: wire-style lead, parenthetical '(in jest, of course)', attribution tags 'Dvir recounts in a conversation with ynet'.",
-    "Nim's quoted speech is translated as published Hebrew, including the explicit sexual joke, without sanitizing.",
-    "No Nim-style narration was introduced; the piece reads as a third-party report."
+    "Bogen's light news register kept: puns in the lead ('below the belt'), '(jokingly, of course)', plain attribution.",
+    "Nim's quoted speech is spoken English, with the sexual joke neither softened nor sharpened.",
+    "No Nim-style narration introduced; this is a third-party report."
   ],
   "decisions": [
-    "'ירד מתחת לחגורה' rendered 'went below the belt'.",
-    "'יהודי חם' rendered 'a warm Jew' to keep the Hebrew idiom's affectionate sense.",
-    "'חוצפה ישראלית' kept as 'Israeli chutzpah'.",
-    "Character and film names use the established English forms: General Aladeen, Republic of Wadiya, Larry Charles, Matt Lauer, Ryan Seacrest.",
-    "Photo credit 'mct' kept lowercase as printed."
+    "Headline: 'Puts a Gun to', headline present tense; the Hebrew 'הצמיד' means pressed against.",
+    "The Hebrew capture breaks one sentence across two paragraphs ('In return / for the big show'). The same paragraph break is kept but moved to the sentence boundary, so the paragraph count is unchanged.",
+    "'חסר כל, וזקן' read as 'without anything, or a beard' (zakan), which the comma and the film's plot support: 'with nothing to his name, not even a beard'. The first draft had 'destitute, and old'.",
+    "'ניצבים מטעמו ששאלו שאלות מוזמנות' rendered 'extras of his own, who asked planted questions'.",
+    "'(ב')' folded into 'All day Monday'.",
+    "The repeated 'prove to him that I'm Jewish' in Nim's answer is shortened to 'prove it' the second time.",
+    "Established names: General Aladeen, Wadiya, Larry Charles, Matt Lauer, Ryan Seacrest. Photo credit 'mct' lowercase as printed."
   ],
   "sourceProblems": [
-    "The last word of the plot summary, 'וזקן', is ambiguous without vowels ('and old' or 'and a beard'); the film's plot has Aladeen lose his beard. Translated literally as 'and old' without correction; Nim may prefer a different reading.",
-    "The source's displayed time 04:37 differs from its JSON-LD timestamp; the source record notes this. Not relevant to the translation.",
-    "Baron Cohen is spelled both בארון כהן and ברון כהן in the source captions; English uses the established 'Baron Cohen' throughout."
+    "'וזקן' is ambiguous without vowels ('and old' or 'and a beard'); see decisions.",
+    "One sentence ('בתמורה / להצגה הגדולה') is split across two paragraphs in the publisher's page.",
+    "Baron Cohen is spelled both בארון כהן and ברון כהן; English uses 'Baron Cohen' throughout.",
+    "The displayed time 04:37 differs from the page's JSON-LD timestamp; not relevant to the translation."
   ],
   "unresolvedQuestions": [
-    "Reading of 'וזקן' (see sourceProblems)."
+    "Nim to confirm the 'not even a beard' reading."
+  ],
+  "israeliTermsRendered": {
+    "ערב טוב עם גיא פינס": "Good Evening with Guy Pines, Israel's entertainment news show",
+    "חוצפה ישראלית": "Israeli chutzpah",
+    "יהודי חם ואוהב ישראל": "a proud Jew who loves Israel"
+  },
+  "lostInTranslation": [
+    "'ריצ'רץ'' loses its slang color in 'fly'."
+  ],
+  "defectsFixed": [
+    "'marking the film's release' (twice in one paragraph)",
+    "'led to Dvir being required by the Dictator to prove his Jewishness, and the latter responded by aiming his gun toward the journalist's groin area'",
+    "'Dvir summoned his courage and addressed him'",
+    "'finds himself destitute, and old' (misreading)",
+    "'a warm Jew who loves Israel'",
+    "the sentence cut in half by a paragraph break"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "articleId": "W184",
-  "status": "draft awaiting Nim review",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
-  "englishTitle": "Cockfight: Behind the Scenes of \"The Drag Queens of New York\"",
+  "englishTitle": "Cockfight: Behind the Scenes of \"Queens of Drag: NYC\"",
   "authorship": {
     "author": "Nimrod Dvir",
     "bylineAsPrinted": "נמרוד דביר, ניו יורק",
@@ -15,34 +15,59 @@
   "captions": 4,
   "images": 0,
   "completenessChecks": [
-    "29 narrative/quotation paragraphs, 12 bold interviewer prompts and 2 section headings translated in original order; the source record counts 41 body blocks (paragraphs plus prompts) and 2 headings separately.",
-    "All 12 prompts kept bold and separate, including the interviewer's reply 'I'm on a break, and I don't want to steal the focus from the girls.' which has no question mark.",
-    "4 caption lines translated with PR credits.",
-    "Numbered points '1.' and '2.' kept as separate paragraphs as in the source.",
-    "No H1 added; no pull quote; opening and closing paragraphs complete."
+    "29 narrative and answer paragraphs, 12 bold prompts and 2 section headings in the original order (43 blocks).",
+    "All 12 prompts kept bold and separate, including the reply 'I'm on a break, and I don't want to steal the focus from the girls.'",
+    "All 4 captions kept with their PR credits.",
+    "Numbered points '1.' and '2.' open where they do in the source.",
+    "No hyperlinks in the source; none added."
   ],
   "voiceChecks": [
-    "Opening 'Let's open with old news' and the hanging 'And still.' kept as the paragraph's last beat.",
-    "'Something of a coup.' kept as a fragment for 'סוג של שיחוק'.",
-    "Parenthetical asides retained ('if you can call them that', 'for example, that they are all looking for love', 'in this particular scene they used three').",
-    "Self-mockery kept: martinis and gawking; 'Look for my looks of astonishment when the episode airs.'",
-    "Interviewer's flat challenges ('Not exactly. With my own eyes I saw...') kept blunt, not softened.",
-    "Queens' speech kept at its own register (bitches, honey, sugar, darling) without smoothing."
+    "'And still.' and 'A coup, of sorts.' stay as the last beat of their paragraphs.",
+    "The concession after the jab stays: everyone knows this is how the business works, 'but it grates a little to watch it happen.'",
+    "Self-mockery kept: martinis, gawking, 'Look for my stunned expressions when the episode airs.'",
+    "The formal 'as befits reality TV' stays next to shoving and fighting.",
+    "Prompts stay blunt but friendly: 'Not exactly.' 'You're not? You just said you were.'",
+    "Dallas DuBois's confession and Hedda Lettuce's father stay free of jokes; the piece ends on Rutherford's line."
   ],
   "decisions": [
-    "Title: the Hebrew 'קרב תרנגולות' feminizes 'cockfight' (literally a hen fight); rendered as 'Cockfight' to match the verified APA gloss, with the nuance recorded here.",
-    "The show is named as Nim names it, 'The Drag Queens of New York'; the series was later broadcast under the title 'Queens of Drag: NYC', which the website version may want to note.",
-    "Hebrew series titles rendered with established English names: The Hills ('הוליווד הילס'), Keeping Up with the Kardashians ('משפחת קרדשיאן'), The Real Housewives, Desperate Housewives, The L Word ('ישנן בנות'), Project Runway.",
-    "Pnina Rosenblum glossed in three words ('Israel's cosmetics queen') because the joke depends on knowing her trade.",
-    "Transliterated 'פייר?' rendered as 'Honestly?'.",
-    "'אמצ\"ש' rendered as 'midweek'.",
-    "Drag names use their established English spellings (Hedda Lettuce, Sherry Vine, Bianca Del Rio, Mimi Imfurst, Acid Betty, Dallas DuBois); 'Mimi Imfurst' is the established spelling of the name Nim transliterates."
+    "Headline keeps 'Cockfight'. The Hebrew 'קרב תרנגולות' turns the cockfight into a fight between hens; in English 'cockfight' carries its own double meaning about men in heels, which 'catfight' would lose. It also matches the archive's APA gloss.",
+    "The show now has its established English title, Queens of Drag: NYC (confirmed in coverage by The Advocate and Out, September 2010), shortened to Queens of Drag where Nim shortens it. The APA gloss in the footer keeps the literal title.",
+    "Established titles: The Hills, Keeping Up with the Kardashians, The Real Housewives, Desperate Housewives, The L Word, Project Runway.",
+    "Lady Bunny's given name spelled 'Jon Ingle', the usual spelling; the Hebrew transliteration does not distinguish Jon from John.",
+    "'קולט סטודיוז' rendered 'Colt Studio', the company's name.",
+    "'מוטרפת' rendered 'certifiable'; 'יורדות זו על זו' 'putting each other down'; 'פייר?' 'Honestly?'.",
+    "'למה אתם עושים את זה' is plural (she and her father, or she and the show); the English 'you' leaves it as open.",
+    "'היד נטויה לעונה שנייה' rendered 'there are hopes of a second season'; the draft's 'in the works' claimed more."
   ],
   "sourceProblems": [
     "Source was decoded from Windows-1255 despite a UTF-8 header; the Markdown text is clean.",
-    "One inline advertisement was removed during capture and the split text rejoined; no wording changed."
+    "One inline advertisement was removed during capture and the split text rejoined; no wording changed.",
+    "Nim reports a sale to the Here! channel; the coverage found from September 2010 describes a Gay.com series. Left as printed."
   ],
   "unresolvedQuestions": [
-    "Whether to retitle 'Cockfight' as 'Catfight' for the website, which is the idiomatic English for the Hebrew pun, or keep the literal rendering."
-  ]
+    "Is 'Cockfight' the right headline for the website, or does Nim prefer 'Catfight' or 'Hen Fight'?"
+  ],
+  "portfolioGroup": "feature",
+  "israeliTermsRendered": {
+    "פנינה רוזנבלום": "the Israeli cosmetics queen Pnina Rosenblum",
+    "ערוץ כבלים אמריקאי גאה": "an American gay cable channel",
+    "אמצ\"ש": "midweek"
+  },
+  "lostInTranslation": [
+    "The feminine 'תרנגולות' in the headline (see decisions).",
+    "'הטסטימוניאלז' and 'השואו' are English words in Hebrew letters; the code-switch disappears.",
+    "'ה-דראג קווין' with its emphatic hyphenated 'the'."
+  ],
+  "defectsFixed": [
+    "'are documented there by cameras that follow them day and night'",
+    "'a few secrets about the production process of American reality'",
+    "'shove one another off the stage and all that fun'",
+    "'when I pull out the accusation'",
+    "'a deranged drag queen whose quantities of makeup would make even Pnina Rosenblum... go pale'",
+    "'sat in the bathroom smearing makeup on her face while being documented'",
+    "'It isn't only relationships that trouble the girls'",
+    "'with a second season in the works' (more certain than the Hebrew)"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

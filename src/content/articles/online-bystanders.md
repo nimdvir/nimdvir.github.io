@@ -1,8 +1,8 @@
 ---
 articleId: W087
 title: Dead on Air
-subtitle: A young man who killed himself on a live stream, and thousands of users who remained indifferent, left Nimrod Dvir wondering what has come over this generation
-summary: A young man who killed himself on a live stream, and thousands of users who remained indifferent, left Nimrod Dvir wondering what has come over this generation
+subtitle: A young man kills himself on a live stream and thousands of people online remain indifferent. Nimrod Dvir wonders what has come over this generation
+summary: A young man kills himself on a live stream and thousands of people online remain indifferent. Nimrod Dvir wonders what has come over this generation
 kind: column
 group: column
 author: Nimrod Dvir
@@ -18,29 +18,29 @@ source: Ynet
 sourceUrl: https://www.ynet.co.il/articles/0,7340,L-3628359,00.html
 hebrewSource: https://github.com/nimdvir/nimdvir.github.io/blob/main/data-source/writing/originals/W087-online-bystanders/article.he.md
 citation: Dvir, N. (2008, November 26). Be-shidur met [Broadcast dead]. Ynet. https://www.ynet.co.il/articles/0,7340,L-3628359,00.html
-image: "/images/articles/W087-online-bystanders.jpg"
-imageAlt: "A laptop screen glowing in a dark room, showing an email inbox"
-imageCaption: "Laptop screen in a dark room, 2014."
-imageCredit: "Photo: Jay Wennington, CC0, via Wikimedia Commons"
-imageLicense: "CC0"
-imageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
-imageSource: "https://commons.wikimedia.org/wiki/File:Reading_mail_at_night_(Unsplash).jpg"
 tags:
 - Opinion
 - Social Media
 - Reality Television
 - Media
+image: /images/articles/W087-online-bystanders.jpg
+imageAlt: A laptop screen glowing in a dark room, showing an email inbox
+imageCaption: Laptop screen in a dark room, 2014.
+imageCredit: 'Photo: Jay Wennington, CC0, via Wikimedia Commons'
+imageLicense: CC0
+imageLicenseUrl: https://creativecommons.org/publicdomain/zero/1.0/
+imageSource: https://commons.wikimedia.org/wiki/File:Reading_mail_at_night_(Unsplash).jpg
 draft: false
 ---
 
-Last week a tragedy happened. A 19-year-old from Florida, Abraham Biggs by name, ended his life by taking pills. Unlike others who choose to finish things in private, Biggs made use of a common internet service, lifecasting, the online broadcast of slices of life. Biggs broadcast his "lifecasting" (or more accurately, "deathcasting") on the website Justin.tv in front of dozens of excited users. The act was even accompanied by a kind of promo, since a few hours earlier Biggs had announced that he was planning to carry out a public suicide.
+Last week, a disaster happened. A 19-year-old from Florida named Abraham Biggs took his own life with pills. Unlike others, who choose to end things in private, Biggs used a popular internet service, lifecasting: broadcasting pieces of your life online. He broadcast his "lifecasting" (or, more accurately, his "deathcasting") on the website Justin.tv, in front of dozens of fired-up viewers. It even came with a sort of promo: a few hours earlier, Biggs had announced that he was planning to kill himself in public.
 
-During the act itself, in which, as noted, Biggs took pills on a live stream, a heated argument ran in parallel among the users: some claimed he was faking, some cheerfully egged him on, and some, really only a small few, tried to talk him out of it. The end was grim: one of the users notified the forum administrator, the police intervened, but for Biggs it was already too late.
+While it was happening, with Biggs taking the pills live, a heated argument was going on among the viewers. Some said he was faking, some cheerfully egged him on, and some, but really only a few, tried to talk him out of it. The end was grim. One of the viewers alerted the forum's administrator and the police stepped in, but for Biggs it was already too late.
 
-There's no point making self-righteous complaints against the internet. To go on about the internet being a place without borders would be tiresome, since that is the whole purpose of the net. This is not the first time someone has killed himself on a live stream, and records for online shock are broken every day. What is really interesting here is the reaction of the audience, which according to later reports was made up almost entirely of teenagers and twenty-somethings.
+There is no point in getting self-righteous about the internet. Going on about how it's a place without limits would be tiresome, since that is the whole purpose of the thing. This isn't the first time someone has killed himself live, and records for online shock are broken every day. What's really interesting here is the reaction of the audience, which, according to later reports, was made up almost entirely of teenagers and twenty-somethings.
 
-The very fact that the suicide was received with relative calm, without too many raised eyebrows, shows how much our generation, as young people who grew up with the internet hooked up to a vein, takes the matter of reality as a given. We
+The very fact that the suicide was received with relative calm, without too many raised eyebrows, shows how much our generation, young people who grew up with the internet hooked up to a vein, takes reality TV for granted.
 
-are used to seeing Einav Bubil faint on live television, or in the United States (and surely soon here too): stabbings, sex-change surgeries, betrayals, everything live on tape. After a whole life of growing up inside the reality bubble, it's no wonder that when someone kills himself right in your face, the question "is this real" or "is this immoral" becomes harder.
+We are used to watching Big Brother's Einav Boublil faint on live television, or, in the United States (and surely soon here, too), stabbings, sex-change operations, infidelities, all of it live on tape. After a whole life of growing up inside the reality bubble, it's no wonder that when someone kills himself right in front of you, the question "Is this real?" or "Is this immoral?" gets harder to answer.
 
-I have nothing against reality TV. There's no getting around it: reality is what defines the new generation (as you can see on our cover too). But we have to admit the painful implication of the matter: in a world without borders, where everything is broadcastable and broadcast, the line between reality, tragedy and entertainment becomes too thin.
+I have nothing against reality TV. What can you do, reality is what defines the new generation (as you can also see on our cover). But you have to admit the painful consequence. In a world without limits, where everything can be broadcast and is, the line between reality, tragedy and entertainment gets too thin.

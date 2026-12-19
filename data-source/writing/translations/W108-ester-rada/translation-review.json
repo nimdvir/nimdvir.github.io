@@ -1,8 +1,8 @@
 {
   "articleId": "W108",
   "portfolioGroup": "israeli-interview",
-  "englishTitle": "The Scroll of Esther",
-  "status": "draft awaiting Nim review",
+  "englishTitle": "The Book of Ester",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "authorship": {
     "author": "Nimrod Dvir",
@@ -11,38 +11,71 @@
   "sourceTextBlocks": 38,
   "translatedTextBlocks": 38,
   "questionBlocks": 9,
-  "captions": 5,
+  "captions": 4,
   "images": 0,
   "completenessChecks": [
-    "All 25 narrative and answer paragraphs, 9 bold prompts and 4 section headings present in original order.",
-    "Answers that run across two paragraphs in the Hebrew (Kiryat Arba, Netanya, fights, Deus) kept split at the same points with the opening quotation mark repeated as in the source.",
-    "All 5 captions translated with photographer credits (Guy Gilad, Roee Berkovich, Ariel Bashor, Eyal Landesman).",
-    "No body hyperlinks in the source; none added.",
-    "The source has no closing paragraph after the final answer; the English ends at the same point."
+    "25 narrative and answer paragraphs, 9 bold prompts and 4 section headings in the original order (38 blocks).",
+    "Answers that run over two paragraphs (Kiryat Arba, Netanya, fights, Deus) split at the same points, with the opening quotation mark repeated.",
+    "All 4 captions kept with photographer credits (Guy Gilad, Roee Berkovich, Ariel Bashor, Eyal Landesman); the earlier record said five.",
+    "No hyperlinks in the source; none added.",
+    "The article ends on Rada's last answer, as in the source."
   ],
   "voiceChecks": [
-    "Opening anecdote about the spaghetti photo kept with its deadpan 'the lady earned a reprimand and a two-week suspension'.",
-    "Nim's narrated concession ('And honestly, she deserves it') kept at the same weight.",
-    "'fixing me with melting eyes' kept as the one flirtatious narrative touch.",
-    "Rada's childhood, Goldstein's grave and the Netanya passages kept serious; her slang ('hardcore', 'drop it', 'some welcome') kept at register.",
-    "Section headings that quote Rada kept as quotations."
+    "The spaghetti opening keeps its mock formality: 'the lady was rewarded with a reprimand and a two-week suspension.'",
+    "Nim's concession, 'And honestly, she deserves it', keeps its weight.",
+    "'fixing me with eyes that could melt you' stays the one flirtatious touch.",
+    "Prompts stay short and friendly: 'Come on, you're making Netanya sound like Harlem.' 'Ever get into fights?'",
+    "The passages on Goldstein's grave, hatred of Arabs and Netanya stay straight; nothing softened or sharpened.",
+    "Rada talks like a 24-year-old: 'like you wouldn't believe', 'small stuff', 'that's some welcome'."
   ],
   "decisions": [
-    "Headline 'מגילת אסתר' rendered 'The Scroll of Esther', keeping the pun on the biblical book and her first name; the spelling 'Ester Rada' follows the inventory and her established stage name.",
-    "'ברוך הגבר' rendered 'Blessed is the man', the phrase's literal sense, since the pun on Baruch Goldstein's name does not survive in English; noted as a loss.",
-    "'הלהקה' rendered 'The Troupe', the usual English title of the Israeli film and musical.",
-    "'דאוס' kept as 'Deus'; '7 לילות' as '7 Nights'; 'ערוץ הילדים' as 'the Children's Channel'.",
-    "'אמנוצ'י' rendered 'arty-nude'; 'הפאסון' as 'the front'; 'הארד קור' as 'hardcore'; 'ג'יפה' as 'filth'; 'חתיכת וולקאם' as 'some welcome'.",
-    "'אולפנה', 'moshavim' and 'ulpana' kept as Hebrew terms without glosses, matching the original's assumed reader.",
-    "The spelled-out emphasis 'כ־ו־ל־ם' rendered 'e-v-e-r-y-o-n-e'.",
+    "Headline 'The Book of Ester': Megillat Esther is the Book of Esther in English, and the spelling of her own name carries the pun. The APA gloss in the footer is unchanged.",
+    "'ברוך הגבר' kept as 'Blessed is the man', the sense a reader needs; it is not glossed in the text.",
+    "'הדוגמניות העסיסיות אך התמימות' is now 'models', as printed; the draft had 'presenters'.",
+    "'אמנוצ'י' is 'arty'; the draft's 'arty-nude' added to it.",
+    "'ג'יפה של הג'יפה' rendered 'the worst muck the acting world has', in the heading and the answer, strong but fit for a children's star.",
+    "'בגטו כמו בגטו, יש הכל' rendered 'A ghetto's a ghetto, it has everything'.",
+    "'התחילו לקלל אותי' rendered 'people started calling me names'.",
+    "'כ־ו־ל־ם' stays spelled out as 'e-v-e-r-y-o-n-e'.",
+    "First caption moved to the third person, since the Hebrew mixes her voice with his.",
     "Quotations are translations of the published Hebrew, not reconstructed English speech."
   ],
   "sourceProblems": [
-    "Source record: online version is complete, but the publisher promoted further material in the print Pnai Plus issue; print-only material is not included or reconstructed.",
-    "Source has an unmatched quotation mark at the end of 'קפצו שתי כיתות'\"'; normalized in English without changing wording.",
+    "The publisher promoted further material in the print Pnai Plus issue; print-only material is not included or reconstructed.",
+    "Unmatched quotation mark at the end of 'קפצו שתי כיתות'; normalized in English.",
     "The final caption lacks parentheses around its credit in the source; rendered as printed."
   ],
   "unresolvedQuestions": [
-    "Whether a website version should gloss 'Blessed is the man' as a pun on Baruch Goldstein's name for non-Hebrew readers."
-  ]
+    "Whether the website version should tell readers that 'Blessed is the man' is also a pun on Baruch Goldstein's name.",
+    "Is 'muck' the right strength for 'ג'יפה'?"
+  ],
+  "headings": 4,
+  "israeliTermsRendered": {
+    "קריית ארבע": "the settlement of Kiryat Arba on first mention in the body, then Kiryat Arba",
+    "7 לילות": "the newspaper supplement 7 Nights",
+    "ערוץ הילדים": "the Children's Channel",
+    "אולפנה": "a religious girls' high school",
+    "מושבים": "the farming villages",
+    "להקה צבאית": "an army entertainment troupe",
+    "הבימה": "Habima, the national theater",
+    "הלהקה": "the musical The Troupe"
+  },
+  "lostInTranslation": [
+    "'ברוך הגבר' is also a play on Goldstein's first name ('Baruch, the man'); English keeps only the blessing.",
+    "'חזרה בשאלה' ('returning to question', the mirror of becoming religious) is just 'a break with religion'.",
+    "'האישו', 'אוף דה רקורד' and 'וולקאם' are English words in the Hebrew; the code-switch disappears."
+  ],
+  "defectsFixed": [
+    "'a departure from religion'",
+    "'stresses that this shouldn't be the issue of the interview' and the stiff quotes around it",
+    "'There I also had an adolescent crisis very quickly'",
+    "'I only got a slap in the face when they threw me out of school', which read as if someone had hit her",
+    "'ulpana' and 'moshavim' left untranslated",
+    "'I Took the Filth of the Filth of the Acting World'",
+    "'In the Ghetto, Like in Any Ghetto, There's Everything'",
+    "'Himmelbloy' corrected to 'Himelbloy'",
+    "Her father 'was' a member of the committee; the Hebrew has the present tense"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

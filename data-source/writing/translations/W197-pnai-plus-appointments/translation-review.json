@@ -1,6 +1,6 @@
 {
   "articleId": "W197",
-  "status": "draft awaiting Nim review",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "authorship": {
     "author": "nrg Maariv staff (corporate byline)",
@@ -12,21 +12,41 @@
   "questionBlocks": 0,
   "captions": 0,
   "images": 0,
-  "englishTitle": "Pini Askal Moves to \"Pnai Plus\"",
+  "englishTitle": "Pini Askal Moves to Pnai Plus",
   "completenessChecks": [
     "All five paragraphs translated in order; the single hyperlink (Or Knispel item) kept on the same words.",
     "No images in the source; footer says so."
   ],
   "voiceChecks": [
-    "Plain trade-news register kept; quotations from Nirit Weiss and Yehoram Dilmani translated as printed."
+    "Plain trade-news register of the nrg Maariv news desk kept; not pushed toward Nim's voice.",
+    "The two statements read as people giving a statement, with nothing added to the praise."
   ],
   "decisions": [
-    "'סגניה' rendered 'deputies to Nirit Weiss' (the Hebrew makes both appointees her deputies).",
-    "'מבניה המובחרים של וואלה!' rendered 'one of Walla!'s finest sons' to keep the idiom.",
-    "The headline's past tense 'עבר' is rendered as the English headline present 'Moves', matching English headline convention; the APA romanized title keeps 'moved' as captured."
+    "'סגניה' rendered 'deputies to Nirit Weiss': the Hebrew makes both appointees her deputies and calls the predecessor 'deputy editor'.",
+    "'מבניה המובחרים של וואלה!' rendered 'one of Walla!'s finest'.",
+    "Headline present tense 'Moves' follows English headline convention; the APA romanized title keeps 'moved' as captured.",
+    "'עורך מגזיני' rendered 'a magazine editor', as literal as the Hebrew; its exact scope at Walla! is not stated.",
+    "Two sentences about Hasson (leaving; leaving for studies in London) joined into one; no fact moved. Paragraph count unchanged."
   ],
   "sourceProblems": [
-    "The source omits the opening quotation mark before Nirit Weiss's statement but closes it; the English reproduces the same asymmetry rather than correcting it."
+    "The source omits the opening quotation mark before Nirit Weiss's statement but closes it. The Hebrew is unchanged; the English now has both marks, because a missing mark reads as a translation typo."
   ],
-  "unresolvedQuestions": []
+  "unresolvedQuestions": [],
+  "portfolioGroup": "about-me",
+  "israeliTermsRendered": {
+    "פנאי פלוס": "'the celebrity weekly Pnai Plus' in the subtitle; 'the magazine Pnai Plus' on first mention in the body, then Pnai Plus",
+    "וואלה! סלבס": "'Walla! Celebs, the celebrity section of the web portal Walla!'"
+  },
+  "lostInTranslation": [
+    "'בניה' (literally Walla!'s 'sons'): the family image is gone, the compliment stays."
+  ],
+  "defectsFixed": [
+    "'Pini Askal is one of Walla!'s finest sons and he will always remain so'",
+    "'the man responsible for the design revolution at \"Pnai Plus\" ... is departing to study in London ... will replace him in the role'",
+    "'serves as editor', 'has served over the past year as editor'",
+    "Quotation marks around the magazine's name removed, as in the reference translations",
+    "Pnai Plus and Walla! had no gloss"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

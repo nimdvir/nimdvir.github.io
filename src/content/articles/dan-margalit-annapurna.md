@@ -1,17 +1,17 @@
 ---
 articleId: W095
-title: Nature Is Stronger Than Everything
-subtitle: The distance humanity has traveled, from walking barefoot in a forest clearing to flying to the moon, and from ignorance to the glut of information offered on the internet, has not changed the basic picture in which humankind appears inferior and defeated before the forces of nature
-summary: The distance humanity has traveled, from walking barefoot in a forest clearing to flying to the moon, and from ignorance to the glut of information offered on the internet, has not changed the basic picture in which humankind appears inferior and defeated before the forces of nature
+title: Nothing Is Stronger Than Nature
+subtitle: The road humanity has traveled, from walking barefoot in a forest clearing to flying to the moon, and from ignorance to the glut of information on the internet, has not changed the basic picture, in which humankind looks outmatched and defeated before the forces of nature
+summary: The road humanity has traveled, from walking barefoot in a forest clearing to flying to the moon, and from ignorance to the glut of information on the internet, has not changed the basic picture, in which humankind looks outmatched and defeated before the forces of nature
 kind: coverage
 group: about-me
 author: Dan Margalit
 authors:
 - Dan Margalit
-- Shlomo Tsezana
+- Shlomo Cesana
 - Nitzchia Yaakov
 - Dan Lavie
-- Meital Yasur Beit-Or (contributor)
+- Maytal Yasur Beit-Or (contributor)
 thirdPartyCoverage: true
 subjects:
 - 2014 Annapurna snowstorm
@@ -24,60 +24,60 @@ source: Israel Hayom
 sourceUrl: https://www.israelhayom.co.il/article/226051
 hebrewSource: https://github.com/nimdvir/nimdvir.github.io/blob/main/data-source/writing/originals/W095-dan-margalit-annapurna/article.he.md
 citation: Margalit, D. (2014, October 16). Ha-teva chazak mikol [Nature is stronger than everything]. Israel Hayom. https://www.israelhayom.co.il/article/226051
-image: "/images/articles/W095-dan-margalit-annapurna.jpg"
-imageAlt: "Snow-covered mountains along the Annapurna Circuit, Nepal"
-imageCaption: "Snow-covered mountains on the Annapurna Circuit, Nepal, December 2014."
-imageCredit: "Photo: Anna Stavenskaya, CC BY-SA 4.0, via Wikimedia Commons"
-imageLicense: "CC BY-SA 4.0"
-imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
-imageSource: "https://commons.wikimedia.org/wiki/File:Annapurna_Circuit_Snow_Mountains.jpg"
 tags:
 - Opinion
 - News
 - Travel
 - Israel
 - Journalism
+image: /images/articles/W095-dan-margalit-annapurna.jpg
+imageAlt: Snow-covered mountains along the Annapurna Circuit, Nepal
+imageCaption: Snow-covered mountains on the Annapurna Circuit, Nepal, December 2014.
+imageCredit: 'Photo: Anna Stavenskaya, CC BY-SA 4.0, via Wikimedia Commons'
+imageLicense: CC BY-SA 4.0
+imageLicenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
+imageSource: https://commons.wikimedia.org/wiki/File:Annapurna_Circuit_Snow_Mountains.jpg
 draft: false
 ---
 
-The distance humanity has traveled, from walking barefoot in a forest clearing to flying to the moon, and from ignorance to the glut of information offered on the internet, has not changed the basic picture in which humankind appears inferior and defeated before the forces of nature, which go by many names. Those inclined to religious faith speak of man's nothingness before God, in the spirit of King David's psalm: "What is man, that thou art mindful of him? and the son of man, that thou visitest him?"
+The road humanity has traveled, from walking barefoot in a forest clearing to flying to the moon, and from ignorance to the glut of information on the internet, has not changed the basic picture, in which humankind looks outmatched and defeated before the forces of nature, which go by many names. Those inclined to religious faith speak of man's nothingness before God, in the spirit of King David's psalm: "What is man, that thou art mindful of him? and the son of man, that thou visitest him?"
 
-In the secular essence of disaster we are speaking of wind and storm and earthquake and volcanic eruption and landslide and tidal surge and floods and fire. To those close to the center of the disaster they usually look like the end of days. Why did Lot's daughters lie with their drunken father and bring into the world their descendants, the impure Moab and Ammon? Because they believed that if they did not sin in this way, the human race would come to its end after the punishment God had inflicted on Sodom and Gomorrah.
+In its secular essence, disaster is wind and storm and earthquake and volcanic eruption and landslide and tidal surge and floods and fire. To those close to its center, it usually looks like the end of days. Why did Lot's daughters lie with their drunken father and bring into the world their offspring, the unclean Moab and Ammon? Because they believed that if they did not commit this sin, the end would come for the human race after the punishment God had brought down on Sodom and Gomorrah.
 
-What moved Amos to deliver his prophecy precisely "two years after the earthquake"? What did the residents of Pompeii think in the year 79, as they watched their city, a treasure in its own right, erased and scorched beneath the waves of boiling lava spewed from Mount Vesuvius? Only over the course of human history did man learn that these disasters, whose source lies in hidden higher powers, are not final. In an avalanche in the Alps 98 years ago tens of thousands of people were killed at once, but the First World War, bloodier than its predecessors, went on shedding blood without pause. People understood that disaster does not stop the wheel of human life.
+What moved Amos to deliver his prophecy "two years after the earthquake," of all times? What did the people of Pompeii think in the year 79, as they watched their city, a treasure in its own right, erased and scorched beneath the waves of boiling lava spewed by Mount Vesuvius? Only in the course of human history did man learn that these disasters, whose source lies in hidden higher powers, are not final. Ninety-eight years ago an avalanche in the Alps killed tens of thousands of people at a stroke, but the First World War, bloodier than any war before it, went on spilling blood without pause. People understood that disaster does not stop the wheel of human life.
 
-The media has accelerated two processes connected with natural disasters. It has heightened awareness and sped up the flow of information, and it has also established the feeling that within a short time the world will return to normal, for better and for worse, until the brief agitation at the time of the next disaster. So too with the tragedy of the avalanche in the Himalayas in Nepal, in which hundreds of people are involved, among them many Israelis.
+The media has sped up two processes bound up with natural disasters. It has heightened awareness and quickened the flow of information, and it has also entrenched the feeling that before long the world will right itself, for better and for worse, until the brief commotion of the next disaster. So it is with the tragedy of the avalanche in the Himalayas, in Nepal, which involves hundreds of people, many Israelis among them.
 
-Throughout the holiday, everyone with a relative or acquaintance or friend there, or anyone indirectly counted as such, was on edge, waiting for a scrap of information about the fate of their loved ones. Thoughts also raced, mixed with anxiety: had the avalanche only come a week earlier or later, and skipped before or after the Sukkot holiday, it is likely that fewer Israelis would have been in the area. Who will cry Job's cry to the heavens to ask why precisely on the eve of Simchat Torah? And who will answer?
+All through the holiday, anyone with a relative, an acquaintance or a friend there, or who indirectly counted as one, waited on edge for a scrap of information about the fate of their loved ones. Anxious thoughts raced, too: if only the avalanche had come a week earlier or a week later, before or after the Sukkot holiday, it is reasonable to assume that fewer Israelis would have been in the area. Who will raise Job's cry to the heavens and ask why now, of all times, on the eve of Simchat Torah, the festival that closes Sukkot? And who will answer?
 
-But this is the essence of Western, modern life in the 21st century. Young people want to experience; to be a little Christopher Columbus or Vasco da Gama; they rush to the ends of the earth; the price is not high in Western terms, even in a country where Milky is not cheap; and transport to the foot of the sought-after sites is convenient.
+But this is the essence of modern Western life in the 21st century. Young people want to experience things; to be a little bit Christopher Columbus or Vasco da Gama; they race to the ends of the earth; the price is not high in Western terms, even in a country where a cup of Milky pudding is not cheap; and it is easy to get to the foot of the coveted sites.
 
-"This tune cannot be stopped," as the Air Force song goes. Nor is there any point in trying. No young person will give up driving because of the accidents, nor the post-army trip to scenic sites, and what has been is what will be, and we will be on edge, and we will mourn, deeply, as in these days, and the young will carry on in the spirit of "the world goes on as usual."
+"You can't stop this tune," as the Israeli Air Force song has it. Nor is there any point in trying. No young person will give up driving because of the accidents, or give up the post-army trip to beautiful places. What has been is what will be; we will be on edge, and we will mourn, deeply, as we do these days, and the young will carry on, in the spirit of the old saying that the world goes its usual way.
 
 \* \* \*
 
 ## Deadly Avalanche
 
-**A severe storm struck the Annapurna range in the Himalayas about a month earlier than forecast • The result was disastrous: at least 29 trekkers from various countries were killed, among them 3 Israelis; fears for the life of another trekker**
+**A severe storm struck the Annapurna range in the Himalayas about a month earlier than forecast • The result was disastrous: at least 29 trekkers from several countries were killed, 3 of them Israelis; fears for the life of another trekker**
 
-Disaster at the height of trekking season: on Tuesday, at around 06:00 Nepal time, a severe storm struck the popular Annapurna range, about a month earlier than forecast. At least 29 backpackers lost their lives in an avalanche caused by the storm, among them three Israelis. As of press time, another Israeli is listed as missing and there are fears for his life. So far 17 injured Israelis have been rescued and taken for treatment.
+Disaster at the height of trekking season: on Tuesday, at around 6 a.m. Nepal time, a severe storm struck the popular Annapurna range, about a month earlier than forecast. At least 29 backpackers lost their lives in an avalanche set off by the storm, three Israelis among them. As of press time, another Israeli was listed as missing, and there were fears for his life. So far 17 injured Israelis have been rescued and taken for treatment.
 
-According to estimates, the avalanche resulted from the remnants of Cyclone Hudhud, which struck southeastern India this week. The avalanche hit the Thorong La mountain pass in the Annapurna range as early as Tuesday evening, but the Nepalese army's rescue teams had difficulty reaching the site because of harsh weather conditions and the depth of the snow that had piled up there, which according to reports reached two meters. Only on Wednesday morning, as the weather cleared, were the rescue teams able to help evacuate the casualties.
+The avalanche is believed to have been caused by the remnants of Cyclone Hudhud, which struck southeastern India this week. It hit the Thorong La mountain pass, in the Annapurna range, back on Tuesday evening, but Nepalese army rescue teams struggled to get there because of harsh weather and the depth of the piled-up snow, which reportedly reached two meters. Only on Wednesday morning, when the weather cleared, were the teams able to help rescue the injured.
 
-Below the range, local army personnel set up a camp to receive those who have been and will be rescued, and they are being transferred to Kathmandu and Pokhara for treatment. Local media reported that about 70 people are still missing and more than 153 trekkers have already been rescued. An official in the Nepalese government estimated yesterday that it would take several days to recover all the bodies.
+Below the range, local troops have set up a camp to take in those who have been rescued and those still to come, who are being transferred to Kathmandu and Pokhara for treatment. Local media reported that about 70 people are still missing and that more than 153 trekkers have already been rescued. A Nepalese government official estimated yesterday that it will take several days to recover all the bodies.
 
-The agency responsible for trekking in Nepal was forced to admit that this is "the most serious incident involving foreign nationals to occur in the area in the past decade." In addition, the association of tourism agencies in Nepal sharply criticized the local authorities: "The government is happy to take money from tourists but does nothing for them. Now it needs to make sure it funds weather forecasts and rapid assistance to rescue trekkers."
+The agency in charge of trekking in Nepal was forced to concede that this is "the most serious incident involving foreign nationals in the area in the past decade." Nepal's association of travel agencies also sharply criticized the local authorities: "The government is happy to take money from tourists but does nothing for them. Now it needs to make sure there is funding for weather forecasts and for rapid help in rescuing trekkers."
 
-Despite the holiday being observed in Israel, the director general of the Foreign Ministry, Nissim Ben-Sheetrit, held a special discussion at his ministry in which all the parties handling the event in Israel and Nepal took part. According to him, the department for Israelis abroad, the Foreign Ministry's situation room and the Israeli embassy in Nepal are operating in emergency mode to handle the event.
+Despite the holiday in Israel, the director general of the Foreign Ministry, Nissim Ben-Sheetrit, held a special meeting at the ministry with all the parties handling the incident in Israel and in Nepal. He said the department for Israelis abroad, the ministry's situation room and the Israeli embassy in Nepal are working on an emergency footing to deal with it.
 
-In the situation assessment Ben-Sheetrit said that "128 young people who were there have been located and we are in contact with them; contact has not been made with 135 more people. That does not mean they are in danger, but that there are communication problems there. Most of them are in a safe place. I assume we will be able to locate most of these people by tomorrow morning."
+In his situation assessment, Ben-Sheetrit said: "128 young people who were there have been located and we are in contact. Another 135 people have not been reached. That doesn't mean they're in danger, it means there are communication problems there. Most of them are somewhere safe. I assume we'll be able to locate most of these people by tomorrow morning."
 
-According to him, the forces on the ground are trying to rescue those present and complete the rescue within two days, because after that another wave of stormy weather is expected. "There is no need for a rescue delegation. The Nepalese are helping and know how to do this better than anyone, and they have provided the maximum assistance for the purpose," he added.
+He said crews on the ground are trying to get people out and to complete the rescue within two days, because another wave of stormy weather is expected after that. "There's no need for a rescue delegation. The Nepalese are helping, they know how to do this better than anyone, and they've put all the help they can into it," he added.
 
-According to the head of the ministry's situation room, Ilana Ravid, the Israelis who are on the mountain and have not yet made contact are classified as "out of contact" rather than missing, and according to the available information they are not in danger. From the information Ravid provided, it emerges that the Foreign Ministry has compiled the names of 200 Israelis who are in the area, with whom contact has been made and who have been confirmed not to be in danger.
+According to the head of the ministry's situation room, Ilana Ravid, the Israelis who are on the mountain and have not yet made contact are classified as "out of contact," not missing, and the available information indicates that they are not in danger. Ravid's information shows that the Foreign Ministry has compiled the names of 200 Israelis in the area who have been contacted and are assured to be out of danger.
 
-Ravid also said that the Nepalese authorities are cooperating fully in passing information to Israel's representatives on the ground: Ambassador Yaron Mayer and his deputy Yehonatan Lebel. The Foreign Ministry decided to reinforce the mission in Nepal with a team from India. Already yesterday at noon the search and rescue teams of Magnus Search and Rescue set out, as did those of the Harel insurance company, "Harel 669." In a situation assessment held by Magen David Adom director general Eli Bin, it was decided to prepare to dispatch a delegation of an MDA doctor and paramedic.
+Ravid also said that the Nepalese authorities are cooperating fully in passing information to Israel's representatives on the ground, Ambassador Yaron Mayer and his deputy, Yehonatan Lebel. The Foreign Ministry has decided to reinforce the mission in Nepal with a team from India. Search and rescue teams from Magnus Search and Rescue, and from the insurance company Harel ("Harel 669"), already set out at midday yesterday. At a situation assessment held by Eli Bin, director general of Magen David Adom, Israel's national ambulance service, it was decided to prepare to send a delegation made up of a Magen David Adom doctor and paramedic.
 
-*Shlomo Tsezana, Nitzchia Yaakov and Dan Lavie*
+*Shlomo Cesana, Nitzchia Yaakov and Dan Lavie*
 
-*Meital Yasur Beit-Or contributed to the preparation of this report*
+*Maytal Yasur Beit-Or contributed to this report*

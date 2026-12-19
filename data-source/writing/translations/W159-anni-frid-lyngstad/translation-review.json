@@ -1,13 +1,16 @@
 {
   "articleId": "W159",
-  "status": "draft awaiting Nim review",
-  "translatedOn": "2026-10-30",
   "englishTitle": "Mamma Mia! The Story of ABBA's Frida Lyngstad",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
+  "translatedOn": "2026-10-30",
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
   "authorship": {
     "author": "Nimrod Dvir",
     "bylineAsPrinted": "נמרוד דביר",
     "classification": "Nim-authored researched biographical feature; quotations are attributed secondary sources (the Observer, a Lebensborn organization spokesman), not an original interview"
   },
+  "portfolioGroup": "feature",
   "sourceTextBlocks": 19,
   "translatedTextBlocks": 19,
   "questionBlocks": 0,
@@ -15,32 +18,47 @@
   "captions": 3,
   "images": 0,
   "completenessChecks": [
-    "17 narrative paragraphs and 2 section headings translated in original order; the source record counts 17 body blocks plus 2 headings.",
-    "3 caption lines translated with credits (Daniel Ahs Karlsson, PR, AP).",
-    "Secondary quotations keep their original attributions (the Observer; Tor Brandacher).",
-    "No H1 added; no pull quote; opening and closing paragraphs complete."
+    "17 narrative paragraphs and 2 section headings present in original order; 19 blocks in both languages.",
+    "3 captions translated with credits (Daniel Ahs Karlsson, PR, AP).",
+    "Secondary quotations keep their attributions (the Observer; Tor Brandacher)."
   ],
   "voiceChecks": [
-    "The one-sentence catalogue of Frida's life kept as a single long semicolon list with the '(take a breath, this is a long one)' aside intact.",
-    "The body is almost entirely serious historical narration; no humor was added and the restrained register was kept throughout the Lebensborn passages.",
-    "Small dry touches kept at the same weight ('65 years of existence on the planet', 'not to say cynically \"created\"', 'To Frida's (relative) good fortune').",
-    "Captions kept in the telegraphic two-part style."
+    "The one-sentence catalogue of her life stays one sentence, with the '(take a breath, it's a long one)' aside.",
+    "The wordplay on 'improve and refine' keeps its turn: 'there was nothing improved or refined about the fate of most of these children'.",
+    "The Lebensborn passages, the daughter's death and the cancer stay as straight as the Hebrew. No humor added.",
+    "The piece ends on Brandacher's line, as printed."
   ],
   "decisions": [
-    "The subtitle's pun 'אבא של זאת מאבבא' (abba = dad / ABBA) cannot be carried into English; rendered plainly as 'the father of that one from ABBA'.",
-    "'מקור החיים (Lebensborn Krigsbarnforbundet)' kept as 'the Fount of Life (Lebensborn Krigsbarnforbundet)' exactly as the source combines the terms; not corrected.",
-    "Damaged Hebrew punctuation ('ארה?ב', 'ג?ונתן', '?פריקית?') rendered as the evident intended words (US, Jonathan, 'freak') in English; the Hebrew is untouched.",
-    "The source's scrambled album and song punctuation ('\"נשימות עמוקות\"), \"Djupa andetag\"' and '\"השמש תזרח שוב\", Shine Again The Sun Will\"') rendered in normal English order: 'Djupa andetag' ('Deep Breaths') and 'The Sun Will Shine Again'.",
-    "Historical claims (12,000 children, the LSD allegation, ages, dates, 'Heinrich Ruzzo') are kept exactly as printed and not fact-checked or corrected.",
-    "'מקהלה מקצועית' for The Evald Eks Orchestra rendered as 'professional ensemble' since the source names an orchestra."
+    "Title kept. 'Mamma Mia!' is the established English title of the song.",
+    "Section headings 'אבא חי' and 'בת מתה' rendered as the matching pair 'A Living Father' and 'A Dead Daughter'.",
+    "'פרידה (שתכונה מכאן ואילך פרידה)' rendered '(Frida, from here on)'.",
+    "'שלא לומר בציניות \"נוצרה\"' rendered 'one might cynically say \"created\"'.",
+    "'פרויקט ההשבחה' rendered 'a Nazi project to improve the race', then 'the project'.",
+    "The repeated 'as noted' references to the daughter's death and the father's return were dropped as connectives; the facts remain.",
+    "The Lebensborn name, the 12,000 figure, the LSD claim, ages and dates are as printed, not fact-checked.",
+    "'The Evald Eks Orchestra' is called a choir in the Hebrew; rendered 'professional ensemble'."
   ],
   "sourceProblems": [
-    "Source contains damaged punctuation where quotation marks or geresh were lost (ארה?ב, ג?ונתן, ?פריקית?); left unchanged in the Hebrew.",
-    "Source punctuation around the album and song titles is irregular and the English song title is scrambled; left unchanged in the Hebrew, normalized in the English.",
-    "This is a reported feature compiled from secondary sources, not an original interview; the English keeps every attribution.",
-    "The source record notes the piece carried the רייטינג (Rating) supplement logo on nrg; the English frontmatter uses 'nrg' as in the Hebrew frontmatter."
+    "Damaged punctuation in the Hebrew (ארה?ב, ג?ונתן, ?פריקית?); left unchanged there, read as the evident words.",
+    "Punctuation and word order around the album and song titles are scrambled in the Hebrew; normalized in English.",
+    "'Lebensborn Krigsbarnforbundet' joins the name of the Nazi program to what looks like the name of the later war children's association; kept as printed."
   ],
   "unresolvedQuestions": [
-    "Whether Nim wants an explanatory note about the lost abba/ABBA pun on the website version."
+    "Does Nim want to correct 'Lebensborn Krigsbarnforbundet' on the website, or leave it as printed?"
+  ],
+  "israeliTermsRendered": {},
+  "lostInTranslation": [
+    "The closing subtitle line 'אבא של זאת מאבבא' (abba means dad) has no English equivalent; rendered 'the father of that one from ABBA'.",
+    "The heading 'אבא חי' also echoes ABBA in Hebrew."
+  ],
+  "defectsFixed": [
+    "'becoming a genuine royal couple and, after three years, a well-publicized divorce'",
+    "'widowhood, her husband died of cancer'",
+    "'she was born, not to say cynically \"created,\"'",
+    "'fate was neither refined nor improved for most of these children'",
+    "'far from the alienating society'",
+    "'The two brought two offspring into the world'",
+    "'Father alive' / 'A dead daughter'",
+    "'life pretty much smiled on her'"
   ]
 }

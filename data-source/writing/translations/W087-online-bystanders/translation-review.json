@@ -1,6 +1,6 @@
 {
   "articleId": "W087",
-  "status": "draft awaiting Nim review",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "authorship": {
     "author": "Nimrod Dvir",
@@ -13,26 +13,51 @@
   "captions": 1,
   "images": 0,
   "completenessChecks": [
-    "All six publisher paragraphs translated in original order, including the publisher's split of one sentence after 'אנחנו' ('We') into two paragraphs, reproduced as in the verified source.",
-    "Single caption translated with photographer credit (Avi Moalem); image placeholder kept as an HTML comment.",
+    "All six publisher paragraphs translated in original order.",
+    "Single caption translated with photographer credit (Avi Moalem) under its provenance comment.",
     "No headings or prompts exist in the source."
   ],
   "voiceChecks": [
-    "Serious subject kept serious: no humor, no softening, no added commentary.",
-    "Plain declaratives preserved: 'Last week a tragedy happened.' and 'The end was grim:'.",
-    "The one parenthetical coinage ('deathcasting') and the parenthetical cover reference kept as parentheticals.",
-    "Closing sentence left as the Hebrew's modest conclusion without amplification."
+    "Serious subject kept as straight as the Hebrew: no humor, no softening, no added comment.",
+    "Short direct opening kept: 'Last week, a disaster happened.'",
+    "'The end was grim.' stands as its own short sentence.",
+    "The 'deathcasting' and cover parentheticals kept, with their function; none added.",
+    "The closing judgment ('gets too thin') stays in the last clause, without amplification."
   ],
   "decisions": [
-    "Headline 'בשידור מת' (a play on 'בשידור חי', live broadcast) rendered as 'Dead on Air'; the archival APA gloss 'Broadcast dead' is retained in the citation.",
-    "'לייב און טייפ' rendered as plain English 'live on tape'; 'Lifecasting' kept as the English term the source uses.",
-    "Einav Bubil kept by name without gloss; 'בשידור חי' in her case rendered 'on live television' since the reference is to a reality show.",
-    "'שדיר ומשודר' rendered as 'broadcastable and broadcast' to keep the pairing."
+    "Headline 'בשידור מת' (a play on 'בשידור חי', live broadcast) stays 'Dead on Air', an English pun that does the same job; the archival APA gloss 'Broadcast dead' is unchanged in the citation.",
+    "The publisher breaks one sentence across two paragraphs after 'אנחנו' ('We'). The English moves the break back by that one word, to the sentence boundary, so paragraph 4 ends and paragraph 5 begins as whole sentences. Still six paragraphs.",
+    "'ביצוע התאבדות פומבית' rendered 'kill himself in public'; 'שם קץ לחייו' rendered 'took his own life'.",
+    "'ריאליטי' is reality TV in Hebrew and is rendered that way where English 'reality' alone would mislead.",
+    "'גולשים' rendered 'viewers' in the body, since they were watching the stream, and 'people online' in the subtitle.",
+    "'ניתוחי מין' rendered 'sex-change operations', the usage of 2008.",
+    "'משולהבים' rendered 'fired-up'."
   ],
   "sourceProblems": [
-    "The publisher breaks one sentence across two paragraphs after 'אנחנו' around an empty media container; the break is reproduced rather than repaired."
+    "The publisher breaks one sentence across two paragraphs after 'אנחנו' around an empty media container; see decisions.",
+    "The subtitle says thousands of users stayed indifferent; the body says the stream ran before dozens ('עשרות'). Both kept as printed.",
+    "'על השער שלנו' (our cover) suggests the column also ran in a print magazine; the Ynet page does not name it."
   ],
   "unresolvedQuestions": [
-    "Whether Nim prefers the broken sentence joined in the English for readability (it is kept broken to match the verified source)."
-  ]
+    "Subtitle 'thousands' and body 'dozens' disagree in the Hebrew. Does Nim want a note on the page?"
+  ],
+  "portfolioGroup": "column",
+  "israeliTermsRendered": {
+    "עינב בובליל": "'Big Brother's Einav Boublil' (established spelling, checked against English Wikipedia's page on season 1 of the Israeli Big Brother)"
+  },
+  "lostInTranslation": [
+    "'לייב און טייפ' is English in Hebrew letters; it is plain English here and the code-switch is gone.",
+    "'שדיר ומשודר' (one root, two forms) becomes 'can be broadcast and is'."
+  ],
+  "defectsFixed": [
+    "'Abraham Biggs by name, ended his life by taking pills'",
+    "'made use of a common internet service'",
+    "'During the act itself, in which, as noted, Biggs took pills on a live stream'",
+    "'takes the matter of reality as a given. We / are used to seeing' (sentence broken across paragraphs, and 'reality' for reality TV)",
+    "'betrayals' for בגידות in a list of reality-TV staples, now 'infidelities'",
+    "'the painful implication of the matter'",
+    "'Einav Bubil', a misspelling of Boublil"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

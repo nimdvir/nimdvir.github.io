@@ -1,40 +1,69 @@
 {
   "articleId": "W071",
-  "status": "draft awaiting Nim review",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "authorship": {
     "author": "Nimrod Dvir",
     "bylineAsPrinted": "נמרוד דביר"
   },
-  "englishTitle": "A Little Self-Pride",
+  "englishTitle": "Have a Little Pride",
   "sourceTextBlocks": 13,
   "translatedTextBlocks": 13,
   "questionBlocks": 0,
   "captions": 5,
   "images": 0,
   "completenessChecks": [
-    "Eleven narrative paragraphs and two section headings translated in original order.",
-    "All five captions translated with photographer credits retained (Eliran Avital, Eldad Rafaeli, Anat Mosberg, Peperoni Agency, Keren Natanzon); image placeholders kept as HTML comments at the original positions.",
-    "All three source hyperlinks (Survivor, A Star Is Born, Florentine YouTube clip) kept on the same words.",
-    "No prompts exist; this is an opinion column."
+    "Eleven narrative paragraphs and two section headings in the original order (13 blocks).",
+    "All five captions and credits kept at their original positions.",
+    "All three source hyperlinks kept (Survivor, Kokhav Nolad, the Florentine clip).",
+    "No interviewer prompts; this is an opinion column."
   ],
   "voiceChecks": [
-    "Argument stated in two or three plain sentences ('I'm not saying... Quite the opposite... The problem starts when we turn ourselves into a curiosity') with no added rhetoric.",
-    "Comic comparisons kept literal: 'like a cowgirl in withdrawal', 'on the scale of a papal visit', 'a branch of the Aguda'.",
-    "Opening list of names kept as one accumulating sentence; 'Honestly, no complaints about quantity' kept as the short beat that follows.",
-    "No parentheticals exist in the Hebrew body; none were added."
+    "The long opening list of names stays one accumulating sentence, followed by the short 'Honestly, no complaints about quantity.'",
+    "Comic comparisons kept as they are: 'like a cowgirl in withdrawal', 'on the scale of a papal visit', 'a branch office of the national LGBT association'.",
+    "The argument stays plain: 'I'm not saying... Quite the opposite... The problem starts when we turn ourselves into a curiosity.'",
+    "No parentheticals in the Hebrew body; none added.",
+    "The jab at Leon keeps its concession, 'adorable as he is'."
   ],
   "decisions": [
-    "Show titles: 'הישרדות - איי הפנינה' rendered as Survivor: Pearl Islands; 'כוכב נולד' as A Star Is Born; 'הכי גאים שיש' as Queer as Folk (established English title); 'אח הגדול' as Big Brother; 'הבלוק' as The Block; 'רצים לדירה', 'פיק אפ', 'וואי בעשר', 'מיי בלוג' and 'ערב טוב עם גיא פינס' transliterated or translated literally since no English titles exist.",
-    "'האגודה' glossed in four words ('the Aguda, the national LGBT association') because the joke depends on knowing what it is.",
-    "'קוקיצת הפרברים' rendered as 'the suburban-queen genre' / 'The suburban queen'; 'מאחצ'ץ'' as 'camping it up'; 'מלרלרים' as 'chattering away'; 'דופקים בוסות' as 'planting smooches'; 'תכלס' as 'Honestly'.",
-    "'זצ\"ל' after Florentine rendered as 'the late, lamented'.",
-    "'הדודים מראשון לציון' kept as 'the uncles from Rishon LeZion' without substitution.",
-    "Heading 'מה העניין?' rendered as 'What's the Issue?'; 'כן לגאווה, לא להחצנה' as 'Yes to Pride, No to Flaunting'.",
-    "Margol kept by name without gloss."
+    "Headline 'Have a Little Pride': 'קצת גאווה עצמית' plays on pride as self-respect and gay pride, and so does the English.",
+    "Section head 'כן לגאווה, לא להחצנה' became 'Proud, Not Loud'; 'מה העניין?' became 'What's the Fuss?', which ties to 'make a fuss' in the subtitle and in the Arik and Ofir caption, as 'סיפור' does in the Hebrew.",
+    "'קוקיצת הפרברים' kept as 'the suburban queen'; 'מאחצ'ץ' 'camping it up'; 'מלרלרים' 'yapping away'; 'דופקים בוסות' 'planting smackers'; 'תכלס' 'Honestly'.",
+    "'זצ\"ל' rendered 'of blessed memory'.",
+    "'בפריים' in the last caption read as 'prime time', not 'frame'.",
+    "'הגישה הקולית' read as 'cool', not 'vocal'."
   ],
   "sourceProblems": [
-    "The last two captions carry their photo credits without parentheses in the source; reproduced as printed."
+    "The last two captions carry their photo credits without parentheses or punctuation in the source; reproduced as printed."
   ],
-  "unresolvedQuestions": []
+  "unresolvedQuestions": [
+    "'וואי בעשר' is rendered 'Wow at Ten'; the show's name could not be confirmed and may be a play on 'why' or 'Y'."
+  ],
+  "portfolioGroup": "column",
+  "headings": 2,
+  "israeliTermsRendered": {
+    "הישרדות - איי הפנינה": "Israel's Survivor: Pearl Islands, then Survivor",
+    "כוכב נולד": "Kokhav Nolad, Israel's answer to American Idol, then Kokhav Nolad",
+    "האגודה": "the national LGBT association",
+    "רצים לדירה": "the apartment-race reality show Ratzim LaDira",
+    "וואי בעשר": "Wow at Ten",
+    "הכי גאים שיש": "Queer as Folk",
+    "הדודים מראשון לציון": "the uncles out in suburban Rishon LeZion",
+    "מרגול": "the singer Margol"
+  },
+  "lostInTranslation": [
+    "'זצ\"ל' is the abbreviation reserved for departed rabbis; 'of blessed memory' keeps the mock piety without the rabbis.",
+    "The internal gay slang of 'מאחצ'ץ'' and 'נפנפת'.",
+    "'קריז' is drug slang for craving; 'in withdrawal' is close but less colloquial."
+  ],
+  "defectsFixed": [
+    "'sin by self-flaunting and thereby cause its own segregation'",
+    "'if we're into acceptance, why force yourself out of the mainstream'",
+    "'a trait synonymous with deviance and difference' (stronger than the Hebrew)",
+    "'the Aguda', 'Wai at Ten' and 'A Star Is Born' (which reads as the Hollywood film)",
+    "'the main title that leads them on their way'",
+    "Caption 'Camping it up in the frame'"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

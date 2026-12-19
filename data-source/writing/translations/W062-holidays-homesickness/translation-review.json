@@ -1,41 +1,69 @@
 {
   "articleId": "W062",
-  "status": "draft awaiting Nim review",
+  "englishTitle": "There's No Place Like Home",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
   "authorship": {
     "author": "Nimrod Dvir",
     "bylineAsPrinted": "נמרוד דביר, ניו יורק"
   },
-  "englishTitle": "There's No Place Like Home",
-  "sourceTextBlocks": 4,
-  "translatedTextBlocks": 4,
+  "portfolioGroup": "column",
+  "sourceTextBlocks": 5,
+  "translatedTextBlocks": 5,
   "questionBlocks": 0,
+  "headings": 0,
   "captions": 0,
   "images": 0,
   "completenessChecks": [
     "All four narrative paragraphs translated in original order with original paragraph boundaries.",
-    "Closing author signature line (Nimrod Dvir, New York) retained as part of the original article.",
+    "The closing author signature line (Nimrod Dvir, New York) is kept as part of the original article. Block counts are four paragraphs plus the signature.",
     "No headings, prompts, captions or images exist in the verified Hebrew source.",
-    "Subtitle translated and placed at the start of the body for the current layout."
+    "Subtitle translated and placed at the start of the body."
   ],
   "voiceChecks": [
-    "Opening long accumulation of mock news pegs (Jennifer Lopez, Jessica Alba) kept as short question-and-answer beats.",
-    "Parentheticals kept as parentheticals: '(we're Polish, you get used to it)' and the BlackBerry gloss with its deflating 'Lucky you for not knowing'.",
-    "Short closing beats preserved: 'And still, it isn't really it.' and the modest sign-off.",
-    "Comic comparisons kept literal: Zehava Ben song, army food and Pnina Rosenblum, Sucrazit.",
-    "No jokes added, none explained; sentimentality left at the Hebrew's level."
+    "The run of mock news pegs (Jennifer Lopez, Jessica Alba) stays as short question-and-answer beats.",
+    "Parentheticals keep their jobs: the confession '(we're Polish, you get used to it)', the BlackBerry gloss ending on 'Lucky you, not knowing', the promise 'stories some other time'.",
+    "Short verdicts stay short: 'And still, it's not really it.'",
+    "The substitute image stays last in its sentence; the modest sign-off closes the piece.",
+    "No joke added or explained."
   ],
   "decisions": [
-    "Israeli references kept without substitution: Zehava Ben, Pnina Rosenblum, Dizengoff, Sucrazit, Meital Dohan, Eitan Schwartz, David Z, Yitzhak Tshuva. Sucrazit is unglossed because the sentence itself explains it sweetens coffee.",
-    "'המקובלים' rendered as 'the in-crowd'; 'עמוד הבית' kept as 'Home Page' in quotation marks as in the source.",
-    "'הכי כיף אצל בוש בטברנה' translated literally as 'it's more fun over at Bush's tavern'; the phrase appears to play on a song title and was not replaced.",
-    "'ניג'וסים' rendered as 'nagging'; 'ביאוס' as 'a general funk'; 'חפירה' as 'digging around in each other's lives'; 'ברנז'ה' as 'a local media crowd'.",
-    "'האוכל המכובס של סבתא' rendered as 'Grandma's washed-out food'.",
-    "'מרתון של ערבובים משפחתיים' rendered as 'a marathon of family mixers'.",
-    "'אני את שלי פרקתי' rendered as 'I've gotten mine off my chest'."
+    "Title kept: 'There's No Place Like Home' is the natural English for 'אין כמו בבית'.",
+    "'כשליח לגולה' rendered 'As our man in the Diaspora'.",
+    "'אזור של המקובלים' rendered 'the cool kids' section'.",
+    "'אצל בוש בטברנה' rendered literally as 'Bush's taverna'.",
+    "The BlackBerry gloss follows the wording in the writing style guide; the long question was closed before the parenthesis so that the aside ends the paragraph.",
+    "'מפריחים נשיקות... כאילו אין מחרתיים' keeps the twisted idiom: 'like there's no day after tomorrow'.",
+    "Eytan Schwartz uses his established English spelling (the first draft had 'Eitan') and a short gloss: he won the Israeli reality show The Ambassador in 2005 and moved to New York for the prize year. Meital Dohan is glossed as an actress.",
+    "'זוג גייז בני 60' rendered 'both 60', as printed, not 'in their sixties'."
   ],
   "sourceProblems": [],
   "unresolvedQuestions": [
-    "Whether 'Bush's tavern' alludes to a specific song or phrase Nim would prefer rendered differently."
+    "What does 'אצל בוש בטברנה' allude to (a song, a TV sketch)? It is translated literally.",
+    "What was the 'עמוד הבית' slot on Ynet? If it was a named column, a two-word gloss would help."
+  ],
+  "israeliTermsRendered": {
+    "זהבה בן": "Zehava Ben, the Mizrahi ballad singer",
+    "פנינה רוזנבלום": "the cosmetics queen Pnina Rosenblum",
+    "סוכרזית": "saccharin (was the transliterated brand name Sucrazit)",
+    "ברנז'ה": "a local clique, after 'media types'",
+    "דיזנגוף": "Dizengoff Street",
+    "עמוד הבית": "the \"Home Page\", in quotation marks as printed; not glossed because the record does not say what the slot was",
+    "ניג'וסים": "the nagging",
+    "ביאוס": "a general funk"
+  },
+  "lostInTranslation": [
+    "'ילד האהבה הטראשי' and the other Hebrew-letter English (טייק אוויי, וורקוהוליקים) read as plain English; the code-switch is gone.",
+    "'אוכל מכובס' (laundered food) is only approximated by 'washed-out cooking'."
+  ],
+  "defectsFixed": [
+    "'sneak into the in-crowd's section'",
+    "'the nostalgia pops right up'",
+    "'a marathon of family mixers'",
+    "'a bit like Sucrazit' (unexplained brand name)",
+    "'Tel Aviv-ness too, courtesy of...'",
+    "'As in every holiday season, this year too we arrive once more at the conclusion'"
   ]
 }

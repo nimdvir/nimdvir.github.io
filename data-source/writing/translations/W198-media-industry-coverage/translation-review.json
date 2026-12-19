@@ -1,6 +1,6 @@
 {
   "articleId": "W198",
-  "status": "draft awaiting Nim review",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "authorship": {
     "author": "nrg Maariv staff (corporate byline)",
@@ -11,29 +11,55 @@
   "translatedTextBlocks": 9,
   "questionBlocks": 0,
   "captions": 2,
-  "images": 2,
-  "englishTitle": "The Bottom Line",
+  "images": 0,
+  "englishTitle": "The Lowdown",
   "completenessChecks": [
-    "All nine gossip items translated in order; the single hyperlink ('we reported') kept on the same words.",
-    "Both captions translated with credits and kept before the paragraphs they precede, as in the Hebrew capture.",
-    "Every name in the guest lists is present; none dropped or merged."
+    "All nine gossip items in order; the single hyperlink ('we reported') kept on the same words.",
+    "Both captions and credits kept before the paragraphs they precede, as in the Hebrew capture.",
+    "Every name in the guest lists checked against the Hebrew; none dropped or merged."
   ],
   "voiceChecks": [
-    "Gossip-column register kept: clipped items, 'Wedding season 1 / 2' labels, the dry joke about the guest who arrived a day late, the sign-off pun on Hadas Rivak's trip.",
-    "No narration added to explain who the people are."
+    "Third-party piece: kept in the anonymous gossip column's clipped register and not moved toward Nim's voice.",
+    "Dry beats kept: 'all of two months', the birthday and housewarming 'for the price of one', the guest who 'arrived right on time: the following day'."
   ],
   "decisions": [
-    "Column title 'התחתית' rendered 'The Bottom Line' (the Hebrew literally 'the bottom' is the column's name; the APA line keeps the captured literal gloss 'The bottom').",
+    "Column title 'התחתית' (the bottom) is now 'The Lowdown', which keeps the 'low' and is a natural name for a gossip column; the earlier 'The Bottom Line' meant something else. The archive's APA gloss 'The bottom' is unchanged.",
+    "'רפרנטית ראשית' has no one-to-one English job title; rendered 'a chief programming executive'.",
     "'קרב חתולות' rendered 'catfight'.",
-    "'בקרוב אגיע רחוק' rendered 'Soon I'll go far', keeping the item's wordplay on the name Rivak/far.",
-    "The first caption keeps the source's misspelling 'רנית' as 'Ranit' because the Hebrew capture preserves both spellings; the subtitle and body use 'Ronit'.",
-    "Show and outlet names use established English forms where they exist (Beauty and the Geek, Big Brother, The Amazing Race, MasterChef, Calcalist, Israel Hayom, Yedioth Ahronoth); 'HOT Bidur Yisraeli' and 'Café Telad' are transliterated."
+    "The first caption keeps the source's spelling 'רנית' as 'Ranit'; the subtitle and body use 'Ronit'.",
+    "Guest list of the surprise party separated with semicolons, because the commas made Livat Greenbaum read as Chen Shiloni's husband.",
+    "The people are not glossed, as in the Hebrew; only outlets and channels are."
   ],
   "sourceProblems": [
     "Spelling inconsistency רונית / רנית in the source, retained (see decisions).",
-    "'הזוג' spellings and the dash in the subtitle ('לקשת- \"התחתית\"-') are typographic in the source and normalized to a colon in English."
+    "The dashes in the subtitle ('לקשת- \"התחתית\"-') are typographic in the source and became a period and a comma in English."
   ],
   "unresolvedQuestions": [
-    "Whether the archive needs this item on the website; Nim is only a name in a guest list."
-  ]
+    "Whether the archive needs this item on the website; Nim is only a name in a guest list.",
+    "Spellings of private names (Livat Greenbaum, Guma Ravid, Avsha Agassi, Hadas Rivak and others) are transliterations, not confirmed."
+  ],
+  "portfolioGroup": "about-me",
+  "headings": 0,
+  "israeliTermsRendered": {
+    "קשת": "the TV broadcaster Keshet, then Keshet",
+    "רשת": "the broadcaster Reshet",
+    "הזכיינית": "the network",
+    "הוט בידור ישראלי": "the channel HOT Israeli Entertainment",
+    "יס": "the satellite broadcaster Yes",
+    "קפה טלעד": "the morning show Café Telad",
+    "כלכליסט": "the financial daily Calcalist",
+    "ח\"כ": "Knesset member"
+  },
+  "lostInTranslation": [
+    "The word play between 'בקרוב' and 'רחוק' (soon / far) survives only loosely in 'Going far, soon'."
+  ],
+  "defectsFixed": [
+    "'contacts between Eyal Golan and Rani Rahav over a collaboration' replaced with 'were in talks to work together'",
+    "'chief referent at Keshet' and 'the franchisee' replaced with terms an English reader knows",
+    "'In the artistic segment' replaced with 'Providing the entertainment'",
+    "'MK Moti Matalon' corrected to 'Mutz Matalon': the Hebrew 'מוץ' is the nickname of Knesset member Moshe Matalon, not a typo for Moti",
+    "Ambiguous list in the surprise-party item"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

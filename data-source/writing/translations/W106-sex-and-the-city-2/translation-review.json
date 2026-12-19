@@ -1,9 +1,12 @@
 {
   "articleId": "W106",
-  "status": "draft awaiting Nim review",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "authorship": {
-    "authors": ["Dana Darvinsky", "Nimrod Dvir"],
+    "authors": [
+      "Dana Darvinsky",
+      "Nimrod Dvir"
+    ],
     "bylineAsPrinted": "דנה דרבינסקי ונמרוד דביר",
     "note": "coauthored; paragraph authorship not supplied by the source. Not usable as an unqualified sample of Nim's solo voice."
   },
@@ -13,7 +16,7 @@
   "captions": 5,
   "images": 4,
   "video": 1,
-  "englishTitle": "Queens of the Desert: A Review of \"Sex and the City 2\"",
+  "englishTitle": "Queens of the Desert: A Review of Sex and the City 2",
   "completenessChecks": [
     "Film data line, three introductory paragraphs, and all ten section headings with their paragraphs are present in source order (14 text blocks, matching source-record bodyTextBlocks).",
     "Four image captions and the trailer caption translated; PR credits kept; positions preserved with HTML comments in place of the unembedded media.",
@@ -21,28 +24,59 @@
     "First and last blocks compared against source-record.json."
   ],
   "voiceChecks": [
-    "The review's category structure and the mixed register (critical vocabulary beside slang such as 'trashy', 'tits', 'nagging') are kept without sanitizing.",
-    "First-person plural 'we' and the occasional singular 'I' alternate exactly as the Hebrew does; no attempt was made to assign passages to either author.",
-    "Jokes stay in their original positions (yellow stars, Fellini, the Paula Abdul aside, the clicker).",
-    "Because the piece is coauthored, no Nim-specific stylistic choices were imposed beyond fidelity."
+    "Category structure kept, with each section opening on its short verdict ('Barely any.', 'As usual, tons.').",
+    "The collision of registers kept: 'heaven forbid, a work by Fellini' and 'the aforementioned film' next to 'tits' and 'run wild'.",
+    "First-person plural and the occasional singular 'I' alternate exactly as in the Hebrew; no passage is assigned to either author.",
+    "Jokes stay where they were (Fellini, the Paula Abdul aside, the clicker, Prisoners of War as the paragraph's last word).",
+    "'Patricia Field has done it again.' and 'Girlfriend, we miss you.' kept as closing lines."
   ],
   "decisions": [
-    "Section heading 'העיר הגדולה (או \"ניו יורק\")' rendered 'The Big City (or \"New York\")' to keep the play on the Hebrew title of the series, which calls it 'Sex and the Big City'.",
-    "'חטופים' rendered by its established English title 'Prisoners of War'.",
-    "'דירוג של טראש' rendered 'a trash rating'; 'כוכבים צהובים' kept literal as 'yellow stars'.",
-    "'מדושן' rendered 'portly'; 'ערבי מחמד אוחצ'י' rendered 'a camp Arab pet'.",
-    "'קארי, לטיפולך' rendered 'Carrie, over to you'.",
-    "'אח, אחותי, איפה את?' rendered 'Oh, sister, where are you?' and 'חברה, את חסרה' as 'Girlfriend, we miss you'.",
-    "Character and show names use established English forms (Stanford and Anthony, Big, Patricia Field, Suzanne Somers, Liza Minnelli, 'Single Ladies').",
-    "The source's visual 3.5/5 star rating is recorded in source-record.json and not reproduced in the text because the published text does not state it."
+    "Headline: 'מלכות המדבר' echoes The Adventures of Priscilla, Queen of the Desert; 'Queens of the Desert' does the same job.",
+    "Heading 'העיר הגדולה (או \"ניו יורק\")' plays on the series' Hebrew title, 'Sex and the Big City'; in English the same play is 'The City (or \"New York\")'.",
+    "'אח, אחותי, איפה את?' plays on the Hebrew title of O Brother, Where Art Thou?; rendered 'O sister, where art thou?'",
+    "Heading 'בגידות' rendered 'Cheating', and 'החלומות של שרלוט בוגדים בה' as 'Charlotte's dreams are cheating on her', so one word carries the section as in the Hebrew; 'betrayal' is used once, for the fan's disappointment.",
+    "'כוכבים צהובים' rendered 'tabloid-yellow stars': yellow means trashy in Hebrew, and bare 'yellow stars' would read in English as the Holocaust badge.",
+    "The friend's rhyme 'לוקים מופרכים ובדיאלוגים מפרכים' rendered with alliteration: 'ludicrous looks and laborious dialogue'.",
+    "'ערבי מחמד אוחצ'י' rendered 'a campy pet Arab', as blunt as the Hebrew; see unresolvedQuestions.",
+    "'חתונה גייזית למהדרין' (the kosher-certification idiom) rendered 'a certifiably gay wedding'.",
+    "'לקבלת המלכה' rendered 'Make way for the queen'; 'די לחפור!' rendered 'Give it a rest!'",
+    "'טוני' is Anthony Marentino; the established English name is used.",
+    "The long list in the last section is split into sentences at its commas; paragraph count unchanged. 'כאמור' in the New York section dropped.",
+    "The visual 3.5/5 rating is in source-record.json and is not stated in the published text, so it is not added."
   ],
   "sourceProblems": [
     "The inventory's original nrg.co.il URL returns 404; the Hebrew was verified against the nrg archive at makorrishon.co.il, and both links are given in the footer.",
-    "Source typos (e.g. 'נהנת', 'בינהם', 'שיטחי', 'ניראות', 'להתלונו', 'הסדרה הכולה') are not reproduced in English and were not noted as errors in the text.",
-    "The source's claim of '45 states' where same-sex marriage was illegal in 2010 is historical wording and left as printed.",
-    "No Hebrew body hyperlinks; a related-story promotional link was excluded at capture."
+    "The film data line prints the title without the '2'; kept as printed.",
+    "Source typos (נהנת, בינהם, שיטחי, ניראות, להתלונו, הסדרה הכולה, בבובות, 'של של') are not reproduced.",
+    "The shirt in the film reads 'J'adore Dior'; the source prints 'Adore Dior', kept.",
+    "The source says Samantha is silenced by a senior partner at her company; in the film this happens to Miranda. Left as printed.",
+    "The '45 states' figure is the source's (2010) and is left as printed."
   ],
   "unresolvedQuestions": [
-    "Whether Nim can identify which sections he wrote, which would allow the piece to be used as a voice sample for those parts."
-  ]
+    "Whether Nim can identify which sections he wrote, which would allow the piece to be used as a voice sample for those parts.",
+    "'ערבי מחמד אוחצ'י' ('a campy pet Arab') will land harder in English in 2026 than it did in Hebrew in 2010. Keep, soften, or note?",
+    "The Samantha/Miranda mix-up: leave as printed, or add a correction note?"
+  ],
+  "portfolioGroup": "review",
+  "headings": 10,
+  "israeliTermsRendered": {
+    "חטופים": "'the Israeli captivity drama Prisoners of War'"
+  },
+  "lostInTranslation": [
+    "The rhyme מופרכים / מפרכים.",
+    "'The Silence of the Women' only faintly echoes The Silence of the Lambs, which the Hebrew heading matches more closely.",
+    "The kosher idiom in 'למהדרין'."
+  ],
+  "defectsFixed": [
+    "'women whose mouths, like most of their surface area, are blocked by veils' (a mistranslation: the Hebrew means most of the face)",
+    "'sweeping and attractive'; 'gives the film an enormous comic volume'",
+    "'continues with a camp Arab pet and ends with a lesbian gesture'",
+    "'a real plot, a story-shaped one with a beginning-middle-end, there isn't'",
+    "'Did the Abu Dhabi authorities put money on the enormous tourism service'",
+    "'a plaster taped over her mouth', 'sails into demanding harangues'",
+    "'Contradictorily', 'griping', 'another stage'",
+    "Stray '' '' quotation marks around titles"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

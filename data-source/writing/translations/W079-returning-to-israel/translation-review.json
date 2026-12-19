@@ -1,44 +1,71 @@
 {
   "articleId": "W079",
-  "status": "draft awaiting Nim review",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
   "authorship": {
     "author": "Nimrod Dvir",
     "bylineAsPrinted": "נמרוד דביר",
     "signedRole": "עורך קולנוע ומוזיקה הנכנס"
   },
-  "englishTitle": "Coming Back Is the Best Part",
-  "sourceTextBlocks": 5,
-  "translatedTextBlocks": 5,
+  "englishTitle": "Nothing Beats Coming Back",
+  "sourceTextBlocks": 9,
+  "translatedTextBlocks": 9,
   "questionBlocks": 0,
   "captions": 0,
   "images": 0,
   "completenessChecks": [
-    "Four narrative paragraphs and the postscript paragraph translated in original order.",
-    "Signature block (name, incoming editorial role, parenthetical former role) and the 'P.S.' label retained as printed.",
-    "All five source hyperlinks (Amir Fay Guttman, Hugh Jackman, Iris Abramovich, 'Click here') kept on the same words; the Ninet link is the fourth link and the Fay Guttman, Jackman and Abramovich links are the first three.",
+    "Four narrative paragraphs, the three signature lines, the 'P.S.' label and the postscript paragraph, all in the original order (nine blocks, as in the source record).",
+    "All four source hyperlinks kept on the same words, URLs unchanged: Amir Fay Guttman, Hugh Jackman, Iris Abramovich and the closing call to click (the earlier record said five).",
     "No headings, prompts, captions or images exist in the source."
   ],
   "voiceChecks": [
-    "Highest aside density in the corpus preserved: every parenthetical kept as a parenthetical, including the nested exclamations inside the first paragraph.",
-    "Short verdict beats kept: 'So what.' and 'Note to self: the kids in Israel are tough.'",
-    "Understatement kept at its level: 'I wouldn't say there's a facelift coming, but maybe a shot of Botox to the T-zone.'",
-    "Self-mockery (beginner's mistakes, sunburn) kept with the narrator as the foil."
+    "The running parentheticals of the first paragraph all stay parenthetical, exclamation marks included, because they are printed in the Hebrew.",
+    "Short verdicts stay short: 'So what.' and 'Note to self: the kids in Israel are tough.'",
+    "The Botox line keeps its understatement and closes the paragraph.",
+    "The narrator stays the foil: no apartment, sunburned, beaten in line by a child."
   ],
   "decisions": [
-    "This is an editor's note full of house in-jokes about Pnai Plus colleagues (Nirit, Tzach Oryan, Amir Kaminer, Iris Abramovich, Hadas Bashan, Dorit Shoval, the magazines Rosh 1 and GO). All names and jokes translated literally; none explained or replaced. 'עשה בר-זוהר' rendered literally as 'did a Bar-Zohar' because the reference is internal.",
-    "'לרדת בגדול' rendered with the established English title The Biggest Loser; 'שמנמודים' as 'chubsters'.",
-    "'פרחה' rendered as 'freha' (kept as the Israeli term) and Tami Ben Ami kept by name without gloss.",
-    "'הכי שופרא' rendered as 'the very best'; 'גיליון שמנמן' as 'plump issue'.",
-    "'בלעדי-די-די' rendered as 'exclusive-sive-sive' to keep the stammered emphasis.",
-    "Burger Ranch kept by name."
+    "Headline 'Nothing Beats Coming Back', repeated in the third paragraph exactly where the Hebrew repeats its title.",
+    "'למרות המקפים' ('despite the hyphens') read as a typo for 'המעקפים' (bypasses), which follows naturally from the boy who 'עקף' him in line; rendered 'Detours aside'.",
+    "'שופרא' rendered 'the crème de la crème'; 'שמנמודים' 'chubsters'; 'שיגעון פה' 'It's a madhouse here'.",
+    "'דיווחים סוערים' rendered 'wild dispatches'.",
+    "The long first sentence split after 'itself'; the three-item list keeps its order.",
+    "'עשה בר-זוהר' kept as 'pulled a Bar-Zohar'. The reference could not be identified, so it is not glossed.",
+    "The impersonal 'ואז מה אם עושים טעויות' became 'if I make', since the sentence is about him."
   ],
   "sourceProblems": [
-    "'למרות המקפים' (literally 'despite the hyphens') is ambiguous in the source; rendered as 'Despite the hitches' and left for Nim to confirm.",
-    "'לא רק אני בילי בדרכים' appears to be a typo for 'ביליתי'; translated as intended ('I'm not the only one who's been on the road') without altering the Hebrew."
+    "'למרות המקפים' looks like a typo for 'המעקפים' (see decisions).",
+    "'לא רק אני בילי בדרכים' appears to be a typo for 'ביליתי'; translated as intended.",
+    "'מקבלת אורחים מתמיד' seems to be missing a word (perhaps 'יותר מתמיד'); rendered 'as welcoming as ever'."
   ],
   "unresolvedQuestions": [
-    "Confirm the intended meaning of 'למרות המקפים'.",
-    "Confirm whether 'did a Bar-Zohar' should carry a brief gloss for English readers."
-  ]
+    "Confirm that 'למרות המקפים' was meant as 'המעקפים' (detours).",
+    "What does 'עשה בר-זוהר' refer to? A two-word gloss would help an English reader."
+  ],
+  "portfolioGroup": "column",
+  "headings": 0,
+  "israeliTermsRendered": {
+    "פנאי פלוס": "the celebrity weekly Pnai Plus on first mention, then Pnai Plus",
+    "ראש 1 / GO": "the magazines Rosh 1 and GO",
+    "פרחה": "bimbo",
+    "תמי בן עמי": "the supermodel Tami Ben Ami",
+    "נינט": "the singer Ninet",
+    "הדיוטי": "duty-free",
+    "בורגר ראנץ'": "Burger Ranch, kept by name; the line at the counter explains it"
+  },
+  "lostInTranslation": [
+    "'פרחה' carries an Israeli class and ethnic stereotype that 'bimbo' does not.",
+    "The Aramaic flavor of 'הכי שופרא'.",
+    "The in-jokes about magazine staff (Nirit, Dorit Shoval, the Bar-Zohar line) stay in-jokes."
+  ],
+  "defectsFixed": [
+    "'lands back into Zionism'",
+    "'the plump issue that came out of our hands' and 'milked the very best out of itself'",
+    "'there are stormy reports'",
+    "'getting scorched like an American freha in the Tami Ben Ami look'",
+    "'Despite the hitches, so far coming back is the best part'",
+    "Unexplained Pnai Plus, Rosh 1 and GO"
+  ],
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew"
 }

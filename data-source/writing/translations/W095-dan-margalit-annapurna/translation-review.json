@@ -1,46 +1,77 @@
 {
   "articleId": "W095",
-  "status": "draft awaiting Nim review",
+  "englishTitle": "Nothing Is Stronger Than Nature",
+  "status": "revised for voice 2026-12-18, awaiting Nim review",
   "translatedOn": "2026-10-30",
+  "revisedOn": "2026-12-18",
+  "revisedBy": "Claude Opus 5.5, from the Hebrew",
   "authorship": {
     "author": "Dan Margalit (column)",
-    "companionReportAuthors": ["Shlomo Tsezana", "Nitzchia Yaakov", "Dan Lavie"],
-    "companionReportContributor": "Meital Yasur Beit-Or",
+    "companionReportAuthors": [
+      "Shlomo Cesana",
+      "Nitzchia Yaakov",
+      "Dan Lavie"
+    ],
+    "companionReportContributor": "Maytal Yasur Beit-Or",
     "bylineAsPrinted": "דן מרגלית",
     "note": "third-party coverage; not a sample of Nimrod Dvir's writing. Nim is credited only as photographer of the lead image (הדרך לת'ורונג לה)."
   },
-  "sourceTextBlocks": 20,
-  "translatedTextBlocks": 20,
+  "portfolioGroup": "about-me",
+  "sourceTextBlocks": 21,
+  "translatedTextBlocks": 21,
   "questionBlocks": 0,
+  "headings": 1,
   "captions": 1,
-  "images": 1,
-  "englishTitle": "Nature Is Stronger Than Everything",
+  "images": 0,
   "completenessChecks": [
-    "Margalit's seven column paragraphs, the asterisk separator, the section heading, the bold deck, the nine news paragraphs, and the two italic credit lines are all present in source order (20 blocks, matching source-record bodyTextBlocks).",
+    "Seven column paragraphs, the asterisk separator, the section heading, the bold deck, nine news paragraphs and the two italic credit lines are all present in order: 21 blocks in both languages (20 plus the heading; the earlier record counted 20).",
+    "The one whole-paragraph bold line is the news report's deck, not an interview prompt.",
     "Lead image caption translated with Nim's photo credit in both positions as printed.",
-    "No hyperlinks in the source body; none added.",
-    "First and last blocks compared against source-record.json."
+    "No hyperlinks in the source body; none added."
   ],
   "voiceChecks": [
-    "Margalit's elevated column register (biblical allusions, long periodic sentences, semicolon lists) is preserved rather than simplified.",
-    "The companion report keeps a wire-service register with attributed quotations and figures as printed.",
-    "No Nim narration introduced; the archival lead line states his role as photographer."
+    "Margalit's elevated column register kept: biblical allusions, the rhetorical questions, the string of disasters joined by 'and', the semicolon list about the young.",
+    "The companion report reads as a wire report, with figures and attributions as printed.",
+    "Nothing pushed toward Nim's voice. Sober throughout: the subject is deaths."
   ],
   "decisions": [
-    "Psalm 8:4 rendered in the King James wording ('What is man, that thou art mindful of him?...') as the most recognizable English equivalent of the Hebrew verse.",
-    "Margalit writes 'שנתיים לאחר הרעש' ('two years after the earthquake'); the biblical verse (Amos 1:1) reads 'before'. Translated as printed, without correction.",
-    "'המילקי' kept as the brand name 'Milky' without a gloss; it alludes to the 2014 'Milky protest' over Israeli living costs.",
-    "'את המנגינה הזאת אי אפשר להפסיק' rendered 'This tune cannot be stopped', described as an Air Force song as the Hebrew says.",
-    "'עולם כמנהגו נוהג' rendered 'the world goes on as usual'.",
-    "'לקטמנדו ולהוקרה' rendered Kathmandu and Pokhara (the Hebrew spelling הוקרה is kept uncorrected in the source; the English uses the established place name).",
-    "Magen David Adom spelled out at first use with the MDA abbreviation afterward, as the Hebrew abbreviates it."
+    "Headline 'הטבע חזק מכל' rendered 'Nothing Is Stronger Than Nature' (was 'Nature Is Stronger Than Everything').",
+    "Psalm 8:4 in the King James wording, as the most recognizable English form of the verse.",
+    "Amos's 'two years after the earthquake' translated as printed (the biblical verse says 'before').",
+    "'אילו רק הקדימה... ופסחה לפני או אחרי' condensed to 'a week earlier or a week later, before or after the Sukkot holiday'.",
+    "'עולם כמנהגו נוהג' rendered as 'the old saying that the world goes its usual way'.",
+    "'גורם רשמי' and the 'according to' attributions moved inside the sentence, as English news copy does.",
+    "'להוקרה' rendered Pokhara.",
+    "Reporters' names changed to the spellings in Israel Hayom's English edition: Shlomo Cesana, Maytal Yasur Beit-Or."
   ],
   "sourceProblems": [
-    "'שנתיים לאחר הרעש' reverses the biblical 'before'; left as printed (see decisions).",
-    "The source record notes a publisher Facebook-follow promotional span was removed during capture; nothing else omitted.",
-    "Figures in the news report (29 dead, 17 rescued, 128/135/200 contacts) are historical as printed on October 16, 2014 and were not updated."
+    "'שנתיים לאחר הרעש' reverses the biblical 'before'; left as printed.",
+    "The report dates the storm to about 06:00 on Tuesday and the avalanche at Thorong La to Tuesday evening; both kept as printed.",
+    "Ben-Sheetrit's quotation is missing punctuation between 'ויש לנו קשר' and '135 איש'; read as two sentences.",
+    "Figures (29 dead, 17 rescued, 128/135/200 contacts) are historical, as printed on October 16, 2014, and were not updated."
   ],
   "unresolvedQuestions": [
-    "Whether the website should present this item at all, since Nim's only contribution is the photograph; the translation exists for archive completeness."
+    "Should the website present this item at all? Nim's only contribution is the photograph.",
+    "No established English spelling was found for the reporter נצחיה יעקב; 'Nitzchia Yaakov' is a transliteration."
+  ],
+  "israeliTermsRendered": {
+    "שמחת תורה": "Simchat Torah, the festival that closes Sukkot",
+    "המילקי": "a cup of Milky pudding",
+    "חיל האוויר (השיר)": "the Israeli Air Force song",
+    "מד\"א": "Magen David Adom, Israel's national ambulance service",
+    "הטיול אחרי הצבא": "the post-army trip"
+  },
+  "lostInTranslation": [
+    "'ומה שהיה הוא שיהיה' (Ecclesiastes) is recognizable but plainer in English.",
+    "The Air Force troupe song carries a generational memory for Israelis that the English only names."
+  ],
+  "defectsFixed": [
+    "'In the secular essence of disaster we are speaking of'",
+    "'the world will return to normal... until the brief agitation at the time of the next disaster'",
+    "'skipped before or after the Sukkot holiday'",
+    "'Who will cry Job's cry to the heavens to ask why precisely on the eve of Simchat Torah?'",
+    "'\"This tune cannot be stopped,\" as the Air Force song goes'",
+    "'Already yesterday at noon the search and rescue teams... set out, as did those of'",
+    "repeated 'According to' openings in the news report"
   ]
 }
