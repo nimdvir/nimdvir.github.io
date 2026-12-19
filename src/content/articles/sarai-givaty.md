@@ -7,13 +7,26 @@ kind: interview
 group: israeli-interview
 author: Nimrod Dvir
 editedForSite: true
-readerNote: Sarai Givaty is an Israeli actress, model and musician from Tiberias. In November 2010 she guest-starred in two episodes of NCIS as Liat Tuvia, an officer of the Mossad, Israel's intelligence service. She later appeared in The Expendables 3. This interview ran two months after the NCIS episodes, while she was back in Israel.
+readerNote: Sarai Givaty (שרי גבעתי) is an Israeli actress, model and musician from Tiberias. In November 2010 she guest-starred in two episodes of NCIS as Liat Tuvia, an officer of the Mossad, Israel's intelligence service. She later appeared in The Expendables 3. This interview ran two months after the NCIS episodes, while she was back in Israel.
 readerNoteLabel: Who's who
 interviewee: Sarai Givaty
 subjects:
 - Sarai Givaty
 - NCIS
 - The Pilot Wives (Neshot HaTayasim)
+hebrewName: שרי גבעתי
+searchTitle: Sarai Givaty (שרי גבעתי) on NCIS and Hollywood | 2011 interview
+searchDescription: Sarai Givaty (שרי גבעתי), the Israeli actress and model who played a Mossad officer on NCIS, on auditions, painting and why she is not a glamour girl.
+searchTerms:
+- Sarai Givaty
+- שרי גבעתי
+- שריי גבעתי
+- NCIS
+- Liat Tuvia
+- Israeli actress
+- שחקנית ודוגמנית
+- The Pilot Wives
+- נשות הטייסים
 date: '2011-01-13'
 originalTitle: 'לא נערת זוהר: ראיון עם שרי גבעתי'
 originalLanguage: he
@@ -27,6 +40,12 @@ tags:
 - Art
 - Hollywood
 - Israel
+image: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,h_1200,c_limit/v1797706066/PersonalSite/Interviews/W155-sarai-givaty/lead-photo.jpg
+thumb: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706066/PersonalSite/Interviews/W155-sarai-givaty/lead-photo.jpg
+imageAlt: Sarai Givaty (שרי גבעתי), Israeli actress and model, in a black top
+imageCaption: Sarai Givaty (שרי גבעתי) in a portrait from her agency
+imageCredit: Photographer not identified, via Shaked & Perri
+imageSource: https://shaked-perri.com/talents/%D7%A9%D7%A8%D7%99-%D7%92%D7%91%D7%A2%D7%AA%D7%99/
 draft: false
 ---
 
@@ -39,6 +58,8 @@ This past year the results have (sort of) started to show. Givaty landed the par
 **But you haven't really conquered Hollywood yet. You're always almost there.**
 
 "Enough with the conquering! Who wants to conquer? The headlines on stories about me are always so militant and stressful. As if being there means I have to live the big life. But no. I want to work, earn a living, live a simple life. I don't live a glamorous life. People imagine a private jet and limousines, and I came here on the No. 5 bus. Yes, I dream of making amazing films that people will study, of doing things that shake people up and move them, but I don't want to be the biggest star in the world. I don't want to be the center of attention."
+
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797706213/PersonalSite/Interviews/W155-sarai-givaty/photo-2.jpg" alt="Close portrait of Sarai Givaty (שרי גבעתי) in white" loading="lazy" width="447" height="447" /><figcaption>&quot;I dream of making amazing films.&quot; Sarai Givaty <span class="photo-credit">Photographer not identified</span></figcaption></figure>
 
 ## "It's Not a Hollywood Dream, It's a Hollywood Reality"
 

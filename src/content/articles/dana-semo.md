@@ -7,13 +7,27 @@ kind: interview
 group: israeli-interview
 author: Nimrod Dvir
 editedForSite: true
-readerNote: Dana Semo played Vicky on Polishuk, an Israeli satire about a nobody who becomes a cabinet minister, starring Sasson Gabay of The Band's Visit. Her husband, Yuval Semo, was already a star of Eretz Nehederet, the country's leading satirical sketch show. Netiva Ben-Yehuda, who died in February 2011, fought in the 1948 war and became a beloved writer and late-night radio host.
+readerNote: Dana Semo (דנה סמו) played Vicky on Polishuk (פולישוק), an Israeli satire about a nobody who becomes a cabinet minister, starring Sasson Gabay of The Band's Visit. Her husband, Yuval Semo, was already a star of Eretz Nehederet, the country's leading satirical sketch show. Netiva Ben-Yehuda, who died in February 2011, fought in the 1948 war and became a beloved writer and late-night radio host.
 readerNoteLabel: Who's who
 interviewee: Dana Semo
 subjects:
 - Dana Semo
 - Polishuk
 - Yuval Semo
+hebrewName: דנה סמו
+searchTitle: Dana Semo (דנה סמו) on Polishuk and comedy | 2011 interview
+searchDescription: Dana Semo (דנה סמו), Vicky on the Israeli satire Polishuk (פולישוק), on comedy, family life and being more than Yuval Semo's wife.
+searchTerms:
+- Dana Semo
+- Danna Semo
+- דנה סמו
+- דנה אברהם סמו
+- Polishuk
+- פולישוק
+- Yuval Semo
+- יובל סמו
+- Israeli comedy actress
+- שחקנית קומית
 date: '2011-05-22'
 originalTitle: 'מצחיקולה: ראיון עם דנה סמו'
 originalLanguage: he
@@ -26,6 +40,12 @@ tags:
 - Television
 - Comedy
 - Israel
+image: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,h_1200,c_limit/v1797706071/PersonalSite/Interviews/W168-dana-semo/lead-photo.jpg
+thumb: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706071/PersonalSite/Interviews/W168-dana-semo/lead-photo.jpg
+imageAlt: Dana Semo (דנה סמו), Israeli actress, in a black top
+imageCaption: Dana Semo (דנה סמו) in a recent portrait from her agency
+imageCredit: Photographer not identified, via Ayala Barak
+imageSource: https://ayalabarak.com/personality/danna-semo/
 draft: false
 ---
 
@@ -58,6 +78,8 @@ They now have two children, and Semo testifies that she has cheerfully taken on 
 **Do you feel that Yuval built his career at the expense of yours? After all, you started out together, and while you were taking care of the home, he blossomed.**
 
 "It's a natural question. At the end of the day I feel that I gain more than I lose from being with him. I can't know how it would have been if things had been different, but it's very comfortable for us to have a field in common, for the whole house to deal with it, live with it, talk about it. There isn't a drop of competition between us. We're each in a different genre, going up for different roles. I knew him when he was nobody, when we were both broke kids from Beit Zvi, and I'm very, very happy about what's happened to him over the years. Every success of his is a success of mine. A lot of people ask me if I'm jealous and if it bothers me, but I guess we love each other so much that it's already part of nature."
+
+<figure class="article-photo article-photo-portrait"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797706073/PersonalSite/Interviews/W168-dana-semo/photo-2.jpg" alt="Dana Semo (דנה סמו) in a lace-trimmed black top and jeans" loading="lazy" width="1334" height="2000" /><figcaption>&quot;I&#x27;m not chasing publicity.&quot; Dana Semo <span class="photo-credit">Photographer not identified, via Ayala Barak</span></figcaption></figure>
 
 ## "My Life Is Kind of a Sitcom"
 

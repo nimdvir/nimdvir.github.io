@@ -2444,5 +2444,107 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Martha_Stewart_2011_Shankbone.JPG",
     "origin": "Wikimedia Commons, placed 2026-12-19"
+  },
+  "W136": {
+    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706061/PersonalSite/Interviews/W136-tomer-heymann/lead-photo.jpg",
+    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706063/PersonalSite/Interviews/W136-tomer-heymann/photo-2.jpg",
+    "alt": "Tomer Heymann (תומר היימן), Israeli documentary director",
+    "caption": "Tomer Heymann (תומר היימן), director of The Way Home",
+    "credit": "Photographer not identified, via EDB",
+    "width": 300,
+    "height": 431,
+    "source": "https://www.edb.co.il/name/n0013804/",
+    "origin": "Photo chosen by Nim, placed 2026-12-19; usage rights not confirmed",
+    "photos": {
+      "1": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706063/PersonalSite/Interviews/W136-tomer-heymann/photo-2.jpg",
+        "width": 278,
+        "height": 208,
+        "alt": "Tomer Heymann (תומר היימן) in a brown jacket",
+        "caption": "Digging inward. Tomer Heymann",
+        "credit": "Photographer not identified, via Habama"
+      }
+    }
+  },
+  "W155": {
+    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706066/PersonalSite/Interviews/W155-sarai-givaty/lead-photo.jpg",
+    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706066/PersonalSite/Interviews/W155-sarai-givaty/lead-photo.jpg",
+    "alt": "Sarai Givaty (שרי גבעתי), Israeli actress and model, in a black top",
+    "caption": "Sarai Givaty (שרי גבעתי) in a portrait from her agency",
+    "credit": "Photographer not identified, via Shaked & Perri",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://shaked-perri.com/talents/%D7%A9%D7%A8%D7%99-%D7%92%D7%91%D7%A2%D7%AA%D7%99/",
+    "origin": "Photo chosen by Nim, placed 2026-12-19; usage rights not confirmed",
+    "photos": {
+      "0": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706213/PersonalSite/Interviews/W155-sarai-givaty/photo-2.jpg",
+        "width": 447,
+        "height": 447,
+        "alt": "Close portrait of Sarai Givaty (שרי גבעתי) in white",
+        "caption": "\"I dream of making amazing films.\" Sarai Givaty",
+        "credit": "Photographer not identified"
+      }
+    }
+  },
+  "W168": {
+    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706071/PersonalSite/Interviews/W168-dana-semo/lead-photo.jpg",
+    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706071/PersonalSite/Interviews/W168-dana-semo/lead-photo.jpg",
+    "alt": "Dana Semo (דנה סמו), Israeli actress, in a black top",
+    "caption": "Dana Semo (דנה סמו) in a recent portrait from her agency",
+    "credit": "Photographer not identified, via Ayala Barak",
+    "width": 1334,
+    "height": 2000,
+    "source": "https://ayalabarak.com/personality/danna-semo/",
+    "origin": "Photo chosen by Nim, placed 2026-12-19; usage rights not confirmed",
+    "photos": {
+      "0": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706073/PersonalSite/Interviews/W168-dana-semo/photo-2.jpg",
+        "width": 1334,
+        "height": 2000,
+        "alt": "Dana Semo (דנה סמו) in a lace-trimmed black top and jeans",
+        "caption": "\"I'm not chasing publicity.\" Dana Semo",
+        "credit": "Photographer not identified, via Ayala Barak"
+      }
+    }
+  },
+  "W192": {
+    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706074/PersonalSite/Interviews/W192-tal-berkovich/lead-photo.jpg",
+    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706074/PersonalSite/Interviews/W192-tal-berkovich/lead-photo.jpg",
+    "alt": "Tal Berkovich (טל ברקוביץ') smiling on the set of Chefi la cuțite",
+    "caption": "Tal Berkovich (טל ברקוביץ') on the set of Chefi la cuțite",
+    "credit": "Photographer not identified",
+    "width": 530,
+    "height": 433,
+    "origin": "Photo chosen by Nim, placed 2026-12-19; usage rights not confirmed",
+    "photos": {
+      "0": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706075/PersonalSite/Interviews/W192-tal-berkovich/photo-2.jpg",
+        "width": 434,
+        "height": 460,
+        "alt": "Tal Berkovich (טל ברקוביץ') posing on a city street in a tiered skirt",
+        "caption": "Tal Berkovich",
+        "credit": "Photographer not identified"
+      },
+      "1": {
+        "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706077/PersonalSite/Interviews/W192-tal-berkovich/photo-3.jpg",
+        "width": 399,
+        "height": 501,
+        "alt": "Black-and-white modeling portrait of Tal Berkovich (טל ברקוביץ')",
+        "caption": "Tal Berkovich at work as a model",
+        "credit": "Photographer not identified"
+      }
+    }
+  },
+  "W207": {
+    "image": "https://res.cloudinary.com/dkndq6lyz/image/upload/v1797706042/PersonalSite/Interviews/W207-orly-shani/lead-photo.jpg",
+    "thumb": "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706042/PersonalSite/Interviews/W207-orly-shani/lead-photo.jpg",
+    "alt": "Orly Shani (אורלי שני), fashion designer and Fashion Star contestant",
+    "caption": "Orly Shani (אורלי שני) in a portrait from her website",
+    "credit": "Photographer not identified, via orlyshani.com",
+    "width": 2124,
+    "height": 2655,
+    "source": "https://www.orlyshani.com/about-orly",
+    "origin": "Photo chosen by Nim, placed 2026-12-19; usage rights not confirmed"
   }
 }

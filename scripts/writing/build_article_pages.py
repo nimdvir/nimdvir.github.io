@@ -366,6 +366,12 @@ def main() -> int:
         subjects = [str(s).strip() for s in (fm.get("subjects") or []) if str(s).strip()]
         if subjects:
             data["subjects"] = subjects
+        # Hebrew name and search wording for people readers look up in Hebrew.
+        for key in ("hebrewName", "searchTitle", "searchDescription"):
+            if fm.get(key):
+                data[key] = str(fm[key]).strip()
+        if fm.get("searchTerms"):
+            data["searchTerms"] = [str(s).strip() for s in fm["searchTerms"] if str(s).strip()]
         data.update(
             {
                 "date": date,

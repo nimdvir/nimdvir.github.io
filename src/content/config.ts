@@ -119,6 +119,11 @@ const articles = defineCollection({
       readerNoteLabel: z.string().optional(),
       interviewee: z.string().optional(),
       subjects: z.array(z.string()).default([]),
+      // Optional wording for search results and structured data.
+      hebrewName: z.string().optional(),
+      searchTitle: z.string().optional(),
+      searchDescription: z.string().max(160).optional(),
+      searchTerms: z.array(z.string()).default([]),
       date: z.string(),
       originalTitle: z.string(),
       originalLanguage: z.string().default("he"),

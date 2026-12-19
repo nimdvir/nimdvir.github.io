@@ -7,12 +7,25 @@ kind: interview
 group: israeli-interview
 author: Nimrod Dvir
 editedForSite: true
-readerNote: Tomer Heymann is an Israeli documentary director known abroad for Paper Dolls, which won three awards at the Berlin film festival in 2006, and later for Mr. Gaga, about the choreographer Ohad Naharin. In The Way Home (2009) he turned the camera on himself and his family. It was named best documentary series at the Jerusalem film festival.
+readerNote: Tomer Heymann (תומר היימן) is an Israeli documentary director known abroad for Paper Dolls, which won three awards at the Berlin film festival in 2006, and later for Mr. Gaga, about the choreographer Ohad Naharin. In The Way Home (2009) he turned the camera on himself and his family. It was named best documentary series at the Jerusalem film festival.
 readerNoteLabel: Who's who
 interviewee: Tomer Heymann
 subjects:
 - Tomer Heymann
 - The Way Home
+hebrewName: תומר היימן
+searchTitle: Tomer Heymann (תומר היימן) on The Way Home | 2010 interview
+searchDescription: Tomer Heymann (תומר היימן), the Israeli director of Paper Dolls, on his documentary series The Way Home (בדרך הביתה), his family and life after exposure.
+searchTerms:
+- Tomer Heymann
+- תומר היימן
+- תומר הימן
+- The Way Home
+- בדרך הביתה
+- Paper Dolls
+- בובות של נייר
+- Israeli documentary director
+- במאי דוקומנטרי
 date: '2010-01-06'
 originalTitle: הולך הביתה
 originalLanguage: he
@@ -26,6 +39,12 @@ tags:
 - Film
 - LGBTQ+
 - Israel
+image: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,h_1200,c_limit/v1797706061/PersonalSite/Interviews/W136-tomer-heymann/lead-photo.jpg
+thumb: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706063/PersonalSite/Interviews/W136-tomer-heymann/photo-2.jpg
+imageAlt: Tomer Heymann (תומר היימן), Israeli documentary director
+imageCaption: Tomer Heymann (תומר היימן), director of The Way Home
+imageCredit: Photographer not identified, via EDB
+imageSource: https://www.edb.co.il/name/n0013804/
 draft: false
 ---
 
@@ -42,6 +61,8 @@ The final episode airs tonight. To mark it, Heymann is sharing a clip with NRG's
 In the series Heymann bares his insides, shows his family (his mother above all) in situations that are not always comfortable, and does not shy away from the most sensitive subjects.
 
 "The exposure in the series is completely at odds with my need to be a private person," he says. "Sometimes I feel the split personality, between the Tomer on the screen, who opens a window for strangers to come in and judge his life, and the Tomer who doesn't want anyone to recognize him off the screen. So the support I get from my close friends, from Andreas and from my family is what keeps me sane, and gives me the confidence to go all the way with my choices."
+
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797706063/PersonalSite/Interviews/W136-tomer-heymann/photo-2.jpg" alt="Tomer Heymann (תומר היימן) in a brown jacket" loading="lazy" width="278" height="208" /><figcaption>Digging inward. Tomer Heymann <span class="photo-credit">Photographer not identified, via Habama</span></figcaption></figure>
 
 **What are your plans now that the series is over?**
 

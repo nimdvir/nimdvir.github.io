@@ -20,8 +20,12 @@ sourceExtraction: "../../originals/W207-orly-shani/article.he.md"
 translatedOn: "2026-12-19"
 translationReviewedBy: null
 editedForSite: true
-readerNote: "Fashion Star (NBC, 2012 to 2013) was Project Runway with a cash register: store buyers bid on the designs on the air, and the winners went straight on sale. Orly Shani, a Californian with an Israeli father, finished fourth in its first season. She later appeared on E!'s The Fabulist and Hallmark's Home & Family."
+readerNote: "Fashion Star (NBC, 2012 to 2013) was Project Runway with a cash register: store buyers bid on the designs on the air, and the winners went straight on sale. Orly Shani (אורלי שני), a Californian with an Israeli father, finished fourth in its first season. She later appeared on E!'s The Fabulist and Hallmark's Home & Family."
 readerNoteLabel: "Who's who"
+hebrewName: "אורלי שני"
+searchTitle: "Orly Shani (אורלי שני) of Fashion Star | 2012 interview"
+searchDescription: "Orly Shani (אורלי שני), the designer with Israeli roots on NBC's Fashion Star (פאשן סטאר), on Jessica Simpson, selling to Saks and tending bar in New York."
+searchTerms: ["Orly Shani", "אורלי שני", "Fashion Star", "פאשן סטאר", "fashion designer", "מעצבת אופנה", "Jessica Simpson", "ג'סיקה סימפסון", "Tuc + Wes", "Israeli American designer"]
 ---
 
 *Attention, Project Runway fans: the Americans have a new fashion reality show, and it's a riot. It's called Fashion Star, and one of its standout contestants, Orly Shani, has Israeli roots. She talks about the mutual admiration society she has going with her mentor, Jessica Simpson, and about clothes that fly off the racks at Saks Fifth Avenue*

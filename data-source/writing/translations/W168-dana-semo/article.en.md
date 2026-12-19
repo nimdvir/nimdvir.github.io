@@ -20,8 +20,12 @@ sourceExtraction: "../../originals/W168-dana-semo/article.he.md"
 translatedOn: "2026-12-19"
 translationReviewedBy: null
 editedForSite: true
-readerNote: "Dana Semo played Vicky on Polishuk, an Israeli satire about a nobody who becomes a cabinet minister, starring Sasson Gabay of The Band's Visit. Her husband, Yuval Semo, was already a star of Eretz Nehederet, the country's leading satirical sketch show. Netiva Ben-Yehuda, who died in February 2011, fought in the 1948 war and became a beloved writer and late-night radio host."
+readerNote: "Dana Semo (דנה סמו) played Vicky on Polishuk (פולישוק), an Israeli satire about a nobody who becomes a cabinet minister, starring Sasson Gabay of The Band's Visit. Her husband, Yuval Semo, was already a star of Eretz Nehederet, the country's leading satirical sketch show. Netiva Ben-Yehuda, who died in February 2011, fought in the 1948 war and became a beloved writer and late-night radio host."
 readerNoteLabel: "Who's who"
+hebrewName: "דנה סמו"
+searchTitle: "Dana Semo (דנה סמו) on Polishuk and comedy | 2011 interview"
+searchDescription: "Dana Semo (דנה סמו), Vicky on the Israeli satire Polishuk (פולישוק), on comedy, family life and being more than Yuval Semo's wife."
+searchTerms: ["Dana Semo", "Danna Semo", "דנה סמו", "דנה אברהם סמו", "Polishuk", "פולישוק", "Yuval Semo", "יובל סמו", "Israeli comedy actress", "שחקנית קומית"]
 ---
 
 *Now that she is stealing scenes as the zany secretary on the political satire Polishuk, Dana Semo hopes you will see that she is more than Yuval Semo's wife. In the meantime she tries to explain how a village girl fits into the world of glamour, and what she was doing at the funeral of a writer she never met*

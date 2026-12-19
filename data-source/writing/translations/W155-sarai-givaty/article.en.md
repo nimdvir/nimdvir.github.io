@@ -20,8 +20,12 @@ sourceExtraction: "../../originals/W155-sarai-givaty/article.he.md"
 translatedOn: "2026-12-19"
 translationReviewedBy: null
 editedForSite: true
-readerNote: "Sarai Givaty is an Israeli actress, model and musician from Tiberias. In November 2010 she guest-starred in two episodes of NCIS as Liat Tuvia, an officer of the Mossad, Israel's intelligence service. She later appeared in The Expendables 3. This interview ran two months after the NCIS episodes, while she was back in Israel."
+readerNote: "Sarai Givaty (שרי גבעתי) is an Israeli actress, model and musician from Tiberias. In November 2010 she guest-starred in two episodes of NCIS as Liat Tuvia, an officer of the Mossad, Israel's intelligence service. She later appeared in The Expendables 3. This interview ran two months after the NCIS episodes, while she was back in Israel."
 readerNoteLabel: "Who's who"
+hebrewName: "שרי גבעתי"
+searchTitle: "Sarai Givaty (שרי גבעתי) on NCIS and Hollywood | 2011 interview"
+searchDescription: "Sarai Givaty (שרי גבעתי), the Israeli actress and model who played a Mossad officer on NCIS, on auditions, painting and why she is not a glamour girl."
+searchTerms: ["Sarai Givaty", "שרי גבעתי", "שריי גבעתי", "NCIS", "Liat Tuvia", "Israeli actress", "שחקנית ודוגמנית", "The Pilot Wives", "נשות הטייסים"]
 ---
 
 *She has a high-profile part on NCIS, five solo exhibitions of her paintings behind her and no wish to conquer Hollywood. Sarai Givaty, home on a visit, talks about auditions, shawarma and the image that drives her out of her mind*

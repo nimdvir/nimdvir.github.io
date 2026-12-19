@@ -43,7 +43,7 @@ const articleSchema = {
   "@id": `${url}#article`,
   headline: d.title,
   alternativeHeadline: d.subtitle,
-  description: d.summary,
+  description: d.searchDescription ?? d.summary,
   url,
   mainEntityOfPage: { "@id": `${url}#webpage` },
   inLanguage: "en",
@@ -62,7 +62,10 @@ const articleSchema = {
   },
   ...(d.image ? { image: new URL(d.image, Astro.site).href } : {}),
   isPartOf: { "@id": new URL("#website", Astro.site).href },
-  keywords: d.tags.join(", "),
+  ...(d.hebrewName && d.interviewee
+    ? { about: { "@type": "Person", name: d.interviewee, alternateName: d.hebrewName } }
+    : {}),
+  keywords: [...new Set([...d.tags, ...d.searchTerms])].join(", "),
 };
 const kind = articleKindLabel(d.kind);
 const minutes = readingMinutes(article.body);
@@ -93,8 +96,8 @@ const upNext =
 
 <Layout
   title={searchTitle}
-  fullTitle={shortTitles[article.slug]}
-  description={d.summary}
+  fullTitle={d.searchTitle ?? shortTitles[article.slug]}
+  description={d.searchDescription ?? d.summary}
   type="article"
   image={d.image}
   imageAlt={d.imageAlt}

@@ -20,8 +20,12 @@ sourceExtraction: "../../originals/W136-tomer-heymann/article.he.md"
 translatedOn: "2026-12-19"
 translationReviewedBy: null
 editedForSite: true
-readerNote: "Tomer Heymann is an Israeli documentary director known abroad for Paper Dolls, which won three awards at the Berlin film festival in 2006, and later for Mr. Gaga, about the choreographer Ohad Naharin. In The Way Home (2009) he turned the camera on himself and his family. It was named best documentary series at the Jerusalem film festival."
+readerNote: "Tomer Heymann (תומר היימן) is an Israeli documentary director known abroad for Paper Dolls, which won three awards at the Berlin film festival in 2006, and later for Mr. Gaga, about the choreographer Ohad Naharin. In The Way Home (2009) he turned the camera on himself and his family. It was named best documentary series at the Jerusalem film festival."
 readerNoteLabel: "Who's who"
+hebrewName: "תומר היימן"
+searchTitle: "Tomer Heymann (תומר היימן) on The Way Home | 2010 interview"
+searchDescription: "Tomer Heymann (תומר היימן), the Israeli director of Paper Dolls, on his documentary series The Way Home (בדרך הביתה), his family and life after exposure."
+searchTerms: ["Tomer Heymann", "תומר היימן", "תומר הימן", "The Way Home", "בדרך הביתה", "Paper Dolls", "בובות של נייר", "Israeli documentary director", "במאי דוקומנטרי"]
 ---
 
 *Ahead of tonight's final episode of The Way Home, Tomer Heymann shares a clip and talks about life after the exposure*

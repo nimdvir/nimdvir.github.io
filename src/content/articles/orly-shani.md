@@ -7,13 +7,27 @@ kind: interview
 group: israeli-interview
 author: Nimrod Dvir
 editedForSite: true
-readerNote: 'Fashion Star (NBC, 2012 to 2013) was Project Runway with a cash register: store buyers bid on the designs on the air, and the winners went straight on sale. Orly Shani, a Californian with an Israeli father, finished fourth in its first season. She later appeared on E!''s The Fabulist and Hallmark''s Home & Family.'
+readerNote: 'Fashion Star (NBC, 2012 to 2013) was Project Runway with a cash register: store buyers bid on the designs on the air, and the winners went straight on sale. Orly Shani (אורלי שני), a Californian with an Israeli father, finished fourth in its first season. She later appeared on E!''s The Fabulist and Hallmark''s Home & Family.'
 readerNoteLabel: Who's who
 interviewee: Orly Shani
 subjects:
 - Orly Shani
 - Fashion Star
 - Jessica Simpson
+hebrewName: אורלי שני
+searchTitle: Orly Shani (אורלי שני) of Fashion Star | 2012 interview
+searchDescription: Orly Shani (אורלי שני), the designer with Israeli roots on NBC's Fashion Star (פאשן סטאר), on Jessica Simpson, selling to Saks and tending bar in New York.
+searchTerms:
+- Orly Shani
+- אורלי שני
+- Fashion Star
+- פאשן סטאר
+- fashion designer
+- מעצבת אופנה
+- Jessica Simpson
+- ג'סיקה סימפסון
+- Tuc + Wes
+- Israeli American designer
 date: '2012-05-08'
 originalTitle: 'אורלי שני: הישראלית שמעצבת בגדים לאמריקאים'
 originalLanguage: he
@@ -27,6 +41,12 @@ tags:
 - Reality Television
 - Television
 - New York
+image: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,h_1200,c_limit/v1797706042/PersonalSite/Interviews/W207-orly-shani/lead-photo.jpg
+thumb: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706042/PersonalSite/Interviews/W207-orly-shani/lead-photo.jpg
+imageAlt: Orly Shani (אורלי שני), fashion designer and Fashion Star contestant
+imageCaption: Orly Shani (אורלי שני) in a portrait from her website
+imageCredit: Photographer not identified, via orlyshani.com
+imageSource: https://www.orlyshani.com/about-orly
 draft: false
 ---
 

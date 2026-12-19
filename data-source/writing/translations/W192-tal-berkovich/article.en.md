@@ -20,8 +20,12 @@ sourceExtraction: "../../originals/W192-tal-berkovich/article.he.md"
 translatedOn: "2026-12-19"
 translationReviewedBy: null
 editedForSite: true
-readerNote: "Tal Berkovich, an Israeli model and actress, was killed in a road accident in southern Israel on January 29, 2026. She was 41, living abroad and home on a visit. In 2025 she was a contestant on the Romanian cooking show Chefi la cuțite. This interview, from early in her career, is published as it read then, shortened and lightly edited."
+readerNote: "Tal Berkovich (טל ברקוביץ'), an Israeli model and actress, was killed in a road accident in southern Israel on January 29, 2026. She was 41, living abroad and home on a visit. In 2025 she was a contestant on the Romanian cooking show Chefi la cuțite. This interview, from early in her career, is published as it read then, shortened and lightly edited."
 readerNoteLabel: "In memory"
+hebrewName: "טל ברקוביץ'"
+searchTitle: "Tal Berkovich (טל ברקוביץ') | 2011 interview with the model"
+searchDescription: "Tal Berkovich (טל ברקוביץ'), the Israeli model and actress, on ballet, acting school in London and Dancing With the Stars (רוקדים עם כוכבים). A 2011 interview."
+searchTerms: ["Tal Berkovich", "טל ברקוביץ'", "טל ברקוביץ", "Israeli model and actress", "דוגמנית ושחקנית", "Dancing With the Stars Israel", "רוקדים עם כוכבים", "Chefi la cuțite"]
 ---
 
 *The Israeli model on a childhood in ballet, acting school in London, the audience she found on Dancing With the Stars and the directors she would love to work with*

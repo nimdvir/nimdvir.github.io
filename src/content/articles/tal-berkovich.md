@@ -7,12 +7,24 @@ kind: interview
 group: israeli-interview
 author: Nimrod Dvir
 editedForSite: true
-readerNote: Tal Berkovich, an Israeli model and actress, was killed in a road accident in southern Israel on January 29, 2026. She was 41, living abroad and home on a visit. In 2025 she was a contestant on the Romanian cooking show Chefi la cuțite. This interview, from early in her career, is published as it read then, shortened and lightly edited.
+readerNote: Tal Berkovich (טל ברקוביץ'), an Israeli model and actress, was killed in a road accident in southern Israel on January 29, 2026. She was 41, living abroad and home on a visit. In 2025 she was a contestant on the Romanian cooking show Chefi la cuțite. This interview, from early in her career, is published as it read then, shortened and lightly edited.
 readerNoteLabel: In memory
 interviewee: Tal Berkovich
 subjects:
 - Tal Berkovich
 - Dancing With the Stars (Israel)
+hebrewName: טל ברקוביץ'
+searchTitle: Tal Berkovich (טל ברקוביץ') | 2011 interview with the model
+searchDescription: Tal Berkovich (טל ברקוביץ'), the Israeli model and actress, on ballet, acting school in London and Dancing With the Stars (רוקדים עם כוכבים). A 2011 interview.
+searchTerms:
+- Tal Berkovich
+- טל ברקוביץ'
+- טל ברקוביץ
+- Israeli model and actress
+- דוגמנית ושחקנית
+- Dancing With the Stars Israel
+- רוקדים עם כוכבים
+- Chefi la cuțite
 date: '2011-02-20'
 originalTitle: ראיון עם טל ברקוביץ'
 originalLanguage: he
@@ -25,10 +37,17 @@ tags:
 - Television
 - Fashion
 - Israel
+image: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1600,h_1200,c_limit/v1797706074/PersonalSite/Interviews/W192-tal-berkovich/lead-photo.jpg
+thumb: https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_640,h_400,c_fill,g_auto/v1797706074/PersonalSite/Interviews/W192-tal-berkovich/lead-photo.jpg
+imageAlt: Tal Berkovich (טל ברקוביץ') smiling on the set of Chefi la cuțite
+imageCaption: Tal Berkovich (טל ברקוביץ') on the set of Chefi la cuțite
+imageCredit: Photographer not identified
 draft: false
 ---
 
 Until the latest season of Israel's Dancing With the Stars, almost no one in Israel really knew who Tal Berkovich was. Abroad she already had a career. She has modeled for the cosmetics department at Harrods in London (there was a giant sign of her on the building), for Topshop and Avon, and for the Spanish department store El Corte Inglés. This week she is shooting a Burger King campaign in Austria.
+
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797706075/PersonalSite/Interviews/W192-tal-berkovich/photo-2.jpg" alt="Tal Berkovich (טל ברקוביץ&#x27;) posing on a city street in a tiered skirt" loading="lazy" width="434" height="460" /><figcaption>Tal Berkovich <span class="photo-credit">Photographer not identified</span></figcaption></figure>
 
 ## From Ballet to Milan
 
@@ -51,6 +70,8 @@ London may be practical, but it isn't Israel. "My heart is here, my family is he
 It was Dancing With the Stars that introduced her to the Israeli public. "I was very happy to get a stage in Israel," she says. "It was an amazing experience all the way through. My partner, Boris Zeltzman, was amazing. I met people, I learned a lot about myself, like how to handle pressure, prime time, a live broadcast.
 
 "But mainly, thanks to the show, I got to know the Israeli audience, and that's still going on now, and I'm very pleased. People here care. You don't have that in London. Here people feel that they're in the same boat with you, and it's nice that people respond and that I have support. I get recognized a lot. I feel that I came out of this whole experience with only good things. I'm very happy I chose to do it."
+
+<figure class="article-photo article-photo-small"><img src="https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1400,c_limit/v1797706077/PersonalSite/Interviews/W192-tal-berkovich/photo-3.jpg" alt="Black-and-white modeling portrait of Tal Berkovich (טל ברקוביץ&#x27;)" loading="lazy" width="399" height="501" /><figcaption>Tal Berkovich at work as a model <span class="photo-credit">Photographer not identified</span></figcaption></figure>
 
 She is direct about publicity, too. "It does matter to me, in terms of the work," she says. "It's a way to get to what I want to do. Campaigns, parts, working with good directors. I'm working on my acting, after all, so there's nothing wrong with public relations."
 
