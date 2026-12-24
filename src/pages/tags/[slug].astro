@@ -49,17 +49,19 @@ const itemList = {
     url: new URL(entry.url, Astro.site).href,
   })),
 };
-const description = tag.description
-  ? `${tag.description} ${count} ${count === 1 ? "page is" : "pages are"} tagged ${tag.label}.`
-  : `${count} ${count === 1 ? "page" : "pages"} on this site tagged ${tag.label}.`;
+const archiveTitle = tag.label.length <= 10
+  ? `${tag.label} | Browse Nim Dvir’s Writing and Research by Topic`
+  : `${tag.label} | Nim Dvir’s Research and Writing Index`;
+const archiveDescription = `Browse ${count} ${count === 1 ? "page" : "pages"} in Nim Dvir’s ${tag.label} archive. Follow the links to read each entry in context and find related work in the complete topic directory.`;
 ---
 
 <Layout
   pageType="CollectionPage"
   noindex={!indexTopic(tag)}
   image={tag.entries.find((entry) => entry.image)?.image}
-  title={tag.searchTitle ?? `${tag.label} · Topic`}
-  description={tag.searchDescription ?? description}
+  title={tag.searchTitle ?? tag.label}
+  fullTitle={tag.searchTitle ? undefined : archiveTitle}
+  description={tag.searchDescription ?? archiveDescription}
   structuredData={[itemList]}
   breadcrumbs={[
     { name: "Home", path: "/" },

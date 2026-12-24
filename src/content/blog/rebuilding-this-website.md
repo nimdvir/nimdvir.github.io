@@ -1,6 +1,8 @@
 ---
 title: "Rebuilding this website"
 date: "2026-10-02"
+searchTitle: "Rebuilding My Academic Website With Astro | Nim Dvir"
+searchDescription: "Nim Dvir describes rebuilding his portfolio with Astro and AI coding tools, bringing back interviews and research projects and cutting a few slogans."
 summary: "Updating the old portfolio, building with AI coding tools, and deleting a few slogans."
 tags: ["Generative AI", "Design"]
 draft: false

@@ -31,5 +31,14 @@ for (const file of await readdir(distDir, { recursive: true })) {
 	const withRobots = html.includes('<meta name="robots"')
 		? html.replace(/<meta name="robots"[^>]*>/, robots)
 		: html.replace('<meta http-equiv="refresh"', robots + '<meta http-equiv="refresh"');
-	if (withRobots !== html) await writeFile(target, withRobots);
+	// Keep the section in the actual redirect, but canonicalize the document.
+	const destination = html.match(/http-equiv="refresh" content="0;\s*url=([^"]+)"/i)?.[1];
+	if (!destination?.startsWith('/')) throw new Error(`Invalid redirect in ${file}`);
+	const canonical = new URL(destination, 'https://nimdvir.com');
+	canonical.hash = '';
+	const updated = withRobots
+		.replace(/<link rel="canonical" href="[^"]+"/, `<link rel="canonical" href="${canonical.href}"`)
+		.replace(/<meta name="description"[^>]*>/, '')
+		.replace('<meta http-equiv="refresh"', `<meta name="description" content="This address has moved to ${destination}."><meta http-equiv="refresh"`);
+	await writeFile(target, updated);
 }

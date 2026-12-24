@@ -3,6 +3,7 @@ import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 import { asset } from "../utils/asset";
 import { getOgImageUrl } from "../utils/cloudinary";
+import Analytics from "../components/Analytics.astro";
 import JsonLd from "../components/JsonLd.astro";
 
 const base = import.meta.env.BASE_URL;
@@ -38,7 +39,7 @@ const pageTitle =
       ? title
       : `${title} | ${siteName}`);
 // Search snippets and link previews show about 160 characters. Long summaries
-// are cut at a word boundary for the meta tags; structured data keeps them whole.
+// are cut at a word boundary without shortening the visible article.
 const metaDescription = (() => {
   const text = String(description).replace(/\s+/g, " ").trim();
   if (text.length <= 160) return text;
@@ -70,10 +71,7 @@ const pageCrumbs = breadcrumbs.length || canonicalPath === "/" || nofollow ? bre
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="google-site-verification"
-      content="MlEkFKPoB9X-ma4kqEaSQp__q2TJgYxF_gGrpm1l0Oc"
-    />
+    <Analytics />
     <link rel="icon" type="image/png" href={`${base}favicon.png?v=20261001`} />
     <meta name="generator" content={Astro.generator} />
 
@@ -118,7 +116,7 @@ const pageCrumbs = breadcrumbs.length || canonicalPath === "/" || nofollow ? bre
     <JsonLd
       canonicalUrl={canonicalURL}
       {pageTitle}
-      {description}
+      description={metaDescription}
       {pageType}
       {includeBook}
       {includeSoftware}
@@ -132,7 +130,7 @@ const pageCrumbs = breadcrumbs.length || canonicalPath === "/" || nofollow ? bre
       title="Nim Dvir: blog and news"
       href={new URL("/rss.xml", siteUrl).href}
     />
-    <link rel="sitemap" type="application/xml" href={new URL("/sitemap-index.xml", siteUrl).href} />
+    <link rel="sitemap" type="application/xml" href={new URL("/sitemap.xml", siteUrl).href} />
     <slot name="head" />
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -148,18 +146,6 @@ const pageCrumbs = breadcrumbs.length || canonicalPath === "/" || nofollow ? bre
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-0PZ8NW81X4"
-    ></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        window.dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "G-0PZ8NW81X4");
-    </script>
   </head>
   <body data-particles={particles}>
     <div class="bg-particles" id="particles-js" aria-hidden="true"></div>

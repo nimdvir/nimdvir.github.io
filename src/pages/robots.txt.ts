@@ -8,24 +8,27 @@ const crawlers = [
   "Meta-ExternalFetcher",
   "Amzn-SearchBot",
   "MistralAI-Index",
-  "GPTBot",
   "OAI-SearchBot",
   "ChatGPT-User",
-  "ClaudeBot",
   "Claude-SearchBot",
   "Claude-User",
-  "anthropic-ai",
   "PerplexityBot",
   "Perplexity-User",
-  "Google-Extended",
   "Applebot",
-  "Applebot-Extended",
   "Bingbot",
   "DuckAssistBot",
   "Amazonbot",
-  "meta-externalagent",
   "MistralAI-User",
+];
+
+const training = [
+  "GPTBot",
+  "ClaudeBot",
+  "Google-Extended",
+  "Applebot-Extended",
   "CCBot",
+  "meta-externalagent",
+  "anthropic-ai",
 ];
 
 export const GET: APIRoute = ({ site }) => {
@@ -36,8 +39,13 @@ export const GET: APIRoute = ({ site }) => {
     "User-agent: *",
     "Allow: /",
     "",
+    "# Search, indexing and requests made on a user's behalf",
     ...crawlers.flatMap((agent) => [`User-agent: ${agent}`, "Allow: /", ""]),
-    `Sitemap: ${new URL("sitemap-index.xml", site)}`,
+    "# Model training and extended uses",
+    "# To opt out, change Allow: / to Disallow: / only in the groups below.",
+    "# Leave the search and user-fetch groups above unchanged.",
+    ...training.flatMap((agent) => [`User-agent: ${agent}`, "Allow: /", ""]),
+    `Sitemap: ${new URL("sitemap.xml", site)}`,
     "",
   ];
   return new Response(lines.join("\n"), {

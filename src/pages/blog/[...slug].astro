@@ -48,7 +48,8 @@ const articleSchema = {
 
 <Layout
   title={post.data.title}
-  description={post.data.summary}
+  fullTitle={post.data.searchTitle}
+  description={post.data.searchDescription ?? post.data.summary}
   type="article"
   structuredData={[articleSchema]}
   breadcrumbs={[

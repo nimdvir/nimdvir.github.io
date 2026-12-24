@@ -44,6 +44,9 @@ const sections = headings.map((heading, index) => ({
           <a class="button" href="/contact/">
             Contact
           </a>
+          <a class="button" href="/cv/" download="Nim-Dvir-CV.html" data-cv-download>
+            Download CV (HTML)
+          </a>
         </div>
       </div>
       <img
@@ -103,6 +106,22 @@ const sections = headings.map((heading, index) => ({
 </Layout>
 
 <script>
+  // Save the public CV only. Capture the complete markup before the mobile
+  // controls are added. The offline copy needs no scripts or remote assets.
+  const download = document.querySelector<HTMLAnchorElement>("[data-cv-download]");
+  if (download) {
+    const parts = document.querySelectorAll(".cv-identity h1, .cv-degrees, .cv-position, .cv-contact, .cv-sections");
+    const body = Array.from(parts, (part) => part.outerHTML).join("");
+    const copy = `<!doctype html><html lang="en"><meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Nimrod (Nim) Dvir | Curriculum vitae</title>
+      <base href="https://nimdvir.com/cv/">
+      <style>body{max-width:72ch;margin:2em auto;padding:0 1em;font:1rem/1.5 system-ui;overflow-wrap:anywhere}
+      .cv-section-number{display:none}h2{break-after:avoid}</style>
+      <main>${body}</main></html>`;
+    download.href = URL.createObjectURL(new Blob([copy], { type: "text/html;charset=utf-8" }));
+  }
+
   // On phones each CV section folds up behind its heading, so the page reads
   // as a list of ten sections instead of one very long scroll. Desktop and
   // print always show everything: the folding CSS only applies on narrow

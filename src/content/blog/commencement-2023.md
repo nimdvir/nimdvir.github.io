@@ -1,6 +1,7 @@
 ---
 title: "My cameo in UAlbany's Commencement video"
 date: "2023-05-23"
+searchDescription: "Nim Dvir walked at the University at Albany’s 2023 Commencement after earning his PhD in Computer and Information Science. A hug made the highlights video."
 summary: "A week after Commencement, UAlbany posted its highlights video. One of the highlights is a hug."
 tags: ["Dissertation", "Education"]
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1000,c_limit/v1795472673/PersonalSite/Blog/2023-05-23-commencement/ualbany-commencement-post.jpg"

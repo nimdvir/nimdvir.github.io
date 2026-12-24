@@ -18,7 +18,25 @@ const siteUrl = Astro.site!;
 const siteName = "Nim Dvir";
 const personId = new URL("#person", siteUrl).href;
 const person = { "@id": personId };
-const publisher = { "@type": "Organization", name: "Dima Publishing", url: "https://dimapub.com/" };
+const publisher = { "@type": "Organization", name: "Dima Publishing", url: "https://dimapub.com" };
+const university = {
+  "@type": "CollegeOrUniversity",
+  "@id": "https://www.albany.edu/",
+  name: "University at Albany, SUNY",
+  url: "https://www.albany.edu/",
+};
+const school = {
+  "@type": "Organization",
+  "@id": "https://www.albany.edu/business",
+  name: "Massry School of Business",
+  url: "https://www.albany.edu/business",
+  parentOrganization: { "@id": university["@id"] },
+  department: {
+    "@type": "Organization",
+    name: "Department of Information Systems and Business Analytics",
+    alternateName: "ISBA",
+  },
+};
 const service = structuredData.find((entry) => entry["@type"] === "Service");
 const catalog = service?.hasOfferCatalog as { "@id"?: string } | undefined;
 
@@ -32,49 +50,44 @@ const websiteSchema = {
     "Research, teaching, projects, and writing by Nim Dvir, a lecturer at the University at Albany.",
   inLanguage: "en",
   publisher: person,
+  author: person,
 };
 
 const personSchema = {
   "@type": "Person",
   "@id": personId,
-  alternateName: ["Nimrod Dvir", "Dr. Nim Dvir", "Dr. Nimrod Dvir", "Nim Dvir, PhD"],
-  name: "Nim Dvir",
+  alternateName: ["Nim Dvir", "Nimrod Dvir", "Dr. Nim Dvir", "Dr. Nimrod Dvir", "Nim Dvir, PhD"],
+  name: "Nimrod (Nim) Dvir",
   givenName: "Nimrod",
   familyName: "Dvir",
   email: "mailto:ndvir@albany.edu",
   honorificPrefix: "Dr.",
-  honorificSuffix: "PhD, MBA",
+  honorificSuffix: "MBA, PhD",
   identifier: { "@type": "PropertyValue", propertyID: "ORCID", value: "0000-0001-5462-3180" },
   disambiguatingDescription:
     "University at Albany researcher in human-computer interaction and computational linguistics, creator of JeffreyDB and author of Using Data to Drive Business Performance.",
   url: siteUrl,
   image: new URL("/images/nim-dvir-cce.jpg", siteUrl).href,
   description:
-    "Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany (SUNY). Studies language, information engagement and decision-making; teaches databases, business analytics and programming; former journalist and UX researcher.",
+    "Nim Dvir lectures in Information Systems and Business Analytics at the Massry School of Business, University at Albany (SUNY). He directs the Undergraduate Certificate in Business Analytics and studies how language shapes decisions online.",
   jobTitle: [
     "Lecturer in Information Systems and Business Analytics",
     "Program Director, Undergraduate Certificate in Business Analytics",
   ],
   worksFor: {
-    "@type": "CollegeOrUniversity",
-    name: "University at Albany, SUNY",
-    url: "https://www.albany.edu",
+    ...university,
     department: [
-      {
-        "@type": "Organization",
-        name: "Department of Information Systems and Business Analytics, Massry School of Business",
-        url: "https://www.albany.edu/business",
-      },
+      school,
       {
         "@type": "Organization",
         name: "College of Emergency Preparedness, Homeland Security, and Cybersecurity",
       },
     ],
   },
-  affiliation: publisher,
+  affiliation: [{ "@id": school["@id"] }, publisher],
   hasOfferCatalog: catalog?.["@id"] ? { "@id": catalog["@id"] } : undefined,
   alumniOf: [
-    { "@type": "CollegeOrUniversity", name: "University at Albany, SUNY" },
+    { "@id": university["@id"] },
     { "@type": "CollegeOrUniversity", name: "Baruch College, City University of New York" },
     { "@type": "CollegeOrUniversity", name: "New York University" },
     { "@type": "CollegeOrUniversity", name: "Open University of Israel" },
@@ -87,7 +100,9 @@ const personSchema = {
   knowsAbout: [
     "Management Information Systems",
     "Business Analytics",
-    "Databases and SQL",
+    "Databases",
+    "SQL",
+    "User Experience",
     "User Experience Research",
     "Human-Computer Interaction",
     "Information Engagement",
@@ -97,28 +112,29 @@ const personSchema = {
     "Behavioral Economics",
     "Content Strategy",
     "Digital Citizenship",
-    "Database Management",
+    "Database Systems",
     "AI in Higher Education",
     "Journalism",
   ].map((name) => ({ "@type": "DefinedTerm", name })),
   knowsLanguage: ["en", "he"],
-  sameAs: socialLinks
-    .map((link) => link.href)
-    .filter((href) => href.startsWith("https://") && !href.startsWith(siteUrl.origin) && href !== publisher.url),
+  sameAs: [
+    ...socialLinks.map((link) => link.href).filter((href) => href.startsWith("https://") && !href.startsWith(siteUrl.origin)),
+    publisher.url,
+  ],
 };
 
 const book = {
   "@type": "Book",
-  "@id": new URL("#textbook", siteUrl).href,
+  "@id": "https://dbook.dimapub.com/#book",
   name: "Using Data to Drive Business Performance: Databases and Management Information Systems",
   bookEdition: "2nd Edition",
   datePublished: "2026",
   inLanguage: "en",
   author: person,
   publisher,
-  url: "https://dbook.dimapub.com/",
+  url: "https://dbook.dimapub.com",
   sameAs: "https://dimapub.com/books/using-data-to-drive-business-performance/",
-  description: "An interactive textbook for business students on relational databases, SQL, analytics and management information systems.",
+  description: "An interactive textbook with 16 chapters on relational databases, SQL, analytics and management information systems for business students.",
 };
 const software = {
   "@type": "SoftwareApplication",
@@ -126,7 +142,9 @@ const software = {
   name: "JeffreyDB",
   alternateName: "JDB",
   author: person,
-  url: "https://jdb.dimapub.com/",
+  creator: person,
+  url: "https://dimapub.com/jeffreydb",
+  sameAs: "https://jdb.dimapub.com/",
   applicationCategory: "EducationalApplication",
   operatingSystem: "Web browser",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -138,6 +156,8 @@ const works: Record<string, unknown>[] = [
   ...structuredData,
 ];
 const references = works.filter((work) => work["@id"]).map((work) => ({ "@id": work["@id"] }));
+const program = works.find((work) => work["@type"] === "EducationalOccupationalProgram");
+const programRef = program?.["@id"] ? { "@id": program["@id"] } : undefined;
 const page = {
   "@type": pageType,
   "@id": canonicalUrl + "#webpage",
@@ -149,8 +169,8 @@ const page = {
   author: author ?? person,
   breadcrumb: breadcrumbs.length ? { "@id": canonicalUrl + "#breadcrumb" } : undefined,
   ...(pageType === "ProfilePage"
-    ? { mainEntity: person, about: person, dateModified: "2026-12-12", mentions: references.length ? references : undefined }
-    : { mainEntity: references.length ? references : undefined }),
+    ? { mainEntity: person, about: person, mentions: references.length ? references : undefined }
+    : { mainEntity: programRef ?? (references.length ? references : undefined), about: programRef }),
 };
 const graph: Record<string, unknown>[] = [websiteSchema, personSchema, page, ...works];
 if (breadcrumbs.length)

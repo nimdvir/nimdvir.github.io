@@ -12,6 +12,14 @@ on:
         type: boolean
         required: true
         default: false
+      ga4_measurement_id:
+        description: "Optional public GA4 stream ID if no repository variable is set"
+        type: string
+        required: false
+      gsc_verification:
+        description: "Optional public GSC meta content if no repository variable is set"
+        type: string
+        required: false
 
 permissions:
   contents: read
@@ -22,6 +30,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Sitemap dates use each page's Git history.
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -33,12 +43,13 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: npm ci
-      - name: Build site
-        run: npm run build
-      - name: Verify links and pages
-        run: python scripts/verify_site.py
-      - name: Verify SEO metadata
-        run: python scripts/verify_seo.py
+      - name: Build and verify SEO, analytics and links
+        env:
+          PUBLIC_GA4_MEASUREMENT_ID: ${{ vars.PUBLIC_GA4_MEASUREMENT_ID || inputs.ga4_measurement_id }}
+          PUBLIC_GSC_VERIFICATION: ${{ vars.PUBLIC_GSC_VERIFICATION || inputs.gsc_verification }}
+          PUBLIC_GA4_CROSS_DOMAIN: ${{ vars.PUBLIC_GA4_CROSS_DOMAIN }}
+          PUBLIC_GA4_DEBUG: ${{ inputs.publish && 'false' || vars.PUBLIC_GA4_DEBUG }}
+        run: npm run verify:seo
       - name: Upload artifact
         if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.event.inputs.publish == 'true'
         uses: actions/upload-pages-artifact@v3

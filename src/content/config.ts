@@ -30,6 +30,11 @@ const editorialChecks = (
     });
 };
 
+const searchFields = {
+  searchTitle: z.string().optional(),
+  searchDescription: z.string().optional(),
+};
+
 const blog = defineCollection({
   type: "content",
   schema: z
@@ -37,6 +42,7 @@ const blog = defineCollection({
       title: z.string(),
       date: z.string(),
       ...taxonomyFields,
+      ...searchFields,
       summary: z.string(),
       category: z.string().optional(),
       draft: z.boolean().default(true),
@@ -49,10 +55,6 @@ const blog = defineCollection({
     })
     .superRefine(editorialChecks),
 });
-const searchFields = {
-  searchTitle: z.string().optional(),
-  searchDescription: z.string().optional(),
-};
 
 const research = defineCollection({
   type: "content",

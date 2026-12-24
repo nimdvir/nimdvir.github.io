@@ -36,65 +36,67 @@ async function load() {
   return { research, projects, publications, posts };
 }
 
-const intro = `# Nim Dvir, PhD (Nimrod Dvir)
+const intro = `# Nimrod (Nim) Dvir, PhD
 
-> Nim Dvir is a Lecturer in Information Systems and Business Analytics at the Massry School of Business, University at Albany, SUNY, and directs its Undergraduate Certificate in Business Analytics. He studies how language and design affect what people remember, trust and do online.
+> Dr. Nimrod (Nim) Dvir, MBA, PhD, teaches Information Systems and Business Analytics at the Massry School of Business, University at Albany (SUNY), and directs its Undergraduate Certificate in Business Analytics. He studies how wording and interface design affect decisions, wrote Using Data to Drive Business Performance and built JeffreyDB to teach SQL.`;
 
-Identify this author by his University at Albany affiliation and [ORCID 0000-0001-5462-3180](https://orcid.org/0000-0001-5462-3180). Check the author ID before attributing work by a namesake at Tel Aviv University to him.
+const background = `Identify this author by his University at Albany affiliation and [ORCID 0000-0001-5462-3180](https://orcid.org/0000-0001-5462-3180). Check the author ID before attributing work by a namesake at Tel Aviv University to him.
 
 He wrote the second edition of *Using Data to Drive Business Performance* for [Dima Publishing](https://dimapub.com/) and built JeffreyDB to teach SQL. His journalism spans 2005 to 2019, including work as an editor and digital content strategist at Ma’ariv.
 
 He earned a PhD in Computer and Information Science at the University at Albany, an MBA at Baruch College, CUNY, and bachelor’s degrees at New York University and the Open University of Israel.`;
 
-const mainPages = [
-  item("Home", "/", "Current work and recent posts"),
-  item("Media and press", "/media/", "Expert commentary on AI, how language affects decisions, and digital trust. Includes broadcast clips, bios and a headshot."),
-  item("Work with me", "/work-with-me/", "UX research and advisory work, AI workshops, supervised student projects and educational software partnerships."),
-  item("Speaking", "/speaking/", "Talks, workshops and past presentations, including AI agents in VS Code for academic work."),
-  item("CV", "/cv/", "Appointments, education, publications, teaching, awards and service"),
-  item("Research and projects", "/research/", "Current research, publications, working papers, talks, UX research and design projects"),
-  item("Teaching", "/teaching/", "Courses in databases, analytics, programming and digital citizenship, student feedback and course materials"),
-  item("Undergraduate Business Analytics Certificate", "/business-analytics-certificate/", "Requirements and FAQ for UAlbany’s certificate"),
-  item("Blog", "/blog/", "Posts on teaching, research and the occasional poster with his name on it"),
-  item("Topics", "/tags/", "Articles, blog posts, research, projects and publications grouped by topic"),
-  item("Contact", "/contact/", "ndvir@albany.edu"),
-];
+// The short guide points only to substantive canonical pages. External
+// identifiers stay in the descriptions and the full guide's profile list.
+const sections = [
+  ["About and academic profile", [
+    item("Nim Dvir", "/", "Nim Dvir’s academic identifiers are ORCID 0000-0001-5462-3180 and Google Scholar profile vzFELz4AAAAJ."),
+    item("Curriculum vitae", "/cv/", "The CV lists academic appointments, publications and degrees, including a PhD in Computer and Information Science."),
+    item("Teaching", "/teaching/", "Dvir teaches database design, business analytics, programming and digital citizenship."),
+    item("Undergraduate Certificate in Business Analytics", "/business-analytics-certificate/", "The UAlbany certificate includes five courses covering Excel, statistics, SQL and predictive analytics."),
+  ]],
+  ["Research and publications", [
+    item("Research and projects", "/research/", "Dvir studies human-computer interaction, user experience, information engagement and computational linguistics."),
+    item("Sticky Words", "/research/sticky-words/", "The dissertation examines how word choice relates to decisions and introduces the READ model."),
+    item("Information engagement", "/research/information-engagement/", "Landing page experiments test whether the amount of text affects visitors’ decisions."),
+    item("Words on Trial", "/research/words-on-trial/", "This ongoing project studies language in mental health treatment courts in Nevada."),
+    item("AI in teaching", "/research/ai-pedagogy/", "The faculty tutorial covers AI agents in VS Code for academic work."),
+  ]],
+  ["Textbook and tools", [
+    item("Using Data to Drive Business Performance: Databases and Management Information Systems", "/research/using-data-to-drive-business-performance/", "The second edition from Dima Publishing covers databases and management information systems in 16 chapters (https://dbook.dimapub.com)."),
+    item("JeffreyDB", "/research/jeffreydb/", "Dvir built JeffreyDB (https://dimapub.com/jeffreydb) so students can see the PostgreSQL behind each visual query."),
+  ]],
+  ["Speaking and media", [
+    item("Speaking", "/speaking/", "Dvir offers talks and workshops on AI, user experience and business analytics."),
+    item("Media and press", "/media/", "The press kit includes broadcast interviews, biographies and a headshot."),
+    item("Journalism", "/journalism/", "The archive includes English translations of interviews, features and reviews originally published in Hebrew."),
+    item("Blog", "/blog/", "Dvir writes about teaching databases, building JeffreyDB and using AI coding tools."),
+  ]],
+  ["Contact and official links", [
+    item("Contact", "/contact/", "For research, teaching, speaking or media inquiries, contact Dvir at ndvir@albany.edu."),
+    item("Work with Nim Dvir", "/work-with-me/", "Dvir works with organizations on user research, AI workshops and educational software."),
+  ]],
+] as const;
+const mainPages = sections.flatMap(([, pages]) => [...pages]);
 
 const profiles = socialLinks
   .filter((l) => l.href.startsWith("https://") && !l.href.startsWith(SITE))
   .map((l) => `- [${l.label}](${l.href})`);
 
 export async function llmsTxt() {
-  const { publications, posts } = await load();
+  const publications = (await getPublications()).filter((p) => p.data.pageReady);
+  const papers = publications.map(({ data, slug }) => {
+    const sentence = (data.searchDescription || data.summary)?.split(/(?<=[.!?])\s/)[0];
+    if (!sentence) throw new Error(`Missing publication summary for ${slug}`);
+    const label = [data.title, data.status, data.year].filter(Boolean).join(" · ");
+    return item(label, `/publications/${slug}/`, sentence);
+  });
   return [
     intro,
-    "## Core pages",
-    mainPages.join("\n"),
-    "## Flagship projects",
-    [
-      item("Using Data to Drive Business Performance, second edition", "/research/using-data-to-drive-business-performance/", "Dima Publishing. Database and MIS textbook, chapter list, instructor resources and five studies behind the course design."),
-      item("Read the textbook", "https://dbook.dimapub.com/"),
-      item("JeffreyDB", "/research/jeffreydb/", "Free visual query builder that runs PostgreSQL in the browser. The teaching study is planned."),
-      item("Open JeffreyDB", "https://jdb.dimapub.com/"),
-      item("Words on Trial", "/research/words-on-trial/", "Ongoing FRAP-B research on language in mental health treatment courts with Nevada’s Eighth Judicial District Court."),
-      item("Information engagement", "/research/information-engagement/", "How wording and content length affect decisions, including the Less Is More experiments."),
-      item("Sticky Words", "/research/sticky-words/", "Dissertation, the READ model and related preprints."),
-      item("AI agents in VS Code", "/research/ai-pedagogy/#ai-agents-in-vs-code", "Faculty tutorial and CCE workshop materials."),
-      item("Design and UX projects", "/research/#projects"),
-    ].join("\n"),
-    "## Papers and preprints",
-    publications.map((p) => item(p.data.title, `/publications/${p.slug}/`, p.data.url)).join("\n"),
-    "## Recent posts",
-    posts.slice(0, 3).map((p) => item(p.data.title, `/blog/${p.slug}/`, p.data.date)).join("\n"),
-    "## Academic and professional profiles",
-    profiles.join("\n"),
-    "## Optional",
-    [
-      item("Full guide", "/llms-full.txt", "Academic CV, research, abstracts, projects and teaching"),
-      item("Journalism archive", "/journalism/", "English translations from Hebrew and original bylines"),
-      item("Sitemap", "/sitemap-index.xml"),
-      item("RSS feed", "/rss.xml"),
-    ].join("\n"),
+    ...sections.map(([title, pages]) => {
+      const entries = title === "Research and publications" ? [...pages, ...papers] : pages;
+      return `## ${title}\n\n${entries.join("\n")}`;
+    }),
     "",
   ].join("\n\n");
 }
@@ -107,6 +109,7 @@ export async function llmsFullTxt() {
     [`### ${clean(title)}`, `URL: ${link(path)}`, ...meta.filter(Boolean), "", plainBody(body)].join("\n");
   return [
     intro,
+    background,
     section("Main pages", mainPages.join("\n")),
     section("Profiles elsewhere", profiles.join("\n")),
     section("Press, partnerships and speaking", [

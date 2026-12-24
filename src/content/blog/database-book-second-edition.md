@@ -1,6 +1,8 @@
 ---
 title: "The second edition, with a chameleon"
 date: "2026-12-11"
+searchTitle: "A Second Edition for My Database Textbook | Nim Dvir"
+searchDescription: "Nim Dvir explains how student feedback shaped the second edition of Using Data to Drive Business Performance and introduces Jeffrey, the cover chameleon."
 summary: "My database textbook has a second edition, a new cover and a co-star named Jeffrey."
 tags: ["Teaching", "Databases", "Books"]
 draft: false
@@ -13,7 +15,7 @@ cardImage: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_72
 
 For years I taught my database course from two textbooks and a folder of my own notes. I liked parts of several books, but none of them had everything I wanted students to learn, so every semester I wrote the missing pieces myself. Eventually the missing pieces needed a table of contents.
 
-That became *Using Data to Drive Business Performance*. The [second edition](https://data-v2.dimapub.com/) is now online.
+That became *Using Data to Drive Business Performance*. The [second edition](https://dbook.dimapub.com/) is now online.
 
 ## Two versions in one year
 

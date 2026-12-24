@@ -1,0 +1,29 @@
+---
+import { asset } from "../utils/asset";
+
+const measurementId = import.meta.env.PUBLIC_GA4_MEASUREMENT_ID?.trim();
+const verification = import.meta.env.PUBLIC_GSC_VERIFICATION?.trim();
+const debug = import.meta.env.PUBLIC_GA4_DEBUG === "true";
+const crossDomain = import.meta.env.PUBLIC_GA4_CROSS_DOMAIN === "true";
+
+// Fail the build on a copied example instead of silently publishing it.
+const placeholder = /^(?:([A-Z0-9])\1+$|0123456789|1234567890|ABCDEF1234|ABCDEFGHIJ|ABC123DEF4|ABC1234567|A1B2C3D4E5|TEST|FAKE|SAMPLE|EXAMPLE|DUMMY|REPLACE|PLACEHOLDER|YOUR[_-]?)/i;
+if (measurementId && (!/^G-[A-Z0-9]{10}$/.test(measurementId) || placeholder.test(measurementId.slice(2)))) {
+  throw new Error("Set PUBLIC_GA4_MEASUREMENT_ID to the GA4 web stream ID or leave it blank.");
+}
+if (verification && (!/^[\w-]{20,256}$/.test(verification) || placeholder.test(verification))) {
+  throw new Error("Set PUBLIC_GSC_VERIFICATION to the verification meta content or leave it blank.");
+}
+---
+
+{verification && <meta name="google-site-verification" content={verification} />}
+{measurementId && (import.meta.env.PROD || debug) && (
+  <script
+    is:inline
+    defer
+    src={asset("/js/analytics.js")}
+    data-measurement-id={measurementId}
+    data-debug={String(debug)}
+    data-cross-domain={String(crossDomain)}
+  ></script>
+)}

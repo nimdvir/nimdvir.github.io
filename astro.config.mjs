@@ -2,6 +2,7 @@
 import { readFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
+import { contentDates } from "./scripts/sitemap-dates.mjs";
 
 // Interview questions are paragraphs that are entirely bold. Give them the
 // `qa-prompt` class (so the CSS can style them without catching a sentence
@@ -29,18 +30,21 @@ function markQaPrompts() {
   };
 }
 
-// Read the built tag page so the sitemap follows the same index policy as its metadata.
-const unlisted = new Set();
-const collectUnlisted = {
-  name: "unlisted-topics",
+// Follow the rendered index policy, including the per-topic thresholds.
+const indexable = new Map();
+const collectSitemap = {
+  name: "sitemap-metadata",
   hooks: {
     "astro:build:done": (/** @type {import('astro').HookParameters<'astro:build:done'>} */ { dir, pages }) => {
-      unlisted.clear();
-      for (const { pathname } of pages) {
-        if (!/^\/?tags\/[^/]+\/?$/.test(pathname)) continue;
-        const route = pathname.replace(/^\/|\/$/g, "");
-        const html = readFileSync(new URL(`${route}/index.html`, dir), "utf8");
-        if (html.includes('name="robots" content="noindex')) unlisted.add(`/${route}/`);
+      indexable.clear();
+      const routes = pages.map(({ pathname }) => pathname.replace(/^\/|\/$/g, "") || "index");
+      const lastModified = contentDates(routes);
+      for (const route of routes) {
+        if (route === "404") continue;
+        const file = route === "index" ? "index.html" : `${route}/index.html`;
+        const html = readFileSync(new URL(file, dir), "utf8");
+        if (/<meta\b[^>]*name="robots"[^>]*content="noindex/i.test(html)) continue;
+        indexable.set(route === "index" ? "/" : `/${route}/`, lastModified(route, html));
       }
     },
   },
@@ -68,14 +72,12 @@ export default defineConfig({
     "/interviews/michael-fassbender/": "/articles/michael-fassbender/",
   },
   integrations: [
-    collectUnlisted,
+    collectSitemap,
     sitemap({
-      filter: (page) => {
-        const { pathname } = new URL(page);
-        return !pathname.startsWith("/design/") && !unlisted.has(pathname);
+      serialize(item) {
+        const { pathname } = new URL(item.url);
+        if (indexable.has(pathname)) return { ...item, lastmod: indexable.get(pathname) };
       },
-      // Static page in public/, so the sitemap needs it listed explicitly.
-      customPages: ["https://nimdvir.com/business-analytics-certificate/"],
     }),
   ],
   markdown: {

@@ -20,7 +20,7 @@ researchAreas: ['Information engagement', 'Natural language processing', 'Behavi
 methods: ['Computational linguistics', 'Predictive modeling', 'Text analysis']
 highlight: "In a 2023 study that followed my dissertation, 8,561 students evaluated, selected and recalled words. Engagement scores differed significantly for 43 of the 50 pairs of synonyms we tested."
 application: "A button can say “help” or “assist.” Before changing it across a product, test whether people can find it, understand it and finish the task."
-searchTitle: "Sticky Words | How Word Choice Affects Information Engagement"
+searchTitle: "Sticky Words | Word Choice and Information Engagement"
 ---
 
 ## What makes a word stick?

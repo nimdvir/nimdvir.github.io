@@ -1,6 +1,7 @@
 ---
 title: "CEHC put my face on a sign"
 date: "2025-10-10"
+searchTitle: "UAlbany’s CEHC Alumni Signs on Campus | Nim Dvir, PhD"
 summary: "UAlbany's College of Emergency Preparedness, Homeland Security and Cybersecurity is putting its graduates on signs around campus. One of them is me."
 tags: ["Education"]
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1000,c_limit/v1795474493/PersonalSite/Blog/2025-10-10-cehc-sign/cehc-sign.jpg"

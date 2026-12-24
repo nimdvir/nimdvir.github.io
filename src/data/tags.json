@@ -312,7 +312,7 @@
       "group": "Research, teaching and professional topics",
       "aliases": [],
       "description": "Understanding, evaluating and using AI.",
-      "searchTitle": "AI Literacy in the Classroom and Faculty Workshops",
+      "searchTitle": "AI Literacy in Classes and Faculty Workshops",
       "searchDescription": "Explore how Nim Dvir uses AI agents with faculty and helps business students check generated queries, interpret results and explain their work."
     },
     {
@@ -324,7 +324,7 @@
       ],
       "description": "Human-computer interaction.",
       "searchTitle": "Human-Computer Interaction and Engagement",
-      "searchDescription": "Explore how readers respond to information online and how students use a visual database tool to see the SQL behind the queries they build."
+      "searchDescription": "Explore how readers respond to information online and how students use a visual database tool to see the SQL behind the queries they build visually."
     },
     {
       "slug": "ux",
@@ -343,7 +343,7 @@
         "User Research"
       ],
       "description": "Research methods and findings used to understand users.",
-      "searchTitle": "UX Research for Shopping, Health and Tracking Apps",
+      "searchTitle": "UX Research on Shopping, Health and Tracking Apps",
       "searchDescription": "Explore UX research for shopping, glucose monitoring and location tracking, including student projects on Costco and Dexcom advised by Nim Dvir."
     },
     {
@@ -455,7 +455,7 @@
       "aliases": [],
       "description": "Teaching practice and learning activities.",
       "searchTitle": "Teaching SQL, Designing Courseware and Using AI",
-      "searchDescription": "How does a visual query become SQL? Read about JeffreyDB, the teaching choices behind a database textbook and an AI workshop for faculty."
+      "searchDescription": "How does a visual query become SQL? Read about JeffreyDB, the teaching choices behind a database systems textbook and an AI workshop for faculty."
     },
     {
       "slug": "education",

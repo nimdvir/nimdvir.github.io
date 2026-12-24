@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/finalize-sitemap.mjs",
+    "verify:seo": "npm run build && node --test scripts/analytics.test.mjs && python scripts/verify_site.py && python scripts/verify_seo.py",
     "preview": "astro preview",
     "astro": "astro",
     "cloudinary:upload": "node scripts/cloudinary-upload.mjs",

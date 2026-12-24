@@ -1,6 +1,8 @@
 ---
 title: "I built a database. It's named after a chameleon."
 date: "2026-12-11"
+searchTitle: "How JeffreyDB Teaches SQL in the Browser | Nim Dvir"
+searchDescription: "Nim Dvir built JeffreyDB so students can draw relationships and build queries on a Mac or PC. Each click reveals the PostgreSQL behind the visual design."
 summary: "JeffreyDB is a database that runs in the browser and shows students the SQL behind every click."
 tags: ["Teaching", "Databases", "Design"]
 draft: false

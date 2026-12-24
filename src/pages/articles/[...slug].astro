@@ -38,12 +38,24 @@ const authorSchema = credits.filter((name) => !contributor.test(name)).map((name
 );
 const contributors = credits.filter((name) => contributor.test(name))
   .map((name) => ({ "@type": "Person", name: name.replace(contributor, "") }));
+// Keep search copy separate from the generated translations and original bylines.
+const shortDescriptions: Record<string, string> = {
+  "buddhism-new-york": "Nimrod Dvir and a friend went to the Chakrasambara Kadampa center in New York for a Sunday class in Buddhism and meditation. He couldn’t stop laughing.",
+  "dana-semo": "Dana Semo (דנה סמו), who played Vicky on the Israeli satire Polishuk (פולישוק), talks about comedy, family life and being more than Yuval Semo’s wife.",
+  "dogs-new-york-winter": "When New York’s winter set in, Nimrod Dvir took his dog Dima to a couture boutique. A $150 leather coat was only the first of several outfits he tried on.",
+  "holidays-homesickness": "In a 2005 column from New York, Nimrod Dvir writes about calls from his grandmother in Israel and the family nagging he misses during the Jewish holidays.",
+  "jamie-foxx": "In a Miami hotel suite in 2005, Jamie Foxx talks to Nimrod Dvir about winning an Oscar for Ray, meeting pilots for Stealth and where he keeps the statuette.",
+  "martha-stewart": "Nimrod Dvir put on pastels for a taping of Martha Stewart’s show. As she showed the audience how to fold a sheet, he realized he’d never seen an episode.",
+  "returning-to-israel": "Two phone calls brought Nimrod Dvir back from New York. In his 2006 column, he explains why he’s glad to be in Israel even without an apartment or a car.",
+  "silent-meditation-retreat": "In this 2012 column, Nimrod Dvir describes ten days of silence and Vipassana meditation at the Dhamma Dhara center in Shelburne, Massachusetts.",
+};
+const searchDescription = shortDescriptions[article.slug] ?? d.searchDescription ?? d.summary;
 const articleSchema = {
   "@type": "Article",
   "@id": `${url}#article`,
   headline: d.title,
   alternativeHeadline: d.subtitle,
-  description: d.searchDescription ?? d.summary,
+  description: searchDescription,
   url,
   mainEntityOfPage: { "@id": `${url}#webpage` },
   inLanguage: "en",
@@ -75,13 +87,57 @@ const personName = d.interviewee || d.subjects[0] || "";
 // Retain the published headline on the page and identify the interview in search.
 // Avoid repeating names and headlines, especially for joint interviews.
 const shortTitles: Record<string, string> = {
+  "24-cast": "Kiefer Sutherland and Freddie Prinze Jr. on 24 Season 8",
   "aaron-eckhart-yvonne-strahovski": "Aaron Eckhart and Yvonne Strahovski on I, Frankenstein",
+  "adi-neumann": "Adi Neumann on Trading New York for Jaffa | 2011 Interview",
+  "amiram-eini": "Amiram Eini on Modeling and Playing Rock | 2008 Interview",
+  "ayelet-zurer": "Ayelet Zurer on Hollywood and Tom Hanks | 2009 Interview",
+  "buddhism-new-york": "Laughing Through a Buddhism Class in New York | Nim Dvir",
+  "chiwetel-ejiofor": "Chiwetel Ejiofor on 12 Years a Slave | 2014 Interview",
+  "dana-frider": "Dana Frider on The Pajamas and Modeling | 2008 Interview",
+  "danny-geva": "Danny Geva on Acting in the Horror Film Rabies | 2010",
+  "dogs-new-york-winter": "Winter Coat Shopping for a Dog in New York | Nim Dvir",
+  "edie-falco": "Edie Falco in Nurse Jackie | Nim Dvir’s 2009 TV Review",
+  "edie-falco-2006": "Edie Falco on Playing Carmela Soprano | 2006 Interview",
+  "gali-atari": "Gali Atari on Her Sister Shosh and Music | 2008 Interview",
   "gila-gamliel": "Gila Gamliel on The Handmaid’s Tale and Israel | Nim Dvir",
+  "hanna-laslo": "Hanna Laslo on Dancing with the Stars and Cruella de Vil",
+  "holidays-homesickness": "Missing Israel During the Holidays in New York | Nim Dvir",
+  "ilanit-levi": "Ilanit Levi on Motherhood and Gossip | 2008 Interview",
+  "israel-aharoni": "Chef Israel Aharoni on Cooking, Acting and DJing | 2006",
+  "itay-mautner": "Itay Mautner on PechaKucha in Tel Aviv | 2010 Interview",
+  "jamie-foxx": "Jamie Foxx on Ray, His Oscar and Stealth | 2005 Interview",
+  "jennifer-lopez": "Jennifer Lopez and An Unfinished Life | 2005 Interview",
+  "karim-rashid": "Karim Rashid on Designing Tel Aviv’s Poli House | 2017",
+  "killing-eve": "Sandra Oh and Jodie Comer on Killing Eve | 2019 Interview",
+  "kokhav-nolad-finalists": "Meet the Three Finalists of Kokhav Nolad’s Seventh Season",
+  "lady-gaga": "Lady Gaga on Fame and Her NYU Years | 2009 Interview",
+  "lgbtq-television": "Gay Representation on Israeli TV | Nim Dvir’s 2009 Column",
+  "liat-glick": "Liat Glick on Writing Her First Film | 2010 Interview",
+  "martha-stewart": "In the Studio Audience at Martha Stewart’s Show | Nim Dvir",
   "matthew-broderick": "Matthew Broderick on Tower Heist and New York | Nim Dvir",
   "mel-b": "Mel B interview in 2011 | Life after the Spice Girls",
+  "naked-yoga": "What Happens in a Naked Yoga Class in New York? | Nim Dvir",
+  "online-bystanders": "When a Suicide Is Streamed Live | Nim Dvir’s 2008 Column",
+  "pnai-plus-appointments": "Pnai Plus Names Pini Askal and Nimrod Dvir Deputy Editors",
   "raja-ram": "Raja Ram interview in 2010 | Playing trance parties at 70",
+  "randy-harrison": "Randy Harrison on Queer as Folk and Bullying | 2011",
+  "returning-to-israel": "Coming Home to Israel From New York | Nim Dvir’s 2006 Column",
+  "robyn": "Robyn on Body Talk and Her Love of Dance Music | 2010",
+  "ronnie-ortiz-magro": "Ronnie Ortiz-Magro on Jersey Shore | 2010 Interview",
+  "rupaul": "RuPaul on Drag Race and Ten Days in Israel | 2009 Interview",
+  "sarai-givaty": "Sarai Givaty (שרי גבעתי) on NCIS and Painting | 2011",
+  "seth-rogen-zac-efron": "Seth Rogen and Zac Efron on Neighbors | 2014 Interview",
+  "si-heiman": "Si Heiman on Booking Her Own Shows | 2008 Interview",
+  "silent-meditation-retreat": "Ten Days of Silence at a Vipassana Retreat | Nim Dvir",
   "smash-interview": "Megan Hilty and Katharine McPhee on Smash and Broadway",
   "spike-lee": "Spike Lee and Elizabeth Olsen on Oldboy | 2013 interview",
+  "split-cast": "Five Stars of Israel’s Teen Vampire Series Split | 2009",
+  "synergia": "Israeli Rock Band Synergia Takes On Its Critics | 2009",
+  "tami-lancut-leibovitz": "Tami Lancut Leibovitz on Business Etiquette | 2010 Interview",
+  "tim-burton-moma": "Inside Tim Burton’s 2009 Retrospective at MoMA | Nim Dvir",
+  "tzeirei-tel-aviv": "Four Tzeirei Tel Aviv Stars Look Back on Early Fame | 2009",
+  "yael-sharoni-liat-har-lev": "Yael Sharoni and Liat Har Lev on Ramzor | 2011 Interview",
 };
 const searchTitle = d.interviewee && !d.title.includes(d.interviewee)
   ? `${d.interviewee} interview (${d.date.slice(0, 4)}) | ${d.title}`
@@ -96,8 +152,8 @@ const upNext =
 
 <Layout
   title={searchTitle}
-  fullTitle={d.searchTitle ?? shortTitles[article.slug]}
-  description={d.searchDescription ?? d.summary}
+  fullTitle={shortTitles[article.slug] ?? d.searchTitle}
+  description={searchDescription}
   type="article"
   image={d.image}
   imageAlt={d.imageAlt}

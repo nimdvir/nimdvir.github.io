@@ -1,6 +1,7 @@
 ---
 title: "My name, Sarah Jessica Parker and the word “sex”"
 date: "2010-05-27"
+searchDescription: "A line from the nrg film review by Nimrod Dvir and Dana Darvinsky appeared above Sarah Jessica Parker on the Israeli poster for Sex and the City 2."
 summary: "The Israeli poster for Sex and the City 2 quotes the review Dana Darvinsky and I wrote for nrg."
 tags: ["Film", "Review"]
 image: "https://res.cloudinary.com/dkndq6lyz/image/upload/f_auto,q_auto,w_1000,c_limit/v1795474492/PersonalSite/Interviews/W106-sex-and-the-city-2/photo-by-nim-dvir-israeli-poster.jpg"
