@@ -24,7 +24,7 @@ const count = tag.entries.length;
 const allArticles = await getArticles();
 const articleUrls = new Set(tag.entries.filter((e) => e.collection === "Articles").map((e) => e.url));
 const tagArticles = allArticles
-  .filter((a) => articleUrls.has(`/articles/${a.slug}/`))
+  .filter((a) => articleUrls.has(`/articles/${a.id}/`))
   .sort((a, b) => b.data.date.localeCompare(a.data.date));
 // Topics that most often appear alongside this one.
 const related = new Map<string, { slug: string; label: string; n: number }>();

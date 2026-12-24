@@ -1,4 +1,5 @@
 ---
+import { render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import TitleCard from "../../components/TitleCard.astro";
@@ -18,15 +19,15 @@ import { readingMinutes } from "../../utils/editorial";
 
 export async function getStaticPaths() {
   return (await getArticles()).map((article) => ({
-    params: { slug: article.slug },
+    params: { slug: article.id },
     props: { article },
   }));
 }
 
 const { article } = Astro.props;
-const { Content, headings, remarkPluginFrontmatter } = await article.render();
+const { Content, headings, remarkPluginFrontmatter } = await render(article);
 const d = article.data;
-const url = new URL(`/articles/${article.slug}/`, Astro.site).href;
+const url = new URL(`/articles/${article.id}/`, Astro.site).href;
 const personId = new URL("#person", Astro.site).href;
 const byline = articleByline(article);
 const credits = d.authors.length ? d.authors : [d.author];
@@ -49,7 +50,7 @@ const shortDescriptions: Record<string, string> = {
   "returning-to-israel": "Two phone calls brought Nimrod Dvir back from New York. In his 2006 column, he explains why he’s glad to be in Israel even without an apartment or a car.",
   "silent-meditation-retreat": "In this 2012 column, Nimrod Dvir describes ten days of silence and Vipassana meditation at the Dhamma Dhara center in Shelburne, Massachusetts.",
 };
-const searchDescription = shortDescriptions[article.slug] ?? d.searchDescription ?? d.summary;
+const searchDescription = shortDescriptions[article.id] ?? d.searchDescription ?? d.summary;
 const articleSchema = {
   "@type": "Article",
   "@id": `${url}#article`,
@@ -147,12 +148,12 @@ const searchTitle = d.interviewee && !d.title.includes(d.interviewee)
 const all = await getArticles();
 const upNext =
   relatedArticles(article, all, 1)[0] ??
-  all[(all.findIndex((a) => a.slug === article.slug) + 1) % all.length];
+  all[(all.findIndex((a) => a.id === article.id) + 1) % all.length];
 ---
 
 <Layout
   title={searchTitle}
-  fullTitle={shortTitles[article.slug] ?? d.searchTitle}
+  fullTitle={shortTitles[article.id] ?? d.searchTitle}
   description={searchDescription}
   type="article"
   image={d.image}
@@ -162,7 +163,7 @@ const upNext =
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Journalism", path: "/journalism/" },
-    { name: d.title, path: `/articles/${article.slug}/` },
+    { name: d.title, path: `/articles/${article.id}/` },
   ]}
 >
   <article class={`editorial-article journalism-article${celebrate ? " person-article" : ""}`}>
@@ -290,7 +291,7 @@ const upNext =
         minutes={minutes}
         title={d.title}
         upNext={{
-          href: `/articles/${upNext.slug}/`,
+          href: `/articles/${upNext.id}/`,
           title: upNext.data.title,
           name: upNext.data.interviewee || upNext.data.subjects[0] || "",
           thumb: upNext.data.thumb,

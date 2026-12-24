@@ -41,7 +41,7 @@ python scripts/verify_seo.py
 npm run preview
 ```
 
-Use the Node version compatible with the existing Astro dependencies. The GitHub Pages workflow uses Node 20; this refresh was also built and checked under Node 24. Keep `package-lock.json` and use `npm ci`.
+Use Node 24 locally and in GitHub Pages builds. Install the locked dependencies with `npm ci`.
 
 ## Where to edit
 

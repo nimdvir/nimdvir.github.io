@@ -90,7 +90,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
     entries.push({
       title: a.data.title,
       image: a.data.thumb ?? a.data.image,
-      url: `/articles/${a.slug}/`,
+      url: `/articles/${a.id}/`,
       summary: a.data.summary,
       collection: "Articles",
       kind: `${articleKindLabel(a.data.kind)} · ${a.data.source}`,
@@ -103,7 +103,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
     entries.push({
       title: post.data.title,
       image: post.data.cardImage ?? post.data.image,
-      url: `/blog/${post.slug}/`,
+      url: `/blog/${post.id}/`,
       summary: post.data.summary,
       collection: "Blog",
       kind: post.data.category ? `Blog · ${post.data.category}` : "Blog",
@@ -113,11 +113,11 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
     });
   }
   for (const r of await getCollection("research")) {
-    if (!verifiedResearch.includes(r.slug)) continue;
+    if (!verifiedResearch.includes(r.id)) continue;
     entries.push({
       title: r.data.title,
       image: r.data.cardImage ?? r.data.image,
-      url: `/research/${r.slug}/`,
+      url: `/research/${r.id}/`,
       summary: r.data.summary,
       collection: "Research",
       kind: r.data.category ? `Research · ${r.data.category}` : "Research",
@@ -128,11 +128,11 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
   }
   // Keep projects with the same date in a stable order across independent builds.
   const projects = await getCollection("projects");
-  for (const p of projects.sort((a, b) => a.slug.localeCompare(b.slug))) {
+  for (const p of projects.sort((a, b) => a.id.localeCompare(b.id))) {
     entries.push({
       title: p.data.title,
       image: p.data.image,
-      url: `/projects/${p.slug}/`,
+      url: `/projects/${p.id}/`,
       summary: p.data.summary,
       collection: "Projects",
       kind: `Project · ${p.data.category}`,
@@ -146,7 +146,7 @@ export async function collectTagged(): Promise<TaggedEntry[]> {
     entries.push({
       title: pub.data.title,
       image: pub.data.image,
-      url: `/publications/${pub.slug}/`,
+      url: `/publications/${pub.id}/`,
       summary: pub.data.summary ?? pub.data.venue,
       collection: "Publications",
       kind: `Publication · ${pub.data.venue}`,

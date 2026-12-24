@@ -14,7 +14,7 @@ interface Props {
 }
 const { article, headingLevel = "h3" } = Astro.props;
 const Heading = headingLevel;
-const href = `/articles/${article.slug}/`;
+const href = `/articles/${article.id}/`;
 const d = article.data;
 const visual = d.thumb || d.image;
 ---

@@ -1,5 +1,5 @@
 ---
-import { getCollection, getEntry } from "astro:content";
+import { getCollection, getEntry, render } from "astro:content";
 import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
@@ -9,18 +9,18 @@ import { scholarlyArticle } from "../../utils/publications";
 import { verifiedResearch } from "../../data/profile";
 export async function getStaticPaths() {
   return (await getCollection("research"))
-    .filter((e) => verifiedResearch.includes(e.slug))
-    .map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+    .filter((e) => verifiedResearch.includes(e.id))
+    .map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
-const { Content } = await entry.render();
+const { Content } = await render(entry);
 const related = await Promise.all((entry.data.relatedPublicationSlugs ?? []).map(async (slug: string) => {
   const paper = await getEntry("publications", slug);
   if (!paper || paper.data.draft) throw new Error(`Missing published research reference: ${slug}`);
   return paper;
 }));
 const papers = related.map((paper) => scholarlyArticle(paper, Astro.site!));
-const isBook = entry.slug === "using-data-to-drive-business-performance";
+const isBook = entry.id === "using-data-to-drive-business-performance";
 const dissertation = related.find((paper) => paper.data.type === "dissertation")?.data;
 // Describe only the cited work itself. Project overviews are not publication records.
 const citationTags = isBook ? [
@@ -38,14 +38,14 @@ const citationTags = isBook ? [
 
 <Layout
   includeBook={isBook}
-  includeSoftware={entry.slug === "jeffreydb"}
+  includeSoftware={entry.id === "jeffreydb"}
   structuredData={papers}
   title={entry.data.title}
   fullTitle={entry.data.searchTitle}
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Research", path: "/research/" },
-    { name: entry.data.title, path: `/research/${entry.slug}/` },
+    { name: entry.data.title, path: `/research/${entry.id}/` },
   ]}
   description={entry.data.searchDescription ?? entry.data.summary}
   image={entry.data.image}

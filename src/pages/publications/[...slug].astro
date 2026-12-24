@@ -8,11 +8,11 @@ import { getPublications, scholarlyArticle } from "../../utils/publications";
 export async function getStaticPaths() {
   return (await getPublications())
     .filter((entry) => entry.data.pageReady)
-    .map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+    .map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
 const paper = entry.data;
-const pagePath = `/publications/${entry.slug}/`;
+const pagePath = `/publications/${entry.id}/`;
 const pageUrl = new URL(pagePath, Astro.site).href;
 const article = scholarlyArticle(entry, Astro.site!);
 const dataset = paper.dataset;
@@ -44,7 +44,7 @@ if (
     !existsSync(`public${paper.pdf}`))
 ) {
   throw new Error(
-    `${entry.slug}: citation_pdf_url needs an existing PDF in the same directory as the abstract page.`,
+    `${entry.id}: citation_pdf_url needs an existing PDF in the same directory as the abstract page.`,
   );
 }
 const citationTags = [

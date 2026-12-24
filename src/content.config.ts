@@ -1,4 +1,6 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection } from "astro:content";
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
 
 const taxonomyFields = {
   tags: z.array(z.string()).default([]),
@@ -18,13 +20,13 @@ const editorialChecks = (
 ) => {
   if (!data.draft && !validDate(data.date))
     ctx.addIssue({
-      code: z.ZodIssueCode.custom,
+      code: "custom",
       path: ["date"],
       message: "Published entries need a valid YYYY-MM-DD date.",
     });
   if (!data.draft && data.image && !data.imageAlt?.trim())
     ctx.addIssue({
-      code: z.ZodIssueCode.custom,
+      code: "custom",
       path: ["imageAlt"],
       message: "Add descriptive alternative text for the cover image.",
     });
@@ -36,7 +38,7 @@ const searchFields = {
 };
 
 const blog = defineCollection({
-  type: "content",
+  loader: glob({ base: "./src/content/blog", pattern: "**/*.md" }),
   schema: z
     .object({
       title: z.string(),
@@ -57,7 +59,7 @@ const blog = defineCollection({
 });
 
 const research = defineCollection({
-  type: "content",
+  loader: glob({ base: "./src/content/research", pattern: "**/*.md" }),
   schema: z.object({
     title: z.string(),
     year: z.string(),
@@ -102,7 +104,7 @@ export const articleGroups = [
 // Translated journalism from data-source/writing/translations, built by
 // scripts/writing/build_article_pages.py. Images carry their own license.
 const articles = defineCollection({
-  type: "content",
+  loader: glob({ base: "./src/content/articles", pattern: "**/*.md" }),
   schema: z
     .object({
       articleId: z.string().regex(/^W\d{3}$/),
@@ -130,8 +132,8 @@ const articles = defineCollection({
       originalTitle: z.string(),
       originalLanguage: z.string().default("he"),
       source: z.string(),
-      sourceUrl: z.string().url(),
-      hebrewSource: z.string().url().optional(),
+      sourceUrl: z.url(),
+      hebrewSource: z.url().optional(),
       citation: z.string().optional(),
       ...taxonomyFields,
       draft: z.boolean().default(true),
@@ -139,27 +141,27 @@ const articles = defineCollection({
       imageCaption: z.string().optional(),
       imageCredit: z.string().optional(),
       imageLicense: z.string().optional(),
-      imageLicenseUrl: z.string().url().optional(),
-      imageSource: z.string().url().optional(),
+      imageLicenseUrl: z.url().optional(),
+      imageSource: z.url().optional(),
       thumb: z.string().optional(),
       legacyPath: z.string().optional(),
     })
     .superRefine((data, ctx) => {
       if (!validDate(data.date))
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: "custom",
           path: ["date"],
           message: "Articles need the original YYYY-MM-DD publication date.",
         });
       if (!data.draft && data.image && !data.imageAlt?.trim())
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: "custom",
           path: ["imageAlt"],
           message: "Add descriptive alternative text for the article image.",
         });
       if (!data.draft && data.image && !data.imageCredit?.trim())
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: "custom",
           path: ["imageCredit"],
           message: "Record the photographer and license for the article image.",
         });
@@ -167,7 +169,7 @@ const articles = defineCollection({
 });
 
 const projects = defineCollection({
-  type: "content",
+  loader: glob({ base: "./src/content/projects", pattern: "**/*.md" }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),
@@ -186,7 +188,7 @@ const projects = defineCollection({
 });
 
 const publications = defineCollection({
-  type: "content",
+  loader: glob({ base: "./src/content/publications", pattern: "**/*.md" }),
   schema: z
     .object({
       title: z.string(),
@@ -198,7 +200,7 @@ const publications = defineCollection({
       ...taxonomyFields,
       type: z.string().optional(),
       status: z.string().optional(),
-      url: z.string().url().optional(),
+      url: z.url().optional(),
       draft: z.boolean().default(false),
       imageAlt: z.string().optional(),
       imageCaption: z.string().optional(),
@@ -206,7 +208,7 @@ const publications = defineCollection({
       workingPaper: z.boolean().default(false),
       manuscriptStatus: z.string().optional(),
       abstract: z.string().optional(),
-      abstractSource: z.string().url().optional(),
+      abstractSource: z.url().optional(),
       publicationDate: z.string().optional(),
       doi: z.string().optional(),
       arxivId: z.string().optional(),
@@ -225,9 +227,9 @@ const publications = defineCollection({
       firstPage: z.string().optional(),
       lastPage: z.string().optional(),
       pdf: z.string().optional(),
-      pdfSource: z.string().url().optional(),
+      pdfSource: z.url().optional(),
       license: z.string().optional(),
-      licenseUrl: z.string().url().optional(),
+      licenseUrl: z.url().optional(),
     })
     .superRefine((data, ctx) => {
       if (data.draft || !data.pageReady) return;
@@ -240,7 +242,7 @@ const publications = defineCollection({
       ] as const) {
         if (!data[field]?.trim())
           ctx.addIssue({
-            code: z.ZodIssueCode.custom,
+            code: "custom",
             path: [field],
             message:
               "Publication pages need verified citation details and a complete author-written abstract.",
@@ -248,7 +250,7 @@ const publications = defineCollection({
       }
       if (!data.authors.length || data.authors.some((author) => !author.trim()))
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: "custom",
           path: ["authors"],
           message: "List every author in publication order.",
         });
@@ -258,7 +260,7 @@ const publications = defineCollection({
         date.slice(0, 4) !== data.year
       )
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: "custom",
           path: ["publicationDate"],
           message:
             "Use the cited publication year or a real YYYY-MM-DD date, matching year.",
@@ -268,14 +270,14 @@ const publications = defineCollection({
         (!data.pdf.startsWith("/publications/") || !data.pdf.endsWith(".pdf"))
       )
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: "custom",
           path: ["pdf"],
           message:
             "Use a local PDF under /publications/the-paper-slug/. External PDFs belong in pdfSource.",
         });
       if (data.pdf && (!data.pdfSource || !data.licenseUrl))
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: "custom",
           path: ["pdf"],
           message: "Document the source and reuse license for a hosted PDF.",
         });
@@ -283,7 +285,7 @@ const publications = defineCollection({
 });
 
 const talks = defineCollection({
-  type: "content",
+  loader: glob({ base: "./src/content/talks", pattern: "**/*.md" }),
   schema: z.object({
     title: z.string(),
     year: z.string(),
@@ -292,12 +294,12 @@ const talks = defineCollection({
     ...taxonomyFields,
     location: z.string().optional(),
     status: z.string().optional(),
-    url: z.string().url().optional(),
+    url: z.url().optional(),
   }),
 });
 
 const courses = defineCollection({
-  type: "content",
+  loader: glob({ base: "./src/content/courses", pattern: "**/*.md" }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),
@@ -306,7 +308,7 @@ const courses = defineCollection({
     term: z.string().optional(),
     level: z.string().optional(),
     status: z.string().optional(),
-    syllabusUrl: z.string().url().optional(),
+    syllabusUrl: z.url().optional(),
   }),
 });
 

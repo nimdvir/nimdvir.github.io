@@ -25,7 +25,7 @@ const sized = (src: string) =>
     const img = post.data.cardImage ?? (post.data.image ? sized(post.data.image) : null);
     return (
       <li class="post-card">
-        <a class="post-card-visual" href={`/blog/${post.slug}/`} tabindex="-1" aria-hidden="true">
+        <a class="post-card-visual" href={`/blog/${post.id}/`} tabindex="-1" aria-hidden="true">
           {img ? (
             <CloudinaryImage
               src={img}
@@ -43,7 +43,7 @@ const sized = (src: string) =>
         <div class="post-card-body">
           <time datetime={post.data.date}>{formatDate(post.data.date)}</time>
           <Heading>
-            <a href={`/blog/${post.slug}/`}>{post.data.title}</a>
+            <a href={`/blog/${post.id}/`}>{post.data.title}</a>
           </Heading>
           <p>{post.data.summary}</p>
           <p class="post-meta">{readingMinutes(post.body)} min read</p>

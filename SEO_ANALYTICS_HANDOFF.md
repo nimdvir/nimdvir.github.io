@@ -17,7 +17,7 @@ Use public values only. Rebuild after each change. A manual workflow run can sup
 
 1. In **GitHub → Settings → Secrets and variables → Actions → Variables → New repository variable**, enter each variable. Keep debug disabled. Under **Settings → Pages**, confirm the source is **GitHub Actions**.
 2. In **Cloudflare → Workers & Pages**, select the project. For Workers Builds, use **Settings → Build → Build variables and secrets**. For Pages, use **Settings → Variables and Secrets → Preview**. Leave Google IDs blank on private previews by default. If another CI system builds `dist/`, set variables there. Runtime bindings cannot change static HTML.
-3. Locally, copy the relevant entries from `.env.example` into an untracked `.env`. Use Node 22, Python 3.12 available as `python`, and full Git history for sitemap dates.
+3. Locally, copy the relevant entries from `.env.example` into an untracked `.env`. Use Node 24, Python 3.12 available as `python`, and full Git history for sitemap dates.
 
 ```sh
 npm ci
@@ -63,7 +63,7 @@ With **DNS only**, GitHub Pages requests bypass Cloudflare. DNS analytics cannot
 
 ## Audit and file changes
 
-The starting revision was `772dc58`. Astro 5 builds static directory routes with trailing slashes. GitHub Pages serves the `dist/` artifact. The main layout already had canonical URLs, social cards and a JSON-LD graph. Both it and the standalone certificate embedded Google settings. The sitemap listed 156 pages without modification dates. All 35 legacy redirects led to a final page. These are HTML refreshes on GitHub Pages, not server-side 301 responses.
+The starting revision was `772dc58`. Astro builds static directory routes with trailing slashes. GitHub Pages serves the `dist/` artifact. The main layout already had canonical URLs, social cards and a JSON-LD graph. Both it and the standalone certificate embedded Google settings. The sitemap listed 156 pages without modification dates. All 35 legacy redirects led to a final page. These are HTML refreshes on GitHub Pages, not server-side 301 responses.
 
 The biography, research, teaching, textbook, JeffreyDB, speaking and CV text was present in the original HTML. JavaScript enhances the gallery, CV controls and certificate planner. The embedded application form still depends on its external provider. Astro uses full document navigation, so one Google configuration per load handles page views.
 
@@ -76,7 +76,7 @@ The biography, research, teaching, textbook, JeffreyDB, speaking and CV text was
 | `public/business-analytics-certificate/index.html` → `src/pages/business-analytics-certificate.astro` | Move the existing certificate page into the build at the same URL. Reuse the Google component and graph while retaining its own styling and program data. |
 | `src/pages/index.astro`, `contact.astro`, `journalism.astro`, `teaching.astro`, `404.astro` | Refine search snippets, expose the ORCID profile, connect teaching resources and preserve the noindex error page. |
 | `src/pages/cv.astro` | Offer an offline HTML download generated from the public CV, without a separate indexed file or PDF. |
-| `src/pages/articles/[...slug].astro`, `src/pages/blog/[...slug].astro`, `src/content/config.ts` | Allow dedicated search copy while preserving visible headlines and bylines. |
+| `src/pages/articles/[...slug].astro`, `src/pages/blog/[...slug].astro`, `src/content.config.ts` | Allow dedicated search copy while preserving visible headlines and bylines. |
 | `src/content/blog/` documents `building-jeffreydb.md`, `cehc-sign.md`, `commencement-2023.md`, `database-book-second-edition.md`, `rebuilding-this-website.md`, `sex-and-the-city-2-poster.md` | Provide titles or summaries for search and point the edition announcement at the current reader. |
 | `src/content/projects/golf-buddy.md`, `src/content/research/less-is-more.md`, `sticky-words.md`, `transparency-in-online-marketing.md` | Clarify descriptions and shorten the Sticky Words search title. |
 | `src/data/tags.json`, `src/pages/tags/index.astro`, `src/pages/tags/[slug].astro` | Set topic metadata while keeping thin and archive-only topics out of the sitemap. |

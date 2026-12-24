@@ -35,7 +35,7 @@ const thumbOf = (post: CollectionEntry<"blog">) => {
   {entries.map((post) => (
     <li>
       {thumbs && (
-        <a class="post-thumb" href={`/blog/${post.slug}/`} tabindex="-1" aria-hidden="true">
+        <a class="post-thumb" href={`/blog/${post.id}/`} tabindex="-1" aria-hidden="true">
           {thumbOf(post) ? (
             <img src={thumbOf(post)} alt={post.data.imageAlt ?? post.data.title} width="240" height="240" loading="lazy" decoding="async" />
           ) : (
@@ -46,7 +46,7 @@ const thumbOf = (post: CollectionEntry<"blog">) => {
       <time datetime={post.data.date}>{formatDate(post.data.date)}</time>
       <div>
         <Heading>
-          <a href={`/blog/${post.slug}/`}>{post.data.title}</a>
+          <a href={`/blog/${post.id}/`}>{post.data.title}</a>
         </Heading>
         <p>{post.data.summary}</p>
         <p class="post-meta">

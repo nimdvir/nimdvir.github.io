@@ -9,7 +9,7 @@ const prints = posts
   .filter((post) => post.data.cardImage)
   .slice(0, 3)
   .map((post) => ({
-    href: `/blog/${post.slug}/`,
+    href: `/blog/${post.id}/`,
     title: post.data.title,
     src: post.data.cardImage!.replace("w_720,h_450", "w_420,h_525"),
   }));

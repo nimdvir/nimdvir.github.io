@@ -22,7 +22,7 @@ const featured = [
   "michael-fassbender",
 ];
 const wallRank = (a: Article) => {
-  const f = featured.indexOf(a.slug);
+  const f = featured.indexOf(a.id);
   return f >= 0 ? f : a.data.image ? featured.length : featured.length + 1;
 };
 const withPhotosFirst = (list: Article[]) =>

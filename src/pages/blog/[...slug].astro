@@ -1,4 +1,5 @@
 ---
+import { render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
@@ -9,20 +10,20 @@ import CoverVideo from "../../components/CoverVideo.astro";
 import { getPosts, formatDate, readingMinutes } from "../../utils/editorial";
 export async function getStaticPaths() {
   return (await getPosts()).map((post) => ({
-    params: { slug: post.slug },
+    params: { slug: post.id },
     props: { post },
   }));
 }
 const { post } = Astro.props;
-const { Content, headings, remarkPluginFrontmatter } = await post.render();
+const { Content, headings, remarkPluginFrontmatter } = await render(post);
 const minutes = readingMinutes(post.body);
 // Up next: the next older post, wrapping around to the newest.
 const posts = await getPosts();
 const next =
   posts.length > 1
-    ? posts[(posts.findIndex((p) => p.slug === post.slug) + 1) % posts.length]
+    ? posts[(posts.findIndex((p) => p.id === post.id) + 1) % posts.length]
     : undefined;
-const articleUrl = new URL(`/blog/${post.slug}/`, Astro.site).href;
+const articleUrl = new URL(`/blog/${post.id}/`, Astro.site).href;
 const articleSchema = {
   "@type": "BlogPosting",
   "@id": `${articleUrl}#article`,
@@ -55,7 +56,7 @@ const articleSchema = {
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Blog", path: "/blog/" },
-    { name: post.data.title, path: `/blog/${post.slug}/` },
+    { name: post.data.title, path: `/blog/${post.id}/` },
   ]}
   image={post.data.image}
   imageAlt={post.data.imageAlt}
@@ -109,12 +110,12 @@ const articleSchema = {
       title={post.data.title}
       label="In this post"
       upNext={next && {
-        href: `/blog/${next.slug}/`,
+        href: `/blog/${next.id}/`,
         title: next.data.title,
         thumb: next.data.image,
       }}
     />
     </div>
-    <RelatedPosts currentSlug={post.slug} />
+    <RelatedPosts currentSlug={post.id} />
   </article>
 </Layout>

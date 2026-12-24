@@ -16,9 +16,9 @@ export function isPublished(entry: { data: { draft: boolean; date: string } }) {
   return entry.data.draft === false && entry.data.date <= todayInNewYork();
 }
 const newestFirst = (
-  a: { data: { date: string }; slug: string },
-  b: { data: { date: string }; slug: string },
-) => b.data.date.localeCompare(a.data.date) || a.slug.localeCompare(b.slug);
+  a: { data: { date: string }; id: string },
+  b: { data: { date: string }; id: string },
+) => b.data.date.localeCompare(a.data.date) || a.id.localeCompare(b.id);
 export async function getPosts() {
   return (await getCollection("blog", isPublished)).sort(newestFirst);
 }
@@ -30,6 +30,6 @@ export function formatDate(date: string) {
     timeZone: "UTC",
   }).format(new Date(`${date}T12:00:00Z`));
 }
-export function readingMinutes(body: string) {
+export function readingMinutes(body = "") {
   return Math.max(1, Math.ceil(body.trim().split(/\s+/).length / 220));
 }

@@ -3,7 +3,7 @@ import { getPosts } from "../utils/editorial";
 import PostCards from "./PostCards.astro";
 const { currentSlug } = Astro.props;
 const posts = (await getPosts())
-  .filter((post) => post.slug !== currentSlug)
+  .filter((post) => post.id !== currentSlug)
   .slice(0, 3);
 ---
 

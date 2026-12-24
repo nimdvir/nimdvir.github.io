@@ -26,7 +26,7 @@ const plainBody = (body: string, levelOffset = 2) =>
 
 async function load() {
   const research = (await getCollection("research"))
-    .filter((e) => verifiedResearch.includes(e.slug))
+    .filter((e) => verifiedResearch.includes(e.id))
     .sort((a, b) => (a.data.sortOrder ?? 99) - (b.data.sortOrder ?? 99));
   const projects = (await getCollection("projects")).sort(
     (a, b) => (a.data.sortOrder ?? 99) - (b.data.sortOrder ?? 99),
@@ -85,11 +85,11 @@ const profiles = socialLinks
 
 export async function llmsTxt() {
   const publications = (await getPublications()).filter((p) => p.data.pageReady);
-  const papers = publications.map(({ data, slug }) => {
+  const papers = publications.map(({ data, id }) => {
     const sentence = (data.searchDescription || data.summary)?.split(/(?<=[.!?])\s/)[0];
-    if (!sentence) throw new Error(`Missing publication summary for ${slug}`);
+    if (!sentence) throw new Error(`Missing publication summary for ${id}`);
     const label = [data.title, data.status, data.year].filter(Boolean).join(" · ");
-    return item(label, `/publications/${slug}/`, sentence);
+    return item(label, `/publications/${id}/`, sentence);
   });
   return [
     intro,
@@ -129,12 +129,12 @@ export async function llmsFullTxt() {
     section(
       "Research",
       research
-        .map((r) => entry(r.data.title, `/research/${r.slug}/`, [
+        .map((r) => entry(r.data.title, `/research/${r.id}/`, [
           r.data.status ? `Status: ${r.data.status}` : "",
           `Summary: ${clean(r.data.summary)}`,
           r.data.highlight ? `${r.data.highlightLabel ?? "Key finding"}: ${clean(r.data.highlight)}` : "",
           r.data.application ? `Application: ${clean(r.data.application)}` : "",
-        ], r.body))
+        ], r.body ?? ""))
         .join("\n\n"),
     ),
     section(
@@ -143,7 +143,7 @@ export async function llmsFullTxt() {
         .map((p) =>
           entry(
             p.data.title,
-            `/publications/${p.slug}/`,
+            `/publications/${p.id}/`,
             [
               `Authors: ${p.data.authors.join(", ")}`,
               `Year: ${p.data.year}`,
@@ -162,17 +162,17 @@ export async function llmsFullTxt() {
     section(
       "Design and UX projects",
       projects
-        .map((p) => entry(p.data.title, `/projects/${p.slug}/`, [
+        .map((p) => entry(p.data.title, `/projects/${p.id}/`, [
           `Type: ${p.data.projectType}`,
           p.data.role ? `Role: ${p.data.role}` : "",
           `Summary: ${clean(p.data.summary)}`,
-        ], p.body))
+        ], p.body ?? ""))
         .join("\n\n"),
     ),
     section(
       "Recent writing",
       posts.slice(0, 3)
-        .map((p) => entry(p.data.title, `/blog/${p.slug}/`, [`Date: ${p.data.date}`], p.data.summary))
+        .map((p) => entry(p.data.title, `/blog/${p.id}/`, [`Date: ${p.data.date}`], p.data.summary))
         .join("\n\n"),
     ),
     section("Academic curriculum vitae", plainBody(cv, 1)),

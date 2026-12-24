@@ -16,7 +16,7 @@ const src = cardImage ?? image?.replace(
 ---
 
 {src && (
-  <a class="research-card-visual" href={`/research/${entry.slug}/${fragment}`} tabindex="-1" aria-hidden="true">
+  <a class="research-card-visual" href={`/research/${entry.id}/${fragment}`} tabindex="-1" aria-hidden="true">
     <CloudinaryImage src={src} alt={imageAlt ?? title} width="800" height="450" sizes="(max-width: 650px) 92px, (max-width: 1100px) 50vw, 380px" />
   </a>
 )}

@@ -1,6 +1,7 @@
 // @ts-check
 import { readFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
+import { unified } from "@astrojs/markdown-remark";
 import sitemap from "@astrojs/sitemap";
 import { contentDates } from "./scripts/sitemap-dates.mjs";
 
@@ -81,7 +82,7 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    remarkPlugins: [markQaPrompts],
+    processor: unified({ remarkPlugins: [markQaPrompts] }),
   },
   devToolbar: {
     enabled: false,

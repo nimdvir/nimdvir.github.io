@@ -32,7 +32,7 @@ const nameOf = (a: Article) =>
       const portrait = articlePortrait(d.thumb && !d.image ? d.thumb : d.image, 600);
       return (
         <li class="face-tile" data-kind={d.kind}>
-          <a href={`/articles/${a.slug}/`} class="face-link">
+          <a href={`/articles/${a.id}/`} class="face-link">
             <span class="face-visual">
               {portrait ? (
                 <CloudinaryImage

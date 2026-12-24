@@ -22,7 +22,7 @@ export function scholarlyArticle(entry: CollectionEntry<"publications">, site: U
     ? { "@type": "PublicationIssue", issueNumber: paper.issue, isPartOf: volume }
     : volume;
   const pageUrl = paper.pageReady
-    ? new URL(`/publications/${entry.slug}/`, site).href
+    ? new URL(`/publications/${entry.id}/`, site).href
     : paper.url;
   return {
     "@type": "ScholarlyArticle",

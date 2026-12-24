@@ -1,17 +1,17 @@
 ---
-import { getCollection } from "astro:content";
+import { getCollection, render } from "astro:content";
 import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
 export async function getStaticPaths() {
   return (await getCollection("projects")).map((project) => ({
-    params: { slug: project.slug },
+    params: { slug: project.id },
     props: { project },
   }));
 }
 const { project } = Astro.props;
-const { Content } = await project.render();
+const { Content } = await render(project);
 ---
 
 <Layout
@@ -20,7 +20,7 @@ const { Content } = await project.render();
   breadcrumbs={[
     { name: "Home", path: "/" },
     { name: "Research and projects", path: "/research/" },
-    { name: project.data.title, path: `/projects/${project.slug}/` },
+    { name: project.data.title, path: `/projects/${project.id}/` },
   ]}
   description={project.data.searchDescription ?? project.data.summary}
   image={project.data.image}

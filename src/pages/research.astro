@@ -14,7 +14,7 @@ const projects = (await getCollection("projects")).sort(
 );
 const categories = [...new Set(projects.map((p) => p.data.category))];
 const research = (await getCollection("research"))
-  .filter((e) => verifiedResearch.includes(e.slug))
+  .filter((e) => verifiedResearch.includes(e.id))
   .sort((a, b) => (a.data.sortOrder ?? 99) - (b.data.sortOrder ?? 99));
 const allPublications = await getPublications();
 const publications = allPublications.filter(
@@ -106,7 +106,7 @@ const manuscripts = [
           <ResearchVisual entry={r} />
           <p class="eyebrow">{r.data.category}</p>
           <h3>
-            <a href={`/research/${r.slug}/`}>{r.data.title}</a>
+            <a href={`/research/${r.id}/`}>{r.data.title}</a>
           </h3>
           <p>{r.data.summary}</p>
           <span class="status-label">{r.data.status}</span>
@@ -142,7 +142,7 @@ const manuscripts = [
         <article class="card" data-project-category={p.data.category}>
           <a
             class="card-visual contain"
-            href={`/projects/${p.slug}/`}
+            href={`/projects/${p.id}/`}
             tabindex="-1"
             aria-hidden="true"
           >
@@ -163,11 +163,11 @@ const manuscripts = [
           <div class="card-body">
             <p class="eyebrow">{p.data.projectType} · {p.data.category}</p>
             <h3>
-              <a href={`/projects/${p.slug}/`}>{p.data.title}</a>
+              <a href={`/projects/${p.id}/`}>{p.data.title}</a>
             </h3>
             <p>{p.data.summary}</p>
             {p.data.role && <p class="small">{p.data.role}</p>}
-            <a class="text-link" href={`/projects/${p.slug}/`}>
+            <a class="text-link" href={`/projects/${p.id}/`}>
               View project
             </a>
           </div>
@@ -199,7 +199,7 @@ const manuscripts = [
             {p.data.pageReady || p.data.url ? (
               <a
                 href={
-                  p.data.pageReady ? `/publications/${p.slug}/` : p.data.url
+                  p.data.pageReady ? `/publications/${p.id}/` : p.data.url
                 }
               >
                 {p.data.title}
@@ -231,7 +231,7 @@ const manuscripts = [
             {paper.data.year} · {paper.data.type}
           </span>
           <h3>
-            <a href={`/publications/${paper.slug}/`}>{paper.data.title}</a>
+            <a href={`/publications/${paper.id}/`}>{paper.data.title}</a>
           </h3>
           <p>{paper.data.authors.join(", ")}</p>
           {paper.data.manuscriptStatus && (

@@ -85,7 +85,7 @@ export function isPublishedArticle(entry: Article) {
 }
 
 const newestFirst = (a: Article, b: Article) =>
-  b.data.date.localeCompare(a.data.date) || a.slug.localeCompare(b.slug);
+  b.data.date.localeCompare(a.data.date) || a.id.localeCompare(b.id);
 
 export async function getArticles() {
   return (await getCollection("articles", isPublishedArticle)).sort(
@@ -116,7 +116,7 @@ export function articleByline(article: Article) {
 export function relatedArticles(current: Article, all: Article[], limit = 3) {
   const mine = new Set(current.data.tags.map((t) => t.toLowerCase()));
   return all
-    .filter((a) => a.slug !== current.slug)
+    .filter((a) => a.id !== current.id)
     .map((a) => ({
       article: a,
       score:

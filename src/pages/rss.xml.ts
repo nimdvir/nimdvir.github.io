@@ -9,7 +9,7 @@ export async function GET(context: APIContext) {
       title: post.data.title,
       description: post.data.summary,
       pubDate: new Date(`${post.data.date}T12:00:00Z`),
-      link: new URL(`/blog/${post.slug}/`, context.site).href,
+      link: new URL(`/blog/${post.id}/`, context.site).href,
     }))
     .sort(
       (a, b) =>
