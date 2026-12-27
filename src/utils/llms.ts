@@ -68,8 +68,7 @@ const sections = [
   ]],
   ["Speaking and media", [
     item("Speaking", "/speaking/", "Dvir offers talks and workshops on AI, user experience and business analytics."),
-    item("Media and press", "/media/", "The press kit includes broadcast interviews, biographies and a headshot."),
-    item("Journalism", "/journalism/", "The archive includes English translations of interviews, features and reviews originally published in Hebrew."),
+    item("Media, press and journalism", "/media/", "The page has television clips, a journalism archive of interviews, features and reviews translated from Hebrew, and a press kit with biographies and a headshot."),
     item("Blog", "/blog/", "Dvir writes about teaching databases, building JeffreyDB and using AI coding tools."),
   ]],
   ["Contact and official links", [

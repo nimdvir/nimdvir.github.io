@@ -1,7 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
-import ProfileIcon from "../components/ProfileIcon.astro";
+import ProfileButtons from "../components/ProfileButtons.astro";
 
 const topics = [
   {
@@ -51,6 +51,7 @@ const topics = [
       <p class="lede">
         You can reach me at <a href="mailto:ndvir@albany.edu" data-compose>ndvir@albany.edu</a>.
       </p>
+      <ProfileButtons />
     </div>
     <img src="/images/about/ualbany-campus-east.webp" alt="Fountains on the University at Albany campus" width="480" height="285" loading="eager" fetchpriority="high" decoding="sync" />
   </header>
@@ -112,10 +113,6 @@ const topics = [
       <br />
       University at Albany, SUNY
     </p>
-    <a class="button" href="https://www.albany.edu/business/faculty/nim-dvir">
-      <ProfileIcon icon="fa-solid fa-building-columns" /> UAlbany faculty
-      profile ↗
-    </a>
   </section>
 </Layout>
 

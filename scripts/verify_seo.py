@@ -20,7 +20,7 @@ CORE_TOPICS = {
     'content-strategy', 'nlp', 'ai-literacy', 'behavioral-design', 'consumer-behavior',
     'databases', 'hci',
 }
-CORE_ROUTES = ('/', '/media/', '/journalism/', '/work-with-me/', '/speaking/', '/research/',
+CORE_ROUTES = ('/', '/media/', '/work-with-me/', '/speaking/', '/research/',
                '/teaching/', '/blog/', '/cv/', '/contact/')
 
 
@@ -174,10 +174,9 @@ for file, doc in docs.items():
                 f'{label}: structured topic list differs from visible links')
     if label.startswith('dima-publishing/'):
         require(doc.one('robots') == 'noindex, follow', f'{label}: unlisted resource index')
-    if label == 'journalism/index.html':
-        require(file.read_text(encoding='utf-8').count('Browse by topic') == 1, 'Journalism: expected one topic list')
     if label == 'media/index.html':
-        require({'television', 'press-kit'} <= doc.ids, 'Media: missing video or press kit anchor')
+        require({'television', 'journalism', 'press-kit'} <= doc.ids, 'Media: missing video, journalism or press kit anchor')
+        require(doc.html.count('Browse by topic') == 1, 'Media: expected one topic list')
     for key in ['description', 'og:type', 'og:site_name', 'twitter:card', 'og:title', 'og:description', 'og:url', 'og:image', 'twitter:title', 'twitter:description', 'twitter:url', 'twitter:image']:
         require(bool(doc.one(key)), f'{label}: missing/duplicate {key}')
     for key in ['og:url', 'twitter:url']: require(doc.one(key) == canonical, f'{label}: {key} differs from canonical')
@@ -289,7 +288,7 @@ for path in ('costco', 'dexcom', 'golf-buddy', 'barrier-free-living', 'nasher-sc
     stub = target(f'/portfolio/projects/{path}/')
     move = re.search(r'<meta http-equiv="refresh" content="0;\s*url=([^"]+)"', stub.read_text() if stub.exists() else '')
     require(move and move[1].startswith('/projects/') and SITE + move[1] in indexed, f'Missing project redirect for {path}')
-for path, destination in [('/news/', '/blog/'), ('/articles/', '/journalism/')]:
+for path, destination in [('/news/', '/blog/'), ('/articles/', '/media/#journalism'), ('/journalism/', '/media/#journalism')]:
     stub = target(path)
     require(stub.exists() and f'url={destination}"' in stub.read_text(), f'Wrong archive redirect for {path}')
 robots = (ROOT/'robots.txt').read_text(encoding='utf-8')

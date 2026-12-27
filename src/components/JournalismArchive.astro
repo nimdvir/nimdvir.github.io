@@ -1,9 +1,8 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import TitleCard from "../components/TitleCard.astro";
-import InterviewWall from "../components/InterviewWall.astro";
-import TopicTicker from "../components/TopicTicker.astro";
-import SectionMenu from "../components/SectionMenu.astro";
+// The full journalism archive, shown on the Media page.
+import InterviewWall from "./InterviewWall.astro";
+import TopicTicker from "./TopicTicker.astro";
+import SectionMenu from "./SectionMenu.astro";
 import { getArticles, articleGroup } from "../utils/articles";
 import { topicsIn } from "../utils/tags";
 
@@ -80,35 +79,19 @@ const last = Math.max(...years);
 const topics = (await topicsIn(["Articles"])).filter((t) => t.count > 1);
 ---
 
-<Layout
-  pageType="CollectionPage"
-  fullTitle="Interviews and features from Israel and New York | Nim Dvir"
-  image={international[0]?.data.image}
-  imageAlt={international[0]?.data.imageAlt}
-  description={`Read Nim Dvir’s interviews, features, reviews and columns from Israel and New York, published from ${first} to ${last} and translated from Hebrew into English.`}
-  breadcrumbs={[
-    { name: "Home", path: "/" },
-    { name: "Journalism", path: "/journalism/" },
-  ]}
->
-  <header class="page-intro archive-intro intro-with-topics" id="journalism">
+<div class="journalism-archive">
+  <div class="page-intro archive-intro intro-with-topics" id="journalism">
     <div class="intro-text">
-      <TitleCard>
-        <p class="eyebrow">Journalism · {first} to {last}</p>
-        <h1>Journalism and interviews</h1>
-      </TitleCard>
+      <p class="eyebrow">Journalism · {first} to {last}</p>
+      <h2>Journalism and interviews</h2>
       <p class="lede">
         From {first} to {last}, I wrote about film, television and life in New York
         for the Israeli press. These English translations link back to the original Hebrew.
         The <a href="#in-the-press">pieces about me</a> carry their authors’ bylines.
       </p>
-      <div class="button-row" id="television">
-        <a class="button" href="/media/#television">Watch the television clips</a>
-        <a class="button" href="/media/#press-kit">Press kit and contact</a>
-      </div>
     </div>
     <TopicTicker topics={topics} />
-  </header>
+  </div>
 
   <SectionMenu items={subnav} label="Journalism sections" />
 
@@ -170,4 +153,4 @@ const topics = (await topicsIn(["Articles"])).filter((t) => t.count > 1);
       </div>
     </div>
   </section>
-</Layout>
+</div>

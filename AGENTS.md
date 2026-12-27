@@ -14,6 +14,9 @@ Use https://nimdvir.com as the canonical public domain for this website.
 
 - The main navigation uses CV in place of About. `/about/` redirects to the complete CV at `/cv/`.
 - Projects and research are one section (Nim, 2026-11-23): the Research page holds the project grid, `/projects/` redirects to `/research/#projects`, and project pages keep their `/projects/<slug>/` URLs.
+- The journalism archive is part of the Media page (Nim, 2026-12-27): `/journalism/` and `/articles/` redirect to `/media/#journalism`. Media runs in this order: television, journalism archive, press kit. "Questions I can speak to" closes the Speaking page.
+- Home and Contact share the same buttons through `src/components/ProfileButtons.astro`.
+- The certificate page keeps its own UAlbany design and must always show a link back to this site.
 - Internal pages, local files, and section anchors open in the same tab.
 - External websites open in a new tab with `rel="noopener noreferrer"`.
 - The CCE workshop is a separate site even though it shares the GitHub Pages hostname.
@@ -33,6 +36,7 @@ Use https://nimdvir.com as the canonical public domain for this website.
 - For this repository, these instructions replace earlier branch-first and push-approval wording in templates, reports and the article-inventory skill. Other article-preservation and translation rules still apply.
 - For review in ChatGPT, present Markdown as formatted text directly in the chat by default. Do not require Nim to download Markdown files. Offer a native ChatGPT Page for a longer standalone reading view; the repository remains authoritative.
 - Nim explicitly approved publishing PR #37, including the complete designed CV and pending domain/discoverability changes, on October 2, 2026.
+- Keep `compressHTML: true` in `astro.config.mjs`. The Astro 7 default removes line breaks next to links and joins the words.
 - Build with `npm run build` and check links with `python scripts/verify_site.py`.
 
 ## Writing pipeline

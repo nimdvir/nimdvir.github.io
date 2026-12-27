@@ -39,7 +39,7 @@ export function contentDates(routes) {
     if (route === "tags") {
       sources.push("src/data/tags.json", "src/pages/tags/index.astro");
       for (const entry of entries) sources.push(`src/content/${entry}.md`);
-    } else if (["index", "blog", "research", "journalism"].includes(route) || route.startsWith("tags/")) {
+    } else if (["index", "blog", "research", "media"].includes(route) || route.startsWith("tags/")) {
       if (route.startsWith("tags/")) sources.push("src/data/tags.json", "src/pages/tags/[slug].astro");
       const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
       for (const [, entry] of main.matchAll(/href="\/([^"]+?)\/(?=["#?])/g)) {

@@ -6,8 +6,8 @@ import SectionMenu from "../components/SectionMenu.astro";
 import Galaxy from "../components/Galaxy.astro";
 import { cvUrl } from "../data/profile";
 const menu = [
-  { id: "courses", label: "Courses" },
   { id: "business-analytics-certificate", label: "Certificate" },
+  { id: "courses", label: "Courses" },
   { id: "courseware", label: "Courseware" },
   { id: "student-projects", label: "Student projects" },
   { id: "student-feedback", label: "Student feedback" },
@@ -147,6 +147,29 @@ const undergraduate = [
     />
   </header>
   <SectionMenu items={menu} label="Teaching sections" />
+  <section class="section band band-dark" id="business-analytics-certificate">
+    <h2>Program director, Undergraduate Certificate in Business Analytics</h2>
+    <div class="prose">
+      <p>
+        I direct the Undergraduate Certificate in Business Analytics at the
+        Massry School of Business. It’s a 15-credit, five-course credential in
+        spreadsheet analysis, statistics, databases and SQL, and predictive
+        analytics, and it’s open to qualified UAlbany students in any major.
+        Students who complete it earn a University at Albany certificate and a
+        notation on their transcript.
+      </p>
+      <p>
+        I run the program from first conversation to award: outreach in
+        classes before registration, admissions and eligibility review, advising
+        students on the course sequence, and certifying graduates with the
+        Registrar. I also teach BITM 330, the certificate’s database and SQL
+        course.
+      </p>
+      <a class="button button-primary" href="/business-analytics-certificate/">
+        Visit the certificate website
+      </a>
+    </div>
+  </section>
   <section class="section band band-white" id="courses">
     <h2>Courses</h2>
     <p>Choose a course to read its description.</p>
@@ -175,29 +198,6 @@ const undergraduate = [
       </div>
     ))}
     <a href={cvUrl}>Full teaching history</a>
-  </section>
-  <section class="section band band-dark" id="business-analytics-certificate">
-    <h2>Program director, Undergraduate Certificate in Business Analytics</h2>
-    <div class="prose">
-      <p>
-        I direct the Undergraduate Certificate in Business Analytics at the
-        Massry School of Business. It’s a 15-credit, five-course credential in
-        spreadsheet analysis, statistics, databases and SQL, and predictive
-        analytics, and it’s open to qualified UAlbany students in any major.
-        Students who complete it earn a University at Albany certificate and a
-        notation on their transcript.
-      </p>
-      <p>
-        I run the program from first conversation to award: outreach in
-        classes before registration, admissions and eligibility review, advising
-        students on the course sequence, and certifying graduates with the
-        Registrar. I also teach BITM 330, the certificate’s database and SQL
-        course.
-      </p>
-      <a class="button" href="/business-analytics-certificate/">
-        Certificate courses, timeline and application
-      </a>
-    </div>
   </section>
   <section class="section band band-night book-band" id="courseware" aria-labelledby="book-heading">
     <Galaxy variant="night" />

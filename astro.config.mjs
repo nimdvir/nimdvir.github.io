@@ -56,12 +56,16 @@ export default defineConfig({
   site: "https://nimdvir.com",
   base: "/",
   trailingSlash: "always",
+  // Astro 7 defaults to "jsx", which deletes a line break next to a link and
+  // runs the words together ("UAlbany’sUndergraduate Certificate").
+  compressHTML: true,
   prefetch: true,
   redirects: {
     "/about/": "/cv/",
     // Old Google Sites address, still requested by search engines.
     "/home/": "/",
-    "/articles/": "/journalism/",
+    "/journalism/": "/media/#journalism",
+    "/articles/": "/media/#journalism",
     "/portfolio/projects/": "/research/#projects",
     "/news/": "/blog/",
     "/projects/": "/research/#projects",

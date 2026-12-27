@@ -3,12 +3,11 @@ import { getEntry } from "astro:content";
 import ResearchVisual from "../components/ResearchVisual.astro";
 import Layout from "../layouts/Layout.astro";
 import PostList from "../components/PostList.astro";
-import ProfileIcon from "../components/ProfileIcon.astro";
+import ProfileButtons from "../components/ProfileButtons.astro";
 import HomeGallery from "../components/HomeGallery.astro";
 import EvaluationCarousel from "../components/EvaluationCarousel.astro";
 import CoverVideo from "../components/CoverVideo.astro";
 import { getPosts } from "../utils/editorial";
-import { cvUrl, socialLinks } from "../data/profile";
 const posts = await getPosts();
 const agents = await getEntry("research", "ai-pedagogy");
 const courts = await getEntry("research", "words-on-trial");
@@ -52,31 +51,7 @@ const engagement = await getEntry("research", "information-engagement");
           and wrote <a href="/research/using-data-to-drive-business-performance/"><em>Using Data to Drive Business Performance</em></a>.
           I built <a href="/research/jeffreydb/">JeffreyDB</a> so my students can see the SQL behind each click.
         </p>
-        <div class="button-row">
-          <a class="button button-primary" href="/work-with-me/">Work with me</a>
-          <a class="button" href="/media/">Media &amp; press</a>
-          <a class="button" href="/speaking/">Speaking</a>
-          <a class="button" href={cvUrl}>CV</a>
-        </div>
-        <nav class="social-links" aria-label="Professional profiles">
-          {socialLinks
-            .filter((l) =>
-              [
-                "LinkedIn",
-                "Google Scholar",
-                "ORCID",
-                "GitHub",
-                "Instagram",
-                "UAlbany faculty",
-              ].includes(l.label),
-            )
-            .map((l) => (
-              <a class="button" href={l.href}>
-                <ProfileIcon icon={l.icon} />
-                {l.label}
-              </a>
-            ))}
-        </nav>
+        <ProfileButtons />
       </div>
       <a class="scroll-cue" href="#home-research" aria-label="Scroll down to research">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
@@ -86,7 +61,7 @@ const engagement = await getEntry("research", "information-engagement");
   <nav class="record" aria-label="Selected work in numbers">
     <a href="/publications/ways-of-words/"><strong>8,561</strong>students in a study of word choice and engagement</a>
     <a href="/research/using-data-to-drive-business-performance/"><strong>16 chapters</strong>in the second edition, with SQL practice in JeffreyDB</a>
-    <a href="/journalism/"><strong>14 years</strong>of interviews, reviews and columns, translated from Hebrew</a>
+    <a href="/media/#journalism"><strong>14 years</strong>of interviews, reviews and columns, translated from Hebrew</a>
     <a href="/teaching/#student-feedback"><strong>93%</strong>of 45 INF 308 respondents said I held them to high standards very often or almost always</a>
   </nav>
   <section class="section" id="home-research" aria-labelledby="home-research-heading">

@@ -32,6 +32,35 @@ const talks = [
   },
 ];
 
+// Topics for interviews and panels.
+const topics = [
+  {
+    title: "Word choice and AI",
+    questions: "If an AI rewrites a button label, will people act on it? How would you test whether two synonyms work equally well?",
+    link: "Sticky Words", href: "/research/sticky-words/",
+  },
+  {
+    title: "AI agents at work",
+    questions: "What can someone with no coding experience build with an agent? Who checks what it changed?",
+    link: "The VS Code workshop", href: "/research/ai-pedagogy/#ai-agents-in-vs-code",
+  },
+  {
+    title: "AI in the classroom",
+    questions: "If a student can generate a database query in seconds, what should an exam measure? How can you tell if the answer makes sense?",
+    link: "JeffreyDB in the classroom", href: "/research/jeffreydb/",
+  },
+  {
+    title: "Forms, privacy and trust",
+    questions: "When does extra information get in the way? How much will someone read before handing over an email address?",
+    link: "Two landing page experiments", href: "/research/less-is-more/",
+  },
+  {
+    title: "The language of the courts",
+    questions: "What does a participant in a treatment court need to understand? How can a court check whether its instructions are clear?",
+    link: "Words on Trial, a study in progress", href: "/research/words-on-trial/",
+  },
+];
+
 const pastTalks = [
   ["October 2026", "Cengage Computing Experience · Fort Lauderdale, Florida", "AI Agents in VS Code for Academic Work"],
   ["July 2023", "ILAIS · Tel Aviv–Yaffo, Israel", "Does phrasing matter? Using generative text to improve information engagement and user experience"],
@@ -77,4 +106,26 @@ const pastTalks = [
       ))}
     </ol>
   </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-title">
+    <div class="section-head">
+      <h2 id="questions-title">Questions I can speak to</h2>
+      <a href="/contact/?topic=media">Request an interview →</a>
+    </div>
+    <div class="grid-3">
+      {topics.map((topic) => (
+        <article class="plain-card question-card">
+          <h3>{topic.title}</h3>
+          <p>{topic.questions}</p>
+          <a class="text-link" href={topic.href}>{topic.link} →</a>
+        </article>
+      ))}
+    </div>
+  </section>
 </ServicePage>
+
+<style>
+  .question-card { display: flex; flex-direction: column; overflow-wrap: anywhere; }
+  .question-card h3 { margin-top: 0; }
+  .question-card .text-link { margin-top: auto; }
+</style>

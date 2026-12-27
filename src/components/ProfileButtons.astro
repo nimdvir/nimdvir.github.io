@@ -1,0 +1,31 @@
+---
+// The same buttons on the home page and the Contact page.
+import ProfileIcon from "./ProfileIcon.astro";
+import { cvUrl, socialLinks } from "../data/profile";
+---
+
+<div class="button-row">
+  <a class="button button-primary" href="/work-with-me/">Work with me</a>
+  <a class="button" href="/media/">Media &amp; press</a>
+  <a class="button" href="/speaking/">Speaking</a>
+  <a class="button" href={cvUrl}>CV</a>
+</div>
+<nav class="social-links" aria-label="Professional profiles">
+  {socialLinks
+    .filter((l) =>
+      [
+        "LinkedIn",
+        "Google Scholar",
+        "ORCID",
+        "GitHub",
+        "Instagram",
+        "UAlbany faculty",
+      ].includes(l.label),
+    )
+    .map((l) => (
+      <a class="button" href={l.href}>
+        <ProfileIcon icon={l.icon} />
+        {l.label}
+      </a>
+    ))}
+</nav>

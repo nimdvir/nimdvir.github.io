@@ -4,6 +4,7 @@ Run npm run build, then python scripts/verify_site.py.
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
+import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1] / 'dist'
@@ -59,6 +60,10 @@ if 'noindex' not in design:errors.append('Design reference is missing noindex')
 for p in files:
     if p==ROOT/'design/index.html':continue
     if 'href="/design' in p.read_text(encoding='utf-8'):errors.append(f'{p}: unlisted design reference is linked publicly')
+# Guards against builds that drop the line breaks around inline links.
+home=' '.join((ROOT/'index.html').read_text(encoding='utf-8').split())
+if not re.search(r'UAlbany’s <a [^>]*href="/business-analytics-certificate/"[^>]*>[^<]+</a> and wrote <a ',home):
+    errors.append('index.html: missing spaces around the certificate link; check compressHTML in astro.config.mjs')
 if errors:
     print('\n'.join(errors));sys.exit(1)
 print(f'PASS: {len(files)} HTML files; local links, assets, fragments, image alternatives, landmarks, 12 projects, CV, and unlisted design page.')

@@ -162,13 +162,13 @@ const upNext =
   structuredData={[articleSchema]}
   breadcrumbs={[
     { name: "Home", path: "/" },
-    { name: "Journalism", path: "/journalism/" },
+    { name: "Media", path: "/media/" },
     { name: d.title, path: `/articles/${article.id}/` },
   ]}
 >
   <article class={`editorial-article journalism-article${celebrate ? " person-article" : ""}`}>
     <div class="article-topbar">
-      <a class="back-link" href="/journalism/">← Journalism archive</a>
+      <a class="back-link" href="/media/#journalism">← Journalism archive</a>
       {d.hebrewSource && (
         <a class="hebrew-link" href={d.hebrewSource} target="_blank" rel="noopener noreferrer">
           Archived Hebrew ↗
@@ -251,7 +251,7 @@ const upNext =
       <footer class="article-source">
         <div class="source-box">
           <p class="small">
-            From the <a href="/journalism/">2005–2019 journalism archive</a>.
+            From the <a href="/media/#journalism">2005–2019 journalism archive</a>.
             For current work, see <a href="/media/">expert commentary</a>,
             the <a href="/media/#press-kit">press kit</a> and <a href="/research/">research</a>.
           </p>
