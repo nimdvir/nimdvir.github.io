@@ -21,5 +21,10 @@
   "devDependencies": {
     "cloudinary": "^2.8.0",
     "dotenv": "^17.2.3"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
   }
 }
