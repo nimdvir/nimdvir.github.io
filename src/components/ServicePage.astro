@@ -2,6 +2,8 @@
 import Layout from "../layouts/Layout.astro";
 import CloudinaryImage from "./CloudinaryImage.astro";
 import TitleCard from "./TitleCard.astro";
+import TopicTicker from "./TopicTicker.astro";
+import type { TickerItem } from "../utils/ticker";
 
 interface Props {
   title: string;
@@ -13,6 +15,8 @@ interface Props {
   topic: "commercial" | "speaking";
   action: string;
   sectionTitle: string;
+  listLabel: string;
+  listItems: TickerItem[];
   services: {
     name: string;
     audience: string;
@@ -22,7 +26,7 @@ interface Props {
   }[];
 }
 
-const { title, heading, description, image, imageAlt, intro, topic, action, sectionTitle, services } = Astro.props;
+const { title, heading, description, image, imageAlt, intro, topic, action, sectionTitle, listLabel, listItems, services } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site!).href;
 const provider = { "@id": new URL("#person", Astro.site!).href };
 const service = {
@@ -58,14 +62,17 @@ const service = {
       <p class="lede">{intro}</p>
       <a class="button button-primary" href={`/contact/?topic=${topic}`}>{action}</a>
     </div>
-    <CloudinaryImage
-      src={image}
-      alt={imageAlt}
-      width={1200}
-      height={675}
-      sizes="(max-width: 650px) 90vw, (max-width: 1180px) 42vw, 440px"
-      priority
-    />
+    <div class="intro-aside">
+      <CloudinaryImage
+        src={image}
+        alt={imageAlt}
+        width={1200}
+        height={675}
+        sizes="(max-width: 650px) 90vw, (max-width: 1180px) 42vw, 440px"
+        priority
+      />
+      <TopicTicker items={listItems} label={listLabel} compact />
+    </div>
   </header>
 
   <section class="section band band-soft" id="offers" aria-labelledby="offers-title">

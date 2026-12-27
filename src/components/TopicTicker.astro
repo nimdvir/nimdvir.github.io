@@ -1,32 +1,49 @@
 ---
-// A single, scrollable list on wide screens, folded on phones.
+// A slowly moving list of links for the top right of a page. On wide screens it
+// sits open beside the intro; on small screens it folds behind its title. The
+// motion lives in scripts/topic-ticker.ts. Without JavaScript, or when the
+// visitor prefers reduced motion, it is an ordinary scrollable list.
+import type { TickerItem } from "../utils/ticker";
 interface Props {
-  topics: { slug: string; label: string }[];
-  label?: string;
+  items: TickerItem[];
+  label: string;
+  all?: TickerItem;
+  /** A shorter box, for columns that also hold a photo. */
+  compact?: boolean;
+  class?: string;
 }
-const { topics, label = "Browse by topic" } = Astro.props;
+const { items, label, all, compact, class: className } = Astro.props;
 ---
 
-{topics.length >= 6 && (
-  <details class="topic-panel">
+{items.length > 0 && (
+  <details class:list={["topic-panel", { "topic-panel-compact": compact }, className]}>
     <summary>{label}</summary>
-    <div class="topic-ticker">
-      <ul class="topic-track" aria-label="Topics">
-        {topics.map((t) => (
-          <li><a href={`/tags/${t.slug}/`}>{t.label}</a></li>
-        ))}
-      </ul>
+    <div class="topic-panel-body">
+      <div class="topic-head">
+        <p class="topic-title">{label}</p>
+        <button class="topic-pause" type="button" aria-label={`Pause the moving list: ${label}`} hidden>
+          <svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true">
+            <path class="icon-pause" d="M3 2h4v12H3zM9 2h4v12H9z" />
+            <path class="icon-play" d="M4 2l10 6-10 6z" />
+          </svg>
+          <span>Pause</span>
+        </button>
+      </div>
+      <div class="topic-ticker">
+        <ul class="topic-track" aria-label={label}>
+          {items.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+        </ul>
+      </div>
+      {all && <a class="topic-all" href={all.href}>{all.label} →</a>}
     </div>
-    <a class="topic-all" href="/tags/">All topics →</a>
   </details>
+  <script is:inline>
+    /* Open before first paint on wide screens, so nothing shifts. */
+    document.currentScript.previousElementSibling.open = matchMedia("(min-width: 1101px)").matches;
+  </script>
 )}
 
 <script>
-  const wide = window.matchMedia("(min-width: 1101px)");
-  const fold = () =>
-    document
-      .querySelectorAll<HTMLDetailsElement>(".topic-panel")
-      .forEach((panel) => (panel.open = wide.matches));
-  fold();
-  wide.addEventListener("change", fold);
+  import { mountTickers } from "../scripts/topic-ticker";
+  mountTickers();
 </script>

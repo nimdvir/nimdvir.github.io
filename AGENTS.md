@@ -17,6 +17,7 @@ Use https://nimdvir.com as the canonical public domain for this website.
 - The journalism archive is part of the Media page (Nim, 2026-12-27): `/journalism/` and `/articles/` redirect to `/media/#journalism`. Media runs in this order: television, journalism archive, press kit. "Questions I can speak to" closes the Speaking page.
 - Home and Contact share the same buttons through `src/components/ProfileButtons.astro`.
 - The certificate page keeps its own UAlbany design and must always show a link back to this site.
+- Every main page except Home has a slowly moving list of links at the top right (Nim, 2026-12-27): `src/components/TopicTicker.astro`, with the lists built in `src/utils/ticker.ts` from existing content. It keeps a pause button, stops for reduced motion, and folds behind its title at 1100px and below. Pages with an intro photo keep the photo, with the list under it. Articles, posts, project and research detail pages and the certificate page don't get one.
 - Internal pages, local files, and section anchors open in the same tab.
 - External websites open in a new tab with `rel="noopener noreferrer"`.
 - The CCE workshop is a separate site even though it shares the GitHub Pages hostname.

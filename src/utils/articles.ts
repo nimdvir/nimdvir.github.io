@@ -140,3 +140,13 @@ export function articleMonogram(article: Article) {
   const letters = words.slice(0, 2).map((w) => w[0]).join("");
   return (letters || article.data.title.slice(0, 2)).toUpperCase();
 }
+
+// These lead the interview wall and the list of people on the Media page.
+export const featuredInterviews = [
+  "lady-gaga",
+  "jamie-foxx",
+  "julia-louis-dreyfus",
+  "jim-carrey",
+  "rupaul",
+  "michael-fassbender",
+];

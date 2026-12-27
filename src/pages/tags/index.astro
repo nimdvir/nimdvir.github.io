@@ -2,6 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import TitleCard from "../../components/TitleCard.astro";
+import TopicTicker from "../../components/TopicTicker.astro";
 import { tagArchives, tagGroups, thumbnail } from "../../utils/tags";
 
 const archives = await tagArchives();
@@ -39,7 +40,8 @@ const groupNames: Record<string, string> = {
     { name: "Topics", path: "/tags/" },
   ]}
 >
-  <header class="page-intro">
+  <header class="page-intro intro-with-topics">
+    <div class="intro-text">
     <TitleCard>
       <p class="eyebrow">Browse by topic</p>
       <h1>Topics</h1>
@@ -57,6 +59,8 @@ const groupNames: Record<string, string> = {
         </a>
       ))}
     </nav>
+    </div>
+    <TopicTicker items={archives.map((tag) => ({ label: tag.label, href: `/tags/${tag.slug}/` }))} label="All topics" />
   </header>
 
   {groups.map(({ group, tags }) => (

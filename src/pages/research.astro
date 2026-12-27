@@ -5,7 +5,7 @@ import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
 import TopicTicker from "../components/TopicTicker.astro";
 import SectionMenu from "../components/SectionMenu.astro";
-import { topicsIn } from "../utils/tags";
+import { topicItems, allTopics } from "../utils/ticker";
 import { getCollection } from "astro:content";
 import { getPublications, scholarlyArticle } from "../utils/publications";
 import { verifiedResearch, cvUrl } from "../data/profile";
@@ -23,7 +23,7 @@ const publications = allPublications.filter(
 const workingPapers = allPublications.filter(
   (entry) => entry.data.workingPaper,
 );
-const topics = await topicsIn(["Research", "Publications"]);
+const topics = await topicItems(["Research", "Publications"]);
 const menu = [
   { id: "current-research", label: "Current research" },
   { id: "research-projects", label: "Research projects" },
@@ -68,7 +68,7 @@ const manuscripts = [
         for clients, plus student projects I advised.
       </p>
     </div>
-    <TopicTicker topics={topics} />
+    <TopicTicker items={topics} label="Research areas" all={allTopics} />
   </header>
   <SectionMenu items={menu} label="Research sections" />
   <section class="band band-dark" id="current-research" aria-labelledby="funded-title">

@@ -2,8 +2,14 @@
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
 import PostCards from "../components/PostCards.astro";
+import TopicTicker from "../components/TopicTicker.astro";
+import { mix, topicItems } from "../utils/ticker";
 import { getPosts } from "../utils/editorial";
 const posts = await getPosts();
+const topics = mix(
+  await topicItems(["Blog"]),
+  posts.map((post) => ({ label: post.data.title, href: `/blog/${post.id}/` })),
+);
 // The three most recent posts with photos, as prints in the header.
 const prints = posts
   .filter((post) => post.data.cardImage)
@@ -33,16 +39,19 @@ const prints = posts
         <a href="/rss.xml">RSS</a>
       </nav>
     </div>
-    {prints.length > 0 && (
-      <div class="print-fan">
-        {prints.map((print) => (
-          <a class="print-fan-item" href={print.href}>
-            <img src={print.src} alt={print.title} width="420" height="525" decoding="async" />
-            <span>{print.title}</span>
-          </a>
-        ))}
-      </div>
-    )}
+    <div class="intro-aside">
+      {prints.length > 0 && (
+        <div class="print-fan">
+          {prints.map((print) => (
+            <a class="print-fan-item" href={print.href}>
+              <img src={print.src} alt={print.title} width="420" height="525" decoding="async" />
+              <span>{print.title}</span>
+            </a>
+          ))}
+        </div>
+      )}
+      <TopicTicker items={topics} label="What I write about" compact />
+    </div>
   </header>
 
   <section class="band band-soft blog-posts" aria-labelledby="posts-heading">

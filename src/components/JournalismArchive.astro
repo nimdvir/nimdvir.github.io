@@ -3,8 +3,8 @@
 import InterviewWall from "./InterviewWall.astro";
 import TopicTicker from "./TopicTicker.astro";
 import SectionMenu from "./SectionMenu.astro";
-import { getArticles, articleGroup } from "../utils/articles";
-import { topicsIn } from "../utils/tags";
+import { getArticles, articleGroup, featuredInterviews } from "../utils/articles";
+import { topicItems, allTopics } from "../utils/ticker";
 
 type Article = Awaited<ReturnType<typeof getArticles>>[number];
 const articles = await getArticles();
@@ -12,17 +12,9 @@ const inGroup = (g: string) => articles.filter((a) => articleGroup(a) === g);
 
 // The six interviews from the live site lead the wall, then the other
 // interviews with a photo, then the rest (each newest first).
-const featured = [
-  "lady-gaga",
-  "jamie-foxx",
-  "julia-louis-dreyfus",
-  "jim-carrey",
-  "rupaul",
-  "michael-fassbender",
-];
 const wallRank = (a: Article) => {
-  const f = featured.indexOf(a.id);
-  return f >= 0 ? f : a.data.image ? featured.length : featured.length + 1;
+  const f = featuredInterviews.indexOf(a.id);
+  return f >= 0 ? f : a.data.image ? featuredInterviews.length : featuredInterviews.length + 1;
 };
 const withPhotosFirst = (list: Article[]) =>
   list
@@ -76,7 +68,7 @@ const first = Math.min(...years);
 const last = Math.max(...years);
 
 // Topics used by more than one article, most used first.
-const topics = (await topicsIn(["Articles"])).filter((t) => t.count > 1);
+const topics = await topicItems(["Articles"], 2);
 ---
 
 <div class="journalism-archive">
@@ -90,7 +82,7 @@ const topics = (await topicsIn(["Articles"])).filter((t) => t.count > 1);
         The <a href="#in-the-press">pieces about me</a> carry their authors’ bylines.
       </p>
     </div>
-    <TopicTicker topics={topics} />
+    <TopicTicker items={topics} label="Browse by topic" all={allTopics} />
   </div>
 
   <SectionMenu items={subnav} label="Journalism sections" />

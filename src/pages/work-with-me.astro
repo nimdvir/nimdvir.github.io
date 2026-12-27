@@ -1,6 +1,7 @@
 ---
 import { getEntry } from "astro:content";
 import ServicePage from "../components/ServicePage.astro";
+import { professionalTopics } from "../utils/ticker";
 
 const project = await getEntry("projects", "claimfame");
 if (!project?.data.image || !project.data.imageAlt) throw new Error("Missing ClaimFame project cover");
@@ -34,6 +35,10 @@ const services = [
     label: "See how JeffreyDB works",
   },
 ];
+const listItems = [
+  ...services.map(({ name, link }) => ({ label: name, href: link })),
+  ...(await professionalTopics(["Projects"])),
+];
 ---
 
 <ServicePage
@@ -47,6 +52,8 @@ const services = [
   action="Discuss a project"
   sectionTitle="Ways to work together"
   services={services}
+  listLabel="What I can help with"
+  listItems={listItems}
 >
   <section class="split-section band band-white" aria-labelledby="work-title">
     <h2 id="work-title">Selected work</h2>

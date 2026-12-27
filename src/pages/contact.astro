@@ -1,8 +1,11 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
+import TopicTicker from "../components/TopicTicker.astro";
+import { contactItems } from "../utils/ticker";
 import ProfileButtons from "../components/ProfileButtons.astro";
 
+const askAbout = await contactItems();
 const topics = [
   {
     id: "media",
@@ -53,7 +56,10 @@ const topics = [
       </p>
       <ProfileButtons />
     </div>
-    <img src="/images/about/ualbany-campus-east.webp" alt="Fountains on the University at Albany campus" width="480" height="285" loading="eager" fetchpriority="high" decoding="sync" />
+    <div class="intro-aside">
+      <img src="/images/about/ualbany-campus-east.webp" alt="Fountains on the University at Albany campus" width="480" height="285" loading="eager" fetchpriority="high" decoding="sync" />
+      <TopicTicker items={askAbout} label="Ask me about" compact />
+    </div>
   </header>
   <section class="contact-card" aria-labelledby="email-heading">
     <h2 id="email-heading">Email me</h2>

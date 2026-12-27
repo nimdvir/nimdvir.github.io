@@ -176,7 +176,7 @@ for file, doc in docs.items():
         require(doc.one('robots') == 'noindex, follow', f'{label}: unlisted resource index')
     if label == 'media/index.html':
         require({'television', 'journalism', 'press-kit'} <= doc.ids, 'Media: missing video, journalism or press kit anchor')
-        require(doc.html.count('Browse by topic') == 1, 'Media: expected one topic list')
+        require(doc.html.count('<ul class="topic-track" aria-label="Browse by topic"') == 1, 'Media: expected one topic list')
     for key in ['description', 'og:type', 'og:site_name', 'twitter:card', 'og:title', 'og:description', 'og:url', 'og:image', 'twitter:title', 'twitter:description', 'twitter:url', 'twitter:image']:
         require(bool(doc.one(key)), f'{label}: missing/duplicate {key}')
     for key in ['og:url', 'twitter:url']: require(doc.one(key) == canonical, f'{label}: {key} differs from canonical')

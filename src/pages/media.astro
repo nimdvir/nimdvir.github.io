@@ -1,10 +1,14 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import TitleCard from "../components/TitleCard.astro";
+import TopicTicker from "../components/TopicTicker.astro";
+import { peopleItems } from "../utils/ticker";
 import JournalismArchive from "../components/JournalismArchive.astro";
 import CloudinaryImage from "../components/CloudinaryImage.astro";
 import { homeGallery } from "../data/home-gallery";
 import { cloudinaryBase } from "../utils/cloudinary";
+
+const people = await peopleItems();
 
 const bios = [
   `Nim Dvir teaches information systems and business analytics at the University at Albany, SUNY. He studies how word choice affects what people understand and do online. A former journalist and editor, he created JeffreyDB, a database tool that lets students see the SQL behind their queries right in the browser.`,
@@ -66,7 +70,8 @@ const headshot = "/images/headshot2025.jpg";
   structuredData={videos}
   breadcrumbs={[{ name: "Home", path: "/" }, { name: "Media", path: "/media/" }]}
 >
-  <header class="page-intro press-intro">
+  <header class="page-intro intro-with-topics">
+    <div class="intro-text">
     <TitleCard>
       <p class="eyebrow">For journalists and producers</p>
       <h1>Media and press</h1>
@@ -80,6 +85,8 @@ const headshot = "/images/headshot2025.jpg";
       <a class="button" href="#journalism">Journalism archive</a>
       <a class="button" href="#press-kit">Press kit</a>
     </div>
+    </div>
+    <TopicTicker items={people} label="People I interviewed" all={{ label: "All interviews", href: "#journalism" }} />
   </header>
 
   <section class="section band band-dark" id="television" aria-labelledby="television-heading">
@@ -191,7 +198,6 @@ const headshot = "/images/headshot2025.jpg";
 </script>
 
 <style>
-  .press-intro { max-width: none; }
   .press-portrait { width: 100%; height: auto; border-radius: var(--radius); margin-bottom: 1.35rem; }
   .press-news { display: flex; flex-direction: column; margin-top: 1.5rem; background: var(--soft); overflow-wrap: anywhere; }
   .press-news h3 { margin-top: 0; }

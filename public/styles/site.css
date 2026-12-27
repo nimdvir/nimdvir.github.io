@@ -2308,6 +2308,7 @@ pre code {
   .site-header,
   .site-footer,
   .button-row,
+  .topic-panel,
   .project-filters {
     display: none;
   }
@@ -3631,6 +3632,11 @@ a {
 .intro-text .lede {
   max-width: 64ch;
 }
+/* The moving list (TopicTicker): beside the intro on wide screens, folded
+   behind its title on small ones. */
+.topic-panel {
+  min-width: 0;
+}
 .topic-panel > summary {
   cursor: pointer;
   width: fit-content;
@@ -3651,6 +3657,84 @@ a {
 .topic-panel[open] > summary {
   margin-bottom: 14px;
 }
+.topic-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+  margin-bottom: 8px;
+}
+.topic-title {
+  display: none;
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.topic-pause {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.topic-pause[hidden] {
+  display: none;
+}
+.topic-pause:hover {
+  background: var(--soft);
+  color: var(--text);
+}
+@media (max-width: 1100px) {
+  .topic-panel {
+    position: relative;
+  }
+  /* Pause sits beside the title that folds the list. */
+  .topic-head {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    min-height: 40px;
+    margin: 0;
+  }
+  .topic-pause {
+    min-height: 40px;
+  }
+}
+.topic-panel:not(.is-paused) .icon-play,
+.topic-panel.is-paused .icon-pause {
+  display: none;
+}
+.topic-ticker {
+  position: relative;
+  max-height: 240px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(transparent, #000 18px calc(100% - 18px), transparent);
+  mask-image: linear-gradient(transparent, #000 18px calc(100% - 18px), transparent);
+  padding: 14px 8px;
+  margin-inline: -8px;
+}
+.topic-ticker::-webkit-scrollbar {
+  display: none;
+}
+.topic-panel-compact .topic-ticker {
+  max-height: 150px;
+}
+.intro-aside {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.course-list details[id] {
+  scroll-margin-top: calc(var(--header-h, 77px) + 70px);
+}
 .topic-track {
   display: flex;
   flex-wrap: wrap;
@@ -3666,10 +3750,11 @@ a {
   display: inline-block;
   padding: 5px 12px;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: 18px;
   background: var(--surface);
   color: var(--text);
   font-size: 0.82rem;
+  line-height: 1.4;
   text-decoration: none;
 }
 .topic-track a:hover,
@@ -3691,18 +3776,18 @@ a {
   .js .topic-panel > summary {
     display: none;
   }
-  .topic-panel {
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
+  .js .topic-title {
+    display: block;
+  }
+  .intro-with-topics > .topic-panel {
     border-left: 1px solid var(--border);
     padding-left: 28px;
   }
   .topic-ticker {
     max-height: 260px;
-    overflow-y: auto;
-    padding: 8px;
-    margin: -8px;
+  }
+  .intro-tall .topic-ticker {
+    max-height: 480px;
   }
 }
 .section-menu {
