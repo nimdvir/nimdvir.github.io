@@ -1,8 +1,9 @@
 ---
 // A slowly moving list of links for the top right of a page. On wide screens it
-// sits open beside the intro; on small screens it folds behind its title. The
-// motion lives in scripts/topic-ticker.ts. Without JavaScript, or when the
-// visitor prefers reduced motion, it is an ordinary scrollable list.
+// sits beside the intro; on small screens it opens at a moderate height and its
+// title folds it. The motion lives in scripts/topic-ticker.ts. Without
+// JavaScript, or when the visitor prefers reduced motion, it is an ordinary
+// scrollable list.
 import type { TickerItem } from "../utils/ticker";
 interface Props {
   items: TickerItem[];
@@ -16,7 +17,7 @@ const { items, label, all, compact, class: className } = Astro.props;
 ---
 
 {items.length > 0 && (
-  <details class:list={["topic-panel", { "topic-panel-compact": compact }, className]}>
+  <details open class:list={["topic-panel", { "topic-panel-compact": compact }, className]}>
     <summary>{label}</summary>
     <div class="topic-panel-body">
       <div class="topic-head">
@@ -37,10 +38,6 @@ const { items, label, all, compact, class: className } = Astro.props;
       {all && <a class="topic-all" href={all.href}>{all.label} →</a>}
     </div>
   </details>
-  <script is:inline>
-    /* Open before first paint on wide screens, so nothing shifts. */
-    document.currentScript.previousElementSibling.open = matchMedia("(min-width: 1101px)").matches;
-  </script>
 )}
 
 <script>

@@ -88,6 +88,9 @@ export function mountTickers() {
     sizes.observe(box);
     sizes.observe(list);
     calm.addEventListener("change", update);
-    wide.addEventListener("change", () => (panel.open = wide.matches));
+    // Wide screens hide the title, so a folded list couldn't be reopened there.
+    wide.addEventListener("change", () => {
+      if (wide.matches) panel.open = true;
+    });
   }
 }

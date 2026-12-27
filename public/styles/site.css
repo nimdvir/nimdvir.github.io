@@ -3632,8 +3632,8 @@ a {
 .intro-text .lede {
   max-width: 64ch;
 }
-/* The moving list (TopicTicker): beside the intro on wide screens, folded
-   behind its title on small ones. */
+/* The moving list (TopicTicker): beside the intro on wide screens, open at
+   a moderate height on small ones, where its title folds it. */
 .topic-panel {
   min-width: 0;
 }
@@ -3712,7 +3712,7 @@ a {
 }
 .topic-ticker {
   position: relative;
-  max-height: 240px;
+  max-height: 180px;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: none;
