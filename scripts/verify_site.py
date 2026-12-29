@@ -51,7 +51,7 @@ for file,doc in parsed.items():
     if doc.main and doc.main!=1:errors.append(f'{label}: expected one main landmark; got {doc.main}')
 projects=ROOT/'projects'
 project_pages=[p for p in projects.glob('*/index.html')]
-if len(project_pages)!=12:errors.append(f'Expected all 12 legacy projects, found {len(project_pages)}')
+if len(project_pages)!=13:errors.append(f'Expected the 12 legacy projects and the interactive reader, found {len(project_pages)}')
 if list(ROOT.glob('files/*CV*.pdf')):errors.append('The CV is published as a web page only; remove the PDF from public/files/')
 for p in ROOT.glob('sitemap*.xml'):
     if 'https://nimdvir.com/design/<' in p.read_text(encoding='utf-8'):errors.append(f'{p.name}: design reference must not be in sitemap')
@@ -66,4 +66,4 @@ if not re.search(r'UAlbany’s <a [^>]*href="/business-analytics-certificate/"[^
     errors.append('index.html: missing spaces around the certificate link; check compressHTML in astro.config.mjs')
 if errors:
     print('\n'.join(errors));sys.exit(1)
-print(f'PASS: {len(files)} HTML files; local links, assets, fragments, image alternatives, landmarks, 12 projects, CV, and unlisted design page.')
+print(f'PASS: {len(files)} HTML files; local links, assets, fragments, image alternatives, landmarks, 13 projects, CV, and unlisted design page.')

@@ -4,6 +4,7 @@ import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import Layout from "../../layouts/Layout.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
+import ReaderTour from "../../components/ReaderTour.astro";
 export async function getStaticPaths() {
   return (await getCollection("projects")).map((project) => ({
     params: { slug: project.id },
@@ -51,6 +52,7 @@ const { Content } = await render(project);
         ))}
       </ul>
     </TitleCard>
+    {project.id === "interactive-reader" && <ReaderTour />}
     <div class="content">
       <Content />
     </div>

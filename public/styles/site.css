@@ -5036,6 +5036,22 @@ video.hero-image {
   border: 1px solid var(--border);
   border-radius: 12px;
 }
+/* Three phone screenshots side by side (the interactive reader project). */
+.content .phone-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 2.5vw, 24px);
+}
+.content .phone-row img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: clamp(10px, 3vw, 24px);
+}
+.content .phone-row figcaption {
+  grid-column: 1 / -1;
+}
 
 /* Home: JeffreyDB, just before the textbook. */
 .home-jdb-inner {

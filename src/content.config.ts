@@ -180,7 +180,7 @@ const projects = defineCollection({
     status: z.string().optional(),
     client: z.string().optional(),
     imageAlt: z.string().optional(),
-    projectType: z.enum(["Faculty-advised project", "Industry leadership", "Research project", "Industry project", "Design proposal"]),
+    projectType: z.enum(["Faculty-advised project", "Industry leadership", "Research project", "Industry project", "Independent project", "Design proposal"]),
     role: z.string().optional(),
     outcome: z.string().optional(),
     researchSlug: z.string().optional(),

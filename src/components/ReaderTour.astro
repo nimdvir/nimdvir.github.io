@@ -1,0 +1,615 @@
+---
+// Clickable walkthrough of the interactive reader, shown on its project page.
+// Every frame is a real screenshot of a public page. `box` is the control's
+// position on the screenshot, in percent: left, top, width, height.
+// Without JavaScript each scene's first screenshot and caption still show.
+type Box = [number, number, number, number];
+interface Action {
+  label: string;
+  box: Box;
+  /** The frame this control leads to. */
+  to?: number;
+  /** Or a note about the control, shown in place of the caption. */
+  note?: string;
+}
+interface Frame {
+  file: string;
+  alt: string;
+  caption: string;
+  actions?: Action[];
+}
+interface Scene {
+  id: string;
+  tab: string;
+  title: string;
+  frames: Frame[];
+}
+
+const base = "/images/projects/interactive-reader/";
+const moveUp: Box = [5.19, 54.84, 13.2, 5.5];
+const answerA: Box = [0.87, 24.89, 78.25, 4.75];
+const answerB: Box = [0.87, 31.23, 78.25, 4.75];
+const searchBar: Box = [62.99, 0.94, 16.98, 5];
+
+const scenes: Scene[] = [
+  {
+    id: "navigate",
+    tab: "Find your place",
+    title: "Every page says where you are and how long it takes",
+    frames: [
+      {
+        file: "read-1",
+        alt: "A chapter page in the reader, with section tabs, numbered pages, an outline on the right and a progress bar at the bottom",
+        caption: "Pick a control to see what it does. Contents opens for real.",
+        actions: [
+          { label: "Contents", box: [1.56, 1.45, 6.37, 3.97], to: 1 },
+          { label: "Reading time", box: [3.2, 15.4, 22.6, 3.7], note: "The unit number and an estimated reading time, before you commit to either." },
+          { label: "Sections", box: [2.8, 20.5, 73.7, 4.7], note: "Every chapter keeps the same parts in the same order, from the introduction to the quiz." },
+          { label: "Pages", box: [2.8, 26.5, 33, 5], note: "The current page shows its title. An earlier version hid it until you hovered over the number, and students said so." },
+          { label: "On this page", box: [82, 10.4, 17, 28.6], note: "The page outline follows you as you scroll and marks the part you’re in." },
+          { label: "My learning", box: [82.33, 95.44, 7.67, 3.86], note: "The bar shows how far down the page you are. My learning keeps your progress through the book and a button to continue." },
+          { label: "Report issue", box: [86.94, 87.15, 11.5, 4.85], note: "A reader can report a problem from the page where it happened." },
+        ],
+      },
+      {
+        file: "read-2",
+        alt: "The contents panel open over the page, listing chapters, sections and pages, with the current page highlighted",
+        caption: "The contents panel goes from chapter to section to page, and marks what’s in progress.",
+        actions: [{ label: "Close contents", box: [1.56, 1.45, 6.37, 3.97], to: 0 }],
+      },
+    ],
+  },
+  {
+    id: "search",
+    tab: "Search",
+    title: "Search forgives your spelling",
+    frames: [
+      {
+        file: "search-2",
+        alt: "Search results for the misspelled words prmiary key, with the definition of primary key first",
+        caption: "The search was “prmiary key”. The reader understood, and put the definition first. Open it.",
+        actions: [{ label: "Open the first result", box: [25.08, 36.52, 49.11, 14.49], to: 1 }],
+      },
+      {
+        file: "search-3",
+        alt: "The glossary page of a chapter, opened at the entry for primary key",
+        caption: "The result opens at the entry itself, not at the top of a long chapter.",
+        actions: [{ label: "Search again", box: searchBar, to: 0 }],
+      },
+    ],
+  },
+  {
+    id: "sql",
+    tab: "Run a query",
+    title: "A real database, inside the page",
+    frames: [
+      {
+        file: "sql-1",
+        alt: "A SQL exercise in Chapter 1 with an editable query and a Run button",
+        caption: "Who’s on the roster but has no attendance mark for meeting 103? Press Run.",
+        actions: [{ label: "Run", box: [5.17, 58.81, 5.76, 6.1], to: 1 }],
+      },
+      {
+        file: "sql-2",
+        alt: "The same exercise after the query ran, with one row returned: Sam Rivera",
+        caption: "It’s Sam. PostgreSQL ran in the browser, so there’s nothing to install. In the book you can rewrite the query, break it and press Reset.",
+        actions: [{ label: "Reset", box: [11.9, 58.81, 6.5, 6.1], to: 0 }],
+      },
+    ],
+  },
+  {
+    id: "figure",
+    tab: "Work a figure",
+    title: "Figures you operate",
+    frames: [
+      {
+        file: "figure-1",
+        alt: "An interactive pyramid at its base level, Data, with one absence recorded for meeting 102",
+        caption: "One absence in an attendance record. How does it become a decision?",
+        actions: [{ label: "Move up one level", box: moveUp, to: 1 }],
+      },
+      {
+        file: "figure-2",
+        alt: "The pyramid at its second level, Information, where the record is compared with the roster",
+        caption: "Information: compare the record with the roster, and a second problem turns up.",
+        actions: [{ label: "Move up one level", box: moveUp, to: 2 }],
+      },
+      {
+        file: "figure-3",
+        alt: "The pyramid at its third level, Knowledge, with a possible explanation for the absence",
+        caption: "Knowledge: a possible explanation, and a note on what it doesn’t explain.",
+        actions: [{ label: "Move up one level", box: moveUp, to: 3 }],
+      },
+      {
+        file: "figure-4",
+        alt: "The pyramid at its top level, Wisdom, with an action to try",
+        caption: "Wisdom: something to try, and a way to tell whether it worked.",
+        actions: [{ label: "Return to the evidence", box: [5.19, 54.84, 16, 5.5], to: 0 }],
+      },
+    ],
+  },
+  {
+    id: "quiz",
+    tab: "Check an answer",
+    title: "A wrong answer gets a reason",
+    frames: [
+      {
+        file: "quiz-1",
+        alt: "A quiz question, Which statement best describes a bit, with four answers",
+        caption: "Which statement best describes a bit? Try A, then B.",
+        actions: [
+          { label: "Answer A", box: answerA, to: 1 },
+          { label: "Answer B", box: answerB, to: 2 },
+        ],
+      },
+      {
+        file: "quiz-2",
+        alt: "Answer A marked incorrect, with the reason it’s wrong and an explanation of the correct idea",
+        caption: "Incorrect, with the reason this particular answer fails.",
+        actions: [{ label: "Answer B", box: answerB, to: 2 }],
+      },
+      {
+        file: "quiz-3",
+        alt: "Answer B marked correct, with an explanation",
+        caption: "Correct, and it still explains why. Some of us guess.",
+        actions: [{ label: "Answer A", box: answerA, to: 1 }],
+      },
+    ],
+  },
+  {
+    id: "theme",
+    tab: "Light and dark",
+    title: "The same page, day and night",
+    frames: [
+      {
+        file: "light",
+        alt: "A chapter page in the light theme",
+        caption: "Drag the divider. Readers can also set the text size, line spacing and page width, and turn down the animation.",
+      },
+    ],
+  },
+  {
+    id: "alice",
+    tab: "Another book",
+    title: "The same reader, given Alice’s Adventures in Wonderland",
+    frames: [
+      {
+        file: "alice-1",
+        alt: "The opening of Down the Rabbit-Hole in the reader, with tabs for each part of the chapter",
+        caption: "A test copy with two chapters of Alice. The page numbers and reading times were worked out from the text.",
+        actions: [{ label: "Search", box: searchBar, to: 1 }],
+      },
+      {
+        file: "alice-3",
+        alt: "Search results for the misspelled words waistcoat pokcet, with three matches in Alice",
+        caption: "“waistcoat pokcet” finds the White Rabbit’s pocket.",
+        actions: [{ label: "Open the quiz", box: [25.08, 49.9, 49.11, 11.6], to: 2 }],
+      },
+      {
+        file: "alice-2",
+        alt: "A quiz question about Alice with the correct answer marked and explained",
+        caption: "A quiz written for the test, checked and explained the same way as the textbook’s.",
+        actions: [{ label: "Search again", box: searchBar, to: 1 }],
+      },
+    ],
+  },
+];
+const style = ([x, y, w, h]: Box) => `left:${x}%;top:${y}%;width:${w}%;height:${h}%`;
+const srcset = (file: string) => `${base}${file}-800.webp 800w, ${base}${file}.webp 1600w`;
+const sizes = "(max-width: 1140px) calc(100vw - 40px), 1100px";
+---
+
+<section class="reader-tour" aria-labelledby="reader-tour-title" data-reader-tour>
+  <h2 id="reader-tour-title">Try the reader</h2>
+  <p class="tour-lede">
+    These are real screens. Click an outlined control on a screenshot, or use
+    the buttons under it.
+  </p>
+  <div class="tour-tabs" role="tablist" aria-label="Reader features" hidden>
+    {scenes.map((scene, i) => (
+      <button
+        type="button"
+        role="tab"
+        id={`tour-tab-${scene.id}`}
+        aria-controls={`tour-${scene.id}`}
+        aria-selected={i === 0 ? "true" : "false"}
+        tabindex={i === 0 ? 0 : -1}
+      >
+        {scene.tab}
+      </button>
+    ))}
+  </div>
+  {scenes.map((scene) => (
+    <div class="tour-scene" id={`tour-${scene.id}`} data-scene>
+      <h3>{scene.title}</h3>
+      {scene.frames.map((frame, i) => (
+        <figure data-frame hidden={i > 0}>
+          <div class="tour-window">
+            <div class="tour-bar" aria-hidden="true"><i /><i /><i /></div>
+            <div class="tour-view">
+              <div class:list={["tour-screen", { "tour-fit": scene.id === "theme" }]}>
+                <img
+                  src={`${base}${frame.file}.webp`}
+                  srcset={srcset(frame.file)}
+                  sizes={sizes}
+                  alt={frame.alt}
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                {scene.id === "theme" && (
+                  <>
+                    <img
+                      class="tour-dark"
+                      src={`${base}dark.webp`}
+                      srcset={srcset("dark")}
+                      sizes={sizes}
+                      alt="The same page in the dark theme"
+                      width="1600"
+                      height="1000"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="tour-divider" aria-hidden="true" />
+                    <input type="range" min="0" max="100" value="50" aria-label="Share of the page shown in the light theme" data-divider hidden />
+                  </>
+                )}
+                {frame.actions?.map((action, n) => (
+                  <span
+                    class:list={["tour-spot", { "tour-go": action.to !== undefined }]}
+                    style={style(action.box)}
+                    data-spot={n}
+                    aria-hidden="true"
+                  />
+                ))}
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <p data-caption data-default={frame.caption} aria-live="polite">{frame.caption}</p>
+            {frame.actions && (
+              <div class="tour-actions" hidden>
+                {frame.actions.map((action, n) => (
+                  <button
+                    type="button"
+                    class:list={{ "tour-primary": action.to !== undefined }}
+                    data-action={n}
+                    data-to={action.to}
+                    data-note={action.note}
+                    aria-pressed={action.note ? "false" : undefined}
+                  >
+                    {action.label}
+                  </button>
+                ))}
+              </div>
+            )}
+            <a class="tour-full" href={`${base}${frame.file}.webp`}>View full size</a>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  ))}
+</section>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>("[data-reader-tour]")) {
+    const list = root.querySelector<HTMLElement>(".tour-tabs")!;
+    const tabs = [...list.querySelectorAll<HTMLButtonElement>("[role=tab]")];
+    const scenes = [...root.querySelectorAll<HTMLElement>("[data-scene]")];
+
+    const calm = matchMedia("(prefers-reduced-motion: reduce)");
+
+    // On a phone the screenshot is wider than its window. Bring the control in
+    // question into view, and let the keyboard scroll the window too.
+    const pan = (frame: HTMLElement, spot?: HTMLElement | null, smooth = false) => {
+      const view = frame.querySelector<HTMLElement>(".tour-view")!;
+      if (view.scrollWidth <= view.clientWidth + 1) {
+        view.removeAttribute("tabindex");
+        return;
+      }
+      view.tabIndex = 0;
+      if (!spot) return;
+      view.scrollTo({
+        left: spot.offsetLeft + spot.offsetWidth / 2 - view.clientWidth / 2,
+        behavior: smooth && !calm.matches ? "smooth" : "auto",
+      });
+    };
+
+    const select = (index: number, focus = false) => {
+      tabs.forEach((tab, i) => {
+        tab.setAttribute("aria-selected", String(i === index));
+        tab.tabIndex = i === index ? 0 : -1;
+        scenes[i].hidden = i !== index;
+      });
+      const frame = scenes[index].querySelector<HTMLElement>("[data-frame]:not([hidden])")!;
+      pan(frame, frame.querySelector<HTMLElement>(".tour-go"));
+      if (focus) tabs[index].focus();
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => select(i));
+      tab.addEventListener("keydown", (event) => {
+        const last = tabs.length - 1;
+        const keys: Record<string, number> = {
+          ArrowRight: i === last ? 0 : i + 1,
+          ArrowLeft: i ? i - 1 : last,
+          Home: 0,
+          End: last,
+        };
+        if (!(event.key in keys)) return;
+        event.preventDefault();
+        select(keys[event.key], true);
+      });
+    });
+
+    scenes.forEach((scene, i) => {
+      scene.setAttribute("role", "tabpanel");
+      scene.setAttribute("aria-labelledby", tabs[i].id);
+      const frames = [...scene.querySelectorAll<HTMLElement>("[data-frame]")];
+      for (const frame of frames) {
+        const caption = frame.querySelector<HTMLElement>("[data-caption]")!;
+        const buttons = [...frame.querySelectorAll<HTMLButtonElement>("[data-action]")];
+        const spots = [...frame.querySelectorAll<HTMLElement>("[data-spot]")];
+        const reset = () => {
+          caption.textContent = caption.dataset.default!;
+          for (const b of buttons) if (b.dataset.note) b.setAttribute("aria-pressed", "false");
+          for (const s of spots) s.classList.remove("is-active");
+        };
+        buttons.forEach((button, n) => {
+          button.addEventListener("click", () => {
+            if (button.dataset.to) {
+              const target = frames[Number(button.dataset.to)];
+              reset();
+              frame.hidden = true;
+              target.hidden = false;
+              pan(target, target.querySelector<HTMLElement>(".tour-go"));
+              // The pressed button is gone, so keep keyboard users in the tour.
+              target.querySelector<HTMLElement>("[data-action]")?.focus({ preventScroll: true });
+              return;
+            }
+            const wasOn = button.getAttribute("aria-pressed") === "true";
+            reset();
+            if (wasOn) return;
+            caption.textContent = button.dataset.note!;
+            button.setAttribute("aria-pressed", "true");
+            spots[n].classList.add("is-active");
+            pan(frame, spots[n], true);
+          });
+          spots[n].addEventListener("click", () => button.click());
+        });
+        frame.querySelector(".tour-actions")?.removeAttribute("hidden");
+      }
+    });
+
+    const divider = root.querySelector<HTMLInputElement>("[data-divider]")!;
+    const move = () => divider.parentElement!.style.setProperty("--split", `${divider.value}%`);
+    divider.addEventListener("input", move);
+    divider.hidden = false;
+    move();
+
+    root.classList.add("is-ready");
+    list.hidden = false;
+    select(0);
+  }
+</script>
+
+<style>
+  .reader-tour {
+    --spot: #d08c00;
+    width: min(1100px, 100vw - 40px);
+    margin: 40px 0 56px 50%;
+    transform: translateX(-50%);
+  }
+  .reader-tour h2 {
+    margin: 0 0 6px;
+    font-size: 1.7rem;
+  }
+  .tour-lede {
+    max-width: 62ch;
+    margin: 0 0 20px;
+    color: var(--muted);
+  }
+  .tour-tabs,
+  .tour-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tour-tabs {
+    margin-bottom: 22px;
+  }
+  .reader-tour [hidden] {
+    display: none;
+  }
+  .tour-tabs button,
+  .tour-actions button {
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.88rem;
+    cursor: pointer;
+  }
+  .tour-tabs button:hover,
+  .tour-actions button:hover {
+    border-color: var(--link);
+  }
+  .tour-tabs button[aria-selected="true"] {
+    border-color: var(--text);
+    background: var(--text);
+    color: var(--surface);
+  }
+  .tour-scene h3 {
+    margin: 0 0 14px;
+    font-size: 1.25rem;
+  }
+  .reader-tour:not(.is-ready) .tour-scene + .tour-scene {
+    margin-top: 40px;
+  }
+  figure {
+    margin: 0;
+  }
+  .tour-window {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+  }
+  .tour-bar {
+    display: flex;
+    gap: 7px;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    background: var(--soft);
+  }
+  .tour-bar i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--border);
+  }
+  .tour-screen {
+    --split: 50%;
+    position: relative;
+  }
+  .tour-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .tour-spot {
+    display: none;
+    position: absolute;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .is-ready .tour-spot {
+    display: block;
+  }
+  .tour-spot:hover,
+  .tour-spot.is-active {
+    outline: 3px solid var(--spot);
+    outline-offset: 2px;
+    background: rgb(255 196 0 / 0.14);
+  }
+  .tour-go {
+    outline: 3px solid var(--spot);
+    outline-offset: 2px;
+    animation: tour-pulse 2.2s ease-in-out infinite;
+  }
+  @keyframes tour-pulse {
+    50% {
+      box-shadow: 0 0 0 10px rgb(255 196 0 / 0.3);
+    }
+  }
+  .tour-screen .tour-dark {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 0 0 var(--split));
+  }
+  .tour-divider {
+    position: absolute;
+    inset: 0 auto 0 var(--split);
+    width: 4px;
+    margin-left: -2px;
+    background: var(--spot);
+    pointer-events: none;
+  }
+  .tour-divider::after {
+    content: "‹ ›";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--spot);
+    color: #0f1a33;
+    font-weight: 700;
+    transform: translate(-50%, -50%);
+  }
+  .tour-screen input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+  .tour-screen:has(input:focus-visible) {
+    outline: 3px solid var(--focus);
+    outline-offset: -3px;
+  }
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+    padding-top: 16px;
+  }
+  figcaption p {
+    flex: 1 1 100%;
+    max-width: 76ch;
+    min-height: 3.2em;
+    margin: 0;
+  }
+  .tour-actions button[aria-pressed="true"] {
+    border-color: var(--gold);
+    box-shadow: inset 0 0 0 1px var(--gold);
+  }
+  .tour-actions .tour-primary {
+    border-color: var(--link);
+    color: var(--link);
+    font-weight: 650;
+  }
+  .tour-full {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-left: auto;
+    font-size: 0.85rem;
+  }
+  .tour-view {
+    overflow-x: auto;
+  }
+  /* The feature table's short first column shouldn't break inside words. */
+  .reader-tour ~ :global(.content :is(td, th):first-child) {
+    min-width: 6.2rem;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  @media (max-width: 650px) {
+    .is-ready .tour-screen:not(.tour-fit) {
+      width: 720px;
+    }
+    .tour-tabs {
+      flex-wrap: nowrap;
+      margin-inline: -20px;
+      padding: 4px 20px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+    .tour-tabs button {
+      flex: none;
+    }
+    .tour-bar {
+      padding: 7px 10px;
+    }
+    .tour-go {
+      outline-width: 2px;
+    }
+    .tour-full {
+      margin-left: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tour-go {
+      animation: none;
+    }
+  }
+</style>
