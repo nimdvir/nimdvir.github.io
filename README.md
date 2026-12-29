@@ -48,7 +48,7 @@ Use Node 24 locally and in GitHub Pages builds. Install the locked dependencies 
 | Path | Purpose |
 | --- | --- |
 | `src/pages/` | Homepage, biography, research, projects, teaching, media, CV, and detail templates |
-| `src/content/projects/` | All 12 legacy portfolio case studies and original supporting links |
+| `src/content/projects/` | The 12 legacy portfolio case studies with their original supporting links, and the interactive reader, whose clickable screenshots are in `src/components/ReaderTour.astro` |
 | `src/content/research/` | Research descriptions; the verified public set is defined in `src/data/profile.ts` |
 | `src/content/publications/` | Publication, proceeding, dissertation, and preprint records |
 | `src/content/interviews/` | Existing interviews and source attribution |
