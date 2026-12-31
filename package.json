@@ -4,8 +4,8 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/finalize-sitemap.mjs",
-    "verify:seo": "npm run build && node --test scripts/analytics.test.mjs && python scripts/verify_site.py && python scripts/verify_seo.py",
+    "build": "astro build && node scripts/finalize-sitemap.mjs && node scripts/build-search-index.mjs",
+    "verify:seo": "npm run build && node --test scripts/analytics.test.mjs scripts/search.test.mjs && python scripts/verify_site.py && python scripts/verify_seo.py",
     "preview": "astro preview",
     "astro": "astro",
     "cloudinary:upload": "node scripts/cloudinary-upload.mjs",
@@ -16,11 +16,13 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.3",
+    "minisearch": "^7.3.0",
     "ogl": "^1.0.11"
   },
   "devDependencies": {
     "cloudinary": "^2.8.0",
-    "dotenv": "^17.2.3"
+    "dotenv": "^17.2.3",
+    "parse5": "^8.1.1"
   },
   "overrides": {
     "css-select": "^7.0.0",

@@ -1,0 +1,307 @@
+---
+import Layout from "../layouts/Layout.astro";
+import TitleCard from "../components/TitleCard.astro";
+import CloudinaryImage from "../components/CloudinaryImage.astro";
+import { getEntry } from "astro:content";
+import { thumbnail } from "../utils/tags";
+
+const gaga = await getEntry("articles", "lady-gaga");
+const jeffrey = await getEntry("research", "jeffreydb");
+const reader = await getEntry("projects", "interactive-reader");
+const picks = [
+  { href: "/articles/lady-gaga/", label: "Lady Gaga interview", image: gaga?.data.thumb },
+  { href: "/research/jeffreydb/", label: "JeffreyDB", image: jeffrey?.data.cardImage ?? jeffrey?.data.image },
+  { href: "/projects/interactive-reader/", label: "Interactive Book Reader", image: reader?.data.image },
+].flatMap((pick) => (pick.image ? [{ ...pick, image: thumbnail(pick.image) }] : []));
+const examples = ["Lady Gaga", "Information engagement", "JeffreyDB", "Sex and the City", "SQL"];
+---
+
+<Layout
+  title="Search Articles, Research and Interviews"
+  noindex
+  description="Search everything on Nim Dvir’s site: interviews, columns, research, publications, projects and blog posts. Pages about your topic come first, then mentions."
+  breadcrumbs={[
+    { name: "Home", path: "/" },
+    { name: "Search", path: "/search/" },
+  ]}
+>
+  <header class="page-intro">
+    <TitleCard>
+      <h1>Search</h1>
+      <p class="lede">Names, topics, titles or a phrase you half remember. Spelling is optional.</p>
+    </TitleCard>
+  </header>
+  <section class="search-page" data-search>
+    <form role="search" action="/search/" method="get">
+      <label for="site-search">Search this site</label>
+      <div class="search-row">
+        <input id="site-search" name="q" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" />
+        <button class="button" type="submit">Search</button>
+      </div>
+    </form>
+    <p class="search-examples" data-examples>
+      <span>Try</span>
+      {examples.map((example) => (
+        <button type="button" data-example={example}>{example}</button>
+      ))}
+    </p>
+    <noscript>
+      <p>Search needs JavaScript. You can also browse the <a href="/media/#journalism">journalism archive</a>, the <a href="/tags/">topics</a> or the <a href="/research/">research</a>.</p>
+    </noscript>
+    <nav class="topic-picks search-picks" aria-label="Good places to start" data-picks>
+      {picks.map((pick) => (
+        <a href={pick.href}>
+          <CloudinaryImage src={pick.image} width="320" height="180" alt="" sizes="320px" />
+          {pick.label}
+        </a>
+      ))}
+    </nav>
+    <p class="search-status" role="status" data-status></p>
+    <div data-results></div>
+  </section>
+</Layout>
+
+<script>
+  import { createSearch, snippet, type SearchDoc, type SearchHit } from "../scripts/search-core.mjs";
+
+  const root = document.querySelector<HTMLElement>("[data-search]")!;
+  const form = root.querySelector("form")!;
+  const input = root.querySelector<HTMLInputElement>("#site-search")!;
+  const status = root.querySelector<HTMLElement>("[data-status]")!;
+  const results = root.querySelector<HTMLElement>("[data-results]")!;
+  const examples = root.querySelector<HTMLElement>("[data-examples]")!;
+  const picks = root.querySelector<HTMLElement>("[data-picks]")!;
+  const perGroup = 10;
+
+  let loading: Promise<ReturnType<typeof createSearch>> | undefined;
+  const load = () =>
+    (loading ??= fetch("/search-index.json", { cache: "no-cache" })
+      .then((response) => {
+        if (!response.ok) throw new Error(`Search index: ${response.status}`);
+        return response.json() as Promise<SearchDoc[]>;
+      })
+      .then(createSearch)
+      .catch((error) => {
+        loading = undefined;
+        throw error;
+      }));
+
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, className = "", text = "") => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  };
+  const day = (date: string) =>
+    /^\d{4}-\d{2}-\d{2}$/.test(date)
+      ? new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`))
+      : date;
+
+  function card(hit: SearchHit, query: string) {
+    const item = el("li", "search-hit");
+    const { parts, quote } = snippet(hit, query);
+    const meta = [hit.type, hit.source, hit.date && day(hit.date)].filter(Boolean).join(" · ");
+    item.append(el("p", "search-meta", meta));
+    const title = el("h3");
+    const link = el("a", "", hit.title);
+    // A mention opens at the sentence itself in browsers that support it.
+    const spot = !hit.about && quote ? `#:~:text=${encodeURIComponent(quote).replace(/-/g, "%2D")}` : "";
+    link.href = hit.url + spot;
+    title.append(link);
+    item.append(title);
+    const text = el("p", "search-snippet");
+    for (const part of parts) text.append(part.match ? el("mark", "", part.text) : part.text);
+    item.append(text);
+    if (hit.mentions > 1) item.append(el("p", "search-count", `${hit.mentions} mentions on this page`));
+    return item;
+  }
+
+  function group(id: string, name: string, hits: SearchHit[], query: string) {
+    if (!hits.length) return;
+    const section = el("section", "search-group");
+    const heading = el("h2", "", `${name} `);
+    heading.id = id;
+    heading.append(el("span", "search-total", String(hits.length)));
+    section.setAttribute("aria-labelledby", id);
+    const list = el("ol");
+    list.append(...hits.slice(0, perGroup).map((hit) => card(hit, query)));
+    section.append(heading, list);
+    if (hits.length > perGroup) {
+      const more = el("button", "button", `Show all ${hits.length}`);
+      more.type = "button";
+      more.addEventListener("click", () => {
+        const rest = hits.slice(perGroup).map((hit) => card(hit, query));
+        list.append(...rest);
+        more.remove();
+        rest[0].querySelector("a")?.focus();
+      });
+      section.append(more);
+    }
+    results.append(section);
+  }
+
+  let latest = 0;
+  async function show(query: string) {
+    const turn = ++latest;
+    query = query.trim();
+    document.title = query ? `${query} | Search | Nim Dvir` : "Search Articles, Research and Interviews | Nim Dvir";
+    examples.hidden = picks.hidden = !!query;
+    if (!query) {
+      results.replaceChildren();
+      status.textContent = "";
+      return;
+    }
+    if (!loading) status.textContent = "Searching…";
+    let search;
+    try {
+      search = await load();
+    } catch {
+      if (turn === latest) status.textContent = "Search couldn’t load. Please check your connection and try again.";
+      return;
+    }
+    if (turn !== latest) return;
+    const { hits, exact } = search(query);
+    results.replaceChildren();
+    if (!hits.length) {
+      status.textContent = `Nothing on this site matches “${query}”. Try a name or a single word.`;
+      return;
+    }
+    const pages = `${hits.length} ${hits.length === 1 ? "page" : "pages"}`;
+    status.textContent = exact ? `${pages} for “${query}”` : `No exact match for “${query}”. ${pages} with similar words:`;
+    group("search-about", "Top matches", hits.filter((hit) => hit.about), query);
+    const mentions = hits.filter((hit) => !hit.about);
+    group("search-mentions", mentions.length < hits.length ? "Also mentioned in" : "Mentioned in", mentions, query);
+  }
+
+  const remember = (query: string, push = false) => {
+    const url = query.trim() ? `/search/?q=${encodeURIComponent(query.trim())}` : "/search/";
+    history[push ? "pushState" : "replaceState"](null, "", url);
+  };
+  let timer = 0;
+  input.addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      remember(input.value);
+      show(input.value);
+    }, 180);
+  });
+  input.addEventListener("focus", () => void load().catch(() => {}), { once: true });
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    clearTimeout(timer);
+    remember(input.value);
+    show(input.value);
+  });
+  examples.addEventListener("click", (event) => {
+    const example = (event.target as HTMLElement).closest<HTMLElement>("[data-example]")?.dataset.example;
+    if (!example) return;
+    input.value = example;
+    remember(example, true);
+    show(example);
+    input.focus();
+  });
+  const fromUrl = () => {
+    input.value = new URLSearchParams(location.search).get("q") ?? "";
+    show(input.value);
+  };
+  addEventListener("popstate", fromUrl);
+  fromUrl();
+  if (!input.value) input.focus({ preventScroll: true });
+</script>
+
+<style is:global>
+  .search-page {
+    max-width: 860px;
+    padding: 24px 0 64px;
+  }
+  .search-page [hidden] {
+    display: none;
+  }
+  .search-page label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 650;
+  }
+  .search-row {
+    display: flex;
+    gap: 10px;
+  }
+  .search-row input {
+    flex: 1;
+    min-width: 0;
+    min-height: 54px;
+    padding: 10px 18px;
+    border: 1px solid var(--muted);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 1.15rem;
+  }
+  .search-examples {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 18px 0 0;
+    color: var(--muted);
+  }
+  .search-examples button {
+    min-height: 40px;
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.88rem;
+  }
+  .search-examples button:hover {
+    border-color: var(--link);
+  }
+  .search-picks {
+    margin-top: 28px;
+  }
+  .search-status {
+    min-height: 1.7em;
+    margin: 22px 0 0;
+    color: var(--muted);
+  }
+  .search-group h2 {
+    margin: 28px 0 4px;
+    font-size: 1.35rem;
+  }
+  .search-total {
+    color: var(--muted);
+    font-size: 1rem;
+    font-weight: 500;
+  }
+  .search-group ol {
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
+  }
+  .search-hit {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .search-hit h3 {
+    margin: 2px 0 6px;
+    font-size: 1.18rem;
+  }
+  .search-hit p {
+    margin: 0;
+  }
+  .search-hit .search-meta,
+  .search-hit .search-count {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  .search-hit .search-count {
+    margin-top: 6px;
+  }
+  .search-hit mark {
+    padding: 0 2px;
+    border-radius: 3px;
+    background: #ffe267;
+    color: #16202b;
+  }
+</style>

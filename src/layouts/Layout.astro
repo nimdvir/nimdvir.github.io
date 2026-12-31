@@ -26,6 +26,7 @@ const {
   nofollow = false,
   structuredData = [],
   breadcrumbs = [],
+  keywords = [],
   particles = "subtle",
 } = Astro.props;
 
@@ -58,6 +59,12 @@ const authors = article?.author
   ? [article.author].flat()
   : [{ name: siteName, "@id": new URL("#person", siteUrl).href }];
 const nimByline = authors.some((author) => author["@id"] === new URL("#person", siteUrl).href);
+// Both forms of the name, on every page. Search engines read the author, title
+// and structured data; the keywords mainly serve this site's own search.
+const authorNames = authors
+  .map((author) => (author.name === siteName ? `${siteName} (Nimrod Dvir)` : author.name))
+  .join(", ");
+const metaKeywords = [...new Set([siteName, "Nimrod Dvir", ...keywords].filter(Boolean))].join(", ");
 const publicationDate = publishedTime ?? article?.datePublished;
 const pageCrumbs = breadcrumbs.length || canonicalPath === "/" || nofollow ? breadcrumbs : [
   { name: "Home", path: "/" },
@@ -88,7 +95,8 @@ const pageCrumbs = breadcrumbs.length || canonicalPath === "/" || nofollow ? bre
     <meta name="theme-color" content="#0f1a33" />
     <script is:inline src={asset("/js/theme-init.js")}></script>
     <link rel="stylesheet" href={asset("/styles/site.css")} />
-    <meta name="author" content={authors.map((author) => author.name).join(", ")} />
+    <meta name="author" content={authorNames} />
+    <meta name="keywords" content={metaKeywords} />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content={type} />

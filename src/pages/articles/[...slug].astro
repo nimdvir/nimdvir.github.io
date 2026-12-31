@@ -4,6 +4,7 @@ import Layout from "../../layouts/Layout.astro";
 import CloudinaryImage from "../../components/CloudinaryImage.astro";
 import TitleCard from "../../components/TitleCard.astro";
 import TagChips from "../../components/TagChips.astro";
+import Byline from "../../components/Byline.astro";
 import RelatedArticles from "../../components/RelatedArticles.astro";
 import ReadingNav from "../../components/ReadingNav.astro";
 import {
@@ -159,6 +160,7 @@ const upNext =
   image={d.image}
   imageAlt={d.imageAlt}
   publishedTime={d.date}
+  keywords={[d.interviewee, ...d.subjects, d.hebrewName, d.source, ...d.tags, ...d.searchTerms]}
   structuredData={[articleSchema]}
   breadcrumbs={[
     { name: "Home", path: "/" },
@@ -166,7 +168,7 @@ const upNext =
     { name: d.title, path: `/articles/${article.id}/` },
   ]}
 >
-  <article class={`editorial-article journalism-article${celebrate ? " person-article" : ""}`}>
+  <article data-source={d.source} class={`editorial-article journalism-article${celebrate ? " person-article" : ""}`}>
     <div class="article-topbar">
       <a class="back-link" href="/media/#journalism">← Journalism archive</a>
       {d.hebrewSource && (
@@ -209,7 +211,6 @@ const upNext =
           {d.subtitle && <p class="lede article-subtitle">{d.subtitle}</p>}
           <p class="post-meta article-byline">
             {kind} · {d.source} · <time datetime={d.date}>{articleDate(d.date)}</time>
-            <span> · By <strong>{byline}</strong></span>
             {!celebrate && d.interviewee && d.kind === "interview" && (
               <span> · Interview with {d.interviewee}</span>
             )}
@@ -218,6 +219,7 @@ const upNext =
           </p>
         </TitleCard>
         <TagChips tags={d.tags} />
+        <Byline name={byline} own={!d.thirdPartyCoverage && byline === "Nimrod Dvir"} />
       </header>
 
       {d.thirdPartyCoverage && (
@@ -250,7 +252,7 @@ const upNext =
 
       <footer class="article-source">
         <div class="source-box">
-          <p class="small">
+          <p class="small" data-search-skip>
             From the <a href="/media/#journalism">2005–2019 journalism archive</a>.
             For current work, see <a href="/media/">expert commentary</a>,
             the <a href="/media/#press-kit">press kit</a> and <a href="/research/">research</a>.
@@ -275,7 +277,7 @@ const upNext =
             <div class="citation-block">
               <h3>Cite the original</h3>
               <p class="citation-text">{d.citation}</p>
-              <p class="small">
+              <p class="small" data-search-skip>
                 English translation published on this site{d.editedForSite && ", shortened and edited in 2026"}. Quote the translation
                 with its URL and the date you read it.
               </p>

@@ -487,6 +487,7 @@ main:focus {
   align-items: center;
   gap: 8px;
 }
+.nav-search,
 .theme-toggle,
 .menu-toggle {
   border: 1px solid var(--border);
@@ -500,6 +501,29 @@ main:focus {
   gap: 6px;
   padding: 6px 10px;
   font-size: 0.8rem;
+}
+.nav-search {
+  width: 44px;
+}
+/* Three controls and the name on one row on the narrowest phones. */
+@media (max-width: 359px) {
+  .menu-toggle > span:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .menu-toggle {
+    position: relative;
+    width: 44px;
+  }
+}
+.nav-search:hover,
+.nav-search[aria-current] {
+  border-color: var(--link);
+  background: var(--soft);
+  color: var(--link);
 }
 .theme-picker {
   position: relative;
@@ -2560,6 +2584,22 @@ a {
 .tag-chips a:hover,
 .tag-chips a:focus-visible {
   border-color: var(--gold);
+}
+/* The author line: under the topics, above the text. */
+.byline {
+  margin: 24px 0 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+.byline a,
+.byline strong {
+  color: var(--text);
+  font-weight: 700;
+}
+.byline a {
+  text-decoration-color: var(--gold);
 }
 .article-notice {
   margin: 0 0 28px;
