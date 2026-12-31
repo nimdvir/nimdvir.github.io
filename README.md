@@ -61,6 +61,7 @@ Use Node 24 locally and in GitHub Pages builds. Install the locked dependencies 
 | `public/js/theme-init.js` | Apply saved/system theme before first paint |
 | `public/js/site.js` | Theme toggle, mobile navigation, link behavior, and project filters |
 | `public/design/index.html` | Unlisted design reference at `/design/`; public, not access-controlled |
+| `public/files/nim-dvir-portfolio.pdf` | Nim's portfolio, linked from the home, Contact and Research pages and the footer; replace the file and keep the name to update it |
 | `public/portfolio/` | Compatibility redirects for legacy URLs |
 | `reports/` | Durable execution reports, evidence, and review screenshots |
 
