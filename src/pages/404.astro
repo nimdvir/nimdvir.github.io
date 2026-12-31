@@ -2,14 +2,22 @@
 import Layout from "../layouts/Layout.astro";
 import Galaxy from "../components/Galaxy.astro";
 
-// Dima reading, from dimapub.com: the source GIF on Cloudinary, delivered as a
-// silent video loop (about 150 KB instead of 4 MB).
-const dima = "https://res.cloudinary.com/dkndq6lyz/image/upload";
-const reading = {
-  webm: `${dima}/c_scale,w_560/f_webm/dimapub/dima-logo-reading.webm`,
-  mp4: `${dima}/c_scale,w_560/f_mp4/dimapub/dima-logo-reading.mp4`,
-  poster: `${dima}/pg_1/c_scale,w_560/f_auto/q_auto/dimapub/dima-logo-reading`,
+// A medallion that turns like a coin: Nim in the server room on one side,
+// and a different Jeffrey on the other each time it comes around.
+const media = "https://res.cloudinary.com/dkndq6lyz/image/upload";
+const room = "Whisk_y2ymjgmzcjmkf2y10cm2ytotmjnmrtl1ijmy0cm_i7muak";
+const nim = {
+  mp4: `${media}/c_fill,w_270,h_270,q_50/f_mp4/${room}.mp4`,
+  poster: `${media}/pg_1/c_fill,w_270,h_270/f_jpg/q_auto/${room}`,
+  caption: "I checked the server room.",
 };
+const jeffrey = `${media}/v1797032453/database-book-v2/General`;
+const jeffreys = [
+  { src: `${media}/v1797040513/database-book-v2/General/jeffrey-sql-query-loader_ymsdwr.svg`, caption: "Jeffrey ran the query again." },
+  { src: `${jeffrey}/jeffrey-fetching-page-loader_gqitsa.svg`, caption: "Jeffrey looked under the page." },
+  { src: `${jeffrey}/jeffrey-join-tables-loader_kofzbv.svg`, caption: "Jeffrey tried another key." },
+  { src: `${jeffrey}/jeffrey-hourglass-loader_l30fwr.svg`, caption: "Jeffrey says to give it a minute." },
+];
 ---
 
 <Layout
@@ -23,36 +31,117 @@ const reading = {
   <div class="nf-sky nf-sky-dark"><Galaxy variant="night" /></div>
 
   <section class="nf">
-    <div class="nf-plate">
-      <video
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="auto"
-        poster={reading.poster}
-        aria-label="Line drawing of Dima the dog reading an open book"
-        width="560"
-        height="560"
-      >
-        <source src={reading.webm} type="video/webm" />
-        <source src={reading.mp4} type="video/mp4" />
-      </video>
+    <div class="nf-coin" data-coin data-jeffreys={JSON.stringify(jeffreys)} data-nim={nim.caption}>
+      <div class="nf-turn" data-turn>
+        <div class="nf-face">
+          <video
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster={nim.poster}
+            aria-label="Nim Dvir in a server room"
+            width="270"
+            height="270"
+          >
+            <source src={nim.mp4} type="video/mp4" />
+          </video>
+        </div>
+        <div class="nf-face nf-back">
+          <img src={jeffreys[0].src} alt="Jeffrey, a cartoon chameleon, hard at work" width="480" height="513" />
+        </div>
+      </div>
+      <button class="nf-pause" type="button" aria-label="Pause the animation" data-pause hidden>
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path data-icon="pause" d="M3 2h4v12H3zM9 2h4v12H9z" />
+          <path data-icon="play" d="M4 2l10 6-10 6z" />
+        </svg>
+      </button>
     </div>
-    <p class="eyebrow">404</p>
-    <h1>Dima looked everywhere.</h1>
+    <p class="nf-caption" data-caption>{nim.caption}</p>
+    <p class="eyebrow">404 · Page not found</p>
+    <h1>Jeffrey and I looked everywhere.</h1>
     <p class="lede">
       This page isn’t here. It may have moved, or the link may have a typo.
     </p>
+    <form class="nf-search" role="search" action="/search/" method="get">
+      <label class="sr-only" for="site-search">Search this site</label>
+      <input id="site-search" name="q" type="search" placeholder="Search this site" autocomplete="off" enterkeyhint="search" />
+      <button class="button button-primary" type="submit">Search</button>
+    </form>
     <div class="button-row">
-      <a class="button button-primary" href="/">Home</a>
+      <a class="button" href="/">Home</a>
       <a class="button" href="/research/">Research and projects</a>
+      <a class="button" href="/media/">Interviews and media</a>
     </div>
+    <p class="nf-note">
+      Jeffrey is the chameleon from <a href="/research/jeffreydb/">JeffreyDB</a>, my SQL learning tool. The server room is AI-generated.
+    </p>
   </section>
 </Layout>
 
+<script>
+  const coin = document.querySelector<HTMLElement>("[data-coin]")!;
+  const turn = coin.querySelector<HTMLElement>("[data-turn]")!;
+  const [front, back] = coin.querySelectorAll<HTMLElement>(".nf-face");
+  const video = coin.querySelector("video")!;
+  const picture = coin.querySelector("img")!;
+  const pause = coin.querySelector<HTMLButtonElement>("[data-pause]")!;
+  const caption = document.querySelector<HTMLElement>("[data-caption]")!;
+  const jeffreys = JSON.parse(coin.dataset.jeffreys!) as { src: string; caption: string }[];
+  const still = matchMedia("(prefers-reduced-motion: reduce)");
+  const hold = 4500;
+  let halfTurns = 0;
+  let next = 0;
+  let timer = 0;
+
+  function flip() {
+    halfTurns++;
+    const showJeffrey = halfTurns % 2 === 1;
+    turn.style.transform = `rotateY(${halfTurns * 180}deg)`;
+    front.setAttribute("aria-hidden", String(showJeffrey));
+    back.setAttribute("aria-hidden", String(!showJeffrey));
+    // The caption changes as the coin passes its edge.
+    const line = showJeffrey ? jeffreys[next].caption : coin.dataset.nim!;
+    setTimeout(() => (caption.textContent = line), still.matches ? 0 : 500);
+    if (showJeffrey) {
+      next = (next + 1) % jeffreys.length;
+    } else {
+      video.currentTime = 0;
+      // Change Jeffrey once that side faces away.
+      setTimeout(() => (picture.src = jeffreys[next].src), 1000);
+    }
+  }
+  function play(on: boolean) {
+    clearInterval(timer);
+    coin.classList.toggle("is-paused", !on);
+    pause.setAttribute("aria-label", on ? "Pause the animation" : "Play the animation");
+    if (on) {
+      video.play().catch(() => {});
+      timer = window.setInterval(() => {
+        if (!document.hidden) flip();
+      }, hold);
+    } else {
+      // Jeffrey’s drawings can’t be stopped, so a pause rests on Nim’s side.
+      if (halfTurns % 2) flip();
+      video.pause();
+    }
+  }
+  pause.hidden = false;
+  pause.addEventListener("click", () => play(coin.classList.contains("is-paused")));
+  still.addEventListener("change", () => play(!still.matches));
+  back.setAttribute("aria-hidden", "true");
+  play(!still.matches);
+
+  // Start the search with the words from the address that failed.
+  const words = decodeURIComponent(location.pathname.replace(/%(?![0-9a-f]{2})/gi, "%25"))
+    .split("/").filter(Boolean).pop()?.replace(/\.\w+$/, "").replace(/[-_+]+/g, " ").trim();
+  const field = document.querySelector<HTMLInputElement>("#site-search")!;
+  if (words && words !== "404" && !field.value) field.value = words.slice(0, 60);
+</script>
+
 <style>
-  /* dimapub.com's paper background, and the starfield instead of this
+  /* A warm paper background, and dimapub.com's starfield instead of this
      site's particle lines. */
   :global(#particles-js) {
     display: none;
@@ -96,22 +185,18 @@ const reading = {
     text-align: center;
     padding: 56px 0 72px;
   }
-  .nf-plate {
+  .nf-coin {
     position: relative;
-    width: min(240px, 62vw);
-    margin: 0 auto 32px;
-    padding: 10px;
-    border-radius: 28px;
-    background: #fffdf8;
-    border: 1px solid #dcb65e55;
-    box-shadow:
-      0 0 0 6px #fffdf899,
-      0 24px 60px -24px #8a632055;
+    width: min(290px, 70vw);
+    aspect-ratio: 1;
+    margin: 0 auto;
+    perspective: 1100px;
   }
-  .nf-plate::before {
+  .nf-coin::before {
     content: "";
     position: absolute;
-    inset: -40%;
+    /* Never wider than the screen, so phones don’t scroll sideways. */
+    inset: -34% max(-34%, 50% - 50vw);
     z-index: -1;
     background: radial-gradient(
       closest-side,
@@ -120,12 +205,89 @@ const reading = {
       #0000 72%
     );
   }
-  .nf-plate video {
+  .nf-turn {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transition: transform 1s cubic-bezier(0.6, 0.05, 0.3, 1);
+  }
+  .nf-face {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 6px solid #dcb65e;
+    background: #fffdf8;
+    box-shadow: 0 24px 60px -24px #8a632088;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+  .nf-back {
+    transform: rotateY(180deg);
+    display: grid;
+    place-items: center;
+  }
+  .nf-face video {
     display: block;
     width: 100%;
-    height: auto;
-    border-radius: 20px;
-    background: #fff;
+    height: 100%;
+    object-fit: cover;
+  }
+  .nf-face img {
+    width: 72%;
+    height: 72%;
+    object-fit: contain;
+  }
+  .nf-pause {
+    position: absolute;
+    right: 2%;
+    bottom: 2%;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--text);
+  }
+  .nf-pause[hidden],
+  .nf-coin:not(.is-paused) [data-icon="play"],
+  .nf-coin.is-paused [data-icon="pause"] {
+    display: none;
+  }
+  .nf-caption {
+    margin: 20px 0 28px;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .nf-search {
+    display: flex;
+    gap: 10px;
+    max-width: 480px;
+    margin: 28px auto 0;
+  }
+  .nf-search input {
+    flex: 1;
+    min-width: 0;
+    min-height: 48px;
+    padding: 8px 16px;
+    border: 1px solid var(--muted);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 1rem;
+  }
+  .nf .nf-note {
+    margin: 32px auto 0;
+    max-width: 36rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .nf-turn {
+      transition: none;
+    }
   }
   .nf .eyebrow {
     color: #b8892f;
