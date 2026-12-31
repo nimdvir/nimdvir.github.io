@@ -15,6 +15,7 @@ Use https://nimdvir.com as the canonical public domain for this website.
 - The main navigation uses CV in place of About. `/about/` redirects to the complete CV at `/cv/`.
 - Projects and research are one section (Nim, 2026-11-23): the Research page holds the project grid, `/projects/` redirects to `/research/#projects`, and project pages keep their `/projects/<slug>/` URLs.
 - The journalism archive is part of the Media page (Nim, 2026-12-27): `/journalism/` and `/articles/` redirect to `/media/#journalism`. Media runs in this order: television, journalism archive, press kit. "Questions I can speak to" closes the Speaking page.
+- Search (Nim, 2026-12-31) is a page at `/search/`, opened from the header icon or with `/`. It forgives spelling and lists pages about the query first (title and keywords), then pages that only mention it. Mark repeated boilerplate with `data-search-skip` so it doesn't count as a mention.
 - Home and Contact share the same buttons through `src/components/ProfileButtons.astro`.
 - The certificate page keeps its own UAlbany design and must always show a link back to this site.
 - Every main page except Home has a slowly moving list of links at the top right (Nim, 2026-12-27): `src/components/TopicTicker.astro`, with the lists built in `src/utils/ticker.ts` from existing content. It keeps a pause button, stops for reduced motion, and at 1100px and below it starts open at a moderate height, where its title folds it. Pages with an intro photo keep the photo, with the list under it. Articles, posts, project and research detail pages and the certificate page don't get one.
@@ -46,6 +47,12 @@ Use https://nimdvir.com as the canonical public domain for this website.
 - Use `.agents/skills/capture-article/SKILL.md` for Hebrew-first extraction and archive inventory updates, then `translate-article` for Claude translation after Nim selects articles. Hebrew capture does not authorize translation.
 - Write in Nim's voice with the `write-as-nim` skill (`G:\My Drive\0-knowledge-base\skills\write-as-nim\`, private, outside this repository; since December 20, 2026): a short core and one reference per kind of writing, including `references/hebrew-and-translation.md` for translations and `references/web-and-blog.md` for site copy and captions. Use it before translating or drafting on Nim's behalf; the individual article leads where they differ. Its evidence (the December 19 master guide, the November 24 guide, the voice profile and the translation brief) is in the private Google Drive folder `Website-and-Social/voice-and-style/`, moved out of this public repository on December 18, 2026; don't copy any of it back.
 - Python dependencies for the scripts in `scripts/writing/` are in `requirements.txt`.
+
+## Author name and URLs
+
+- The byline ("By Nimrod Dvir" on articles, "By Nim Dvir" on posts) stands outside the title card, under the topics and above the text (Nim, 2026-12-31): `src/components/Byline.astro`.
+- Every page built with the main layout names both "Nim Dvir" and "Nimrod Dvir" in its author and keywords tags. Pass a page's own terms in the layout's `keywords`.
+- Keep URLs short and named after the subject, such as `/articles/lady-gaga/`. Don't add the outlet or Nim's name, and don't rename published pages (Nim, 2026-12-31): words in a path barely affect ranking, and GitHub Pages can't send permanent redirects.
 
 ## Article formatting
 

@@ -1,0 +1,13 @@
+---
+// The author line under an article or post's topics, just above the text.
+interface Props {
+  name: string;
+  /** Written by Nim alone: the name links to the CV. */
+  own?: boolean;
+}
+const { name, own = false } = Astro.props;
+---
+
+<p class="byline">
+  By {own ? <a href="/cv/" rel="author">{name}</a> : <strong>{name}</strong>}
+</p>

@@ -32,6 +32,18 @@ const inSection = (link: (typeof links)[number]) =>
       </span>
     </a>
     <div class="nav-controls">
+      <a
+        class="nav-search"
+        href="/search/"
+        aria-label="Search this site"
+        title="Search this site (press /)"
+        aria-current={path === "/search" ? "page" : undefined}
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m16.5 16.5 4.5 4.5" />
+        </svg>
+      </a>
       <ThemePicker />
       <button
         class="menu-toggle"
@@ -82,6 +94,15 @@ const inSection = (link: (typeof links)[number]) =>
 </header>
 
 <script>
+  // "/" opens search from any page, unless the visitor is typing.
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) return;
+    if ((event.target as HTMLElement).closest("input, textarea, select, [contenteditable]")) return;
+    const field = document.querySelector<HTMLInputElement>("#site-search");
+    event.preventDefault();
+    if (field) field.focus();
+    else location.href = "/search/";
+  });
   // Sticky menus and side rails sit just under this header.
   const header = document.querySelector<HTMLElement>(".site-header");
   const setHeaderHeight = () =>

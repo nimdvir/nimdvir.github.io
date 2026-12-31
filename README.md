@@ -54,6 +54,7 @@ Use Node 24 locally and in GitHub Pages builds. Install the locked dependencies 
 | `src/content/interviews/` | Existing interviews and source attribution |
 | `src/content/blog/` | Blog posts; only explicit `draft: false` entries dated today or earlier are built |
 | `templates/` | Reusable publication, blog, short-news, and full-news Markdown templates and authoring guide |
+| `src/pages/search.astro` | Site search. `scripts/build-search-index.mjs` writes the index from the finished pages after each build, and `src/scripts/search-core.mjs` ranks the results. It needs a build, so it doesn’t work in `npm run dev` |
 | `src/data/profile.ts` | Shared CV URL and social/professional links |
 | `src/data/cv-public.md` | Public CV, based on September 16, 2026 source; excludes personal phone and referee contacts |
 | `public/styles/site.css` | Shared design tokens, themes, typography, components, and responsive layouts |

@@ -70,6 +70,7 @@ const citation = `${paper.authors.join(", ")} (${paper.year}). ${paper.title}. $
 ---
 
 <Layout
+  keywords={paper.tags}
   title={paper.title}
   fullTitle={paper.searchTitle}
   description={paper.searchDescription ?? paper.summary}

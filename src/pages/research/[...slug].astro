@@ -37,6 +37,7 @@ const citationTags = isBook ? [
 ---
 
 <Layout
+  keywords={entry.data.tags}
   includeBook={isBook}
   includeSoftware={entry.id === "jeffreydb"}
   structuredData={papers}
