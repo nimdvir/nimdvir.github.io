@@ -1,5 +1,5 @@
 ---
-import { socialLinks, cvUrl } from "../data/profile";
+import { socialLinks, cvUrl, portfolioUrl } from "../data/profile";
 import ProfileIcon from "./ProfileIcon.astro";
 ---
 
@@ -30,6 +30,7 @@ import ProfileIcon from "./ProfileIcon.astro";
     <span>© {new Date().getFullYear()} Nim Dvir</span>
     <nav class="footer-links" aria-label="More from Nim Dvir">
       <a href={cvUrl}>CV</a>
+      <a href={portfolioUrl} type="application/pdf">Portfolio (PDF)</a>
       <a href="/research/#projects">Projects</a>
       <a href="/blog/">Blog</a>
       <a href="/media/#journalism">Journalism archive</a>

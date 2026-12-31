@@ -8,7 +8,7 @@ import SectionMenu from "../components/SectionMenu.astro";
 import { topicItems, allTopics } from "../utils/ticker";
 import { getCollection } from "astro:content";
 import { getPublications, scholarlyArticle } from "../utils/publications";
-import { verifiedResearch, cvUrl } from "../data/profile";
+import { verifiedResearch, cvUrl, portfolioUrl } from "../data/profile";
 const projects = (await getCollection("projects")).sort(
   (a, b) => (a.data.sortOrder ?? 99) - (b.data.sortOrder ?? 99),
 );
@@ -66,6 +66,9 @@ const manuscripts = [
         experiments, user research, and computational analysis of language.
         The design and UX projects below come from the same questions, asked
         for clients, plus student projects I advised.
+      </p>
+      <p class="small">
+        Short on time? My <a href={portfolioUrl} type="application/pdf">portfolio (PDF, 17 pages)</a> has the highlights.
       </p>
     </div>
     <TopicTicker items={topics} label="Research areas" all={allTopics} />

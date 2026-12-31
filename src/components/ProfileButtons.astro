@@ -1,7 +1,7 @@
 ---
 // The same buttons on the home page and the Contact page.
 import ProfileIcon from "./ProfileIcon.astro";
-import { cvUrl, socialLinks } from "../data/profile";
+import { cvUrl, portfolioUrl, socialLinks } from "../data/profile";
 ---
 
 <div class="button-row">
@@ -9,6 +9,7 @@ import { cvUrl, socialLinks } from "../data/profile";
   <a class="button" href="/media/">Media &amp; press</a>
   <a class="button" href="/speaking/">Speaking</a>
   <a class="button" href={cvUrl}>CV</a>
+  <a class="button" href={portfolioUrl} type="application/pdf">Portfolio (PDF)</a>
 </div>
 <nav class="social-links" aria-label="Professional profiles">
   {socialLinks

@@ -1,5 +1,7 @@
 // Professional details checked against the CCE site and September 16, 2026 CV.
 export const cvUrl = "/cv/";
+// Nim's own portfolio (PDF, December 2026). To update it, replace the file and keep the name.
+export const portfolioUrl = "/files/nim-dvir-portfolio.pdf";
 export const socialLinks = [
   {
     label: "Email",
